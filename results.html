@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>프롬프트 기법 조합 평가 결과</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --line: #e3e6eb; --text: #1f2430; --sub: #667085;
+    --accent: #2563eb; --good: #1f9d55; --warn: #b45309; --bad: #c0392b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font-family: system-ui, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; line-height: 1.5; }
+  header { background: var(--card); border-bottom: 1px solid var(--line); padding: 18px 28px 0; position: sticky; top: 0; z-index: 5; }
+  h1 { margin: 0 0 4px; font-size: 20px; }
+  .sub { color: var(--sub); font-size: 13px; margin-bottom: 12px; }
+  .tabs { display: flex; gap: 4px; }
+  .tab { border: 0; background: none; padding: 10px 18px; font: inherit; font-weight: 600; color: var(--sub);
+         cursor: pointer; border-bottom: 3px solid transparent; }
+  .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+  main { max-width: 1280px; margin: 0 auto; padding: 22px 28px 60px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin-bottom: 18px; }
+  h2 { margin: 0 0 4px; font-size: 16px; }
+  .hint { color: var(--sub); font-size: 12.5px; margin: 0 0 14px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+  .kpi { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+  .kpi .t { font-size: 12px; color: var(--sub); }
+  .kpi .v { font-size: 22px; font-weight: 700; margin: 2px 0; }
+  .kpi .d { font-size: 12px; color: var(--sub); }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { padding: 7px 9px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th { background: #fafbfc; cursor: pointer; user-select: none; position: sticky; top: 0; font-weight: 600; color: #475467; }
+  th:hover { color: var(--accent); }
+  td.l, th.l { text-align: left; }
+  td.name { white-space: normal; min-width: 240px; }
+  .ver { display: inline-block; background: #eef2ff; color: #3730a3; border-radius: 4px; padding: 0 6px; font-size: 11.5px; margin-right: 6px; }
+  .cid { color: var(--sub); font-size: 11px; display: block; }
+  .star { color: #d97706; font-weight: 700; }
+  .scroll { overflow: auto; max-height: 560px; border: 1px solid var(--line); border-radius: 8px; }
+  .controls { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: 13px; }
+  .controls input[type=text] { padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; font: inherit; width: 240px; }
+  .bar { position: relative; height: 12px; background: #eef0f4; border-radius: 6px; min-width: 180px; }
+  .bar .ci { position: absolute; top: 3px; height: 6px; background: #93c5fd; border-radius: 3px; }
+  .bar .dot { position: absolute; top: 0; width: 12px; height: 12px; margin-left: -6px; background: var(--accent); border-radius: 50%; }
+  .eff { display: grid; grid-template-columns: 130px 70px 1fr 130px; gap: 6px 10px; align-items: center; font-size: 13px; }
+  .eff .b { background: #eef0f4; border-radius: 4px; height: 16px; position: relative; }
+  .eff .b i { display: block; height: 100%; background: var(--accent); border-radius: 4px; opacity: .85; }
+  .eff .fh { font-weight: 600; margin-top: 8px; grid-column: 1 / -1; color: #344054; }
+  dl { margin: 0; display: grid; grid-template-columns: 170px 1fr; gap: 8px 14px; font-size: 13px; }
+  dt { font-weight: 600; } dd { margin: 0; color: #475467; }
+  .note { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; border-radius: 8px; padding: 10px 14px; font-size: 12.5px; }
+  .empty { color: var(--sub); padding: 30px; text-align: center; }
+  svg text { font-size: 11px; fill: #667085; }
+  .legend span { display: inline-block; margin-right: 14px; font-size: 12px; color: var(--sub); }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
+  .cm td, .cm th { padding: 6px 10px; text-align: center; border: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+  .cm th { cursor: default; position: static; background: #fafbfc; }
+  .cm td.rowh { background: #fafbfc; font-weight: 600; text-align: left; }
+  .cm td.diag { font-weight: 700; }
+  .cm-wrap { margin-bottom: 18px; }
+  .cm-wrap h4 { margin: 14px 0 6px; font-size: 14px; }
+  .cm-side { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: start; }
+  @media (max-width: 1000px) { .cm-side { grid-template-columns: 1fr; } }
+  tr.clickable { cursor: pointer; } tr.clickable:hover td { background: #f5f8ff; }
+  tr.selected td { outline: 2px solid var(--accent); outline-offset: -2px; }
+  details.pv { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 6px 0 14px; background: #fafbfc; }
+  details.pv summary { cursor: pointer; font-weight: 600; font-size: 13.5px; }
+  details.pv pre { margin: 8px 0 0; white-space: pre-wrap; word-break: break-word; font: 12.5px/1.55 ui-monospace, Consolas, "Malgun Gothic", monospace;
+                   background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; max-height: 460px; overflow: auto; }
+  details.pv .meta { font-size: 12px; color: var(--sub); margin: 6px 0 2px; }
+  details.pv button.cp { border: 1px solid var(--line); background: #fff; border-radius: 5px; padding: 2px 9px; font: inherit; font-size: 12px; cursor: pointer; margin-left: 8px; }
+  .up { color: var(--good); } .down { color: var(--bad); }
+</style>
+</head>
+<body>
+<header>
+  <h1>프롬프트 기법 조합 평가 결과</h1>
+  <div class="sub">실제 버그 리포트(Bugzilla) 290건 · 스크리닝 60건에서 전체 조합 평가 → 상위 조합을 나머지 230건(홀드아웃)에서 확인</div>
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-task="cls">분류</button>
+    <button class="tab" data-task="scoring">점수</button>
+    <button class="tab" data-task="extract">추출</button>
+  </div>
+</header>
+<main id="main"><div class="empty">불러오는 중…</div></main>
+
+<script>
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const LEVEL = { 0: "끔", 1: "켬", none: "없음", full: "전체", short: "압축" };
+let state = { task: "cls", data: null, sort: null, asc: false, onlyPareto: false, q: "", top: 0 };
+
+function fmt(v, f) {
+  if (v === null || v === undefined || v === "") return "–";
+  if (f === "pct") return (v * 100).toFixed(1) + "%";
+  if (f === "dec") return Number(v).toFixed(2);
+  if (f === "int") return Math.round(v).toLocaleString();
+  return v;
+}
+
+async function load(task) {
+  state.task = task;
+  state.sort = null; state.top = 0; state.q = ""; state.onlyPareto = false;
+  $("#main").innerHTML = '<div class="empty">불러오는 중…</div>';
+  const res = await fetch(`/api/eval/${task}`);
+  state.data = await res.json();
+  render();
+}
+
+function heat(rows, m) {
+  const vals = rows.map((r) => r[m.key]).filter((v) => typeof v === "number");
+  const lo = Math.min(...vals), hi = Math.max(...vals);
+  return (v) => {
+    if (typeof v !== "number" || hi === lo) return "";
+    let n = (v - lo) / (hi - lo);
+    if (!m.higher_better) n = 1 - n;
+    return `background: rgba(31,157,85,${(0.04 + 0.30 * n).toFixed(3)})`;
+  };
+}
+
+function render() {
+  const d = state.data;
+  if (!d.ready) {
+    $("#main").innerHTML = '<section><div class="empty">아직 집계된 결과가 없습니다. 평가가 끝나면 이 화면에 표시됩니다.</div></section>';
+    return;
+  }
+  const P = d.primary, pm = d.metrics.find((m) => m.key === P);
+  const rows = d.summary.slice();
+  const best = rows.slice().sort((a, b) => b[P] - a[P] || a.cost_idx - b.cost_idx)[0];
+  const cheap = rows.slice().sort((a, b) => a.cost_idx - b.cost_idx)[0];
+  const par = rows.filter((r) => r.pareto === 1);
+  const eff = par.slice().sort((a, b) => b[P] - a[P])[0];
+
+  const kpi = (t, r, extra) => `<div class="kpi"><div class="t">${t}</div>
+    <div class="v">${fmt(r[P], pm.fmt)}</div>
+    <div class="d"><b>${esc(r.version_id)}</b>${r.version_name ? " · " + esc(r.version_name) : ""}<br>${esc(r.combo_label)}${extra}</div></div>`;
+
+  let html = `<section><h2>${esc(d.title)} · 요약</h2>
+    <p class="hint">대표 지표: <b>${esc(pm.label)}</b> (스크리닝 60건 기준). ${esc(pm.desc)}</p>
+    <div class="kpis">
+      ${kpi("최고 성능 조합", best, `<br>비용지수 ${fmt(best.cost_idx, "int")}`)}
+      ${kpi("가장 저렴한 조합", cheap, `<br>비용지수 ${fmt(cheap.cost_idx, "int")}`)}
+      ${eff ? kpi("파레토 최적 중 최고", eff, `<br>비용지수 ${fmt(eff.cost_idx, "int")}`) : ""}
+      <div class="kpi"><div class="t">평가한 조합 수</div><div class="v">${rows.length}</div>
+        <div class="d">파레토 최적 ${par.length}개 (같은 비용에서 더 좋은 조합이 없는 조합)</div></div>
+    </div></section>`;
+
+  html += renderFinalists(d);
+  html += renderConfusionShell(d);
+  html += renderScatter(d, rows);
+  html += renderTable(d, rows);
+  html += renderEffects(d);
+  html += renderHelp(d);
+  html += `<div class="note">정답 라벨은 제가 직접 판정했고, 독립 판정자와의 일치도는 확인하지 못했습니다. 스크리닝은 60건이라 5%p 안팎의 차이는 노이즈일 수 있습니다.
+    성능 저하(8건)·빈값(2건) 등 정답이 적은 라벨은 지표가 크게 흔들립니다. 버전 이름은 같은 기법 구성이라는 뜻이며, 이후 수정된 프롬프트 문구까지 같다는 뜻은 아닙니다.</div>`;
+  $("#main").innerHTML = html;
+  bindTable();
+  initConfusion();
+}
+
+function renderFinalists(d) {
+  if (!d.finalists_ready) {
+    return `<section><h2>최종 후보 · 홀드아웃 확인</h2><div class="empty">홀드아웃(230건) 확인이 끝나면 표시됩니다.</div></section>`;
+  }
+  const P = d.primary, pm = d.metrics.find((m) => m.key === P);
+  const f = d.finalists.slice();
+  const rankS = f.slice().sort((a, b) => b["screen_primary"] - a["screen_primary"]).map((r) => r.config_id);
+  const rankH = f.slice().sort((a, b) => b["holdout_primary"] - a["holdout_primary"]).map((r) => r.config_id);
+  f.sort((a, b) => b["holdout_primary"] - a["holdout_primary"]);
+  const rows = f.map((r) => {
+    const lo = r.holdout_ci_lo * 100, hi = r.holdout_ci_hi * 100, v = r.holdout_item_acc * 100;
+    const rs = rankS.indexOf(r.config_id) + 1, rh = rankH.indexOf(r.config_id) + 1;
+    const move = rs === rh ? "–" : rs > rh ? `<span class="up">▲${rs - rh}</span>` : `<span class="down">▼${rh - rs}</span>`;
+    const diff = r["holdout_primary"] - r["screen_primary"];
+    return `<tr>
+      <td class="l name"><b>${esc(r.version_id)}</b> ${r.version_name ? `<span class="ver">${esc(r.version_name)}</span>` : ""}${esc(r.combo_label)}<span class="cid">${esc(r.config_id)}</span></td>
+      <td>${fmt(r["screen_primary"], pm.fmt)}</td>
+      <td><b>${fmt(r["holdout_primary"], pm.fmt)}</b></td>
+      <td class="${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "+" : ""}${pm.fmt === "pct" ? (diff * 100).toFixed(1) + "%p" : diff.toFixed(2)}</td>
+      <td>${rs} → ${rh} ${move}</td>
+      <td><div class="bar" title="${lo.toFixed(1)}% ~ ${hi.toFixed(1)}%"><div class="ci" style="left:${lo}%;width:${Math.max(hi - lo, 1)}%"></div><div class="dot" style="left:${v}%"></div></div>
+          <div style="font-size:11px;color:#667085;text-align:left">${v.toFixed(1)}% (${lo.toFixed(0)}~${hi.toFixed(0)}%)</div></td>
+      <td>${fmt(r.holdout_cost_idx, "int")}</td></tr>`;
+  }).join("");
+  return `<section><h2>최종 후보 · 홀드아웃 확인 (${f[0].n_holdout}건)</h2>
+    <p class="hint">스크리닝 상위 ${f.length}개 조합을 선정에 쓰지 않은 데이터에서 다시 평가했습니다. 막대는 문항 단위 정확도의 95% 신뢰구간입니다.
+    ${P === "qwk" ? "점수 과제는 순위 기준이 QWK이고, 막대는 완전일치 정확도입니다." : ""}</p>
+    <div class="scroll"><table><thead><tr><th class="l">조합</th><th>스크리닝 ${esc(pm.label)}</th><th>홀드아웃 ${esc(pm.label)}</th><th>차이</th><th>순위 변동</th><th class="l">정확도 95% 구간</th><th>비용지수</th></tr></thead>
+    <tbody>${rows}</tbody></table></div></section>`;
+}
+
+
+function renderConfusionShell(d) {
+  const P = d.primary, pm = d.metrics.find((m) => m.key === P);
+  const opts = d.summary.slice().sort((a, b) => b[P] - a[P] || a.cost_idx - b.cost_idx).map((r) =>
+    `<option value="${esc(r.config_id)}">${esc(r.version_id + " · " + (r.version_name ? r.version_name + " · " : "") + r.combo_label)} (${fmt(r[P], pm.fmt)})</option>`).join("");
+  return `<section id="cmsec"><h2>혼동 행렬 · 오답 사례</h2>
+    <p class="hint">행은 정답, 열은 모델 예측입니다. 대각선(초록)이 맞은 건수이고, 대각선 밖(빨강)이 틀린 건수입니다. 전체 조합 표에서 행을 누르면 그 조합이 선택됩니다.</p>
+    <div class="controls"><label>조합 <select id="cmcfg" style="max-width:640px">${opts}</select></label>
+      <label>평가 데이터 <select id="cmsub"><option value="holdout">홀드아웃 230건</option><option value="screen">스크리닝 60건</option><option value="all">응답이 있는 전체</option></select></label></div>
+    <details class="pv" id="pv"><summary>시스템 프롬프트 보기 <span class="hint" style="margin:0">(위에서 선택한 조합)</span></summary><div id="pvbody"><div class="empty">불러오는 중…</div></div></details>
+    <div id="cmbody"><div class="empty">불러오는 중…</div></div></section>`;
+}
+
+function initConfusion() {
+  const d = state.data, P = d.primary;
+  let start = null;
+  if (d.finalists_ready) start = d.finalists.slice().sort((a, b) => b.holdout_primary - a.holdout_primary)[0].config_id;
+  else start = d.summary.slice().sort((a, b) => b[P] - a[P])[0].config_id;
+  const prev = state.cm;
+  state.cm = { cfg: prev && d.summary.some((r) => r.config_id === prev.cfg) ? prev.cfg : start, sub: prev ? prev.sub : "holdout" };
+  $("#cmcfg").value = state.cm.cfg; $("#cmsub").value = state.cm.sub;
+  $("#cmcfg").onchange = (e) => selectConfig(e.target.value, false);
+  $("#cmsub").onchange = (e) => { state.cm.sub = e.target.value; loadConfusion(); };
+  loadConfusion();
+}
+
+function selectConfig(cid, scroll = true) {
+  state.cm.cfg = cid; $("#cmcfg").value = cid;
+  document.querySelectorAll("#tbl tr.clickable").forEach((tr) => tr.classList.toggle("selected", tr.dataset.cid === cid));
+  loadConfusion();
+  if (scroll) $("#cmsec").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+async function loadPrompt() {
+  const box = $("#pvbody");
+  if (!box) return;
+  const res = await fetch(`/api/eval/${state.task}/prompt?config=${encodeURIComponent(state.cm.cfg)}`);
+  if (!res.ok) { box.innerHTML = '<div class="empty">프롬프트를 불러오지 못했습니다.</div>'; return; }
+  const p = await res.json();
+  window.__pv = p.system;
+  box.innerHTML = `<div class="meta"><b>${esc(p.version_id)}</b>${p.version_name ? " · " + esc(p.version_name) : ""} · ${esc(p.combo_label)} · ${p.chars.toLocaleString()}자</div>
+    <div class="meta">사용자 메시지 형식: <code>${esc(p.user_format).replace(/\n/g, "↵")}</code> · ${esc(p.output_note)}</div>
+    <div class="meta"><b>시스템 프롬프트</b><button class="cp" onclick="navigator.clipboard.writeText(window.__pv)">복사</button></div>
+    <pre>${esc(p.system)}</pre>
+    ${p.tool ? `<div class="meta"><b>도구 스키마</b> (구조화 출력)</div><pre>${esc(JSON.stringify(p.tool, null, 2))}</pre>` : ""}`;
+}
+
+async function loadConfusion() {
+  const { cfg, sub } = state.cm, box = $("#cmbody");
+  loadPrompt();
+  box.innerHTML = '<div class="empty">불러오는 중…</div>';
+  const res = await fetch(`/api/eval/${state.task}/confusion?config=${encodeURIComponent(cfg)}&subset=${sub}`);
+  const c = await res.json();
+  if (!c.n) {
+    box.innerHTML = `<div class="empty">이 조합은 선택한 평가 데이터에 응답이 없습니다. 홀드아웃은 상위 후보 조합에만 있습니다. 스크리닝 60건이나 "응답이 있는 전체"를 선택해 보세요.</div>`;
+    return;
+  }
+  const fm = (v) => (v === null || v === undefined ? "–" : (v * 100).toFixed(0) + "%");
+  let html = `<p class="hint" style="margin-top:0">${c.n}건 평가 · 오답 ${c.n_errors}건</p>`;
+  const mets = [...state.data.metrics, ...state.data.cost_metrics];
+  html += `<h4 style="margin:6px 0 8px;font-size:14px">종합 지표 <span class="hint" style="margin:0">(위에서 고른 평가 데이터 ${c.n}건 기준)</span></h4>
+    <div class="kpis" style="margin-bottom:14px">${mets.map((m) => `<div class="kpi" style="padding:8px 12px" title="${esc(m.desc)}">
+      <div class="t">${esc(m.label)}${m.key === state.data.primary ? " ★" : ""}</div>
+      <div class="v" style="font-size:18px">${fmt(c.metrics[m.key], m.fmt)}</div></div>`).join("")}</div>`;
+  c.fields.forEach((f) => {
+    const head = `<tr><th>정답 \\ 예측</th>${f.columns.map((x) => `<th>${esc(x)}</th>`).join("")}<th>합계</th></tr>`;
+    const body = f.matrix.map((row, i) => {
+      const tot = row.reduce((a, b) => a + b, 0);
+      const cells = row.map((v, j) => {
+        const share = tot ? v / tot : 0;
+        const diag = i === j;
+        const bg = v === 0 ? "" : diag ? `background:rgba(31,157,85,${(0.12 + 0.5 * share).toFixed(2)})` : `background:rgba(192,57,43,${(0.12 + 0.6 * share).toFixed(2)})`;
+        return `<td class="${diag ? "diag" : ""}" style="${bg}">${v || "·"}</td>`;
+      }).join("");
+      return `<tr><td class="rowh">${esc(f.labels[i])}</td>${cells}<td>${tot}</td></tr>`;
+    }).join("");
+    const per = f.per_label.filter((p) => p.support || p.precision !== null).map((p) =>
+      `<tr><td class="l">${esc(p.label)}</td><td>${p.support}</td><td>${fm(p.recall)}</td><td>${fm(p.precision)}</td><td>${fm(p.f1)}</td></tr>`).join("");
+    html += `<div class="cm-wrap"><h4>${esc(f.name)}</h4><div class="cm-side">
+      <table class="cm"><thead>${head}</thead><tbody>${body}</tbody></table>
+      <table><thead><tr><th class="l">클래스</th><th>정답 수</th><th>재현율</th><th>정밀도</th><th>F1</th></tr></thead><tbody>${per}</tbody></table></div></div>`;
+  });
+  if (c.errors.length) {
+    html += `<h4>오답 사례 (최대 ${c.errors.length}건 표시 / 전체 ${c.n_errors}건)</h4>
+      <div class="scroll" style="max-height:340px"><table><thead><tr><th class="l">데이터셋 번호</th><th class="l">항목</th><th class="l">정답 → 예측</th><th class="l">제목(번역)</th></tr></thead><tbody>${
+      c.errors.map((e) => `<tr><td class="l">#${e.n}</td><td class="l">${esc(e.field)}</td><td class="l"><b>${esc(e.gold)}</b> → <span style="color:#c0392b">${esc(e.pred)}</span></td><td class="l" style="white-space:normal">${esc(e.title)}</td></tr>`).join("")
+      }</tbody></table></div><p class="hint">번호는 <a href="/dataset" target="_blank">실사용 평가 데이터(/dataset)</a>의 번호와 같습니다.</p>`;
+  }
+  box.innerHTML = html;
+}
+
+function renderScatter(d, rows) {
+  const P = d.primary, pm = d.metrics.find((m) => m.key === P);
+  const W = 760, H = 320, L = 52, R = 18, T = 14, B = 38;
+  const xs = rows.map((r) => r.cost_idx), ys = rows.map((r) => r[P]);
+  const x0 = Math.min(...xs) * 0.95, x1 = Math.max(...xs) * 1.03;
+  let y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const pad = (y1 - y0) * 0.08 || 0.05; y0 -= pad; y1 += pad;
+  const X = (v) => L + ((v - x0) / (x1 - x0)) * (W - L - R);
+  const Y = (v) => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
+  let g = "";
+  for (let i = 0; i <= 4; i++) {
+    const yv = y0 + ((y1 - y0) * i) / 4, yy = Y(yv);
+    g += `<line x1="${L}" x2="${W - R}" y1="${yy}" y2="${yy}" stroke="#eef0f4"/><text x="${L - 6}" y="${yy + 4}" text-anchor="end">${pm.fmt === "pct" ? (yv * 100).toFixed(0) + "%" : yv.toFixed(2)}</text>`;
+  }
+  for (let i = 0; i <= 4; i++) {
+    const xv = x0 + ((x1 - x0) * i) / 4;
+    g += `<text x="${X(xv)}" y="${H - 16}" text-anchor="middle">${Math.round(xv).toLocaleString()}</text>`;
+  }
+  const dots = rows.slice().sort((a, b) => a.pareto - b.pareto).map((r) => {
+    const p = r.pareto === 1;
+    return `<circle cx="${X(r.cost_idx)}" cy="${Y(r[P])}" r="${p ? 6 : 4}" fill="${p ? "#2563eb" : "#b8bfcc"}" fill-opacity="${p ? 1 : 0.75}" stroke="#fff">
+      <title>${esc(r.version_id)} ${esc(r.version_name || r.combo_label)}\n${esc(r.config_id)}\n${esc(pm.label)} ${fmt(r[P], pm.fmt)} · 비용 ${fmt(r.cost_idx, "int")}</title></circle>`;
+  }).join("");
+  return `<section><h2>비용 대비 성능</h2>
+    <p class="hint">왼쪽 위일수록 싸고 좋습니다. 파란 점은 파레토 최적(같은 비용에서 더 좋은 조합이 없음)입니다. 점에 마우스를 올리면 조합 이름이 보입니다.</p>
+    <svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px">${g}${dots}
+      <text x="${L + (W - L - R) / 2}" y="${H - 2}" text-anchor="middle">비용지수 (입력 + 5×출력 토큰)</text>
+      <text transform="rotate(-90)" x="${-(T + (H - T - B) / 2)}" y="12" text-anchor="middle">${esc(pm.label)}</text></svg>
+    <div class="legend"><span><i style="background:#2563eb"></i>파레토 최적</span><span><i style="background:#b8bfcc"></i>그 외 조합</span></div></section>`;
+}
+
+function renderTable(d, rows) {
+  const cols = [...d.metrics, ...d.cost_metrics];
+  state.cols = cols; state.rows = rows;
+  return `<section><h2>전체 조합 지표 (스크리닝 ${rows[0].n}건)</h2>
+    <p class="hint">열 제목을 누르면 정렬됩니다. 초록이 짙을수록 해당 지표에서 좋은 값입니다.
+      <b>버전</b>은 모든 조합에 붙은 번호로, 켜진 기법이 적은 조합부터 매겼습니다(분류 C, 점수 S, 추출 E). 그 아래 작은 글씨(예: v2, s3, e3)는 이전에 기법을 하나씩 더해 가며 만든 누적 버전과 같은 구성일 때만 표시됩니다.</p>
+    <div class="controls">
+      <input type="text" id="q" placeholder="조합 검색 (예: Few-shot, v3, R1E1)">
+      <label><input type="checkbox" id="onlyPareto"> 파레토 최적만</label>
+      <label>상위 <select id="top"><option value="0">전체</option><option value="5">5</option><option value="10">10</option><option value="20">20</option></select>개</label>
+      <span id="count" class="hint" style="margin:0"></span>
+    </div>
+    <div class="scroll"><table id="tbl"></table></div></section>`;
+}
+
+function drawTable() {
+  const d = state.data, cols = state.cols, P = d.primary;
+  let rows = state.rows.slice();
+  const q = state.q.trim().toLowerCase();
+  if (q) rows = rows.filter((r) => (r.version_id + " " + r.config_id + " " + (r.version_name || "") + " " + (r.combo_label || "")).toLowerCase().includes(q));
+  if (state.onlyPareto) rows = rows.filter((r) => r.pareto === 1);
+  const key = state.sort || P;
+  const asc = state.sort ? state.asc : false;
+  rows.sort((a, b) => (key === "version_id"
+    ? String(a[key]).localeCompare(String(b[key])) * (asc ? 1 : -1)
+    : ((a[key] ?? -1e9) - (b[key] ?? -1e9)) * (asc ? 1 : -1)) || a.cost_idx - b.cost_idx);
+  if (state.top > 0) rows = rows.slice(0, state.top);
+  const heats = Object.fromEntries(cols.map((m) => [m.key, heat(state.rows, m)]));
+  const head = `<thead><tr><th class="l" data-k="version_id" title="켜진 기법이 적은 조합부터 매긴 번호. 모든 조합에 있다.">버전</th><th class="l" data-k="config_id">조합</th>${cols.map((m) =>
+    `<th data-k="${esc(m.key)}" title="${esc(m.desc)}">${esc(m.label)}${state.sort === m.key || (!state.sort && m.key === P) ? (asc ? " ▲" : " ▼") : ""}</th>`).join("")}<th data-k="pareto">파레토</th></tr></thead>`;
+  const body = rows.map((r) => `<tr class="clickable${state.cm && state.cm.cfg === r.config_id ? " selected" : ""}" data-cid="${esc(r.config_id)}" title="누르면 이 조합의 혼동 행렬을 봅니다">
+    <td class="l"><b>${esc(r.version_id)}</b>${r.version_name ? `<span class="cid" style="white-space:normal;min-width:120px">${esc(r.version_name)}</span>` : ""}</td>
+    <td class="l name">${esc(r.combo_label)}<span class="cid">${esc(r.config_id)}</span></td>
+    ${cols.map((m) => `<td style="${heats[m.key](r[m.key])}">${m.key === P ? "<b>" : ""}${fmt(r[m.key], m.fmt)}${m.key === P ? "</b>" : ""}</td>`).join("")}
+    <td>${r.pareto === 1 ? '<span class="star">★</span>' : ""}</td></tr>`).join("");
+  $("#tbl").innerHTML = head + `<tbody>${body}</tbody>`;
+  $("#count").textContent = `${rows.length}개 표시`;
+  document.querySelectorAll("#tbl tr.clickable").forEach((tr) => tr.onclick = () => selectConfig(tr.dataset.cid));
+  document.querySelectorAll("#tbl th").forEach((th) => th.onclick = () => {
+    const k = th.dataset.k;
+    if (k === "config_id") return;
+    if (state.sort === k) state.asc = !state.asc; else { state.sort = k; state.asc = false; }
+    drawTable();
+  });
+}
+
+function bindTable() {
+  $("#q").oninput = (e) => { state.q = e.target.value; drawTable(); };
+  $("#onlyPareto").onchange = (e) => { state.onlyPareto = e.target.checked; drawTable(); };
+  $("#top").onchange = (e) => { state.top = Number(e.target.value); drawTable(); };
+  drawTable();
+}
+
+function renderEffects(d) {
+  const P = d.primary, pm = d.metrics.find((m) => m.key === P);
+  const key = "mean_" + P;
+  const vals = d.effects.map((e) => e[key]).filter((v) => typeof v === "number");
+  const lo = Math.min(...vals) * 0.9, hi = Math.max(...vals);
+  const fname = Object.fromEntries(d.factors);
+  const groups = {};
+  d.effects.forEach((e) => (groups[e.factor] = groups[e.factor] || []).push(e));
+  const ORDER = { 0: 0, none: 0, 1: 1, full: 1, short: 2 };
+  Object.values(groups).forEach((g) => g.sort((a, b) => (ORDER[a.level] ?? 9) - (ORDER[b.level] ?? 9)));
+  let html = "";
+  d.factors.forEach(([k]) => {
+    const g = groups[k]; if (!g) return;
+    html += `<div class="fh">${esc(fname[k])}</div>`;
+    const base = g[0][key];
+    g.forEach((e, i) => {
+      const w = ((e[key] - lo) / (hi - lo)) * 100;
+      const dlt = e[key] - base;
+      const dtxt = i === 0 ? "기준" : `${dlt >= 0 ? "+" : ""}${pm.fmt === "pct" ? (dlt * 100).toFixed(1) + "%p" : dlt.toFixed(2)}`;
+      html += `<div>${esc(LEVEL[e.level] ?? e.level)}</div><div>${fmt(e[key], pm.fmt)}</div>
+        <div class="b"><i style="width:${Math.max(w, 2)}%"></i></div>
+        <div style="color:#667085">${dtxt} · 비용 ${fmt(e.mean_cost_idx, "int")}</div>`;
+    });
+  });
+  return `<section><h2>기법별 효과</h2>
+    <p class="hint">다른 기법은 모든 경우를 섞은 평균입니다. 각 기법을 켰을 때와 껐을 때의 평균 ${esc(pm.label)}과 평균 비용을 비교합니다.</p>
+    <div class="eff">${html}</div></section>`;
+}
+
+function renderHelp(d) {
+  const all = [...d.metrics, ...d.cost_metrics];
+  return `<section><h2>지표 설명</h2><dl>${all.map((m) =>
+    `<dt>${esc(m.label)}${m.higher_better ? "" : " (낮을수록 좋음)"}</dt><dd>${esc(m.desc)}</dd>`).join("")}</dl></section>`;
+}
+
+document.querySelectorAll(".tab").forEach((b) => b.onclick = () => {
+  document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x === b));
+  load(b.dataset.task);
+});
+const initial = new URLSearchParams(location.search).get("task");
+const startTask = ["cls", "scoring", "extract"].includes(initial) ? initial : "cls";
+document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x.dataset.task === startTask));
+load(startTask);
+</script>
+</body>
+</html>
