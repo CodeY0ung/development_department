@@ -1,0 +1,43 @@
+# ── 비밀 정보 (절대 커밋 금지) ──
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials*.json
+service-account*.json
+.aws/
+.ssh/
+id_rsa*
+id_ed25519*
+
+# ── Claude Code 로컬 설정 (권한·개인 설정) ──
+.claude/settings.local.json
+.claude/*.local.*
+CLAUDE.local.md
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# ── 로그 / 임시 ──
+*.log
+.uvicorn*.log
+*.tmp
+
+# ── OS / 에디터 ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
