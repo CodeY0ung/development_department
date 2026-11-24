@@ -6,7 +6,7 @@ FastAPI 서비스 + 프롬프트 기법 조합 평가 결과 뷰어 (Claude Haik
 
 1. Docker Desktop 설치
 2. `git clone <저장소 주소> && cd development_department`
-3. `cp .env.example .env` 후 `ANTHROPIC_API_KEY` 입력 (.env는 git에 올라가지 않음)
+3. 프로젝트 루트에 `.env` 파일을 만들고 `ANTHROPIC_API_KEY=키` 한 줄 입력 (.env는 git에 올라가지 않음)
 4. `docker compose up --build`
 5. 브라우저: http://localhost:8001 (서비스), http://localhost:8001/results (평가 결과)
 
