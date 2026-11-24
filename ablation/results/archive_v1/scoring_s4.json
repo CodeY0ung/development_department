@@ -1,0 +1,3402 @@
+[
+ {
+  "run": 0,
+  "idx": 0,
+  "inquiry": "앱이 안 돼요. 어떻게 해야 하나요?",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0636277198791504,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 1,
+  "inquiry": "로그인이 계속 실패합니다.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0636277198791504,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 2,
+  "inquiry": "그냥 느려요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.09525465965271,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 3,
+  "inquiry": "결제가 두 번 됐어요. 환불 부탁드립니다.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0616331100463867,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 4,
+  "inquiry": "화면이 이상해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.112464189529419,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 5,
+  "inquiry": "저장이 안 돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0938332080841064,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 6,
+  "inquiry": "오늘 또 튕겼어요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.138587474822998,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 7,
+  "inquiry": "업데이트 후부터 메뉴가 안 열려요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0426876544952393,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 8,
+  "inquiry": "iOS 17에서 자주 꺼져요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 243,
+  "latency": 1.2423036098480225,
+  "raw": "{'env': {'met': True, 'evidence': 'iOS 17에서 자주 꺼져요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '자주 꺼져요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 9,
+  "inquiry": "회원 가입이 안 돼요. 인증 메일도 안 옵니다.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.2214179039001465,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 10,
+  "inquiry": "검색하면 에러 나요. ERR_CONN_RESET",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 230,
+  "latency": 1.204707145690918,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': 'ERR_CONN_RESET'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 11,
+  "inquiry": "로그인 시 'invalid_grant' 에러가 떠요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 241,
+  "latency": 1.2620313167572021,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"로그인 시 'invalid_grant' 에러가 떠요.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 12,
+  "inquiry": "Galaxy S24에서 카메라 실행 시 검은 화면만 나와요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 247,
+  "latency": 1.3546466827392578,
+  "raw": "{'env': {'met': True, 'evidence': 'Galaxy S24에서 카메라 실행 시'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '검은 화면만 나와요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 13,
+  "inquiry": "버튼을 누르면 아무 일도 안 일어나요. 원래는 다음 화면으로 넘어가야 해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 239,
+  "latency": 1.2618968486785889,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '원래는 다음 화면으로 넘어가야 해요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 14,
+  "inquiry": "지난주 금요일부터 결제 페이지가 열리지 않아요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 244,
+  "latency": 1.2722489833831787,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '지난주 금요일부터 결제 페이지가 열리지 않아요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 15,
+  "inquiry": "Chrome 126, Windows 10에서 대시보드 차트가 비어 있어요.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 249,
+  "latency": 1.2993550300598145,
+  "raw": "{'env': {'met': True, 'evidence': 'Chrome 126, Windows 10에서 대시보드 차트가 비어 있어요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 16,
+  "inquiry": "파일 올리면 가끔 실패해요. 자산번호 AST-3310",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 229,
+  "latency": 1.1430180072784424,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산번호 AST-3310'}}"
+ },
+ {
+  "run": 0,
+  "idx": 17,
+  "inquiry": "로그인 → 설정 → 알림 순서로 들어가 토글을 끄면 다시 켜져요. 기대는 꺼진 상태 유지예요. Android 13 사용.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 279,
+  "latency": 1.2508881092071533,
+  "raw": "{'env': {'met': True, 'evidence': 'Android 13 사용.'}, 'steps': {'met': True, 'evidence': '로그인 → 설정 → 알림 순서로 들어가 토글을 끄면 다시 켜져요.'}, 'expected': {'met': True, 'evidence': '기대는 꺼진 상태 유지예요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 18,
+  "inquiry": "1. 앱 실행 2. 사진 선택 3. 저장 → 저장이 안 돼요. 에러 문구는 없어요. iPhone 14, iOS 17.2.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 256,
+  "latency": 1.2135915756225586,
+  "raw": "{'env': {'met': True, 'evidence': 'iPhone 14, iOS 17.2'}, 'steps': {'met': True, 'evidence': '1. 앱 실행 2. 사진 선택 3. 저장'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 19,
+  "inquiry": "목록 열면 3초 넘게 걸려요. 평소엔 바로 떴어요. 자산번호 AST-1500, 기대는 즉시 로딩이에요.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": true,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 255,
+  "latency": 1.2418901920318604,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 즉시 로딩이에요'}, 'timing': {'met': True, 'evidence': '평소엔 바로 떴어요'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산번호 AST-1500'}}"
+ },
+ {
+  "run": 0,
+  "idx": 20,
+  "inquiry": "Windows 11, 크롬 127. 파일 업로드 누르면 아무 반응 없음. 콘솔에 TypeError 뜸.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 245,
+  "latency": 1.1600935459136963,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11, 크롬 127'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '콘솔에 TypeError 뜸'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 21,
+  "inquiry": "어제 밤부터 알림이 안 와요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 235,
+  "latency": 1.133105754852295,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '어제 밤부터 알림이 안 와요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 22,
+  "inquiry": "iPad에서 레이아웃이 반쪽으로 나와요.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 242,
+  "latency": 1.1553235054016113,
+  "raw": "{'env': {'met': True, 'evidence': 'iPad에서 레이아웃이 반쪽으로 나와요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 23,
+  "inquiry": "설정 저장 버튼을 누르면 500 에러가 나요. 자산번호 AST-2210.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": true
+  },
+  "out_tok": 251,
+  "latency": 1.2101161479949951,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '설정 저장 버튼을 누르면'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '500 에러가 나요'}, 'asset': {'met': True, 'evidence': '자산번호 AST-2210'}}"
+ },
+ {
+  "run": 0,
+  "idx": 24,
+  "inquiry": "안드로이드 14, 앱 3.1.0. 동영상 재생 시 1분 뒤 멈춤. 재현은 항상 같아요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 266,
+  "latency": 1.2117619514465332,
+  "raw": "{'env': {'met': True, 'evidence': '안드로이드 14, 앱 3.1.0'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '재현은 항상 같아요.'}, 'error': {'met': True, 'evidence': '동영상 재생 시 1분 뒤 멈춤'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 25,
+  "inquiry": "가입 후 프로필 사진을 올리면 빈 화면이 떠요. macOS 13입니다.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 237,
+  "latency": 1.1630566120147705,
+  "raw": "{'env': {'met': True, 'evidence': 'macOS 13입니다.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '빈 화면이 떠요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 26,
+  "inquiry": "로그인 후 메인으로 가면 흰 화면만 나와요. 기대는 대시보드예요. Chrome 사용.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 260,
+  "latency": 1.2259182929992676,
+  "raw": "{'env': {'met': True, 'evidence': 'Chrome 사용.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 대시보드예요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '로그인 후 메인으로 가면 흰 화면만 나와요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 27,
+  "inquiry": "결제 버튼 누르고 나서 결제 실패 팝업이 떠요. 에러코드 PAY-402.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 229,
+  "latency": 1.1478188037872314,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '에러코드 PAY-402.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 28,
+  "inquiry": "자산 AST-0901 장비에서 센서 값이 계속 0으로 나와요. 기대는 실제 값이에요.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": true
+  },
+  "out_tok": 259,
+  "latency": 1.2593328952789307,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 실제 값이에요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '센서 값이 계속 0으로 나와요.'}, 'asset': {'met': True, 'evidence': '자산 AST-0901 장비에서'}}"
+ },
+ {
+  "run": 0,
+  "idx": 29,
+  "inquiry": "최근 3일간 매일 오후 2시에 앱이 재시작돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 246,
+  "latency": 1.1494839191436768,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '최근 3일간 매일 오후 2시에 앱이 재시작돼요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 30,
+  "inquiry": "Windows 10, 앱 버전 2.4.1. 실행 직후 'Module not found' 에러. 기대는 정상 실행.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 246,
+  "latency": 1.1636340618133545,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 10, 앱 버전 2.4.1'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"'Module not found' 에러\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 31,
+  "inquiry": "목록에서 항목을 선택하면 상세 화면이 엉뚱한 항목으로 열려요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0857141017913818,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 32,
+  "inquiry": "Mac에서 새 창을 열면 앱이 응답하지 않아요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1142299175262451,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 33,
+  "inquiry": "구매 금액 합계가 실제와 달라요. 자산 AST-7710.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 227,
+  "latency": 1.1458930969238281,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-7710'}}"
+ },
+ {
+  "run": 0,
+  "idx": 34,
+  "inquiry": "검색 결과가 가끔 두 번씩 나와요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1163160800933838,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 35,
+  "inquiry": "Windows 11 / Edge 125에서 PDF 내보내기 시 마지막 페이지가 빠져요. 기대는 전체 페이지 포함이에요.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 244,
+  "latency": 1.2025549411773682,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11 / Edge 125에서 PDF 내보내기 시'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 36,
+  "inquiry": "1) 프로필 열기 2) 이름 수정 3) 저장 → 이름이 원래대로 돌아가요. 에러 없음. 기대는 변경 유지. iOS 17.5.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 259,
+  "latency": 1.1946394443511963,
+  "raw": "{'env': {'met': True, 'evidence': 'iOS 17.5'}, 'steps': {'met': True, 'evidence': '1) 프로필 열기 2) 이름 수정 3) 저장'}, 'expected': {'met': True, 'evidence': '기대는 변경 유지.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 37,
+  "inquiry": "앱이 종료돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1158199310302734,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 38,
+  "inquiry": "오류 코드 E-1021이 뜨고 앱이 멈춰요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 245,
+  "latency": 1.3307616710662842,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '오류 코드 E-1021이 뜨고 앱이 멈춰요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 39,
+  "inquiry": "달력 날짜를 고르면 하루 전 날짜가 저장돼요. 기대는 선택한 날짜 그대로예요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 236,
+  "latency": 1.1798856258392334,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 선택한 날짜 그대로예요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 40,
+  "inquiry": "안드로이드 13 Pixel 7, 앱 4.2.0. 특정 채팅방에서만 메시지 전송이 실패해요. 전송 성공이 정상이에요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 255,
+  "latency": 1.230475902557373,
+  "raw": "{'env': {'met': True, 'evidence': '안드로이드 13 Pixel 7, 앱 4.2.0'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '전송 성공이 정상이에요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 41,
+  "inquiry": "설정 > 보안 > 2단계 인증 순서로 들어가서 켜면 저장이 안 되고 오류 'E-2002'. 기대는 저장. Windows 11.",
+  "pred": 2,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 277,
+  "latency": 1.2625494003295898,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11.'}, 'steps': {'met': True, 'evidence': '설정 > 보안 > 2단계 인증 순서로 들어가서 켜면 저장이 안 되고'}, 'expected': {'met': True, 'evidence': '기대는 저장.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"오류 'E-2002'\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 42,
+  "inquiry": "피드를 내리면 이미지가 한참 뒤에 나와요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0867063999176025,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 43,
+  "inquiry": "저장할 때마다 같은 파일이 두 번 올라가요. 자산 AST-4410, 어제부터.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 231,
+  "latency": 1.148737907409668,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '어제부터'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-4410'}}"
+ },
+ {
+  "run": 0,
+  "idx": 44,
+  "inquiry": "안드로이드 12, 앱 버전 5.0.3에서 설정 메뉴를 열면 깨진 화면이 나와요. 기대는 정상 설정 화면.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 264,
+  "latency": 1.29315185546875,
+  "raw": "{'env': {'met': True, 'evidence': '안드로이드 12, 앱 버전 5.0.3에서'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '설정 메뉴를 열면 깨진 화면이 나와요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 45,
+  "inquiry": "로그인 후 사용자 이름이 다른 사람 것으로 보여요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1061265468597412,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 46,
+  "inquiry": "ID/PW 입력 후 로그인 버튼을 누르면 무한 로딩. 기대는 메인 화면 이동.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 260,
+  "latency": 1.2825539112091064,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'ID/PW 입력 후 로그인 버튼을 누르면'}, 'expected': {'met': True, 'evidence': '기대는 메인 화면 이동.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '무한 로딩'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 47,
+  "inquiry": "앱 재설치 후 로그인이 안 돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1787245273590088,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 48,
+  "inquiry": "최근 업데이트 이후 배터리가 하루 만에 다 닳아요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 247,
+  "latency": 1.172461748123169,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '최근 업데이트 이후 배터리가 하루 만에 다 닳아요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 49,
+  "inquiry": "1. 장바구니 2. 결제 → 오류 메시지 없이 결제 화면에서 멈춰요. macOS 14, Safari 17. 기대는 결제 완료.",
+  "pred": 2,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 275,
+  "latency": 1.2156414985656738,
+  "raw": "{'env': {'met': True, 'evidence': 'macOS 14, Safari 17'}, 'steps': {'met': True, 'evidence': '1. 장바구니 2. 결제'}, 'expected': {'met': True, 'evidence': '기대는 결제 완료.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '오류 메시지 없이 결제 화면에서 멈춰요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 50,
+  "inquiry": "이 문제 해결해 주세요. 급해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.062279224395752,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 51,
+  "inquiry": "Ubuntu 22.04, 앱 1.9.2. 실행 시 'Segmentation fault' 나와요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 252,
+  "latency": 1.1359682083129883,
+  "raw": "{'env': {'met': True, 'evidence': 'Ubuntu 22.04, 앱 1.9.2'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"'Segmentation fault' 나와요.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 52,
+  "inquiry": "업로드가 성공으로 표시되는데 서버에 파일이 없어요. 기대는 파일 저장이에요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 231,
+  "latency": 1.1199219226837158,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 파일 저장이에요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 53,
+  "inquiry": "아이패드 OS 17.1에서 설정 아이콘이 안 눌려요. 기대는 설정 화면 열림.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 260,
+  "latency": 1.2076399326324463,
+  "raw": "{'env': {'met': True, 'evidence': '아이패드 OS 17.1에서 설정 아이콘이 안 눌려요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 설정 화면 열림.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 54,
+  "inquiry": "캘린더에서 주간 보기로 바꾸면 항목이 사라져요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 238,
+  "latency": 1.1626737117767334,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '캘린더에서 주간 보기로 바꾸면'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 55,
+  "inquiry": "Windows 11에서 PDF 다운로드 시 한글이 깨져요. 기대는 정상 한글.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 246,
+  "latency": 1.1799430847167969,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11에서 PDF 다운로드 시 한글이 깨져요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 56,
+  "inquiry": "화면이 가려져요. 자산 AST-1133.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 227,
+  "latency": 1.0681447982788086,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-1133'}}"
+ },
+ {
+  "run": 0,
+  "idx": 57,
+  "inquiry": "Samsung Galaxy A54 / One UI 6.1: 앱 실행 후 3번째 탭 누르면 강제 종료.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 262,
+  "latency": 1.2041542530059814,
+  "raw": "{'env': {'met': True, 'evidence': 'Samsung Galaxy A54 / One UI 6.1'}, 'steps': {'met': True, 'evidence': '앱 실행 후 3번째 탭 누르면'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '강제 종료'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 58,
+  "inquiry": "접속 시 '인증서 만료' 메시지가 떠요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 241,
+  "latency": 1.1576893329620361,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"접속 시 '인증서 만료' 메시지가 떠요.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 59,
+  "inquiry": "어제 두 번, 오늘 세 번 같은 증상이 발생했어요. 증상 설명은 없어요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 247,
+  "latency": 1.1416430473327637,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '어제 두 번, 오늘 세 번 같은 증상이 발생했어요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 60,
+  "inquiry": "Safari 17.4 / macOS 14.4. 이미지 첨부 후 전송 누르면 아무 반응 없음. 기대는 전송 완료.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 269,
+  "latency": 1.2353878021240234,
+  "raw": "{'env': {'met': True, 'evidence': 'Safari 17.4 / macOS 14.4'}, 'steps': {'met': True, 'evidence': '이미지 첨부 후 전송 누르면 아무 반응 없음'}, 'expected': {'met': True, 'evidence': '기대는 전송 완료.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 61,
+  "inquiry": "동기화 후 메모가 일부 사라져요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0934207439422607,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 62,
+  "inquiry": "창 크기를 줄이면 버튼이 겹쳐요. 기대는 정상 배치.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.125089168548584,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 63,
+  "inquiry": "로그인 → 프로필 → 이미지 변경 → 저장 → 이미지가 원래대로 돌아가요. 기대는 변경 유지.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 251,
+  "latency": 1.2051148414611816,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '로그인 → 프로필 → 이미지 변경 → 저장'}, 'expected': {'met': True, 'evidence': '기대는 변경 유지.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 64,
+  "inquiry": "Windows 11, 'NullReferenceException' 발생, 자산 AST-5521.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": true
+  },
+  "out_tok": 244,
+  "latency": 1.1648011207580566,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"'NullReferenceException' 발생\"}, 'asset': {'met': True, 'evidence': '자산 AST-5521'}}"
+ },
+ {
+  "run": 0,
+  "idx": 65,
+  "inquiry": "앱을 열면 항상 스플래시 화면에서 멈춰요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 244,
+  "latency": 1.3085763454437256,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '앱을 열면 항상 스플래시 화면에서 멈춰요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 66,
+  "inquiry": "업데이트 후 로그인 버튼이 사라졌어요. 기대는 버튼 표시.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": true,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 250,
+  "latency": 1.0953586101531982,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 버튼 표시'}, 'timing': {'met': True, 'evidence': '업데이트 후'}, 'error': {'met': True, 'evidence': '로그인 버튼이 사라졌어요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 67,
+  "inquiry": "알림음이 무음으로 들려요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0492608547210693,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 68,
+  "inquiry": "설정에서 언어를 영어로 바꾸면 일부 버튼이 한글로 남아요. Windows 10, 앱 3.4. 기대는 전부 영어.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 241,
+  "latency": 1.1675703525543213,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 10, 앱 3.4'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 전부 영어'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 69,
+  "inquiry": "내 자산 목록 엑셀 내보내기 시 날짜 열이 텍스트로 나와요. Excel 365. 기대는 날짜형.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 232,
+  "latency": 1.1366596221923828,
+  "raw": "{'env': {'met': True, 'evidence': 'Excel 365'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 날짜형.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 70,
+  "inquiry": "로그인 폼에 값을 입력해도 버튼이 활성화되지 않아요. 자산 AST-6602.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 227,
+  "latency": 1.1049911975860596,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-6602.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 71,
+  "inquiry": "가끔 로딩 스피너가 3분 넘게 돌아요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 243,
+  "latency": 1.192911148071289,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '가끔 로딩 스피너가 3분 넘게 돌아요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 72,
+  "inquiry": "특정 파일 이름에 특수문자가 있으면 업로드가 실패해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0850636959075928,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 73,
+  "inquiry": "'HTTP 503' 발생. 이 증상은 어제 처음 봤어요.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 246,
+  "latency": 1.1341784000396729,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '이 증상은 어제 처음 봤어요.'}, 'error': {'met': True, 'evidence': \"'HTTP 503' 발생.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 74,
+  "inquiry": "아이폰 15 Pro, iOS 18.0, 앱 6.1.0 / 1) 설정 2) 계정 3) 탈퇴 → 탈퇴 버튼이 반응 없어요. 기대는 확인 화면.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 284,
+  "latency": 1.2581579685211182,
+  "raw": "{'env': {'met': True, 'evidence': '아이폰 15 Pro, iOS 18.0, 앱 6.1.0'}, 'steps': {'met': True, 'evidence': '1) 설정 2) 계정 3) 탈퇴'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '탈퇴 버튼이 반응 없어요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 75,
+  "inquiry": "메일로 받은 링크가 404 페이지로 이동해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0922014713287354,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 76,
+  "inquiry": "안 돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0922014713287354,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 77,
+  "inquiry": "Windows 11 22H2, 앱 2.2.0. 설치 마법사 3단계에서 멈춤. 기대는 완료.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 255,
+  "latency": 1.170048713684082,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11 22H2, 앱 2.2.0'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '설치 마법사 3단계에서 멈춤'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 78,
+  "inquiry": "검색어를 입력하고 엔터를 누르면 목록이 전부 사라져요.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 248,
+  "latency": 1.187110185623169,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '검색어를 입력하고 엔터를 누르면'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '목록이 전부 사라져요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 79,
+  "inquiry": "전날 밤 자정 이후부터 로그인 세션이 바로 끊겨요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 249,
+  "latency": 1.1848359107971191,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '전날 밤 자정 이후부터 로그인 세션이 바로 끊겨요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 80,
+  "inquiry": "결과 화면 숫자 '32.1'이 '3.21'로 보여요. 기대는 32.1.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 253,
+  "latency": 1.1223673820495605,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 32.1.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"결과 화면 숫자 '32.1'이 '3.21'로 보여요.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 81,
+  "inquiry": "Android 14, 구글 로그인 누르면 'redirect_uri_mismatch' 에러.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 239,
+  "latency": 1.130218744277954,
+  "raw": "{'env': {'met': True, 'evidence': 'Android 14'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"'redirect_uri_mismatch' 에러\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 82,
+  "inquiry": "QA 환경에서만 재현돼요. 자세한 건 모르겠어요.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 233,
+  "latency": 1.1551096439361572,
+  "raw": "{'env': {'met': True, 'evidence': 'QA 환경에서만 재현돼요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 83,
+  "inquiry": "iOS 17.5, 사진 탭을 열면 빈 화면이 나와요. 권한은 허용했어요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 268,
+  "latency": 1.2876181602478027,
+  "raw": "{'env': {'met': True, 'evidence': 'iOS 17.5, 사진 탭을 열면 빈 화면이 나와요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '사진 탭을 열면 빈 화면이 나와요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 84,
+  "inquiry": "기능을 쓰려고 하면 앱이 조용히 종료돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1185266971588135,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 85,
+  "inquiry": "클릭하면 모달이 두 번씩 떠요. 기대는 한 번.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 226,
+  "latency": 1.1115179061889648,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 한 번.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 86,
+  "inquiry": "Chrome 128 / Windows 11에서 결제 버튼을 두 번 누르면 결제가 두 번 돼요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 277,
+  "latency": 1.3038954734802246,
+  "raw": "{'env': {'met': True, 'evidence': 'Chrome 128 / Windows 11에서 결제 버튼을 두 번 누르면'}, 'steps': {'met': True, 'evidence': '결제 버튼을 두 번 누르면 결제가 두 번 돼요.'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 87,
+  "inquiry": "로그인 문제. 자산 AST-8802.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 227,
+  "latency": 1.1062896251678467,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-8802.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 88,
+  "inquiry": "지난 3주간 주 1회 꼴로 같은 방식으로 실패해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 248,
+  "latency": 1.1388072967529297,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '지난 3주간 주 1회 꼴로 같은 방식으로 실패해요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 89,
+  "inquiry": "Galaxy S23 / Android 14 / 앱 4.8.1. 설정 → 개인정보 → 동의 체크 → 저장 시 앱 종료. 기대는 저장 완료.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 273,
+  "latency": 1.2280490398406982,
+  "raw": "{'env': {'met': True, 'evidence': 'Galaxy S23 / Android 14 / 앱 4.8.1'}, 'steps': {'met': True, 'evidence': '설정 → 개인정보 → 동의 체크 → 저장 시 앱 종료'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 90,
+  "inquiry": "이메일 인증 링크가 만료됐다고 나와요. 에러 코드 AUTH-410.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 231,
+  "latency": 1.1485557556152344,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '에러 코드 AUTH-410'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 91,
+  "inquiry": "Edge 124 Windows 10 PC에서 파일 탐색기가 응답 없음.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 235,
+  "latency": 1.1234996318817139,
+  "raw": "{'env': {'met': True, 'evidence': 'Edge 124 Windows 10 PC에서'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 92,
+  "inquiry": "로딩 중에 뒤로가기를 누르면 앱이 멈춰요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 247,
+  "latency": 1.2220444679260254,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '로딩 중에 뒤로가기를 누르면 앱이 멈춰요.'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 93,
+  "inquiry": "미리보기 이미지가 흐릿해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0984892845153809,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 94,
+  "inquiry": "구독 결제 후 프리미엄 기능이 열리지 않아요. 기대는 열림.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 225,
+  "latency": 1.1338231563568115,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 열림.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 95,
+  "inquiry": "개발자 도구 콘솔에 'Uncaught TypeError'가 찍혀요. Chrome 128.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 256,
+  "latency": 1.2268650531768799,
+  "raw": "{'env': {'met': True, 'evidence': 'Chrome 128'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"개발자 도구 콘솔에 'Uncaught TypeError'가 찍혀요\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 96,
+  "inquiry": "리뷰 작성 버튼이 화면에서 사라졌어요. 기대는 노출.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1114678382873535,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 97,
+  "inquiry": "Windows 11, 앱 3.0.0. 1) 파일 열기 2) 편집 3) 닫기 4) 다시 열기 → 내용이 사라짐. 기대는 유지.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 280,
+  "latency": 1.2544245719909668,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11, 앱 3.0.0'}, 'steps': {'met': True, 'evidence': '1) 파일 열기 2) 편집 3) 닫기 4) 다시 열기'}, 'expected': {'met': True, 'evidence': '내용이 사라짐. 기대는 유지.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 98,
+  "inquiry": "1) 로그인 2) 장바구니 추가 3) 결제 → 가격이 0원으로 청구됨. 자산 AST-9001.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 250,
+  "latency": 1.1963093280792236,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '1) 로그인 2) 장바구니 추가 3) 결제'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-9001'}}"
+ },
+ {
+  "run": 0,
+  "idx": 99,
+  "inquiry": "다운로드 중간에 멈춰요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1169908046722412,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 0,
+  "inquiry": "앱이 안 돼요. 어떻게 해야 하나요?",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1298000812530518,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 1,
+  "inquiry": "로그인이 계속 실패합니다.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0791206359863281,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 2,
+  "inquiry": "그냥 느려요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0334343910217285,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 3,
+  "inquiry": "결제가 두 번 됐어요. 환불 부탁드립니다.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1532461643218994,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 4,
+  "inquiry": "화면이 이상해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.061112403869629,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 5,
+  "inquiry": "저장이 안 돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0834629535675049,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 6,
+  "inquiry": "오늘 또 튕겼어요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.220426082611084,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 7,
+  "inquiry": "업데이트 후부터 메뉴가 안 열려요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1047451496124268,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 8,
+  "inquiry": "iOS 17에서 자주 꺼져요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 234,
+  "latency": 1.1348516941070557,
+  "raw": "{'env': {'met': True, 'evidence': 'iOS 17에서'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '자주 꺼져요'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 9,
+  "inquiry": "회원 가입이 안 돼요. 인증 메일도 안 옵니다.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0942320823669434,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 10,
+  "inquiry": "검색하면 에러 나요. ERR_CONN_RESET",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 230,
+  "latency": 1.1098568439483643,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': 'ERR_CONN_RESET'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 11,
+  "inquiry": "로그인 시 'invalid_grant' 에러가 떠요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 241,
+  "latency": 1.1318719387054443,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"로그인 시 'invalid_grant' 에러가 떠요.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 12,
+  "inquiry": "Galaxy S24에서 카메라 실행 시 검은 화면만 나와요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 247,
+  "latency": 1.1805968284606934,
+  "raw": "{'env': {'met': True, 'evidence': 'Galaxy S24에서 카메라 실행 시'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '검은 화면만 나와요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 13,
+  "inquiry": "버튼을 누르면 아무 일도 안 일어나요. 원래는 다음 화면으로 넘어가야 해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 239,
+  "latency": 1.1349310874938965,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '원래는 다음 화면으로 넘어가야 해요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 14,
+  "inquiry": "지난주 금요일부터 결제 페이지가 열리지 않아요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 244,
+  "latency": 1.1610572338104248,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '지난주 금요일부터 결제 페이지가 열리지 않아요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 15,
+  "inquiry": "Chrome 126, Windows 10에서 대시보드 차트가 비어 있어요.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 249,
+  "latency": 1.1692192554473877,
+  "raw": "{'env': {'met': True, 'evidence': 'Chrome 126, Windows 10에서 대시보드 차트가 비어 있어요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 16,
+  "inquiry": "파일 올리면 가끔 실패해요. 자산번호 AST-3310",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 229,
+  "latency": 1.1582553386688232,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산번호 AST-3310'}}"
+ },
+ {
+  "run": 1,
+  "idx": 17,
+  "inquiry": "로그인 → 설정 → 알림 순서로 들어가 토글을 끄면 다시 켜져요. 기대는 꺼진 상태 유지예요. Android 13 사용.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 279,
+  "latency": 1.2848320007324219,
+  "raw": "{'env': {'met': True, 'evidence': 'Android 13 사용.'}, 'steps': {'met': True, 'evidence': '로그인 → 설정 → 알림 순서로 들어가 토글을 끄면 다시 켜져요.'}, 'expected': {'met': True, 'evidence': '기대는 꺼진 상태 유지예요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 18,
+  "inquiry": "1. 앱 실행 2. 사진 선택 3. 저장 → 저장이 안 돼요. 에러 문구는 없어요. iPhone 14, iOS 17.2.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 256,
+  "latency": 1.1958811283111572,
+  "raw": "{'env': {'met': True, 'evidence': 'iPhone 14, iOS 17.2'}, 'steps': {'met': True, 'evidence': '1. 앱 실행 2. 사진 선택 3. 저장'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 19,
+  "inquiry": "목록 열면 3초 넘게 걸려요. 평소엔 바로 떴어요. 자산번호 AST-1500, 기대는 즉시 로딩이에요.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": true,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 255,
+  "latency": 1.1927249431610107,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 즉시 로딩이에요.'}, 'timing': {'met': True, 'evidence': '평소엔 바로 떴어요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산번호 AST-1500'}}"
+ },
+ {
+  "run": 1,
+  "idx": 20,
+  "inquiry": "Windows 11, 크롬 127. 파일 업로드 누르면 아무 반응 없음. 콘솔에 TypeError 뜸.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 245,
+  "latency": 1.1603355407714844,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11, 크롬 127'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '콘솔에 TypeError 뜸.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 21,
+  "inquiry": "어제 밤부터 알림이 안 와요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 235,
+  "latency": 1.1265771389007568,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '어제 밤부터 알림이 안 와요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 22,
+  "inquiry": "iPad에서 레이아웃이 반쪽으로 나와요.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 242,
+  "latency": 1.1300859451293945,
+  "raw": "{'env': {'met': True, 'evidence': 'iPad에서 레이아웃이 반쪽으로 나와요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 23,
+  "inquiry": "설정 저장 버튼을 누르면 500 에러가 나요. 자산번호 AST-2210.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": true
+  },
+  "out_tok": 251,
+  "latency": 1.2309489250183105,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '설정 저장 버튼을 누르면'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '500 에러가 나요'}, 'asset': {'met': True, 'evidence': '자산번호 AST-2210'}}"
+ },
+ {
+  "run": 1,
+  "idx": 24,
+  "inquiry": "안드로이드 14, 앱 3.1.0. 동영상 재생 시 1분 뒤 멈춤. 재현은 항상 같아요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 266,
+  "latency": 1.244899034500122,
+  "raw": "{'env': {'met': True, 'evidence': '안드로이드 14, 앱 3.1.0'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '재현은 항상 같아요'}, 'error': {'met': True, 'evidence': '동영상 재생 시 1분 뒤 멈춤'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 25,
+  "inquiry": "가입 후 프로필 사진을 올리면 빈 화면이 떠요. macOS 13입니다.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 237,
+  "latency": 1.1428372859954834,
+  "raw": "{'env': {'met': True, 'evidence': 'macOS 13입니다.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '빈 화면이 떠요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 26,
+  "inquiry": "로그인 후 메인으로 가면 흰 화면만 나와요. 기대는 대시보드예요. Chrome 사용.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 236,
+  "latency": 1.258861780166626,
+  "raw": "{'env': {'met': True, 'evidence': 'Chrome 사용'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '흰 화면만 나와요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 27,
+  "inquiry": "결제 버튼 누르고 나서 결제 실패 팝업이 떠요. 에러코드 PAY-402.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 229,
+  "latency": 1.1346416473388672,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '에러코드 PAY-402.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 28,
+  "inquiry": "자산 AST-0901 장비에서 센서 값이 계속 0으로 나와요. 기대는 실제 값이에요.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": true
+  },
+  "out_tok": 259,
+  "latency": 1.3269340991973877,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 실제 값이에요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '센서 값이 계속 0으로 나와요.'}, 'asset': {'met': True, 'evidence': '자산 AST-0901 장비에서'}}"
+ },
+ {
+  "run": 1,
+  "idx": 29,
+  "inquiry": "최근 3일간 매일 오후 2시에 앱이 재시작돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 246,
+  "latency": 1.2222516536712646,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '최근 3일간 매일 오후 2시에 앱이 재시작돼요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 30,
+  "inquiry": "Windows 10, 앱 버전 2.4.1. 실행 직후 'Module not found' 에러. 기대는 정상 실행.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 246,
+  "latency": 1.1697824001312256,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 10, 앱 버전 2.4.1'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"'Module not found' 에러\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 31,
+  "inquiry": "목록에서 항목을 선택하면 상세 화면이 엉뚱한 항목으로 열려요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.122098445892334,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 32,
+  "inquiry": "Mac에서 새 창을 열면 앱이 응답하지 않아요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1507081985473633,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 33,
+  "inquiry": "구매 금액 합계가 실제와 달라요. 자산 AST-7710.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 227,
+  "latency": 1.1605706214904785,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-7710'}}"
+ },
+ {
+  "run": 1,
+  "idx": 34,
+  "inquiry": "검색 결과가 가끔 두 번씩 나와요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.261286973953247,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 35,
+  "inquiry": "Windows 11 / Edge 125에서 PDF 내보내기 시 마지막 페이지가 빠져요. 기대는 전체 페이지 포함이에요.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 244,
+  "latency": 1.2663750648498535,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11 / Edge 125에서 PDF 내보내기 시'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 36,
+  "inquiry": "1) 프로필 열기 2) 이름 수정 3) 저장 → 이름이 원래대로 돌아가요. 에러 없음. 기대는 변경 유지. iOS 17.5.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 259,
+  "latency": 1.2673537731170654,
+  "raw": "{'env': {'met': True, 'evidence': 'iOS 17.5'}, 'steps': {'met': True, 'evidence': '1) 프로필 열기 2) 이름 수정 3) 저장'}, 'expected': {'met': True, 'evidence': '기대는 변경 유지.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 37,
+  "inquiry": "앱이 종료돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.131197452545166,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 38,
+  "inquiry": "오류 코드 E-1021이 뜨고 앱이 멈춰요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 245,
+  "latency": 1.217376708984375,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '오류 코드 E-1021이 뜨고 앱이 멈춰요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 39,
+  "inquiry": "달력 날짜를 고르면 하루 전 날짜가 저장돼요. 기대는 선택한 날짜 그대로예요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 236,
+  "latency": 1.1303515434265137,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 선택한 날짜 그대로예요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 40,
+  "inquiry": "안드로이드 13 Pixel 7, 앱 4.2.0. 특정 채팅방에서만 메시지 전송이 실패해요. 전송 성공이 정상이에요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 255,
+  "latency": 1.234537124633789,
+  "raw": "{'env': {'met': True, 'evidence': '안드로이드 13 Pixel 7, 앱 4.2.0'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '전송 성공이 정상이에요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 41,
+  "inquiry": "설정 > 보안 > 2단계 인증 순서로 들어가서 켜면 저장이 안 되고 오류 'E-2002'. 기대는 저장. Windows 11.",
+  "pred": 2,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 277,
+  "latency": 1.3573858737945557,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11.'}, 'steps': {'met': True, 'evidence': '설정 > 보안 > 2단계 인증 순서로 들어가서 켜면 저장이 안 되고'}, 'expected': {'met': True, 'evidence': '기대는 저장.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"오류 'E-2002'.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 42,
+  "inquiry": "피드를 내리면 이미지가 한참 뒤에 나와요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0992412567138672,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 43,
+  "inquiry": "저장할 때마다 같은 파일이 두 번 올라가요. 자산 AST-4410, 어제부터.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 231,
+  "latency": 1.2421905994415283,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '어제부터'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-4410'}}"
+ },
+ {
+  "run": 1,
+  "idx": 44,
+  "inquiry": "안드로이드 12, 앱 버전 5.0.3에서 설정 메뉴를 열면 깨진 화면이 나와요. 기대는 정상 설정 화면.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 264,
+  "latency": 1.3104887008666992,
+  "raw": "{'env': {'met': True, 'evidence': '안드로이드 12, 앱 버전 5.0.3에서'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '설정 메뉴를 열면 깨진 화면이 나와요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 45,
+  "inquiry": "로그인 후 사용자 이름이 다른 사람 것으로 보여요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0931479930877686,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 46,
+  "inquiry": "ID/PW 입력 후 로그인 버튼을 누르면 무한 로딩. 기대는 메인 화면 이동.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 260,
+  "latency": 1.2584412097930908,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'ID/PW 입력 후 로그인 버튼을 누르면'}, 'expected': {'met': True, 'evidence': '기대는 메인 화면 이동.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '무한 로딩'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 47,
+  "inquiry": "앱 재설치 후 로그인이 안 돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.14192533493042,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 48,
+  "inquiry": "최근 업데이트 이후 배터리가 하루 만에 다 닳아요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 247,
+  "latency": 1.2064287662506104,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '최근 업데이트 이후 배터리가 하루 만에 다 닳아요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 49,
+  "inquiry": "1. 장바구니 2. 결제 → 오류 메시지 없이 결제 화면에서 멈춰요. macOS 14, Safari 17. 기대는 결제 완료.",
+  "pred": 2,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 275,
+  "latency": 1.2297744750976562,
+  "raw": "{'env': {'met': True, 'evidence': 'macOS 14, Safari 17'}, 'steps': {'met': True, 'evidence': '1. 장바구니 2. 결제'}, 'expected': {'met': True, 'evidence': '기대는 결제 완료.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '오류 메시지 없이 결제 화면에서 멈춰요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 50,
+  "inquiry": "이 문제 해결해 주세요. 급해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1113944053649902,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 51,
+  "inquiry": "Ubuntu 22.04, 앱 1.9.2. 실행 시 'Segmentation fault' 나와요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 252,
+  "latency": 1.2705214023590088,
+  "raw": "{'env': {'met': True, 'evidence': 'Ubuntu 22.04, 앱 1.9.2'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"'Segmentation fault' 나와요.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 52,
+  "inquiry": "업로드가 성공으로 표시되는데 서버에 파일이 없어요. 기대는 파일 저장이에요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 231,
+  "latency": 1.1157162189483643,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 파일 저장이에요.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 53,
+  "inquiry": "아이패드 OS 17.1에서 설정 아이콘이 안 눌려요. 기대는 설정 화면 열림.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 260,
+  "latency": 1.2550039291381836,
+  "raw": "{'env': {'met': True, 'evidence': '아이패드 OS 17.1에서 설정 아이콘이 안 눌려요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 설정 화면 열림.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 54,
+  "inquiry": "캘린더에서 주간 보기로 바꾸면 항목이 사라져요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 238,
+  "latency": 1.1729471683502197,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '캘린더에서 주간 보기로 바꾸면'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 55,
+  "inquiry": "Windows 11에서 PDF 다운로드 시 한글이 깨져요. 기대는 정상 한글.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 246,
+  "latency": 1.1525704860687256,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11에서 PDF 다운로드 시 한글이 깨져요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 56,
+  "inquiry": "화면이 가려져요. 자산 AST-1133.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 227,
+  "latency": 1.078317403793335,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-1133.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 57,
+  "inquiry": "Samsung Galaxy A54 / One UI 6.1: 앱 실행 후 3번째 탭 누르면 강제 종료.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 262,
+  "latency": 1.1489737033843994,
+  "raw": "{'env': {'met': True, 'evidence': 'Samsung Galaxy A54 / One UI 6.1'}, 'steps': {'met': True, 'evidence': '앱 실행 후 3번째 탭 누르면'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '강제 종료'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 58,
+  "inquiry": "접속 시 '인증서 만료' 메시지가 떠요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 241,
+  "latency": 1.128629207611084,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"접속 시 '인증서 만료' 메시지가 떠요.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 59,
+  "inquiry": "어제 두 번, 오늘 세 번 같은 증상이 발생했어요. 증상 설명은 없어요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 247,
+  "latency": 1.1569981575012207,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '어제 두 번, 오늘 세 번 같은 증상이 발생했어요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 60,
+  "inquiry": "Safari 17.4 / macOS 14.4. 이미지 첨부 후 전송 누르면 아무 반응 없음. 기대는 전송 완료.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 269,
+  "latency": 1.2486443519592285,
+  "raw": "{'env': {'met': True, 'evidence': 'Safari 17.4 / macOS 14.4'}, 'steps': {'met': True, 'evidence': '이미지 첨부 후 전송 누르면 아무 반응 없음'}, 'expected': {'met': True, 'evidence': '기대는 전송 완료'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 61,
+  "inquiry": "동기화 후 메모가 일부 사라져요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0986583232879639,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 62,
+  "inquiry": "창 크기를 줄이면 버튼이 겹쳐요. 기대는 정상 배치.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 228,
+  "latency": 1.1623353958129883,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 정상 배치.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 63,
+  "inquiry": "로그인 → 프로필 → 이미지 변경 → 저장 → 이미지가 원래대로 돌아가요. 기대는 변경 유지.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 251,
+  "latency": 1.18489670753479,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '로그인 → 프로필 → 이미지 변경 → 저장'}, 'expected': {'met': True, 'evidence': '기대는 변경 유지.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 64,
+  "inquiry": "Windows 11, 'NullReferenceException' 발생, 자산 AST-5521.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": true
+  },
+  "out_tok": 244,
+  "latency": 1.208864450454712,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"'NullReferenceException' 발생\"}, 'asset': {'met': True, 'evidence': '자산 AST-5521'}}"
+ },
+ {
+  "run": 1,
+  "idx": 65,
+  "inquiry": "앱을 열면 항상 스플래시 화면에서 멈춰요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 244,
+  "latency": 1.2074713706970215,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '앱을 열면 항상 스플래시 화면에서 멈춰요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 66,
+  "inquiry": "업데이트 후 로그인 버튼이 사라졌어요. 기대는 버튼 표시.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 274,
+  "latency": 1.3344924449920654,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 버튼 표시. 업데이트 후 로그인 버튼이 사라졌어요.'}, 'timing': {'met': True, 'evidence': '업데이트 후'}, 'error': {'met': True, 'evidence': '로그인 버튼이 사라졌어요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 67,
+  "inquiry": "알림음이 무음으로 들려요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.068420171737671,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 68,
+  "inquiry": "설정에서 언어를 영어로 바꾸면 일부 버튼이 한글로 남아요. Windows 10, 앱 3.4. 기대는 전부 영어.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 241,
+  "latency": 1.1131024360656738,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 10, 앱 3.4'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 전부 영어'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 69,
+  "inquiry": "내 자산 목록 엑셀 내보내기 시 날짜 열이 텍스트로 나와요. Excel 365. 기대는 날짜형.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 232,
+  "latency": 1.08925461769104,
+  "raw": "{'env': {'met': True, 'evidence': 'Excel 365'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 날짜형.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 70,
+  "inquiry": "로그인 폼에 값을 입력해도 버튼이 활성화되지 않아요. 자산 AST-6602.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 227,
+  "latency": 1.0893030166625977,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-6602.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 71,
+  "inquiry": "가끔 로딩 스피너가 3분 넘게 돌아요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 243,
+  "latency": 1.1502692699432373,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '가끔 로딩 스피너가 3분 넘게 돌아요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 72,
+  "inquiry": "특정 파일 이름에 특수문자가 있으면 업로드가 실패해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1275198459625244,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 73,
+  "inquiry": "'HTTP 503' 발생. 이 증상은 어제 처음 봤어요.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 246,
+  "latency": 1.146348237991333,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '이 증상은 어제 처음 봤어요.'}, 'error': {'met': True, 'evidence': \"'HTTP 503' 발생.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 74,
+  "inquiry": "아이폰 15 Pro, iOS 18.0, 앱 6.1.0 / 1) 설정 2) 계정 3) 탈퇴 → 탈퇴 버튼이 반응 없어요. 기대는 확인 화면.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 284,
+  "latency": 1.2642943859100342,
+  "raw": "{'env': {'met': True, 'evidence': '아이폰 15 Pro, iOS 18.0, 앱 6.1.0'}, 'steps': {'met': True, 'evidence': '1) 설정 2) 계정 3) 탈퇴'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '탈퇴 버튼이 반응 없어요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 75,
+  "inquiry": "메일로 받은 링크가 404 페이지로 이동해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0697548389434814,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 76,
+  "inquiry": "안 돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.054995059967041,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 77,
+  "inquiry": "Windows 11 22H2, 앱 2.2.0. 설치 마법사 3단계에서 멈춤. 기대는 완료.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 255,
+  "latency": 1.4789621829986572,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11 22H2, 앱 2.2.0'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '설치 마법사 3단계에서 멈춤'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 78,
+  "inquiry": "검색어를 입력하고 엔터를 누르면 목록이 전부 사라져요.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 248,
+  "latency": 1.1712768077850342,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '검색어를 입력하고 엔터를 누르면'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '목록이 전부 사라져요'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 79,
+  "inquiry": "전날 밤 자정 이후부터 로그인 세션이 바로 끊겨요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 249,
+  "latency": 1.171100378036499,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '전날 밤 자정 이후부터 로그인 세션이 바로 끊겨요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 80,
+  "inquiry": "결과 화면 숫자 '32.1'이 '3.21'로 보여요. 기대는 32.1.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 253,
+  "latency": 1.327434778213501,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 32.1.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"결과 화면 숫자 '32.1'이 '3.21'로 보여요.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 81,
+  "inquiry": "Android 14, 구글 로그인 누르면 'redirect_uri_mismatch' 에러.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 239,
+  "latency": 1.1065559387207031,
+  "raw": "{'env': {'met': True, 'evidence': 'Android 14'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"'redirect_uri_mismatch' 에러\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 82,
+  "inquiry": "QA 환경에서만 재현돼요. 자세한 건 모르겠어요.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 233,
+  "latency": 1.1198656558990479,
+  "raw": "{'env': {'met': True, 'evidence': 'QA 환경에서만 재현돼요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 83,
+  "inquiry": "iOS 17.5, 사진 탭을 열면 빈 화면이 나와요. 권한은 허용했어요.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 268,
+  "latency": 1.2294483184814453,
+  "raw": "{'env': {'met': True, 'evidence': 'iOS 17.5, 사진 탭을 열면 빈 화면이 나와요.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '사진 탭을 열면 빈 화면이 나와요.'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 84,
+  "inquiry": "기능을 쓰려고 하면 앱이 조용히 종료돼요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.0664434432983398,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 85,
+  "inquiry": "클릭하면 모달이 두 번씩 떠요. 기대는 한 번.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 226,
+  "latency": 1.0850467681884766,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 한 번.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 86,
+  "inquiry": "Chrome 128 / Windows 11에서 결제 버튼을 두 번 누르면 결제가 두 번 돼요.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 234,
+  "latency": 1.1174278259277344,
+  "raw": "{'env': {'met': True, 'evidence': 'Chrome 128 / Windows 11에서'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 87,
+  "inquiry": "로그인 문제. 자산 AST-8802.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 227,
+  "latency": 1.077305555343628,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-8802.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 88,
+  "inquiry": "지난 3주간 주 1회 꼴로 같은 방식으로 실패해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": true,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 248,
+  "latency": 1.1129646301269531,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': '지난 3주간 주 1회 꼴로 같은 방식으로 실패해요.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 89,
+  "inquiry": "Galaxy S23 / Android 14 / 앱 4.8.1. 설정 → 개인정보 → 동의 체크 → 저장 시 앱 종료. 기대는 저장 완료.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 273,
+  "latency": 1.2155706882476807,
+  "raw": "{'env': {'met': True, 'evidence': 'Galaxy S23 / Android 14 / 앱 4.8.1'}, 'steps': {'met': True, 'evidence': '설정 → 개인정보 → 동의 체크 → 저장 시 앱 종료'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 90,
+  "inquiry": "이메일 인증 링크가 만료됐다고 나와요. 에러 코드 AUTH-410.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 231,
+  "latency": 1.0799672603607178,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '에러 코드 AUTH-410'}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 91,
+  "inquiry": "Edge 124 Windows 10 PC에서 파일 탐색기가 응답 없음.",
+  "pred": 0,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 235,
+  "latency": 1.1108782291412354,
+  "raw": "{'env': {'met': True, 'evidence': 'Edge 124 Windows 10 PC에서'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 92,
+  "inquiry": "로딩 중에 뒤로가기를 누르면 앱이 멈춰요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 247,
+  "latency": 1.1709530353546143,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '로딩 중에 뒤로가기를 누르면 앱이 멈춰요.'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 93,
+  "inquiry": "미리보기 이미지가 흐릿해요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.066131830215454,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 94,
+  "inquiry": "구독 결제 후 프리미엄 기능이 열리지 않아요. 기대는 열림.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 225,
+  "latency": 1.0886051654815674,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': '기대는 열림.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 95,
+  "inquiry": "개발자 도구 콘솔에 'Uncaught TypeError'가 찍혀요. Chrome 128.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": true,
+   "asset": false
+  },
+  "out_tok": 256,
+  "latency": 1.1618893146514893,
+  "raw": "{'env': {'met': True, 'evidence': 'Chrome 128.'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': \"개발자 도구 콘솔에 'Uncaught TypeError'가 찍혀요.\"}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 96,
+  "inquiry": "리뷰 작성 버튼이 화면에서 사라졌어요. 기대는 노출.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.082261562347412,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 97,
+  "inquiry": "Windows 11, 앱 3.0.0. 1) 파일 열기 2) 편집 3) 닫기 4) 다시 열기 → 내용이 사라짐. 기대는 유지.",
+  "pred": 1,
+  "met": {
+   "env": true,
+   "steps": true,
+   "expected": true,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 280,
+  "latency": 1.6218514442443848,
+  "raw": "{'env': {'met': True, 'evidence': 'Windows 11, 앱 3.0.0.'}, 'steps': {'met': True, 'evidence': '1) 파일 열기 2) 편집 3) 닫기 4) 다시 열기'}, 'expected': {'met': True, 'evidence': '내용이 사라짐. 기대는 유지.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 98,
+  "inquiry": "1) 로그인 2) 장바구니 추가 3) 결제 → 가격이 0원으로 청구됨. 자산 AST-9001.",
+  "pred": 1,
+  "met": {
+   "env": false,
+   "steps": true,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": true
+  },
+  "out_tok": 250,
+  "latency": 1.1536283493041992,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '1) 로그인 2) 장바구니 추가 3) 결제'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': True, 'evidence': '자산 AST-9001'}}"
+ },
+ {
+  "run": 1,
+  "idx": 99,
+  "inquiry": "다운로드 중간에 멈춰요.",
+  "pred": 0,
+  "met": {
+   "env": false,
+   "steps": false,
+   "expected": false,
+   "timing": false,
+   "error": false,
+   "asset": false
+  },
+  "out_tok": 219,
+  "latency": 1.1444475650787354,
+  "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+ }
+]

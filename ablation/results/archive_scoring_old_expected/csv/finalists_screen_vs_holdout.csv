@@ -1,0 +1,16 @@
+﻿task,config_id,version_name,combo_label,n_screen,n_holdout,primary_metric,screen_primary,holdout_primary,holdout_item_acc,holdout_ci_lo,holdout_ci_hi,holdout_cost_idx,holdout_parse_fail
+cls,R1E1F0M0Cshort,,루브릭 + 빈값 규칙 + CoT(압축),60,190,exact_set_acc,0.85,0.8526,0.8526,0.8053,0.9053,4364.7737,5
+cls,R1E0F1M1Cshort,,루브릭 + Few-shot + 마크다운 + CoT(압축),60,190,exact_set_acc,0.8333,0.8947,0.8947,0.8526,0.9316,4555.6158,0
+cls,R1E1F1M1Cshort,v6 (압축 CoT),루브릭 + 빈값 규칙 + Few-shot + 마크다운 + CoT(압축),60,190,exact_set_acc,0.8333,0.8895,0.8895,0.8474,0.9316,4945.1684,0
+cls,R1E0F0M1Cfull,,루브릭 + 마크다운 + CoT(전체),60,190,exact_set_acc,0.8333,0.9105,0.9105,0.8737,0.9474,5632.0105,0
+cls,R1E0F0M0Cshort,,루브릭 + CoT(압축),60,190,exact_set_acc,0.8167,0.8842,0.8842,0.8421,0.9316,3804.9316,0
+scoring,CL1SEC0FEW1EVID0M1,,체크리스트 + Few-shot + 마크다운,60,190,qwk,0.8637,0.7733,0.7632,0.6947,0.8158,2867.5105,0
+scoring,CL1SEC1FEW1EVID0M1,,체크리스트 + 인젝션 방어 + Few-shot + 마크다운,60,190,qwk,0.8605,0.8206,0.8,0.7316,0.8526,2981.5105,0
+scoring,CL1SEC0FEW1EVID0M0,,체크리스트 + Few-shot,60,190,qwk,0.8507,0.7752,0.7632,0.6947,0.8211,2853.5105,0
+scoring,CL1SEC1FEW0EVID0M0,s3 (+인젝션 방어),체크리스트 + 인젝션 방어,60,190,qwk,0.8505,0.8054,0.8105,0.7526,0.8632,2632.5105,0
+scoring,CL1SEC1FEW0EVID0M1,,체크리스트 + 인젝션 방어 + 마크다운,60,190,qwk,0.8505,0.8127,0.8053,0.7421,0.8579,2644.5105,0
+extract,R1A1F1EV0C1M1,,구조화 출력 + 루브릭 + 없음 규칙 + Few-shot + 추론 단계 + 마크다운,60,190,acc_os_and_symptom,0.7333,0.7316,0.7316,0.6684,0.7895,3445.2474,0
+extract,R1A0F0EV0C1M1,,구조화 출력 + 루브릭 + 추론 단계 + 마크다운,60,190,acc_os_and_symptom,0.7,0.7263,0.7263,0.6684,0.7895,3111.0632,0
+extract,R1A0F0EV0C1M0,,구조화 출력 + 루브릭 + 추론 단계,60,190,acc_os_and_symptom,0.7,0.7579,0.7579,0.6947,0.8158,3142.8263,0
+extract,R1A1F0EV0C1M0,,구조화 출력 + 루브릭 + 없음 규칙 + 추론 단계,60,190,acc_os_and_symptom,0.7,0.7211,0.7211,0.6579,0.7842,3212.9053,0
+extract,R1A0F1EV0C1M1,,구조화 출력 + 루브릭 + Few-shot + 추론 단계 + 마크다운,60,190,acc_os_and_symptom,0.7,0.6895,0.6895,0.6263,0.7526,3394.7474,0

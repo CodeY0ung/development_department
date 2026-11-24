@@ -1,0 +1,3256 @@
+{
+ "task": "extract",
+ "config_id": "R0A1F1EV1C0M0",
+ "rows": [
+  {
+   "idx": 0,
+   "id": 1891314,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1847,
+   "out_tok": 196,
+   "latency": 1.0877339839935303,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:124.0) Gecko/20100101 Firefox/124.0'}, 'symptom': {'value': '기타', 'evidence': 'the folder does not open and adding the bookmark like that is not possible'}}"
+  },
+  {
+   "idx": 1,
+   "id": 1879104,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1742,
+   "out_tok": 149,
+   "latency": 0.9070394039154053,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Clicking any of the buttons from the submenu will focus the highlight underneath.'}}"
+  },
+  {
+   "idx": 2,
+   "id": 1880199,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "기타"
+   },
+   "in_tok": 1747,
+   "out_tok": 177,
+   "latency": 1.213651180267334,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'the issue affects all desktop platforms, but macOS does not have support for pinned state'}, 'symptom': {'value': '기타', 'evidence': 'Pinned tabs do not expose their pinned state to the Accessibility API anymore.'}}"
+  },
+  {
+   "idx": 3,
+   "id": 1883890,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1722,
+   "out_tok": 183,
+   "latency": 0.9859714508056641,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'Affected platforms\\n* Win 10x64, Ubuntu 22, MacOS 14'}, 'symptom': {'value': '화면오류', 'evidence': 'Pinned tabs media indicators are not visible on hover in High Contrast mode'}}"
+  },
+  {
+   "idx": 4,
+   "id": 1893979,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1892,
+   "out_tok": 157,
+   "latency": 1.1147644519805908,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Windows 11 x64'}, 'symptom': {'value': '화면오류', 'evidence': 'The \"No account required. But you might want one.\" WNP is displayed.'}}"
+  },
+  {
+   "idx": 5,
+   "id": 1880480,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1639,
+   "out_tok": 147,
+   "latency": 1.056464672088623,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Press `Esc` key to cancel this editing / Modified data are saved.'}}"
+  },
+  {
+   "idx": 6,
+   "id": 1886753,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1775,
+   "out_tok": 193,
+   "latency": 1.0413119792938232,
+   "raw": "{'asset_id': '<value>없음</value><evidence>문의에 AST-숫자 형식의 자산 번호가 없음</evidence>', 'os': '<value>macOS</value><evidence>(seen on macOS but I expect this is a cross-platform bug)</evidence>', 'symptom': '<value>기타</value><evidence>Broken context menu in sidebar due to missing translations fluent reference</evidence>'}"
+  },
+  {
+   "idx": 7,
+   "id": 1889206,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1796,
+   "out_tok": 161,
+   "latency": 1.2762444019317627,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'Nightly MacOS 126.0a1 (2024-04-02) (64-bit)'}, 'symptom': {'value': '기타', 'evidence': 'about:translations breaks'}}"
+  },
+  {
+   "idx": 8,
+   "id": 1879655,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1770,
+   "out_tok": 173,
+   "latency": 0.9893829822540283,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Radio button of the Satisfaction Survey on Shopping Sidebar are missing \"name\" attribute and radiorgoup/fieldset container'}}"
+  },
+  {
+   "idx": 9,
+   "id": 1874693,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1622,
+   "out_tok": 137,
+   "latency": 0.9104509353637695,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'AR: The favicon is flickering'}}"
+  },
+  {
+   "idx": 10,
+   "id": 1874599,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1701,
+   "out_tok": 157,
+   "latency": 0.9488251209259033,
+   "raw": "{'asset_id': '<value>없음</value><evidence></evidence>', 'os': '<value>없음</value><evidence></evidence>', 'symptom': '<value>기타</value><evidence>Links opened from external applications no longer respect Multi Account Container addon \"Always Open This Site In...\" setting</evidence>'}"
+  },
+  {
+   "idx": 11,
+   "id": 1879815,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1829,
+   "out_tok": 158,
+   "latency": 0.9191296100616455,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'Print preview checkbox/radio controls have less contrast in dark mode and no longer use teal color style'}}"
+  },
+  {
+   "idx": 12,
+   "id": 1894013,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1860,
+   "out_tok": 156,
+   "latency": 0.9180207252502441,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'After restart, the name and the icon for topsites after the \"Add Shorcut\" does not match.'}}"
+  },
+  {
+   "idx": 13,
+   "id": 1886023,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1716,
+   "out_tok": 134,
+   "latency": 0.9136695861816406,
+   "raw": "{'asset_id': '<value>없음</value><evidence></evidence>', 'os': '<value>없음</value><evidence></evidence>', 'symptom': '<value>기타</value><evidence>Content Analysis leaks a URL</evidence>'}"
+  },
+  {
+   "idx": 14,
+   "id": 1884094,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1908,
+   "out_tok": 170,
+   "latency": 0.9799072742462158,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'Affected platforms: macOS 14.3 , Windows 11 , Ubuntu 22'}, 'symptom': {'value': '화면오류', 'evidence': 'No entries are displayed inside the address bar.'}}"
+  },
+  {
+   "idx": 15,
+   "id": 1879108,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1712,
+   "out_tok": 137,
+   "latency": 0.8699038028717041,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'The highlight element jumps across the PDF.'}}"
+  },
+  {
+   "idx": 16,
+   "id": 1889374,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "없음"
+   },
+   "in_tok": 1797,
+   "out_tok": 173,
+   "latency": 1.2019355297088623,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Affected platforms: Windows 10x64, Ubuntu 22'}, 'symptom': {'value': '화면오류', 'evidence': 'Quickly hover over tabs will also show the elements underneath for a split second'}}"
+  },
+  {
+   "idx": 17,
+   "id": 1879270,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1780,
+   "out_tok": 173,
+   "latency": 0.986912727355957,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Affected platforms: Windows 11x64, Ubuntu 22'}, 'symptom': {'value': '화면오류', 'evidence': 'The tab hover preview is not visible for PDF files, the preview is blank.'}}"
+  },
+  {
+   "idx": 18,
+   "id": 1874663,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1904,
+   "out_tok": 172,
+   "latency": 0.9395198822021484,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Affected platforms: Windows 10 x64'}, 'symptom': {'value': '화면오류', 'evidence': 'The text of the \"Save\" buttons is not visible and the buttons do not have a hover effect.'}}"
+  },
+  {
+   "idx": 19,
+   "id": 1875831,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1659,
+   "out_tok": 177,
+   "latency": 0.9865856170654297,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'In Nightly on macOS set `browser.tabs.cardPreview.enabled` to `true`'}, 'symptom': {'value': '기타', 'evidence': 'The window where the tab preview shows up is being moved on top of all others.'}}"
+  },
+  {
+   "idx": 20,
+   "id": 1881219,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1839,
+   "out_tok": 147,
+   "latency": 0.9249770641326904,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'The Thickness levels remain locked after the Highlighted text is unselected'}}"
+  },
+  {
+   "idx": 21,
+   "id": 1894542,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1893,
+   "out_tok": 159,
+   "latency": 0.963167667388916,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'The resizer control for <textarea> has insufficient color contrast on Dark and Alpenglow themes'}}"
+  },
+  {
+   "idx": 22,
+   "id": 1879404,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1644,
+   "out_tok": 145,
+   "latency": 0.8814606666564941,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': \"A search submit event is cached even if the user doesn't submit a new search\"}}"
+  },
+  {
+   "idx": 23,
+   "id": 1886964,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1740,
+   "out_tok": 162,
+   "latency": 0.9047994613647461,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'Affected platforms: ALL'}, 'symptom': {'value': '기타', 'evidence': 'NVDA does not read the Highlight floating button when hovered over with the mouse cursor'}}"
+  },
+  {
+   "idx": 24,
+   "id": 1893871,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1749,
+   "out_tok": 152,
+   "latency": 0.9444887638092041,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Partial selection starting from beginning of address includes the https:// protocol when untrimmed'}}"
+  },
+  {
+   "idx": 25,
+   "id": 1873719,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1690,
+   "out_tok": 196,
+   "latency": 1.0781943798065186,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0)'}, 'symptom': {'value': '기타', 'evidence': 'The site ask for notifications even if i have enabled \"Block new requests asking to allow notifications\"'}}"
+  },
+  {
+   "idx": 26,
+   "id": 1884322,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1773,
+   "out_tok": 193,
+   "latency": 1.1310148239135742,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'Tested platforms\\n- Affected platforms: Ubuntu 22.04, macOS 13.6.4, Windows 10'}, 'symptom': {'value': '기타', 'evidence': 'Actual result\\n- Audio from the website mutes/unmutes when tabbing through'}}"
+  },
+  {
+   "idx": 27,
+   "id": 1874013,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1666,
+   "out_tok": 210,
+   "latency": 1.0837793350219727,
+   "raw": "{'asset_id': '<value>없음</value><evidence></evidence>', 'os': '<value>Linux</value><evidence>User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0</evidence>', 'symptom': \"<value>기타</value><evidence>The attached pdf renders incorrectly in firefox. ... It's also taking about 10 seconds to render it</evidence>\"}"
+  },
+  {
+   "idx": 28,
+   "id": 1891931,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1805,
+   "out_tok": 154,
+   "latency": 0.9240243434906006,
+   "raw": "{'asset_id': '<value>없음</value><evidence></evidence>', 'os': '<value>없음</value><evidence></evidence>', 'symptom': '<value>화면오류</value><evidence>Incorrect parts of URL grey out of if copy&paste current page https url in AddressBar</evidence>'}"
+  },
+  {
+   "idx": 29,
+   "id": 1879559,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1582,
+   "out_tok": 140,
+   "latency": 0.8880171775817871,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'Text selection in PDFs is barely visible'}}"
+  },
+  {
+   "idx": 30,
+   "id": 1889837,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1904,
+   "out_tok": 161,
+   "latency": 0.9308829307556152,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'This has the effect of setting the error message values to non-existent IDs, which effectively shows no error message in the error callout.'}}"
+  },
+  {
+   "idx": 31,
+   "id": 1886427,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1789,
+   "out_tok": 171,
+   "latency": 1.0159878730773926,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '**Affected platforms**\\n* MacOs'}, 'symptom': {'value': '화면오류', 'evidence': 'The Voice Over frame displayed when reaching a Highlighted text is a lot bigger.'}}"
+  },
+  {
+   "idx": 32,
+   "id": 1880403,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1667,
+   "out_tok": 124,
+   "latency": 0.8752181529998779,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 33,
+   "id": 1893062,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1593,
+   "out_tok": 124,
+   "latency": 0.8340194225311279,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 34,
+   "id": 1884970,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1735,
+   "out_tok": 158,
+   "latency": 0.9855060577392578,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'The [tab-close-button] is not labeled and is missing an interactive role of button, while it is functioning as one.'}}"
+  },
+  {
+   "idx": 35,
+   "id": 1884172,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1575,
+   "out_tok": 171,
+   "latency": 1.0092601776123047,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': \"this works on Windows but it doesn't work on my Mac\"}, 'symptom': {'value': '기타', 'evidence': \"I can't paste a screenshot captured using Firefox's screenshot tool into Slack\"}}"
+  },
+  {
+   "idx": 36,
+   "id": 1883717,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1900,
+   "out_tok": 205,
+   "latency": 1.0701303482055664,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'Affected platforms: macOS 13, macOS 14'}, 'symptom': {'value': '기타', 'evidence': 'The size of the screenshot is larger than expected. For example, on a MacBook device with a resolution of 1792 x 1120, the recorded size of the screenshot is 1,500x1,408 px.'}}"
+  },
+  {
+   "idx": 37,
+   "id": 1874215,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1745,
+   "out_tok": 124,
+   "latency": 0.9008104801177979,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 38,
+   "id": 1887739,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1855,
+   "out_tok": 140,
+   "latency": 0.9266517162322998,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Reconecting an account using the oauth flows fails.'}}"
+  },
+  {
+   "idx": 39,
+   "id": 1875143,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1620,
+   "out_tok": 134,
+   "latency": 0.8882229328155518,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '응답없음', 'evidence': 'No scrolling occurs'}}"
+  },
+  {
+   "idx": 40,
+   "id": 1878190,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1587,
+   "out_tok": 145,
+   "latency": 0.903306245803833,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': \"The weather current conditions box isn't vertically centered anymore\"}}"
+  },
+  {
+   "idx": 41,
+   "id": 1891100,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1739,
+   "out_tok": 137,
+   "latency": 0.8734068870544434,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'some Skylight screenshot links are broken'}}"
+  },
+  {
+   "idx": 42,
+   "id": 1879345,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1840,
+   "out_tok": 154,
+   "latency": 0.927741527557373,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'The full URL and parameters are displayed in the tab hover preview instead of just the main domain'}}"
+  },
+  {
+   "idx": 43,
+   "id": 1873026,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1606,
+   "out_tok": 124,
+   "latency": 0.8414504528045654,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 44,
+   "id": 1885421,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1582,
+   "out_tok": 148,
+   "latency": 0.8736250400543213,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Some links in the migration wizard open in the current tab instead of in a new tab'}}"
+  },
+  {
+   "idx": 45,
+   "id": 1881692,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1624,
+   "out_tok": 138,
+   "latency": 0.8582100868225098,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'The caret is at the beginning of the line.'}}"
+  },
+  {
+   "idx": 46,
+   "id": 1881746,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1848,
+   "out_tok": 170,
+   "latency": 0.9619483947753906,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '**Affected platforms**\\n* macOS'}, 'symptom': {'value': '기타', 'evidence': 'The Voice over will reach the Highlights first until the end of the document and then it will start reading from the First line.'}}"
+  },
+  {
+   "idx": 47,
+   "id": 1894166,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1668,
+   "out_tok": 196,
+   "latency": 1.0177724361419678,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:124.0) Gecko/20100101 Firefox/124.0'}, 'symptom': {'value': '화면오류', 'evidence': 'A new tab with title \"three.pdf\" was shown.'}}"
+  },
+  {
+   "idx": 48,
+   "id": 1881963,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1795,
+   "out_tok": 199,
+   "latency": 1.0821349620819092,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:122.0)'}, 'symptom': {'value': '화면오류', 'evidence': 'Every page change makes the Bookmark toolbar disappear despite the checkbox being checked to always display'}}"
+  },
+  {
+   "idx": 49,
+   "id": 1884232,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1595,
+   "out_tok": 154,
+   "latency": 0.9871490001678467,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': \"the tip's bottom padding is slightly too large, making it unbalanced with its top padding\"}}"
+  },
+  {
+   "idx": 50,
+   "id": 1875509,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1693,
+   "out_tok": 177,
+   "latency": 1.011509656906128,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'TypeError: can\\'t access property \"kiosk\" in Android'}, 'symptom': {'value': '기타', 'evidence': 'Error is preventing GeckoView from receiving `TranslationsParent:OfferTranslation` message.'}}"
+  },
+  {
+   "idx": 51,
+   "id": 1879113,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1736,
+   "out_tok": 157,
+   "latency": 0.9710259437561035,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': '**Tested platforms** * Affected platforms: All'}, 'symptom': {'value': '화면오류', 'evidence': 'The tooltip is incorrectly displayed.'}}"
+  },
+  {
+   "idx": 52,
+   "id": 1873645,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1997,
+   "out_tok": 209,
+   "latency": 1.0889043807983398,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': '- Windows 10x64\\n- Windows 11 x64\\n- macOS 13.6\\n- Ubuntu 22.4'}, 'symptom': {'value': '화면오류', 'evidence': 'The “Recommended Add-ons - Staff Pick” feature callout is only partially displayed in the top right-part of the new tab.'}}"
+  },
+  {
+   "idx": 53,
+   "id": 1889606,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1896,
+   "out_tok": 239,
+   "latency": 1.190150260925293,
+   "raw": "{'asset_id': '<parameter name=\"value\">없음', 'evidence': 'The tab preview is displayed instantly.', 'os': '<parameter name=\"value\">Windows', 'symptom': '<parameter name=\"value\">기타'}"
+  },
+  {
+   "idx": 54,
+   "id": 1883678,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1748,
+   "out_tok": 124,
+   "latency": 1.0480055809020996,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 55,
+   "id": 1892904,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "연결문제"
+   },
+   "in_tok": 1666,
+   "out_tok": 202,
+   "latency": 1.0331201553344727,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:125.0)'}, 'symptom': {'value': '연결문제', 'evidence': 'It just tells me that my account is disconnected and i need to sign-in again (even if i just signed in...)'}}"
+  },
+  {
+   "idx": 56,
+   "id": 1889233,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2070,
+   "out_tok": 135,
+   "latency": 0.8611645698547363,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'error: method `into_column` is never used'}}"
+  },
+  {
+   "idx": 57,
+   "id": 1875486,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1762,
+   "out_tok": 172,
+   "latency": 0.9707503318786621,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'Affected platforms: macOS 13, Ubuntu 22.04 x64'}, 'symptom': {'value': '화면오류', 'evidence': 'The Save buttons are not dismissed when the click selection is done.'}}"
+  },
+  {
+   "idx": 58,
+   "id": 1880067,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1664,
+   "out_tok": 177,
+   "latency": 1.0302040576934814,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'I just tried searching history on the latest nightly on a Mac M1 Pro.'}, 'symptom': {'value': '화면오류', 'evidence': \"Typing in Firefox View's history search causes flickering and loss of characters typed\"}}"
+  },
+  {
+   "idx": 59,
+   "id": 1874380,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1864,
+   "out_tok": 201,
+   "latency": 1.0714466571807861,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'Affected platforms: macOS 13, Windows 10 x64 and Ubuntu 22.04.'}, 'symptom': {'value': '화면오류', 'evidence': 'The text \"Drag or click on the page to select a region. Press ESC to cancel\" and the Cancel button are poorly visible.'}}"
+  },
+  {
+   "idx": 60,
+   "id": 1894085,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1715,
+   "out_tok": 167,
+   "latency": 0.9543581008911133,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'Observed in Firefox Desktop Release for MacOS v125.0.3'}, 'symptom': {'value': '화면오류', 'evidence': 'Observe the list of language names is repeated a few times.'}}"
+  },
+  {
+   "idx": 61,
+   "id": 1889195,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1771,
+   "out_tok": 231,
+   "latency": 1.0893604755401611,
+   "raw": "{'asset_id': '<parameter name=\"value\">없음', 'evidence': ''}"
+  },
+  {
+   "idx": 62,
+   "id": 1887284,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1754,
+   "out_tok": 144,
+   "latency": 0.8673255443572998,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Only the first Chinese character is entered into the address bar for searches.'}}"
+  },
+  {
+   "idx": 63,
+   "id": 1877548,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1847,
+   "out_tok": 155,
+   "latency": 0.9516193866729736,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'the sync success rates for the clients and tabs engines on Firefox Desktop beta began to decline'}}"
+  },
+  {
+   "idx": 64,
+   "id": 1874944,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1773,
+   "out_tok": 227,
+   "latency": 1.8147101402282715,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'treat attributable builds with empty attribution strings as a distinct error on macOS'}, 'symptom': {'value': '기타', 'evidence': 'AttributionCode.sys.mjs currently treats builds that have just `__MOZCUSTOM__` in their `com.apple.application-instance` extended attribute as being invalid, and ends up recording a DecodeError in Telemetry.'}}"
+  },
+  {
+   "idx": 65,
+   "id": 1889586,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1885,
+   "out_tok": 174,
+   "latency": 0.9658079147338867,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Affected platforms: Windows 10x64, macOS 12, Ubuntu 23.10'}, 'symptom': {'value': '화면오류', 'evidence': 'The tab preview is displayed in another position than the default one.'}}"
+  },
+  {
+   "idx": 66,
+   "id": 1881107,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1966,
+   "out_tok": 139,
+   "latency": 0.9210212230682373,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '응답없음', 'evidence': 'The menu is delayed by half a second or more.'}}"
+  },
+  {
+   "idx": 67,
+   "id": 1883394,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1837,
+   "out_tok": 162,
+   "latency": 0.9797070026397705,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'The following metric is recorded: \"pdfjs.editing.highlight.method\": {\"__other__\": 2}'}}"
+  },
+  {
+   "idx": 68,
+   "id": 1888263,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1666,
+   "out_tok": 161,
+   "latency": 0.9160060882568359,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'is not working on windows 11'}, 'symptom': {'value': '기타', 'evidence': '\"Open Firefox automatically when your computer starts up\" is not working on windows 11'}}"
+  },
+  {
+   "idx": 69,
+   "id": 1879386,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1630,
+   "out_tok": 209,
+   "latency": 1.064687967300415,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Checkboxes and radio buttons do not respect SelectedText color in Windows 10 dark HCM'}, 'symptom': {'value': '화면오류', 'evidence': 'our checkboxes and radio buttons do not change their color to the SelectedText system color and instead show the default primary teal color in Windows HCM dark themes'}}"
+  },
+  {
+   "idx": 70,
+   "id": 1892101,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1685,
+   "out_tok": 195,
+   "latency": 1.033764362335205,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0)'}, 'symptom': {'value': '기타', 'evidence': 'The \"Switch to Tab\" suggestion for the tab that you closed doesn\\'t go away.'}}"
+  },
+  {
+   "idx": 71,
+   "id": 1887647,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1660,
+   "out_tok": 155,
+   "latency": 0.9670727252960205,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': \"Tabs from other devices renders but there's no cards and no data rendered (see screenshot)\"}}"
+  },
+  {
+   "idx": 72,
+   "id": 1886701,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2006,
+   "out_tok": 202,
+   "latency": 1.0853679180145264,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': '**[Affected Platforms]:**\\n- MacOS 13.6\\n- Ubuntu 22.04.1\\n- Windows 10 x64'}, 'symptom': {'value': '화면오류', 'evidence': 'The “Dismiss” button is missing text in the Treatment C branch of the experiment.'}}"
+  },
+  {
+   "idx": 73,
+   "id": 1873862,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1863,
+   "out_tok": 182,
+   "latency": 1.0638973712921143,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'Affected platforms: macOS 13, Ubuntu 22.04 and Windows 10 x64'}, 'symptom': {'value': '화면오류', 'evidence': 'The pixels size counter is not visible enough on the selected screenshot region'}}"
+  },
+  {
+   "idx": 74,
+   "id": 1887320,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1832,
+   "out_tok": 145,
+   "latency": 0.9063985347747803,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'OS: OSX'}, 'symptom': {'value': '기타', 'evidence': 'HTML injection can cause data exfiltration'}}"
+  },
+  {
+   "idx": 75,
+   "id": 1876957,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1826,
+   "out_tok": 190,
+   "latency": 1.0411877632141113,
+   "raw": "{'asset_id': '<value>없음</value><evidence></evidence>', 'os': '<value>macOS</value><evidence>User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)</evidence>', 'symptom': '<value>응답없음</value><evidence>Bookmark tasks freeze after mass deletion of bookmarks from manager</evidence>'}"
+  },
+  {
+   "idx": 76,
+   "id": 1884479,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1764,
+   "out_tok": 173,
+   "latency": 0.9881577491760254,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Sometimes when switching \"to\" languages post-translate and attempting to translate again, the page does not update with the new translation and remains in a pre-translated state.'}}"
+  },
+  {
+   "idx": 77,
+   "id": 1886203,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1888,
+   "out_tok": 156,
+   "latency": 0.9506661891937256,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Affected platforms: Windows 10 and 11'}, 'symptom': {'value': '기타', 'evidence': 'The incorrect message is displayed in the infobar'}}"
+  },
+  {
+   "idx": 78,
+   "id": 1880066,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1871,
+   "out_tok": 172,
+   "latency": 0.9489591121673584,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Switch-to-tab container icons are blurry on Windows/Ubuntu'}, 'symptom': {'value': '화면오류', 'evidence': 'Container icons are blurry on Windows/Ubuntu.'}}"
+  },
+  {
+   "idx": 79,
+   "id": 1874184,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2000,
+   "out_tok": 221,
+   "latency": 1.3542485237121582,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'Windows 10 x64, macOS 13.6.2, Ubuntu 22.04 x64 (여러 OS에서 재현되어 단일 OS로 특정할 수 없어 기타로 분류)'}, 'symptom': {'value': '화면오류', 'evidence': 'The label for the Manage account option is “Manage accountSign in to Firefox”'}}"
+  },
+  {
+   "idx": 80,
+   "id": 1880230,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1855,
+   "out_tok": 176,
+   "latency": 1.007357120513916,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Affected platforms: Windows 10x64, macOS 12, Ubuntu 22'}, 'symptom': {'value': '화면오류', 'evidence': 'An empty overflow menu is displayed in Normal Browsing'}}"
+  },
+  {
+   "idx": 81,
+   "id": 1878784,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "크래시"
+   },
+   "in_tok": 1681,
+   "out_tok": 148,
+   "latency": 0.9138786792755127,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '크래시', 'evidence': '`about:asrouter` crashes in debug builds due to bad CSP'}}"
+  },
+  {
+   "idx": 82,
+   "id": 1890721,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1674,
+   "out_tok": 148,
+   "latency": 0.8874859809875488,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'When drawing the rectangle for a screenshot, the page is interacted as well'}}"
+  },
+  {
+   "idx": 83,
+   "id": 1894061,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1855,
+   "out_tok": 149,
+   "latency": 0.8970420360565186,
+   "raw": "{'asset_id': '<value>없음</value><evidence></evidence>', 'os': '<value>없음</value><evidence></evidence>', 'symptom': \"<value>기타</value><evidence>Session restore telemetry can_load extra isn't working correctly and causes error console spam</evidence>\"}"
+  },
+  {
+   "idx": 84,
+   "id": 1875678,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1651,
+   "out_tok": 140,
+   "latency": 0.9212796688079834,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'prefs.js is written in ANSI format with sync'}}"
+  },
+  {
+   "idx": 85,
+   "id": 1893732,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1836,
+   "out_tok": 167,
+   "latency": 0.9658358097076416,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'The Save to Pocket buttons do not indicate to a screen reader user that the Pocket is involved, it is only announced as `Save`'}}"
+  },
+  {
+   "idx": 86,
+   "id": 1884170,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1756,
+   "out_tok": 200,
+   "latency": 1.0839107036590576,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'Firefox View History search results page with one of Option buttons hovered (with and without HCM on macOS).png'}, 'symptom': {'value': '화면오류', 'evidence': 'the Options button for a row is unlabeled and, no visual indication is provided for the button or its states, especially when no HCM is activated'}}"
+  },
+  {
+   "idx": 87,
+   "id": 1890698,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1836,
+   "out_tok": 226,
+   "latency": 1.17999267578125,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'Launch Firefox (JA localized version since this has Rakuten search plugin as default)'}, 'symptom': {'value': '화면오류', 'evidence': 'Search word is corrupted.  When search word is \"楽天\", the latest Nightly is https://search.rakuten.co.jp/search/mall/%E7%BD%90%E9%81%B5%E3%81%89/.'}}"
+  },
+  {
+   "idx": 88,
+   "id": 1893840,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1684,
+   "out_tok": 194,
+   "latency": 1.054978609085083,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0'}, 'symptom': {'value': '기타', 'evidence': 'Frequent domains not autocompleting'}}"
+  },
+  {
+   "idx": 89,
+   "id": 1874824,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1681,
+   "out_tok": 141,
+   "latency": 0.8677248954772949,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'Sub-dialog buttons overlap with content'}}"
+  },
+  {
+   "idx": 90,
+   "id": 1878781,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1606,
+   "out_tok": 134,
+   "latency": 0.8842840194702148,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'This is breaking search on some sites.'}}"
+  },
+  {
+   "idx": 91,
+   "id": 1881524,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1777,
+   "out_tok": 213,
+   "latency": 1.1051514148712158,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0'}, 'symptom': {'value': '화면오류', 'evidence': 'In the View Certificate page the IP Address listed for object \"Subject Alt Names\" has incorrect format'}}"
+  },
+  {
+   "idx": 92,
+   "id": 1892053,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1793,
+   "out_tok": 147,
+   "latency": 1.0020544528961182,
+   "raw": "{'asset_id': '<value>없음</value><evidence></evidence>', 'os': '<value>없음</value><evidence></evidence>', 'symptom': '<value>화면오류</value><evidence>The following links are displayed in the text colour instead of the appropriate link colours</evidence>'}"
+  },
+  {
+   "idx": 93,
+   "id": 1872739,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1790,
+   "out_tok": 159,
+   "latency": 0.9399876594543457,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'The combobox pattern is expected to provide an accessible name for the control even when the listbox opened has an accessible name.'}}"
+  },
+  {
+   "idx": 94,
+   "id": 1886694,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1956,
+   "out_tok": 188,
+   "latency": 0.9898333549499512,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': '**[Affected Platforms]:** - Windows 10 - macOS 13.1 - Linux Mint 20.1'}, 'symptom': {'value': '화면오류', 'evidence': 'The weather suggest content is not centered while it is displayed on 4 rows'}}"
+  },
+  {
+   "idx": 95,
+   "id": 1886558,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1673,
+   "out_tok": 124,
+   "latency": 1.0892019271850586,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 96,
+   "id": 1876972,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1726,
+   "out_tok": 206,
+   "latency": 1.1190330982208252,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:124.0) Gecko/20100101 Firefox/124.0'}, 'symptom': {'value': '화면오류', 'evidence': 'the at sign (@) appears at the end instead of the beginning.'}}"
+  },
+  {
+   "idx": 97,
+   "id": 1893720,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1813,
+   "out_tok": 160,
+   "latency": 0.9641318321228027,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'The \"...\" controls on the New Tab page: a menu is opened visually but the screen reader is not aware of that'}}"
+  },
+  {
+   "idx": 98,
+   "id": 1882248,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1724,
+   "out_tok": 136,
+   "latency": 0.9007663726806641,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'The Space key will not select the Delete button.'}}"
+  },
+  {
+   "idx": 99,
+   "id": 1882114,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1644,
+   "out_tok": 133,
+   "latency": 0.9041769504547119,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Apparently nothing happens'}}"
+  },
+  {
+   "idx": 100,
+   "id": 1882564,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1818,
+   "out_tok": 124,
+   "latency": 0.8430488109588623,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 101,
+   "id": 1892541,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1787,
+   "out_tok": 167,
+   "latency": 0.9842300415039062,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'causes the FullPageTranslationsPanel to not display its error message if the language-list dropdowns fail to load when the panel opens'}}"
+  },
+  {
+   "idx": 102,
+   "id": 1881743,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1691,
+   "out_tok": 161,
+   "latency": 0.9784510135650635,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '**Affected platforms**\\n* macOS'}, 'symptom': {'value': '기타', 'evidence': 'Voice Over will not read highlighted text during editing inside a PDF'}}"
+  },
+  {
+   "idx": 103,
+   "id": 1894484,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1615,
+   "out_tok": 143,
+   "latency": 0.8954212665557861,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'Try-again button should have visible focus when an error occurs'}}"
+  },
+  {
+   "idx": 104,
+   "id": 1874253,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1666,
+   "out_tok": 135,
+   "latency": 0.9100341796875,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'AR: Nothing happens'}}"
+  },
+  {
+   "idx": 105,
+   "id": 1879103,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1799,
+   "out_tok": 162,
+   "latency": 0.88104248046875,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Affected platforms: Windows 10x64, macOS 14'}, 'symptom': {'value': '화면오류', 'evidence': 'The tab preview remains the same until mouse movement.'}}"
+  },
+  {
+   "idx": 106,
+   "id": 1873002,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1647,
+   "out_tok": 143,
+   "latency": 0.8951807022094727,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'The box grows and pushes the buttons out of the picture'}}"
+  },
+  {
+   "idx": 107,
+   "id": 1873683,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "없음"
+   },
+   "in_tok": 1914,
+   "out_tok": 184,
+   "latency": 1.0360336303710938,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'Affected platforms: macOS 12, Ubuntu 22, Windows 10'}, 'symptom': {'value': '화면오류', 'evidence': 'Actual result\\n* History card lists items expands while minimized and maximized the browser with browser buttons.'}}"
+  },
+  {
+   "idx": 108,
+   "id": 1876547,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1610,
+   "out_tok": 147,
+   "latency": 0.9583237171173096,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'browser_parsable_css.js fails because of new lines inside var(...)'}}"
+  },
+  {
+   "idx": 109,
+   "id": 1884014,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1649,
+   "out_tok": 124,
+   "latency": 0.847259521484375,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 110,
+   "id": 1893053,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1833,
+   "out_tok": 157,
+   "latency": 0.9078776836395264,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': \"Select and checkbox controls on the about:newtab page's settings dialog have subtle focus indication\"}}"
+  },
+  {
+   "idx": 111,
+   "id": 1878279,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "없음"
+   },
+   "in_tok": 1907,
+   "out_tok": 169,
+   "latency": 0.9692158699035645,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '* macOS 12;'}, 'symptom': {'value': '화면오류', 'evidence': \"'Show trending search suggestions' is greyed out with Bing's Trending Predictions(RS Stage)\"}}"
+  },
+  {
+   "idx": 112,
+   "id": 1884986,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1857,
+   "out_tok": 182,
+   "latency": 1.0026664733886719,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Windows and Linux users would be affected the most.'}, 'symptom': {'value': '화면오류', 'evidence': 'But neither of these lines would be announced by a screen reader when a user is focusing the button in the section (`Sign in or sign up`)'}}"
+  },
+  {
+   "idx": 113,
+   "id": 1883850,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1763,
+   "out_tok": 185,
+   "latency": 1.0004181861877441,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'Affected platforms * Windows 10 x64 * Ubuntu 22.04 * MacOS 14.3.1'}, 'symptom': {'value': '화면오류', 'evidence': 'The focus shifts to Recent browsing after refreshing the page'}}"
+  },
+  {
+   "idx": 114,
+   "id": 1886766,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1681,
+   "out_tok": 150,
+   "latency": 0.9229538440704346,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Certain domains are not autofilled anymore in favor of old bookmarked sites'}}"
+  },
+  {
+   "idx": 115,
+   "id": 1886362,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1796,
+   "out_tok": 187,
+   "latency": 1.002213716506958,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '**Affected Platforms:** - MacOS 14.1 (23B2073)'}, 'symptom': {'value': '기타', 'evidence': \"The 'import browsers' button on the about:welcome page lacks a collapse function, only expanding the list of browsers.\"}}"
+  },
+  {
+   "idx": 116,
+   "id": 1893940,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1701,
+   "out_tok": 135,
+   "latency": 0.8924212455749512,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'Close button container obstructs content.'}}"
+  },
+  {
+   "idx": 117,
+   "id": 1889851,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1836,
+   "out_tok": 176,
+   "latency": 1.0325596332550049,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': '[Linux] The Orca screen reader fails to reads aloud warning message'}, 'symptom': {'value': '기타', 'evidence': 'The screen reader does not read aloud the warning message shown upon hovering over the saved values.'}}"
+  },
+  {
+   "idx": 118,
+   "id": 1880078,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1983,
+   "out_tok": 185,
+   "latency": 1.00040864944458,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'Affected platforms: Windows 10; Ubuntu 22; macOS 12; '}, 'symptom': {'value': '기타', 'evidence': 'Container tabs are still shown in the Address Bar and clicking the Switch to Tab button does nothing.'}}"
+  },
+  {
+   "idx": 119,
+   "id": 1873868,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1712,
+   "out_tok": 200,
+   "latency": 1.0853991508483887,
+   "raw": "{'asset_id': '<value>없음</value><evidence></evidence>', 'os': '<value>Windows</value><evidence>User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0)</evidence>', 'symptom': '<value>기타</value><evidence>pdf date input box auto corrects DD/MM/YYYY format to American format of MM/DD/YYYY</evidence>'}"
+  },
+  {
+   "idx": 120,
+   "id": 1880862,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1938,
+   "out_tok": 206,
+   "latency": 1.1314163208007812,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': '**[Affected Platforms]:** - Windows 10 x64 - macOS 12.6.1 - Linux Ubuntu 20.04 x64'}, 'symptom': {'value': '화면오류', 'evidence': '**[Actual result]:** - “burgers in in (city, state)” suggestion is displayed.'}}"
+  },
+  {
+   "idx": 121,
+   "id": 1879107,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1778,
+   "out_tok": 177,
+   "latency": 1.098498821258545,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': '**Affected platforms**\\n* Windows'}, 'symptom': {'value': '화면오류', 'evidence': 'The Small and Large Thickness DOTS from the PDF Highlights tool submenu are not visible with HCM'}}"
+  },
+  {
+   "idx": 122,
+   "id": 1879281,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1774,
+   "out_tok": 169,
+   "latency": 0.9918093681335449,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': '**Affected platforms**\\n* ALL'}, 'symptom': {'value': '화면오류', 'evidence': 'The Highlight Tool will start working after the user dragged the mouse cursor a few pixels.'}}"
+  },
+  {
+   "idx": 123,
+   "id": 1881802,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1674,
+   "out_tok": 145,
+   "latency": 0.9449973106384277,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': \"Highlighting doesn't work when pressing shift and arrow down\"}}"
+  },
+  {
+   "idx": 124,
+   "id": 1892758,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1805,
+   "out_tok": 205,
+   "latency": 1.0501067638397217,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:124.0) Gecko/20100101 Firefox/124.0'}, 'symptom': {'value': '기타', 'evidence': 'the previous selection will be pasted and searched for, even though middlemouse.paste is turned off'}}"
+  },
+  {
+   "idx": 125,
+   "id": 1875952,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1713,
+   "out_tok": 124,
+   "latency": 0.7882771492004395,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 126,
+   "id": 1889866,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1777,
+   "out_tok": 192,
+   "latency": 1.0047307014465332,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '[macOS] Synced tabs sidebar message is hardly readable as it shares the same color as the applied theme'}, 'symptom': {'value': '화면오류', 'evidence': 'Synced tabs sidebar message is hardly readable as it shares the same color as the applied theme'}}"
+  },
+  {
+   "idx": 127,
+   "id": 1880416,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1690,
+   "out_tok": 124,
+   "latency": 0.8522927761077881,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 128,
+   "id": 1889122,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1724,
+   "out_tok": 182,
+   "latency": 1.033829927444458,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:124.0)'}, 'symptom': {'value': '화면오류', 'evidence': 'Hit tab or select next field and the leading zero gets truncated.'}}"
+  },
+  {
+   "idx": 129,
+   "id": 1881851,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1588,
+   "out_tok": 124,
+   "latency": 0.8851735591888428,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 130,
+   "id": 1893180,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1748,
+   "out_tok": 164,
+   "latency": 1.0106477737426758,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'Total count of messages in group/thread may not be refreshed in dummy/parent message when a message is deleted elsewhere.'}}"
+  },
+  {
+   "idx": 131,
+   "id": 1898193,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1769,
+   "out_tok": 146,
+   "latency": 1.1138134002685547,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': '[fluent] Missing message in locale en-US: signing-toggle'}}"
+  },
+  {
+   "idx": 132,
+   "id": 1904300,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1629,
+   "out_tok": 181,
+   "latency": 1.0679771900177002,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': \"The SMTP identity picker menulist doesn't shrink to fit the width of the content container and instead stays at a fixed width, forcing its entire section to overflow horizontally.\"}}"
+  },
+  {
+   "idx": 133,
+   "id": 1874682,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1681,
+   "out_tok": 148,
+   "latency": 1.0954053401947021,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'mach build shows an incorrect command if the Rust dependencies are out of date'}}"
+  },
+  {
+   "idx": 134,
+   "id": 1900178,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1711,
+   "out_tok": 173,
+   "latency": 0.9797072410583496,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}, 'symptom': {'value': '기타', 'evidence': 'Thunderbird defaults to plain connection type.'}}"
+  },
+  {
+   "idx": 135,
+   "id": 1897924,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1818,
+   "out_tok": 207,
+   "latency": 1.128065824508667,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '크래시', 'evidence': 'Migrating from UI version 34 to 43 failed. Error message was: [Exception... \"Component returned failure code: 0x8000ffff (NS_ERROR_UNEXPECTED) [nsIPrefBranch.getCharPref]\"'}}"
+  },
+  {
+   "idx": 136,
+   "id": 1908299,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1606,
+   "out_tok": 161,
+   "latency": 1.125718355178833,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'today it was downgraded to 115.13.0 and I can not open thunderbird, because of the profiles version mismatch'}}"
+  },
+  {
+   "idx": 137,
+   "id": 1884661,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1667,
+   "out_tok": 166,
+   "latency": 0.9545931816101074,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'Entry is \"emptied\" out, but row remains. Other empty rows are also created at the end of the list which is rather confusing.'}}"
+  },
+  {
+   "idx": 138,
+   "id": 1915211,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1670,
+   "out_tok": 148,
+   "latency": 0.9613766670227051,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': '\"Move it to this folder:\" menulist is not correctly updated'}}"
+  },
+  {
+   "idx": 139,
+   "id": 1908866,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1645,
+   "out_tok": 181,
+   "latency": 1.0314302444458008,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'Install Thunderbird 128 release (Mac and Linux)'}, 'symptom': {'value': '기타', 'evidence': 'Thunderbird 128 is asking to access mailboxes as the singed-in user via Exchange Web Services.'}}"
+  },
+  {
+   "idx": 140,
+   "id": 1896899,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1639,
+   "out_tok": 166,
+   "latency": 0.8996415138244629,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': \"The message count differs from the count of selected messages after step2 (showing only the count of rows in the view) and doesn't change after step 3.\"}}"
+  },
+  {
+   "idx": 141,
+   "id": 1908761,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1722,
+   "out_tok": 206,
+   "latency": 1.0802135467529297,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0'}, 'symptom': {'value': '응답없음', 'evidence': 'Thunderbird stalls and windows shows as not responding for 10-20 seconds'}}"
+  },
+  {
+   "idx": 142,
+   "id": 1907191,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1733,
+   "out_tok": 199,
+   "latency": 1.0023558139801025,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:130.0) Gecko/20100101 Firefox/130.0'}, 'symptom': {'value': '화면오류', 'evidence': 'The alignment in the date column looks bad when there is a 1 in there.'}}"
+  },
+  {
+   "idx": 143,
+   "id": 1874646,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1663,
+   "out_tok": 154,
+   "latency": 1.0316693782806396,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'Password gets changed but the whole list is now empty. Removing the filter does not restore the list.'}}"
+  },
+  {
+   "idx": 144,
+   "id": 1911225,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1750,
+   "out_tok": 178,
+   "latency": 1.1090514659881592,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}, 'symptom': {'value': '기타', 'evidence': '\"New Subfolder...\" and \"Rename\" Do Not Work'}}"
+  },
+  {
+   "idx": 145,
+   "id": 1905912,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1636,
+   "out_tok": 150,
+   "latency": 0.9529218673706055,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': '\"Grouped by Sort\" is not persisted in unified/virtual folders.'}}"
+  },
+  {
+   "idx": 146,
+   "id": 1905613,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1849,
+   "out_tok": 220,
+   "latency": 1.0947215557098389,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15'}, 'symptom': {'value': '기타', 'evidence': 'The attachment was opened.  This was unexpected.'}}"
+  },
+  {
+   "idx": 147,
+   "id": 1913385,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1701,
+   "out_tok": 163,
+   "latency": 0.9996743202209473,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'However, the \"thread\" containing a single message is still displayed as a thread that can be collapsed which does not make any sense.'}}"
+  },
+  {
+   "idx": 148,
+   "id": 1893249,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1686,
+   "out_tok": 156,
+   "latency": 0.9924702644348145,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': \"I'm running macOS sonoma with dark mode.\"}, 'symptom': {'value': '화면오류', 'evidence': 'Window top bar is light and very hard to read'}}"
+  },
+  {
+   "idx": 149,
+   "id": 1877962,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1724,
+   "out_tok": 150,
+   "latency": 1.0006463527679443,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': \"A new 3pane window opens, but is missing some chrome. The message isn't selected.\"}}"
+  },
+  {
+   "idx": 150,
+   "id": 1875325,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1747,
+   "out_tok": 199,
+   "latency": 1.1406919956207275,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:121.0)'}, 'symptom': {'value': '화면오류', 'evidence': 'Only the first JPEG image was resized to the window width. The other two were displayed at 100% size'}}"
+  },
+  {
+   "idx": 151,
+   "id": 1917465,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "없음"
+   },
+   "in_tok": 1723,
+   "out_tok": 177,
+   "latency": 0.9946842193603516,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'I run Thunderbird 128.2.0esr on Windows 10'}, 'symptom': {'value': '화면오류', 'evidence': 'The newest message displayed is somewhere in the middle of the total list of messages in the inbox.'}}"
+  },
+  {
+   "idx": 152,
+   "id": 1906705,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1666,
+   "out_tok": 166,
+   "latency": 0.9479897022247314,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Nothing happens and the error `Uncaught ReferenceError: gDisallow_classes_no_html is not defined` is logged.'}}"
+  },
+  {
+   "idx": 153,
+   "id": 1901547,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1703,
+   "out_tok": 152,
+   "latency": 0.9636216163635254,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'The icon for the currently selected item in the popup is entirely filled in with a solid color'}}"
+  },
+  {
+   "idx": 154,
+   "id": 1903135,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1676,
+   "out_tok": 145,
+   "latency": 0.9017696380615234,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': \"clicking that message has no effect. I don't get an offer to add an override.\"}}"
+  },
+  {
+   "idx": 155,
+   "id": 1889901,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1731,
+   "out_tok": 147,
+   "latency": 0.947418212890625,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Drag and drop of an unselected collapsed thread moves only the root message'}}"
+  },
+  {
+   "idx": 156,
+   "id": 1882032,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1653,
+   "out_tok": 216,
+   "latency": 1.0794570446014404,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36'}, 'symptom': {'value': '기타', 'evidence': 'Fix custom headers not updated, if they are shown in the UI'}}"
+  },
+  {
+   "idx": 157,
+   "id": 1897214,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1685,
+   "out_tok": 146,
+   "latency": 0.8735990524291992,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'mach build fails with unable to rename ChannelPrefs.framework'}}"
+  },
+  {
+   "idx": 158,
+   "id": 1873607,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1699,
+   "out_tok": 191,
+   "latency": 0.992727518081665,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'JavaScript error: resource:///modules/imThemes.sys.mjs, line 484: TypeError: can\\'t access property \"getUserIcon\", aMsg.conversation.account.statusInfo is null'}}"
+  },
+  {
+   "idx": 159,
+   "id": 1890375,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1579,
+   "out_tok": 176,
+   "latency": 0.9637441635131836,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': \"When right clicking in a message on a context like an image the context menu that is opened presents a couple of items that didn't used to be available, or that shouldn't be available in the new layout.\"}}"
+  },
+  {
+   "idx": 160,
+   "id": 1880690,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1666,
+   "out_tok": 124,
+   "latency": 0.8508872985839844,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 161,
+   "id": 1917993,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1607,
+   "out_tok": 124,
+   "latency": 0.8546619415283203,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 162,
+   "id": 1917090,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "없음"
+   },
+   "in_tok": 1672,
+   "out_tok": 145,
+   "latency": 1.1367583274841309,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'The issue is with windows-targets depending rather large binary blobs.'}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 163,
+   "id": 1872632,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1854,
+   "out_tok": 140,
+   "latency": 0.9016573429107666,
+   "raw": "{'asset_id': '<value>없음</value><evidence></evidence>', 'os': '<value>없음</value><evidence></evidence>', 'symptom': '<value>기타</value><evidence>network.IDN_show_punycode preference no longer usable</evidence>'}"
+  },
+  {
+   "idx": 164,
+   "id": 1891713,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1646,
+   "out_tok": 171,
+   "latency": 1.0203380584716797,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'On Windows 10, run Thunderbird 115.9.0'}, 'symptom': {'value': '기타', 'evidence': 'The text pasted to the Notepad prefixed with extra text \"Subject:\"'}}"
+  },
+  {
+   "idx": 165,
+   "id": 1881140,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1575,
+   "out_tok": 148,
+   "latency": 0.9250237941741943,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'This can lead to a browser having the wrong value for the property and behaving slowly.'}}"
+  },
+  {
+   "idx": 166,
+   "id": 1894375,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1647,
+   "out_tok": 177,
+   "latency": 1.161306619644165,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0)'}, 'symptom': {'value': '기타', 'evidence': 'Strange console errors, see screenshot.'}}"
+  },
+  {
+   "idx": 167,
+   "id": 1896015,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1618,
+   "out_tok": 175,
+   "latency": 1.0203256607055664,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0)'}, 'symptom': {'value': '기타', 'evidence': 'This filter is applied to all emails'}}"
+  },
+  {
+   "idx": 168,
+   "id": 1913224,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1595,
+   "out_tok": 142,
+   "latency": 0.9193379878997803,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'total/unread message counts are displayed incorrectly'}}"
+  },
+  {
+   "idx": 169,
+   "id": 1917461,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1787,
+   "out_tok": 175,
+   "latency": 0.9587700366973877,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Inserting image into compose window: Checkbox not checked for 1) local files and 2) images from http(s) source with pref mail.compose.attach_http_images set'}}"
+  },
+  {
+   "idx": 170,
+   "id": 1890374,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1567,
+   "out_tok": 159,
+   "latency": 1.0045855045318604,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': \"When opening the message list context menu most of the submenu items don't get hidden from the context menu when all their items are hidden.\"}}"
+  },
+  {
+   "idx": 171,
+   "id": 1911045,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1667,
+   "out_tok": 124,
+   "latency": 0.8308591842651367,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 172,
+   "id": 1902255,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "없음"
+   },
+   "in_tok": 1657,
+   "out_tok": 168,
+   "latency": 1.12624192237854,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:127.0)'}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 173,
+   "id": 1914887,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1667,
+   "out_tok": 134,
+   "latency": 0.8618514537811279,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Otherwise nothing happens.'}}"
+  },
+  {
+   "idx": 174,
+   "id": 1916066,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1761,
+   "out_tok": 194,
+   "latency": 1.0280168056488037,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}, 'symptom': {'value': '화면오류', 'evidence': 'font size change does not occur in some dialog windows, such as \"Write\", \"New task\", \"New event\"'}}"
+  },
+  {
+   "idx": 175,
+   "id": 1903215,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1620,
+   "out_tok": 141,
+   "latency": 0.9013679027557373,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': \"The account name part of the identity picker can't be clicked on\"}}"
+  },
+  {
+   "idx": 176,
+   "id": 1894360,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1637,
+   "out_tok": 156,
+   "latency": 0.9148998260498047,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': \"Linux, using today's Daily build, or a local build.\"}, 'symptom': {'value': '화면오류', 'evidence': 'There is no visible OK button in the dialog.'}}"
+  },
+  {
+   "idx": 177,
+   "id": 1899108,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1664,
+   "out_tok": 247,
+   "latency": 1.2088062763214111,
+   "raw": "{'asset_id': '<parameter name=\"value\">없음', 'evidence': ''}"
+  },
+  {
+   "idx": 178,
+   "id": 1896934,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1644,
+   "out_tok": 136,
+   "latency": 0.8957936763763428,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'rustfmt seems to fail silently'}}"
+  },
+  {
+   "idx": 179,
+   "id": 1873487,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "없음"
+   },
+   "in_tok": 1761,
+   "out_tok": 157,
+   "latency": 0.9279422760009766,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Windows 10 OS'}, 'symptom': {'value': '기타', 'evidence': 'Nothing occurs. Email still in Outbox. No pop up prompt.'}}"
+  },
+  {
+   "idx": 180,
+   "id": 1875577,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1602,
+   "out_tok": 181,
+   "latency": 1.0375840663909912,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Opening a saved search that spans two folders and contains about 8000 messages grouped by sort with all groups expanded takes about 5 times as long as opening it with all groups collapsed.'}}"
+  },
+  {
+   "idx": 181,
+   "id": 1908113,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1705,
+   "out_tok": 209,
+   "latency": 1.1108534336090088,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0'}, 'symptom': {'value': '기타', 'evidence': 'However, if the signature text field contains text, then the digital signature of a sent email is invalid.'}}"
+  },
+  {
+   "idx": 182,
+   "id": 1880741,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1684,
+   "out_tok": 183,
+   "latency": 1.022385597229004,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:124.0)'}, 'symptom': {'value': '화면오류', 'evidence': 'RIght now it fails validation due to screenshots being not under the image tag.'}}"
+  },
+  {
+   "idx": 183,
+   "id": 1876691,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1605,
+   "out_tok": 154,
+   "latency": 0.9099647998809814,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Installed Thunderbird by Windows Store.'}, 'symptom': {'value': '응답없음', 'evidence': 'Loading Spinner, nothing more.'}}"
+  },
+  {
+   "idx": 184,
+   "id": 1880211,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1721,
+   "out_tok": 231,
+   "latency": 1.0996713638305664,
+   "raw": "{'asset_id': '<parameter name=\"value\">없음', 'evidence': ''}"
+  },
+  {
+   "idx": 185,
+   "id": 1903100,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1673,
+   "out_tok": 177,
+   "latency": 1.0048742294311523,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0)'}, 'symptom': {'value': '기타', 'evidence': 'The new message is composed in the HTML format.'}}"
+  },
+  {
+   "idx": 186,
+   "id": 1913889,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1667,
+   "out_tok": 148,
+   "latency": 0.8964519500732422,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'Mail account setup password fields has two buttons to toggle password visibility'}}"
+  },
+  {
+   "idx": 187,
+   "id": 1888116,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1585,
+   "out_tok": 143,
+   "latency": 1.1298813819885254,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'References display slightly wrong for non-compliant References headers'}}"
+  },
+  {
+   "idx": 188,
+   "id": 1919469,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1820,
+   "out_tok": 146,
+   "latency": 0.9428033828735352,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'failure to connect to a port because of a certificate error is not reported to the console'}}"
+  },
+  {
+   "idx": 189,
+   "id": 1882352,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1650,
+   "out_tok": 179,
+   "latency": 1.0162146091461182,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:125.0)'}, 'symptom': {'value': '기타', 'evidence': 'Spell checkers other than en-US are not available in the flatpak'}}"
+  },
+  {
+   "idx": 190,
+   "id": 1876325,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1590,
+   "out_tok": 190,
+   "latency": 1.0378985404968262,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Message notification in Windows 11 steal focus'}, 'symptom': {'value': '기타', 'evidence': 'it now steals the focus when appearing, as well as being recognized by Windows as a standalone dialog window and can be selected when pressing `Meta + TAB`'}}"
+  },
+  {
+   "idx": 191,
+   "id": 1896009,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1756,
+   "out_tok": 200,
+   "latency": 1.1144413948059082,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0'}, 'symptom': {'value': '화면오류', 'evidence': 'TB starts with the top scroll position of the inbox set to mail #2.'}}"
+  },
+  {
+   "idx": 192,
+   "id": 1888655,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1890,
+   "out_tok": 145,
+   "latency": 0.9285154342651367,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'js errors sending email / Following a failed message send, I have the following errors.'}}"
+  },
+  {
+   "idx": 193,
+   "id": 1910603,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1631,
+   "out_tok": 157,
+   "latency": 0.9287014007568359,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Thunderbird updated beyond 115 to 128 (with Mozilla Maintenance Service)'}}"
+  },
+  {
+   "idx": 194,
+   "id": 1910483,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1708,
+   "out_tok": 141,
+   "latency": 0.8825802803039551,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'One user is on Windows 11'}, 'symptom': {'value': '응답없음', 'evidence': 'The call hangs.'}}"
+  },
+  {
+   "idx": 195,
+   "id": 1897412,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1815,
+   "out_tok": 198,
+   "latency": 1.035372018814087,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:126.0)'}, 'symptom': {'value': '화면오류', 'evidence': '\"Empty Trash on Exit\" on a POP3 account expands the account in the folder tree'}}"
+  },
+  {
+   "idx": 196,
+   "id": 1892896,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1633,
+   "out_tok": 142,
+   "latency": 0.9262645244598389,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Resetting the search-bar contents loses focus on the input'}}"
+  },
+  {
+   "idx": 197,
+   "id": 1901739,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1569,
+   "out_tok": 140,
+   "latency": 0.860079288482666,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': \"Removing organization field doesn't update title and role fields\"}}"
+  },
+  {
+   "idx": 198,
+   "id": 1906758,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1680,
+   "out_tok": 193,
+   "latency": 1.092559814453125,
+   "raw": "{'asset_id': '<parameter name=\"value\">없음', 'evidence': ''}"
+  },
+  {
+   "idx": 199,
+   "id": 1912393,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1596,
+   "out_tok": 124,
+   "latency": 1.1024274826049805,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 200,
+   "id": 1881087,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1630,
+   "out_tok": 137,
+   "latency": 0.9655327796936035,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Cannot create folder offline, no error message.'}}"
+  },
+  {
+   "idx": 201,
+   "id": 1898691,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1779,
+   "out_tok": 272,
+   "latency": 1.3372199535369873,
+   "raw": "{'asset_id': '<parameter name=\"value\">없음', 'evidence': ''}"
+  },
+  {
+   "idx": 202,
+   "id": 1917278,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1660,
+   "out_tok": 147,
+   "latency": 0.9831790924072266,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'When I click link button in email, TB enlarges the button image instead of following the link'}}"
+  },
+  {
+   "idx": 203,
+   "id": 1911887,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1686,
+   "out_tok": 187,
+   "latency": 1.0956146717071533,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:129.0)'}, 'symptom': {'value': '화면오류', 'evidence': '80% or more of the user interface in versiuon 128 is in english.'}}"
+  },
+  {
+   "idx": 204,
+   "id": 1881100,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1818,
+   "out_tok": 157,
+   "latency": 0.9656426906585693,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '응답없음', 'evidence': 'When selected a collapsed thread in the message list the threaded view takes up to 3 seconds to load'}}"
+  },
+  {
+   "idx": 205,
+   "id": 1919144,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1722,
+   "out_tok": 177,
+   "latency": 0.9719352722167969,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Windows Version 10.0.19045.4894'}, 'symptom': {'value': '기타', 'evidence': 'A new compose window opens. Only the \"To\" field is set to \"[이메일]\". The bcc field is empty.'}}"
+  },
+  {
+   "idx": 206,
+   "id": 1881788,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1621,
+   "out_tok": 150,
+   "latency": 0.9300761222839355,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': 'When unchecking the \"Show all Headers\" option, the dialog will close.'}}"
+  },
+  {
+   "idx": 207,
+   "id": 1893876,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1731,
+   "out_tok": 196,
+   "latency": 1.1026849746704102,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0'}, 'symptom': {'value': '기타', 'evidence': 'The CardDAV address book is not available as import target.'}}"
+  },
+  {
+   "idx": 208,
+   "id": 1877289,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1638,
+   "out_tok": 169,
+   "latency": 0.9777147769927979,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'MacOS 13.6.3'}, 'symptom': {'value': '화면오류', 'evidence': 'Collapsed thread in Table View message list no longer has underline to indicate unread/new mail within thread'}}"
+  },
+  {
+   "idx": 209,
+   "id": 1918774,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1735,
+   "out_tok": 156,
+   "latency": 0.9503326416015625,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Checkbox not checked for images from http(s) source with pref mail.compose.attach_http_images set'}}"
+  },
+  {
+   "idx": 210,
+   "id": 1885667,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1747,
+   "out_tok": 124,
+   "latency": 0.8246486186981201,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 211,
+   "id": 1885399,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1575,
+   "out_tok": 158,
+   "latency": 0.9350051879882812,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': '* Android device model:\\n* Android OS version:'}, 'symptom': {'value': '화면오류', 'evidence': 'content of the page appears behind the address bar instead of being below'}}"
+  },
+  {
+   "idx": 212,
+   "id": 1877948,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1737,
+   "out_tok": 148,
+   "latency": 0.8805921077728271,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Firefox for Android'}, 'symptom': {'value': '화면오류', 'evidence': \"The video stutters like it's 10FPS playback.\"}}"
+  },
+  {
+   "idx": 213,
+   "id": 1881066,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1595,
+   "out_tok": 124,
+   "latency": 0.8174803256988525,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 214,
+   "id": 1873528,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1748,
+   "out_tok": 259,
+   "latency": 1.302260398864746,
+   "raw": "{'asset_id': '<parameter name=\"value\">없음', 'evidence': 'naming a file for download using an escape character prevents the downloaded file from being displayed in the download history', 'os': '<parameter name=\"value\">Android', 'symptom': '<parameter name=\"value\">기타'}"
+  },
+  {
+   "idx": 215,
+   "id": 1883318,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1736,
+   "out_tok": 179,
+   "latency": 1.020110845565796,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model and OS: Samsung Galaxy S23 Ultra (Android 14)'}, 'symptom': {'value': '화면오류', 'evidence': 'The dropdown list for selecting an address is not displayed on the first attempt.'}}"
+  },
+  {
+   "idx": 216,
+   "id": 1876806,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1649,
+   "out_tok": 147,
+   "latency": 0.909466028213501,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Downloaded files in private tabs get deleted after deleting browsing data'}}"
+  },
+  {
+   "idx": 217,
+   "id": 1880284,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1721,
+   "out_tok": 168,
+   "latency": 0.971768856048584,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: Samsung Galaxy A23, Pixel 7'}, 'symptom': {'value': '화면오류', 'evidence': 'The keyboard is hidden and the search term is not highlighted.'}}"
+  },
+  {
+   "idx": 218,
+   "id": 1886123,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1827,
+   "out_tok": 175,
+   "latency": 1.1688683032989502,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: Samsung Galaxy S23 Ultra / Android OS version: Android 14'}, 'symptom': {'value': '기타', 'evidence': 'Only the light theme is active, the dark theme cannot be set.'}}"
+  },
+  {
+   "idx": 219,
+   "id": 1884459,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1605,
+   "out_tok": 140,
+   "latency": 0.9267468452453613,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'the Dialog Pops up Too Eagerly'}}"
+  },
+  {
+   "idx": 220,
+   "id": 1877973,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1768,
+   "out_tok": 165,
+   "latency": 0.9976916313171387,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model and OS: Google Pixel 7 Pro (Android 14)'}, 'symptom': {'value': '화면오류', 'evidence': 'The Expiration Date is not autofilled.'}}"
+  },
+  {
+   "idx": 221,
+   "id": 1882029,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "크래시"
+   },
+   "in_tok": 1833,
+   "out_tok": 219,
+   "latency": 1.1774320602416992,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'at android.app.LoadedApk$ReceiverDispatcher$Args.run(LoadedApk.java)'}, 'symptom': {'value': '크래시', 'evidence': 'Crash in [@ java.lang.RuntimeException: at android.app.LoadedApk$ReceiverDispatcher$Args.run(LoadedApk.java)]'}}"
+  },
+  {
+   "idx": 222,
+   "id": 1883065,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1734,
+   "out_tok": 171,
+   "latency": 0.9198369979858398,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Set fenix as default browser on a tablet.'}, 'symptom': {'value': '화면오류', 'evidence': \"There's extra padding on top of custom tab toolbar as tab strip view is visible but not initialized.\"}}"
+  },
+  {
+   "idx": 223,
+   "id": 1883834,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1821,
+   "out_tok": 172,
+   "latency": 1.0536792278289795,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: Samsung Galaxy S23 Ultra (Android 14)'}, 'symptom': {'value': '기타', 'evidence': \"Consider increasing this item's text foreground to background contrast ratio.\"}}"
+  },
+  {
+   "idx": 224,
+   "id": 1884154,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1686,
+   "out_tok": 124,
+   "latency": 0.8368234634399414,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 225,
+   "id": 1885336,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1580,
+   "out_tok": 141,
+   "latency": 0.8984806537628174,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': \"Couldn't Load Languages did not show when Expected\"}}"
+  },
+  {
+   "idx": 226,
+   "id": 1885125,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1807,
+   "out_tok": 167,
+   "latency": 1.0066628456115723,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: Realme C35\\n* Android OS version: Android 12'}, 'symptom': {'value': '화면오류', 'evidence': 'The translation bottom sheet is repeatedly displayed.'}}"
+  },
+  {
+   "idx": 227,
+   "id": 1875360,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1647,
+   "out_tok": 124,
+   "latency": 0.8417675495147705,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 228,
+   "id": 1880912,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1673,
+   "out_tok": 124,
+   "latency": 0.858346700668335,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 229,
+   "id": 1885167,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1855,
+   "out_tok": 181,
+   "latency": 0.963853120803833,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: Pixel 8 / Samsung S24\\n* Android OS version: Android 14'}, 'symptom': {'value': '기타', 'evidence': 'Download complete notification does not navigate to downloaded file when firefox is in the background'}}"
+  },
+  {
+   "idx": 230,
+   "id": 1885321,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1890,
+   "out_tok": 164,
+   "latency": 0.9564380645751953,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device: Google Pixel 6 (Android 14)'}, 'symptom': {'value': '화면오류', 'evidence': \"In Fenix Nightly, the button's text is: DONE.\"}}"
+  },
+  {
+   "idx": 231,
+   "id": 1882961,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1763,
+   "out_tok": 179,
+   "latency": 0.9974379539489746,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model and OS: Samsung Galaxy S23 Ultra (Android 14)'}, 'symptom': {'value': '화면오류', 'evidence': 'The dropdown list for selecting an address is not displayed on the first attempt.'}}"
+  },
+  {
+   "idx": 232,
+   "id": 1885977,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "없음"
+   },
+   "in_tok": 1640,
+   "out_tok": 150,
+   "latency": 0.9660882949829102,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Remove build ID version from the display name in Fenix/Focus Beta and Release'}, 'symptom': {'value': '없음', 'evidence': ''}}"
+  },
+  {
+   "idx": 233,
+   "id": 1876742,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1773,
+   "out_tok": 236,
+   "latency": 1.1989009380340576,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'User Agent: Mozilla/5.0 (Android 10; Mobile; rv:122.0) Gecko/122.0 Firefox/122.0 / Firefox for Android'}, 'symptom': {'value': '연결문제', 'evidence': 'Attempted to log into a Citrix webportal via Firefox on an Android. / reporting the OS version as \"Android 10\" blocks critical security protocols'}}"
+  },
+  {
+   "idx": 234,
+   "id": 1876723,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1790,
+   "out_tok": 166,
+   "latency": 0.9504556655883789,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: Motorola G9 plus, Android 11'}, 'symptom': {'value': '화면오류', 'evidence': \"Consider increasing this item's text foreground to background contrast ratio.\"}}"
+  },
+  {
+   "idx": 235,
+   "id": 1876735,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1823,
+   "out_tok": 169,
+   "latency": 0.9777507781982422,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: Motorola Moto G9 plus, Android 11'}, 'symptom': {'value': '화면오류', 'evidence': \"Consider increasing this item's text foreground to background contrast ratio.\"}}"
+  },
+  {
+   "idx": 236,
+   "id": 1877881,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "크래시"
+   },
+   "in_tok": 2002,
+   "out_tok": 242,
+   "latency": 1.10748291015625,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1819)'}, 'symptom': {'value': '크래시', 'evidence': 'Crash in [@ java.lang.RuntimeException: at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java)]'}}"
+  },
+  {
+   "idx": 237,
+   "id": 1883825,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1861,
+   "out_tok": 172,
+   "latency": 1.0794134140014648,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: Samsung Galaxy S23 Ultra (Android 14)'}, 'symptom': {'value': '기타', 'evidence': \"Consider increasing this item's text foreground to background contrast ratio.\"}}"
+  },
+  {
+   "idx": 238,
+   "id": 1876928,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1805,
+   "out_tok": 167,
+   "latency": 0.998248815536499,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android Firefox 122.0 Build 2015998391'}, 'symptom': {'value': '기타', 'evidence': 'Menu does not appear when tapping meatballs in landscape when a website is showing.'}}"
+  },
+  {
+   "idx": 239,
+   "id": 1886083,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1752,
+   "out_tok": 197,
+   "latency": 1.040205717086792,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': \"I've reproduced this on a fresh install of Firefox Nightly (125.0a1) on my Google Pixel Tablet running Android 14.\"}, 'symptom': {'value': '화면오류', 'evidence': 'Video goes to picture-in-picture then disappears when you tap fullscreen'}}"
+  },
+  {
+   "idx": 240,
+   "id": 1882308,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1822,
+   "out_tok": 157,
+   "latency": 0.9466583728790283,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Firefox for Android'}, 'symptom': {'value': '화면오류', 'evidence': \"Custom tab toolbar doesn't have the purple color in Private Mode\"}}"
+  },
+  {
+   "idx": 241,
+   "id": 1884359,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "크래시"
+   },
+   "in_tok": 1703,
+   "out_tok": 169,
+   "latency": 0.9479494094848633,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device: Huawei P40 Lite (Android 10)'}, 'symptom': {'value': '크래시', 'evidence': 'Fenix crashes when tapping on Security Connection icon from toolbar'}}"
+  },
+  {
+   "idx": 242,
+   "id": 1873367,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1728,
+   "out_tok": 189,
+   "latency": 1.0938358306884766,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'I tested it on the Firefox Android browser (version 121.0.1, Build #2015995071)'}, 'symptom': {'value': '화면오류', 'evidence': 'The Google Drive link popup can cover the fullscreen notification, potentially leading to user spoofing.'}}"
+  },
+  {
+   "idx": 243,
+   "id": 1884666,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1724,
+   "out_tok": 192,
+   "latency": 0.9812705516815186,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: Samsung Galaxy S23 Ultra (Android 14), Poco F5 Pro (Android 13)'}, 'symptom': {'value': '화면오류', 'evidence': 'The https://www.google.com/a/mozilla.com/acs page is blank.'}}"
+  },
+  {
+   "idx": 244,
+   "id": 1875187,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1712,
+   "out_tok": 194,
+   "latency": 1.0578689575195312,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'HomeActivity::openToBrowserAndLoad'}, 'symptom': {'value': '기타', 'evidence': 'cases where we were using an Action to update the BrowsingMode in the AppStore and then immediately opening a tab. This would cause the tab to open in the wrong mode'}}"
+  },
+  {
+   "idx": 245,
+   "id": 1877583,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1764,
+   "out_tok": 159,
+   "latency": 0.9812703132629395,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android device model: redmi note 9 pro'}, 'symptom': {'value': '기타', 'evidence': 'Ask before opening not respected and link from app immediately goes back to app'}}"
+  },
+  {
+   "idx": 246,
+   "id": 1875225,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1598,
+   "out_tok": 132,
+   "latency": 1.0186774730682373,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': 'Search word is corrupted.'}}"
+  },
+  {
+   "idx": 247,
+   "id": 1872600,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1725,
+   "out_tok": 181,
+   "latency": 0.971832275390625,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Install LeechBlock add-on on Firefox (or Firefox Beta) for Android.'}, 'symptom': {'value': '기타', 'evidence': \"LeechBlock's content script is not injected into the webpage until the popup menu is accessed.\"}}"
+  },
+  {
+   "idx": 248,
+   "id": 1880023,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1655,
+   "out_tok": 185,
+   "latency": 1.0502238273620605,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'User Agent: Mozilla/5.0 (Android 9; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0'}, 'symptom': {'value': '기타', 'evidence': 'Download fails when the filename is too long.'}}"
+  },
+  {
+   "idx": 249,
+   "id": 1881993,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "없음"
+   },
+   "in_tok": 1688,
+   "out_tok": 183,
+   "latency": 1.0349760055541992,
+   "raw": "{'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Test device: Galaxy S series Android 14 OneUI 6.0'}, 'symptom': {'value': '화면오류', 'evidence': 'The font is enlarged, and the screen is fixed, making it impossible to move to the bottom of the screen.'}}"
+  }
+ ]
+}

@@ -1,0 +1,2792 @@
+[
+ {
+  "run": 0,
+  "idx": 0,
+  "inquiry": "Windows 11에서 파일 저장할 때 앱이 강제 종료돼요. 자산번호 AST-2041 입니다.",
+  "pred": {
+   "asset_id": "AST-2041",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1963,
+  "out_tok": 302,
+  "latency": 1.3587133884429932,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11에서\" → Windows. 자산 번호 단서: \"자산번호 AST-2041\" → AST-2041. 증상 단서: \"파일 저장할 때 앱이 강제 종료돼요\" → 강제 종료는 크래시.', 'asset_id': {'value': 'AST-2041', 'evidence': '자산번호 AST-2041 입니다.'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11에서 파일 저장할 때 앱이 강제 종료돼요.'}, 'symptom': {'value': '크래시', 'evidence': '앱이 강제 종료돼요.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 1,
+  "inquiry": "아이폰 iOS 17.4 쓰는데 로그인 화면에서 한참 빙글빙글 돌기만 해요. AST-1187.",
+  "pred": {
+   "asset_id": "AST-1187",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1969,
+  "out_tok": 319,
+  "latency": 1.4322242736816406,
+  "raw": "{'reasoning': '기기·OS 단서: \"아이폰 iOS 17.4\" → iOS. 자산 번호 단서: \"AST-1187\" → AST-1187. 증상 단서: \"로그인 화면에서 한참 빙글빙글 돌기만 해요\" → 무한 로딩/멈춤, 종료되지 않으므로 응답없음.', 'asset_id': {'value': 'AST-1187', 'evidence': 'AST-1187'}, 'os': {'value': 'iOS', 'evidence': '아이폰 iOS 17.4 쓰는데'}, 'symptom': {'value': '응답없음', 'evidence': '로그인 화면에서 한참 빙글빙글 돌기만 해요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 2,
+  "inquiry": "macOS 14.5에서 Wi-Fi 연결이 끊기면 서버 연결 오류가 계속 떠요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1961,
+  "out_tok": 307,
+  "latency": 1.6612560749053955,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 14.5\"로 명시됨 → macOS. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"서버 연결 오류가 계속 떠요\" → 서버·네트워크 연결 실패에 해당 → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'macOS 14.5에서 Wi-Fi 연결이 끊기면'}, 'symptom': {'value': '연결문제', 'evidence': '서버 연결 오류가 계속 떠요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 3,
+  "inquiry": "갤럭시 S24(Android 14)에서 메뉴를 누르면 화면이 깨져서 글자가 겹쳐 보입니다. 자산번호 AST-3310.",
+  "pred": {
+   "asset_id": "AST-3310",
+   "os": "Android",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1980,
+  "out_tok": 324,
+  "latency": 1.4862546920776367,
+  "raw": "{'reasoning': '기기·OS 단서: \"갤럭시 S24(Android 14)\"로 Android 명시.\\n자산 번호 단서: \"자산번호 AST-3310\"으로 AST-숫자 형식 존재.\\n증상 단서: \"화면이 깨져서 글자가 겹쳐 보입니다\"는 글자 겹침으로 화면오류에 해당.', 'asset_id': {'value': 'AST-3310', 'evidence': '자산번호 AST-3310'}, 'os': {'value': 'Android', 'evidence': '갤럭시 S24(Android 14)에서'}, 'symptom': {'value': '화면오류', 'evidence': '화면이 깨져서 글자가 겹쳐 보입니다'}}"
+ },
+ {
+  "run": 0,
+  "idx": 4,
+  "inquiry": "Ubuntu 22.04에서 설치 후 실행하면 아무 반응이 없어요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Linux",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1951,
+  "out_tok": 312,
+  "latency": 1.430849313735962,
+  "raw": "{'reasoning': '기기·OS 단서: Ubuntu 22.04 → Linux 배포판이므로 os는 Linux.\\n자산 번호 단서: AST-숫자 형식 없음 → asset_id 없음.\\n증상 단서: 설치 후 실행하면 \"아무 반응이 없어요\" → 종료되지 않고 멈춘 상태, 응답없음.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'Ubuntu 22.04에서 설치 후 실행하면'}, 'symptom': {'value': '응답없음', 'evidence': '실행하면 아무 반응이 없어요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 5,
+  "inquiry": "업데이트 후 설정 화면이 하얗게 뜨고 버튼이 안 보여요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1952,
+  "out_tok": 295,
+  "latency": 1.5024399757385254,
+  "raw": "{'reasoning': '기기·OS 단서: 명시된 기기나 OS 없음 → 없음. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: \"설정 화면이 하얗게 뜨고 버튼이 안 보여요\" → 흰 화면과 글자·버튼 미표시로 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': '설정 화면이 하얗게 뜨고 버튼이 안 보여요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 6,
+  "inquiry": "Windows 10 PC, 자산 AST-0450. 검색창에 입력하면 앱이 멈춘 것처럼 응답이 없어요.",
+  "pred": {
+   "asset_id": "AST-0450",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1969,
+  "out_tok": 307,
+  "latency": 1.3683195114135742,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10 PC\" → Windows. 자산 번호 단서: \"자산 AST-0450\" → AST-0450. 증상 단서: \"앱이 멈춘 것처럼 응답이 없어요\" → 멈춤·응답없음에 해당, 종료나 튕김은 없음 → 응답없음.', 'asset_id': {'value': 'AST-0450', 'evidence': '자산 AST-0450'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10 PC'}, 'symptom': {'value': '응답없음', 'evidence': '앱이 멈춘 것처럼 응답이 없어요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 7,
+  "inquiry": "iPad OS 17에서 사진 업로드하면 갑자기 꺼져요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1947,
+  "out_tok": 275,
+  "latency": 1.3683195114135742,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPad OS 17\" → iPadOS는 iOS로 분류. 자산 번호 단서: 없음(AST-숫자 형식 없음). 증상 단서: \"갑자기 꺼져요\" → 앱이 강제 종료되는 크래시.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': 'iPad OS 17에서 사진 업로드하면'}, 'symptom': {'value': '크래시', 'evidence': '갑자기 꺼져요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 8,
+  "inquiry": "Chromebook에서 접속이 안 돼요. 연결 시간 초과가 떠요. AST-7788",
+  "pred": {
+   "asset_id": "AST-7788",
+   "os": "기타",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1955,
+  "out_tok": 324,
+  "latency": 1.5211830139160156,
+  "raw": "{'reasoning': '기기·OS 단서: \"Chromebook\"은 ChromeOS이므로 os는 기타다.\\n자산 번호 단서: \"AST-7788\" 문장이 있으므로 asset_id는 AST-7788이다.\\n증상 단서: \"접속이 안 돼요\", \"연결 시간 초과\" → 서버·네트워크 연결 실패 및 타임아웃이므로 연결문제다.', 'asset_id': {'value': 'AST-7788', 'evidence': 'AST-7788'}, 'os': {'value': '기타', 'evidence': 'Chromebook에서 접속이 안 돼요'}, 'symptom': {'value': '연결문제', 'evidence': '연결 시간 초과가 떠요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 9,
+  "inquiry": "안드로이드 13에서 로그인하면 튕겨요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "크래시"
+  },
+  "in_tok": 1939,
+  "out_tok": 271,
+  "latency": 1.3396947383880615,
+  "raw": "{'reasoning': '기기·OS 단서: \"안드로이드 13\"으로 Android 명시. 자산 번호 단서: 문장에 AST-숫자 형식 없음. 증상 단서: \"튕겨요\"는 앱이 강제 종료되는 크래시에 해당.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': '안드로이드 13에서 로그인하면 튕겨요.'}, 'symptom': {'value': '크래시', 'evidence': '로그인하면 튕겨요.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 10,
+  "inquiry": "Windows 11, 자산 AST-1205. 목록 화면이 가끔 글자가 안 보여요.",
+  "pred": {
+   "asset_id": "AST-1205",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1955,
+  "out_tok": 292,
+  "latency": 1.3565571308135986,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" → Windows. 자산 번호 단서: \"자산 AST-1205\" → AST-1205. 증상 단서: \"목록 화면이 가끔 글자가 안 보여요\" → 글자가 안 보임은 화면 표시 문제이므로 화면오류.', 'asset_id': {'value': 'AST-1205', 'evidence': '자산 AST-1205'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '화면오류', 'evidence': '목록 화면이 가끔 글자가 안 보여요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 11,
+  "inquiry": "Linux Mint에서 빌드 후 실행하니 흰 화면만 나와요. AST-6612",
+  "pred": {
+   "asset_id": "AST-6612",
+   "os": "Linux",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1953,
+  "out_tok": 290,
+  "latency": 1.3238356113433838,
+  "raw": "{'reasoning': '기기·OS 단서: \"Linux Mint\"는 Ubuntu 계열 배포판이므로 Linux다. 자산 번호 단서: \"AST-6612\"가 문장에 있다. 증상 단서: \"흰 화면만 나와요\"는 흰 화면이므로 화면오류다.', 'asset_id': {'value': 'AST-6612', 'evidence': 'AST-6612'}, 'os': {'value': 'Linux', 'evidence': 'Linux Mint에서 빌드 후 실행하니'}, 'symptom': {'value': '화면오류', 'evidence': '흰 화면만 나와요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 12,
+  "inquiry": "맥북에서 파일 열면 프로그램이 응답하지 않아요. 자산 AST-9921",
+  "pred": {
+   "asset_id": "AST-9921",
+   "os": "macOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1953,
+  "out_tok": 312,
+  "latency": 1.528581142425537,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥북\"은 macOS 기기다.\\n자산 번호 단서: \"AST-9921\"이 문장에 있으므로 asset_id는 AST-9921이다.\\n증상 단서: \"프로그램이 응답하지 않아요\"는 멈춤·반응 없음에 해당하므로 응답없음이다(꺼짐이 아님).', 'asset_id': {'value': 'AST-9921', 'evidence': '자산 AST-9921'}, 'os': {'value': 'macOS', 'evidence': '맥북에서 파일 열면'}, 'symptom': {'value': '응답없음', 'evidence': '프로그램이 응답하지 않아요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 13,
+  "inquiry": "앱이 자꾸 꺼져요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "크래시"
+  },
+  "in_tok": 1932,
+  "out_tok": 255,
+  "latency": 1.2842516899108887,
+  "raw": "{'reasoning': '기기·OS 단서: 문의에 기기나 OS 언급 없음. 자산 번호 단서: AST-숫자 형식 없음. 증상 단서: \"앱이 자꾸 꺼져요\"는 앱이 종료되는 것이므로 크래시.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '크래시', 'evidence': '앱이 자꾸 꺼져요.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 14,
+  "inquiry": "서버에 접속이 안 돼요",
+  "pred": "ERR",
+  "met": null,
+  "in_tok": 0,
+  "out_tok": 0,
+  "latency": 0.0,
+  "raw": "",
+  "error": "AttributeError: 'str' object has no attribute 'get'"
+ },
+ {
+  "run": 0,
+  "idx": 15,
+  "inquiry": "iOS 16 아이폰 SE에서 글씨가 잘려요. 자산번호 AST-4420",
+  "pred": {
+   "asset_id": "AST-4420",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1954,
+  "out_tok": 285,
+  "latency": 1.328099250793457,
+  "raw": "{'reasoning': '기기·OS 단서: \"iOS 16 아이폰 SE\" → os iOS. 자산 번호 단서: \"AST-4420\" → asset_id AST-4420. 증상 단서: \"글씨가 잘려요\" → 글자 잘림은 화면오류 기준에 해당.', 'asset_id': {'value': 'AST-4420', 'evidence': '자산번호 AST-4420'}, 'os': {'value': 'iOS', 'evidence': 'iOS 16 아이폰 SE에서'}, 'symptom': {'value': '화면오류', 'evidence': '글씨가 잘려요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 16,
+  "inquiry": "Windows 11 노트북이 결제 화면에서 무한 로딩이에요. 자산 AST-3001",
+  "pred": {
+   "asset_id": "AST-3001",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1955,
+  "out_tok": 285,
+  "latency": 1.282097339630127,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11 노트북\" → Windows.\\n자산 번호 단서: \"자산 AST-3001\" → AST-3001.\\n증상 단서: \"결제 화면에서 무한 로딩\" → 멈춤·무한 로딩이므로 응답없음.', 'asset_id': {'value': 'AST-3001', 'evidence': '자산 AST-3001'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11 노트북이'}, 'symptom': {'value': '응답없음', 'evidence': '결제 화면에서 무한 로딩이에요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 17,
+  "inquiry": "Android 12 기기에서 사진 저장하면 갑자기 종료돼요. AST-8812",
+  "pred": {
+   "asset_id": "AST-8812",
+   "os": "Android",
+   "symptom": "크래시"
+  },
+  "in_tok": 1951,
+  "out_tok": 264,
+  "latency": 1.2595911026000977,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 12 기기\" → Android. 자산 번호 단서: \"AST-8812\" → AST-8812. 증상 단서: \"갑자기 종료돼요\" → 앱이 꺼지는 크래시.', 'asset_id': {'value': 'AST-8812', 'evidence': 'AST-8812'}, 'os': {'value': 'Android', 'evidence': 'Android 12 기기에서'}, 'symptom': {'value': '크래시', 'evidence': '사진 저장하면 갑자기 종료돼요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 18,
+  "inquiry": "macOS Sonoma에서 네트워크가 자주 끊겨요. 타임아웃 에러 떠요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1957,
+  "out_tok": 310,
+  "latency": 1.4341380596160889,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS Sonoma\" → macOS. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"네트워크가 자주 끊겨요\", \"타임아웃 에러\" → 서버·네트워크 연결 실패·타임아웃에 해당 → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'macOS Sonoma에서 네트워크가 자주 끊겨요'}, 'symptom': {'value': '연결문제', 'evidence': '타임아웃 에러 떠요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 19,
+  "inquiry": "아이패드에서 버튼 위치가 엉망이에요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1939,
+  "out_tok": 253,
+  "latency": 1.3082702159881592,
+  "raw": "{'reasoning': '기기·OS 단서: \"아이패드\"는 iPad이므로 iOS. 자산 번호 단서: 없음. 증상 단서: \"버튼 위치가 엉망\" → 화면이 깨진 형태이므로 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': '아이패드에서'}, 'symptom': {'value': '화면오류', 'evidence': '버튼 위치가 엉망이에요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 20,
+  "inquiry": "갤럭시 탭 Android 13: 업로드 진행 중 멈춤. AST-5530",
+  "pred": {
+   "asset_id": "AST-5530",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1951,
+  "out_tok": 309,
+  "latency": 1.6172125339508057,
+  "raw": "{'reasoning': '기기·OS 단서: \"갤럭시 탭 Android 13\"이므로 Android. 자산 번호 단서: \"AST-5530\"이 문장에 있음. 증상 단서: \"업로드 진행 중 멈춤\"은 멈춘 채 반응이 없는 상태이므로 응답없음(크래시 아님, 연결 실패 언급 없음).', 'asset_id': {'value': 'AST-5530', 'evidence': 'AST-5530'}, 'os': {'value': 'Android', 'evidence': '갤럭시 탭 Android 13'}, 'symptom': {'value': '응답없음', 'evidence': '업로드 진행 중 멈춤'}}"
+ },
+ {
+  "run": 0,
+  "idx": 21,
+  "inquiry": "Windows 10에서 한글 깨짐 현상. 자산번호 AST-6670",
+  "pred": {
+   "asset_id": "AST-6670",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1947,
+  "out_tok": 302,
+  "latency": 1.4040851593017578,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10에서\" → Windows. 자산 번호 단서: \"자산번호 AST-6670\" → AST-6670. 증상 단서: \"한글 깨짐 현상\" → 글자가 깨지는 것은 화면오류(글자 겹침·잘림·깨짐)에 해당.', 'asset_id': {'value': 'AST-6670', 'evidence': '자산번호 AST-6670'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10에서 한글 깨짐 현상'}, 'symptom': {'value': '화면오류', 'evidence': '한글 깨짐 현상'}}"
+ },
+ {
+  "run": 0,
+  "idx": 22,
+  "inquiry": "프린터 연결이 안 돼요. 맥이랑 연결 실패합니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1947,
+  "out_tok": 277,
+  "latency": 1.3089301586151123,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥이랑\" → macOS. 자산 번호 단서: 없음(AST-숫자 형식 없음). 증상 단서: \"프린터 연결이 안 돼요\", \"연결 실패\" → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥이랑 연결 실패합니다.'}, 'symptom': {'value': '연결문제', 'evidence': '프린터 연결이 안 돼요. 맥이랑 연결 실패합니다.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 23,
+  "inquiry": "ChromeOS에서 앱이 이상하게 동작해요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "기타",
+   "symptom": "기타"
+  },
+  "in_tok": 1940,
+  "out_tok": 339,
+  "latency": 1.6181919574737549,
+  "raw": "{'reasoning': '기기·OS 단서: ChromeOS는 기타에 해당한다. 자산 번호 단서: 문장에 AST-숫자 형식이 없어 없음. 증상 단서: \"이상하게 동작해요\"는 구체적 증상이 특정되지 않아 기타 또는 없음 중 판단이 필요하나, 크래시·응답없음·화면오류·연결문제 어디에도 명시되지 않으므로 기타로 둔다.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'ChromeOS에서 앱이 이상하게 동작해요.'}, 'symptom': {'value': '기타', 'evidence': '앱이 이상하게 동작해요.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 24,
+  "inquiry": "Windows 11 사용자 AST-1777, 로그인 후 바로 앱이 죽어요.",
+  "pred": {
+   "asset_id": "AST-1777",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1952,
+  "out_tok": 279,
+  "latency": 1.3790645599365234,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11 사용자\" → Windows. 자산 번호 단서: \"AST-1777\" → AST-1777. 증상 단서: \"로그인 후 바로 앱이 죽어요\" → 앱이 꺼지는 것이므로 크래시.', 'asset_id': {'value': 'AST-1777', 'evidence': 'AST-1777'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11 사용자'}, 'symptom': {'value': '크래시', 'evidence': '로그인 후 바로 앱이 죽어요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 25,
+  "inquiry": "iPhone 15 Pro, 자산 AST-2290. 알림 화면 글자가 겹쳐요.",
+  "pred": {
+   "asset_id": "AST-2290",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1956,
+  "out_tok": 293,
+  "latency": 1.5044965744018555,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPhone 15 Pro\"는 iPhone이므로 iOS. 자산 번호 단서: \"자산 AST-2290\"이 문장에 있음. 증상 단서: \"알림 화면 글자가 겹쳐요\"는 글자 겹침이므로 화면오류.', 'asset_id': {'value': 'AST-2290', 'evidence': '자산 AST-2290'}, 'os': {'value': 'iOS', 'evidence': 'iPhone 15 Pro'}, 'symptom': {'value': '화면오류', 'evidence': '알림 화면 글자가 겹쳐요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 26,
+  "inquiry": "안드로이드 14 앱 실행 시 서버 응답이 없어서 로딩만 돌아요. AST-0077",
+  "pred": {
+   "asset_id": "AST-0077",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1959,
+  "out_tok": 326,
+  "latency": 1.53220534324646,
+  "raw": "{'reasoning': '기기·OS 단서: \"안드로이드 14 앱\" → Android. 자산 번호 단서: \"AST-0077\" 문장에 존재 → AST-0077. 증상 단서: \"서버 응답이 없어서 로딩만 돌아요\" → 무한 로딩/멈춤이므로 응답없음 (연결문제 키워드 \\'서버\\'가 있으나 증상은 로딩 멈춤에 해당).', 'asset_id': {'value': 'AST-0077', 'evidence': 'AST-0077'}, 'os': {'value': 'Android', 'evidence': '안드로이드 14 앱 실행 시'}, 'symptom': {'value': '응답없음', 'evidence': '로딩만 돌아요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 27,
+  "inquiry": "Ubuntu에서 네트워크 드라이브 연결이 끊어져요. AST-5005",
+  "pred": {
+   "asset_id": "AST-5005",
+   "os": "Linux",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1951,
+  "out_tok": 324,
+  "latency": 1.4835944175720215,
+  "raw": "{'reasoning': '기기·OS 단서: \"Ubuntu\"는 Linux 배포판이므로 os는 Linux. 자산 번호 단서: \"AST-5005\"가 문장에 있음. 증상 단서: \"네트워크 드라이브 연결이 끊어져요\"는 서버·네트워크 연결 실패에 해당하므로 연결문제.', 'asset_id': {'value': 'AST-5005', 'evidence': 'AST-5005'}, 'os': {'value': 'Linux', 'evidence': 'Ubuntu에서 네트워크 드라이브 연결이 끊어져요'}, 'symptom': {'value': '연결문제', 'evidence': '네트워크 드라이브 연결이 끊어져요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 28,
+  "inquiry": "맥에서 저장 버튼이 안 눌려요. 화면은 정상입니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1948,
+  "out_tok": 305,
+  "latency": 1.5094947814941406,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥\"은 macOS다. 자산 번호 단서: 문장에 AST-숫자 형식이 없어 없음. 증상 단서: \"저장 버튼이 안 눌려요\"는 버튼이 반응하지 않는 응답없음에 해당하며, \"화면은 정상\"이라 화면오류는 아니다.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥에서 저장 버튼이 안 눌려요.'}, 'symptom': {'value': '응답없음', 'evidence': '저장 버튼이 안 눌려요.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 29,
+  "inquiry": "윈도우에서 실행하면 바로 꺼져요 AST-9000",
+  "pred": {
+   "asset_id": "AST-9000",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1943,
+  "out_tok": 268,
+  "latency": 1.2658843994140625,
+  "raw": "{'reasoning': '기기·OS 단서: \"윈도우에서 실행\" → Windows. 자산 번호 단서: \"AST-9000\" → AST-9000. 증상 단서: \"바로 꺼져요\" → 앱이 꺼지는 것이므로 크래시.', 'asset_id': {'value': 'AST-9000', 'evidence': 'AST-9000'}, 'os': {'value': 'Windows', 'evidence': '윈도우에서 실행하면'}, 'symptom': {'value': '크래시', 'evidence': '실행하면 바로 꺼져요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 30,
+  "inquiry": "그냥 불편해요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "없음"
+  },
+  "in_tok": 1926,
+  "out_tok": 230,
+  "latency": 1.1940224170684814,
+  "raw": "{'reasoning': '기기·OS 단서: 없음. 자산 번호 단서: 없음. 증상 단서: \"불편해요\"는 막연한 불만으로 크래시·응답없음·화면오류·연결문제 어디에도 해당하지 않음.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 31,
+  "inquiry": "AST-3344 장비에서 데이터 동기화가 안 돼요.",
+  "pred": {
+   "asset_id": "AST-3344",
+   "os": "없음",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1943,
+  "out_tok": 310,
+  "latency": 1.4205622673034668,
+  "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 종류 언급 없음 → 없음. 자산 번호 단서: \"AST-3344 장비\"로 AST-숫자 형식 존재 → AST-3344. 증상 단서: \"데이터 동기화가 안 돼요\" → 동기화 실패는 연결문제에 해당.', 'asset_id': {'value': 'AST-3344', 'evidence': 'AST-3344 장비에서 데이터 동기화가 안 돼요.'}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '연결문제', 'evidence': '데이터 동기화가 안 돼요.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 32,
+  "inquiry": "Samsung 갤럭시 A54, Android 14. 카메라 화면이 검게 나와요. AST-6789",
+  "pred": {
+   "asset_id": "AST-6789",
+   "os": "Android",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1957,
+  "out_tok": 310,
+  "latency": 1.419330358505249,
+  "raw": "{'reasoning': '기기·OS 단서: \"Samsung 갤럭시 A54, Android 14\" → Android. 자산 번호 단서: \"AST-6789\" 문장에 명시 → AST-6789. 증상 단서: \"카메라 화면이 검게 나와요\" → 화면이 깨지거나 비정상적으로 표시되는 화면오류에 해당.', 'asset_id': {'value': 'AST-6789', 'evidence': 'AST-6789'}, 'os': {'value': 'Android', 'evidence': 'Samsung 갤럭시 A54, Android 14'}, 'symptom': {'value': '화면오류', 'evidence': '카메라 화면이 검게 나와요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 33,
+  "inquiry": "macOS 13에서 앱 시작 시 충돌(크래시)이 납니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1947,
+  "out_tok": 294,
+  "latency": 1.3992180824279785,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 13\" → os macOS. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → asset_id 없음. 증상 단서: \"앱 시작 시 충돌(크래시)이 납니다\" → 크래시.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'macOS 13에서 앱 시작 시 충돌(크래시)이 납니다.'}, 'symptom': {'value': '크래시', 'evidence': '앱 시작 시 충돌(크래시)이 납니다.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 34,
+  "inquiry": "아이폰에서 메시지 전송 버튼이 무반응이에요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1943,
+  "out_tok": 280,
+  "latency": 1.4447605609893799,
+  "raw": "{'reasoning': '기기·OS 단서: \"아이폰\"은 iOS다. 자산 번호 단서: 문장에 AST-숫자 형식이 없어 없음. 증상 단서: \"메시지 전송 버튼이 무반응\" 은 버튼이 반응하지 않음에 해당하므로 응답없음.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': '아이폰에서'}, 'symptom': {'value': '응답없음', 'evidence': '메시지 전송 버튼이 무반응이에요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 35,
+  "inquiry": "Windows 11 Pro, AST-1212. 시작하면 로딩 화면에서 멈춰요.",
+  "pred": {
+   "asset_id": "AST-1212",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1954,
+  "out_tok": 298,
+  "latency": 1.4613327980041504,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11 Pro\" → Windows. 자산 번호 단서: \"AST-1212\" → AST-1212. 증상 단서: \"시작하면 로딩 화면에서 멈춰요\" → 멈춤·무한 로딩이므로 응답없음 (종료되는 내용은 없음).', 'asset_id': {'value': 'AST-1212', 'evidence': 'AST-1212'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11 Pro'}, 'symptom': {'value': '응답없음', 'evidence': '시작하면 로딩 화면에서 멈춰요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 36,
+  "inquiry": "리눅스 데스크탑에서 화면 해상도가 깨져 보여요. 자산 AST-8080",
+  "pred": {
+   "asset_id": "AST-8080",
+   "os": "Linux",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1955,
+  "out_tok": 280,
+  "latency": 1.383713960647583,
+  "raw": "{'reasoning': '기기·OS 단서: \"리눅스 데스크탑\" → Linux. 자산 번호 단서: \"AST-8080\" → AST-8080. 증상 단서: \"화면 해상도가 깨져 보여요\" → 화면이 깨짐 → 화면오류.', 'asset_id': {'value': 'AST-8080', 'evidence': '자산 AST-8080'}, 'os': {'value': 'Linux', 'evidence': '리눅스 데스크탑에서'}, 'symptom': {'value': '화면오류', 'evidence': '화면 해상도가 깨져 보여요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 37,
+  "inquiry": "인터넷은 되는데 앱만 서버에 연결이 안 돼요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1945,
+  "out_tok": 290,
+  "latency": 1.3363964557647705,
+  "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 → 없음. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: \"인터넷은 되는데 앱만 서버에 연결이 안 돼요\" → 서버 연결 실패, 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '연결문제', 'evidence': '인터넷은 되는데 앱만 서버에 연결이 안 돼요.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 38,
+  "inquiry": "Android 11, 자산 AST-0606. 메뉴 누르면 아무것도 안 열려요.",
+  "pred": {
+   "asset_id": "AST-0606",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1953,
+  "out_tok": 286,
+  "latency": 1.3273248672485352,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 11\" → os Android. 자산 번호 단서: \"AST-0606\" → asset_id AST-0606. 증상 단서: \"메뉴 누르면 아무것도 안 열려요\" → 버튼이 반응하지 않음에 해당하므로 응답없음.', 'asset_id': {'value': 'AST-0606', 'evidence': '자산 AST-0606'}, 'os': {'value': 'Android', 'evidence': 'Android 11'}, 'symptom': {'value': '응답없음', 'evidence': '메뉴 누르면 아무것도 안 열려요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 39,
+  "inquiry": "iOS 17 자산번호 AST-7010, 앱 실행하면 하얀 화면만 떠요.",
+  "pred": {
+   "asset_id": "AST-7010",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1955,
+  "out_tok": 286,
+  "latency": 1.3076496124267578,
+  "raw": "{'reasoning': '기기·OS 단서: \"iOS 17\" → os iOS. 자산 번호 단서: \"AST-7010\" → asset_id AST-7010. 증상 단서: \"앱 실행하면 하얀 화면만 떠요\" → 흰 화면은 화면오류 기준에 해당.', 'asset_id': {'value': 'AST-7010', 'evidence': '자산번호 AST-7010'}, 'os': {'value': 'iOS', 'evidence': 'iOS 17'}, 'symptom': {'value': '화면오류', 'evidence': '앱 실행하면 하얀 화면만 떠요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 40,
+  "inquiry": "Windows 10 계정으로 로그인하면 계속 연결 시도 중이라고만 떠요. AST-2233",
+  "pred": {
+   "asset_id": "AST-2233",
+   "os": "Windows",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1958,
+  "out_tok": 363,
+  "latency": 1.736138105392456,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10 계정으로 로그인\" → Windows. 자산 번호 단서: \"AST-2233\" 문장에 명시 → AST-2233. 증상 단서: \"계속 연결 시도 중이라고만 떠요\" → 서버 연결 실패 계열이며 연결이 안 되는 상황이므로 연결문제 (무한 대기/멈춤으로 볼 여지가 있으나 문구상 연결 시도 상태 표시가 핵심).', 'asset_id': {'value': 'AST-2233', 'evidence': 'AST-2233'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10 계정으로 로그인하면'}, 'symptom': {'value': '연결문제', 'evidence': '계속 연결 시도 중이라고만 떠요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 41,
+  "inquiry": "안녕하세요, 문의드립니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "없음"
+  },
+  "in_tok": 1932,
+  "out_tok": 243,
+  "latency": 1.3252310752868652,
+  "raw": "{'reasoning': '기기·OS 단서: 없음 (문의 본문에 기기나 OS 언급 없음). 자산 번호 단서: 없음. 증상 단서: 없음. 인사말만 있고 버그 내용이 없으므로 모든 항목은 없음으로 둔다.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 42,
+  "inquiry": "macOS 14.4 / 자산 AST-5151 / 파일 공유 누르면 앱이 강제 종료돼요.",
+  "pred": {
+   "asset_id": "AST-5151",
+   "os": "macOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1961,
+  "out_tok": 310,
+  "latency": 1.5536949634552002,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 14.4\"로 OS는 macOS다. 자산 번호 단서: \"자산 AST-5151\"이 문장에 있어 asset_id는 AST-5151이다. 증상 단서: \"앱이 강제 종료돼요\"는 앱이 꺼지는 크래시에 해당하며 멈춤이나 무반응이 아니다.', 'asset_id': {'value': 'AST-5151', 'evidence': '자산 AST-5151'}, 'os': {'value': 'macOS', 'evidence': 'macOS 14.4'}, 'symptom': {'value': '크래시', 'evidence': '앱이 강제 종료돼요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 43,
+  "inquiry": "Linux 서버 콘솔에서 앱이 응답을 안 해요. AST-4040",
+  "pred": {
+   "asset_id": "AST-4040",
+   "os": "Linux",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1949,
+  "out_tok": 288,
+  "latency": 1.2951946258544922,
+  "raw": "{'reasoning': '기기·OS 단서: \"Linux 서버 콘솔\" → Linux. 자산 번호 단서: \"AST-4040\" → AST-4040. 증상 단서: \"앱이 응답을 안 해요\" → 멈춤/반응 없음 → 응답없음.', 'asset_id': {'value': 'AST-4040', 'evidence': 'AST-4040'}, 'os': {'value': 'Linux', 'evidence': 'Linux 서버 콘솔에서 앱이 응답을 안 해요'}, 'symptom': {'value': '응답없음', 'evidence': '앱이 응답을 안 해요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 44,
+  "inquiry": "Android 13에서 채팅이 자꾸 끊겨요. 연결 오류 떠요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1951,
+  "out_tok": 294,
+  "latency": 1.3972434997558594,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 13\" → Android. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"채팅이 자꾸 끊겨요\", \"연결 오류 떠요\" → 서버·네트워크 연결 실패에 해당 → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android 13에서 채팅이 자꾸 끊겨요'}, 'symptom': {'value': '연결문제', 'evidence': '연결 오류 떠요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 45,
+  "inquiry": "윈도우 11, 대시보드 차트 글자가 안 보여요. AST-7373",
+  "pred": {
+   "asset_id": "AST-7373",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1948,
+  "out_tok": 278,
+  "latency": 1.2923550605773926,
+  "raw": "{'reasoning': '기기·OS 단서: \"윈도우 11\" → Windows. 자산 번호 단서: \"AST-7373\" → AST-7373. 증상 단서: \"대시보드 차트 글자가 안 보여요\" → 글자가 보이지 않는 표시 문제로 화면오류.', 'asset_id': {'value': 'AST-7373', 'evidence': 'AST-7373'}, 'os': {'value': 'Windows', 'evidence': '윈도우 11'}, 'symptom': {'value': '화면오류', 'evidence': '대시보드 차트 글자가 안 보여요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 46,
+  "inquiry": "iPad mini, iPadOS 17, 앱이 실행 직후 꺼집니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1949,
+  "out_tok": 302,
+  "latency": 1.5123181343078613,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPad mini, iPadOS 17\" → iOS 계열이므로 os는 iOS.\\n자산 번호 단서: AST-숫자 형식 문구 없음 → asset_id 없음.\\n증상 단서: \"앱이 실행 직후 꺼집니다\" → 앱이 꺼지는 증상이므로 크래시.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': 'iPad mini, iPadOS 17'}, 'symptom': {'value': '크래시', 'evidence': '앱이 실행 직후 꺼집니다'}}"
+ },
+ {
+  "run": 0,
+  "idx": 47,
+  "inquiry": "AST-8686 맥 미니에서 화면이 깜빡거리며 깨져요.",
+  "pred": {
+   "asset_id": "AST-8686",
+   "os": "macOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1948,
+  "out_tok": 281,
+  "latency": 1.3297460079193115,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥 미니\" → macOS. 자산 번호 단서: \"AST-8686\" → AST-8686. 증상 단서: \"화면이 깜빡거리며 깨져요\" → 화면이 깨지는 화면오류.', 'asset_id': {'value': 'AST-8686', 'evidence': 'AST-8686 맥 미니에서'}, 'os': {'value': 'macOS', 'evidence': 'AST-8686 맥 미니에서'}, 'symptom': {'value': '화면오류', 'evidence': '화면이 깜빡거리며 깨져요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 48,
+  "inquiry": "앱을 열면 항상 로딩 스피너만 돌아요. 기기는 Android 12입니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1954,
+  "out_tok": 297,
+  "latency": 1.4400715827941895,
+  "raw": "{'reasoning': '기기·OS 단서: \"기기는 Android 12입니다\" → Android. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"앱을 열면 항상 로딩 스피너만 돌아요\" → 멈춘 채 무한 로딩 → 응답없음.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': '기기는 Android 12입니다'}, 'symptom': {'value': '응답없음', 'evidence': '앱을 열면 항상 로딩 스피너만 돌아요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 49,
+  "inquiry": "업로드 실패 — 서버 연결 타임아웃. Windows 11. AST-9191",
+  "pred": {
+   "asset_id": "AST-9191",
+   "os": "Windows",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1949,
+  "out_tok": 272,
+  "latency": 1.2616727352142334,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" → Windows. 자산 번호 단서: \"AST-9191\" → AST-9191. 증상 단서: \"서버 연결 타임아웃\", \"업로드 실패\" → 서버 연결 실패·타임아웃이므로 연결문제.', 'asset_id': {'value': 'AST-9191', 'evidence': 'AST-9191'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '연결문제', 'evidence': '서버 연결 타임아웃'}}"
+ },
+ {
+  "run": 0,
+  "idx": 50,
+  "inquiry": "맥북 에어 M2, 자산 AST-1313. 창을 여러 개 열면 멈춰요.",
+  "pred": {
+   "asset_id": "AST-1313",
+   "os": "macOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1955,
+  "out_tok": 309,
+  "latency": 1.4579908847808838,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥북 에어 M2\"는 macOS 기기로 볼 수 있으나 OS 버전은 명시되지 않음. 자산 번호 단서: \"AST-1313\"이 문장에 있음. 증상 단서: \"창을 여러 개 열면 멈춰요\"는 멈춤으로 응답없음에 해당.', 'asset_id': {'value': 'AST-1313', 'evidence': '자산 AST-1313'}, 'os': {'value': 'macOS', 'evidence': '맥북 에어 M2'}, 'symptom': {'value': '응답없음', 'evidence': '창을 여러 개 열면 멈춰요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 51,
+  "inquiry": "갤럭시 S22 (Android 13) 화면 하단 버튼이 겹쳐 보여요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1954,
+  "out_tok": 297,
+  "latency": 1.464000940322876,
+  "raw": "{'reasoning': '기기·OS 단서: 갤럭시 S22, Android 13 → os Android. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → asset_id 없음. 증상 단서: \"화면 하단 버튼이 겹쳐 보여요\" → 글자/요소 겹침은 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': '갤럭시 S22 (Android 13)'}, 'symptom': {'value': '화면오류', 'evidence': '화면 하단 버튼이 겹쳐 보여요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 52,
+  "inquiry": "Windows 10 자산번호 AST-2020, 실행 즉시 튕김.",
+  "pred": {
+   "asset_id": "AST-2020",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1946,
+  "out_tok": 274,
+  "latency": 1.3079335689544678,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10\" → Windows. 자산 번호 단서: \"AST-2020\" 문장에 존재. 증상 단서: \"실행 즉시 튕김\" → 앱이 꺼지거나 튕기는 현상으로 크래시.', 'asset_id': {'value': 'AST-2020', 'evidence': '자산번호 AST-2020'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10 자산번호'}, 'symptom': {'value': '크래시', 'evidence': '실행 즉시 튕김'}}"
+ },
+ {
+  "run": 0,
+  "idx": 53,
+  "inquiry": "네트워크 상태가 불안정하다고 떠요. 연결 재시도 중.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1947,
+  "out_tok": 293,
+  "latency": 1.4635975360870361,
+  "raw": "{'reasoning': '기기·OS 단서: 문의에 기기나 OS 언급 없음 → 없음. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: \"네트워크 상태가 불안정\", \"연결 재시도 중\"은 네트워크 연결 문제에 해당 → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '연결문제', 'evidence': '네트워크 상태가 불안정하다고 떠요. 연결 재시도 중.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 54,
+  "inquiry": "iPhone 13, iOS 17.1 / AST-3030 / 설정 화면에서 아무것도 안 눌려요.",
+  "pred": {
+   "asset_id": "AST-3030",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1961,
+  "out_tok": 295,
+  "latency": 1.6908361911773682,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPhone 13, iOS 17.1\" → iOS. 자산 번호 단서: \"AST-3030\" → AST-3030. 증상 단서: \"설정 화면에서 아무것도 안 눌려요\" → 버튼이 반응하지 않음 → 응답없음.', 'asset_id': {'value': 'AST-3030', 'evidence': 'AST-3030'}, 'os': {'value': 'iOS', 'evidence': 'iPhone 13, iOS 17.1'}, 'symptom': {'value': '응답없음', 'evidence': '설정 화면에서 아무것도 안 눌려요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 55,
+  "inquiry": "우분투 22.04, AST-4141. 자막 글자가 상자 밖으로 나가요.",
+  "pred": {
+   "asset_id": "AST-4141",
+   "os": "Linux",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1951,
+  "out_tok": 307,
+  "latency": 1.4206271171569824,
+  "raw": "{'reasoning': '기기·OS 단서: \"우분투 22.04\"는 Ubuntu 배포판이므로 Linux. 자산 번호 단서: \"AST-4141\" 문장에 명시됨. 증상 단서: \"자막 글자가 상자 밖으로 나가요\"는 글자 잘림/겹침 등 화면 표시 문제이므로 화면오류.', 'asset_id': {'value': 'AST-4141', 'evidence': 'AST-4141'}, 'os': {'value': 'Linux', 'evidence': '우분투 22.04'}, 'symptom': {'value': '화면오류', 'evidence': '자막 글자가 상자 밖으로 나가요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 56,
+  "inquiry": "맥OS 13에서 프로그램을 실행하면 바로 종료돼요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1946,
+  "out_tok": 302,
+  "latency": 1.4182190895080566,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥OS 13\"으로 macOS 명시 → os는 macOS. 자산 번호 단서: 문의에 AST-숫자 형식 없음 → asset_id 없음. 증상 단서: \"실행하면 바로 종료돼요\"는 앱이 꺼지는 것이므로 크래시.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥OS 13에서 프로그램을 실행하면'}, 'symptom': {'value': '크래시', 'evidence': '프로그램을 실행하면 바로 종료돼요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 57,
+  "inquiry": "Windows 11 / AST-5858 / 일정 저장 누르면 아무 반응 없음",
+  "pred": {
+   "asset_id": "AST-5858",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1950,
+  "out_tok": 279,
+  "latency": 1.3334364891052246,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" → Windows. 자산 번호 단서: \"AST-5858\" → AST-5858. 증상 단서: \"일정 저장 누르면 아무 반응 없음\" → 버튼을 눌러도 반응이 없음 → 응답없음.', 'asset_id': {'value': 'AST-5858', 'evidence': 'AST-5858'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '응답없음', 'evidence': '일정 저장 누르면 아무 반응 없음'}}"
+ },
+ {
+  "run": 0,
+  "idx": 58,
+  "inquiry": "요즘 자꾸 느려요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "기타"
+  },
+  "in_tok": 1929,
+  "out_tok": 240,
+  "latency": 1.3001518249511719,
+  "raw": "{'reasoning': '기기·OS 단서: 없음. 자산 번호 단서: 없음. 증상 단서: \"자꾸 느려요\"는 느림으로 기타에 해당하며 크래시·응답없음 등 명시 증상은 없음.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': '요즘 자꾸 느려요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 59,
+  "inquiry": "안드로이드 기기에서 사진이 흐리게 보여요. AST-6161",
+  "pred": {
+   "asset_id": "AST-6161",
+   "os": "Android",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1946,
+  "out_tok": 326,
+  "latency": 1.563591480255127,
+  "raw": "{'reasoning': '기기·OS 단서: \"안드로이드 기기\" → Android. 자산 번호 단서: \"AST-6161\" → AST-6161. 증상 단서: \"사진이 흐리게 보여요\" → 화면이 깨지거나 글자 겹침·잘림에 해당하지 않으나 화면 표시 이상이므로 화면오류가 가장 가까움. 크래시·응답없음·연결문제 단서 없음.', 'asset_id': {'value': 'AST-6161', 'evidence': 'AST-6161'}, 'os': {'value': 'Android', 'evidence': '안드로이드 기기에서'}, 'symptom': {'value': '화면오류', 'evidence': '사진이 흐리게 보여요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 60,
+  "inquiry": "Windows 11에서 앱이 뜨긴 하는데 버튼이 전부 안 눌려요 AST-7171",
+  "pred": {
+   "asset_id": "AST-7171",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1959,
+  "out_tok": 318,
+  "latency": 1.46919584274292,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11에서\" → Windows.\\n자산 번호 단서: \"AST-7171\" 문장에 존재 → AST-7171.\\n증상 단서: \"앱이 뜨긴 하는데 버튼이 전부 안 눌려요\" → 버튼이 반응하지 않음, 응답없음에 해당. 꺼지거나 튕긴다는 내용은 없음.', 'asset_id': {'value': 'AST-7171', 'evidence': 'AST-7171'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11에서'}, 'symptom': {'value': '응답없음', 'evidence': '버튼이 전부 안 눌려요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 61,
+  "inquiry": "자산 AST-8181, OS 정보 모르겠어요. 실행하면 튕겨요.",
+  "pred": {
+   "asset_id": "AST-8181",
+   "os": "없음",
+   "symptom": "크래시"
+  },
+  "in_tok": 1951,
+  "out_tok": 293,
+  "latency": 1.3902809619903564,
+  "raw": "{'reasoning': \"기기·OS 단서: 'OS 정보 모르겠어요'라고 명시되어 있어 OS 단서 없음. 자산 번호 단서: 'AST-8181'이 문장에 있음. 증상 단서: '실행하면 튕겨요'는 앱이 강제 종료되는 크래시에 해당.\", 'asset_id': {'value': 'AST-8181', 'evidence': '자산 AST-8181'}, 'os': {'value': '없음', 'evidence': 'OS 정보 모르겠어요'}, 'symptom': {'value': '크래시', 'evidence': '실행하면 튕겨요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 62,
+  "inquiry": "macOS Ventura, 인터넷 연결 끊김 반복. AST-9292",
+  "pred": {
+   "asset_id": "AST-9292",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1946,
+  "out_tok": 282,
+  "latency": 1.3269336223602295,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS Ventura\" → os macOS. 자산 번호 단서: \"AST-9292\" → asset_id AST-9292. 증상 단서: \"인터넷 연결 끊김 반복\" → 서버·네트워크 연결 실패에 해당하므로 연결문제.', 'asset_id': {'value': 'AST-9292', 'evidence': 'AST-9292'}, 'os': {'value': 'macOS', 'evidence': 'macOS Ventura'}, 'symptom': {'value': '연결문제', 'evidence': '인터넷 연결 끊김 반복'}}"
+ },
+ {
+  "run": 0,
+  "idx": 63,
+  "inquiry": "Android 14, 카카오맵 연결 안 돼요. 앱 자체는 켜져요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1950,
+  "out_tok": 299,
+  "latency": 1.427905797958374,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 14\" → os Android. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"카카오맵 연결 안 돼요\" → 서버·네트워크 연결 실패, 앱은 켜짐(크래시 아님) → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android 14, 카카오맵 연결 안 돼요.'}, 'symptom': {'value': '연결문제', 'evidence': '카카오맵 연결 안 돼요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 64,
+  "inquiry": "아이패드 OS 16.6 메뉴 글자가 잘려요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1943,
+  "out_tok": 293,
+  "latency": 1.3959729671478271,
+  "raw": "{'reasoning': '기기·OS 단서: \"아이패드 OS 16.6\" → iPadOS는 iOS로 분류, os = iOS. 자산 번호 단서: 문장에 AST-숫자 형식이 없음 → asset_id 없음. 증상 단서: \"메뉴 글자가 잘려요\" → 글자 잘림은 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': '아이패드 OS 16.6'}, 'symptom': {'value': '화면오류', 'evidence': '메뉴 글자가 잘려요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 65,
+  "inquiry": "Windows 11에서 캡처 기능 쓰면 앱이 죽어요. AST-1010",
+  "pred": {
+   "asset_id": "AST-1010",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1951,
+  "out_tok": 280,
+  "latency": 1.3800058364868164,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11에서\" → Windows. 자산 번호 단서: \"AST-1010\" 문장에 명시 → AST-1010. 증상 단서: \"앱이 죽어요\" → 앱이 꺼지는 것으로 크래시에 해당.', 'asset_id': {'value': 'AST-1010', 'evidence': 'AST-1010'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11에서 캡처 기능 쓰면'}, 'symptom': {'value': '크래시', 'evidence': '앱이 죽어요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 66,
+  "inquiry": "자산 AST-1020, 화면 전환할 때 앱이 멈춰요.",
+  "pred": {
+   "asset_id": "AST-1020",
+   "os": "없음",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1946,
+  "out_tok": 294,
+  "latency": 1.4127538204193115,
+  "raw": "{'reasoning': '기기·OS 단서: 문의에 OS 언급 없음 → 없음. 자산 번호 단서: \"AST-1020\" 명시 → AST-1020. 증상 단서: \"화면 전환할 때 앱이 멈춰요\" → 멈춤은 응답없음에 해당(종료가 아니므로 크래시 아님).', 'asset_id': {'value': 'AST-1020', 'evidence': '자산 AST-1020'}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '응답없음', 'evidence': '화면 전환할 때 앱이 멈춰요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 67,
+  "inquiry": "Linux Fedora에서 프로그램이 죽어요 AST-1030",
+  "pred": {
+   "asset_id": "AST-1030",
+   "os": "Linux",
+   "symptom": "크래시"
+  },
+  "in_tok": 1943,
+  "out_tok": 289,
+  "latency": 1.3803794384002686,
+  "raw": "{'reasoning': '기기·OS 단서: \"Linux Fedora\"는 Fedora 배포판이므로 Linux. 자산 번호 단서: \"AST-1030\"이 문장에 있음. 증상 단서: \"프로그램이 죽어요\"는 앱이 꺼지는 것이므로 크래시.', 'asset_id': {'value': 'AST-1030', 'evidence': 'AST-1030'}, 'os': {'value': 'Linux', 'evidence': 'Linux Fedora에서 프로그램이 죽어요'}, 'symptom': {'value': '크래시', 'evidence': '프로그램이 죽어요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 68,
+  "inquiry": "Galaxy Z Flip, Android 14 — 폴더블 펼치면 화면이 반쪽 나와요. AST-1040",
+  "pred": {
+   "asset_id": "AST-1040",
+   "os": "Android",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1963,
+  "out_tok": 309,
+  "latency": 1.4749565124511719,
+  "raw": "{'reasoning': '기기·OS 단서: \"Galaxy Z Flip\", \"Android 14\" → Android. 자산 번호 단서: \"AST-1040\" 문장에 명시됨. 증상 단서: \"펼치면 화면이 반쪽 나와요\" → 화면이 일부만 표시되는 화면 표시 오류 → 화면오류.', 'asset_id': {'value': 'AST-1040', 'evidence': 'AST-1040'}, 'os': {'value': 'Android', 'evidence': 'Galaxy Z Flip, Android 14'}, 'symptom': {'value': '화면오류', 'evidence': '폴더블 펼치면 화면이 반쪽 나와요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 69,
+  "inquiry": "iPhone 14 iOS 17.5, 결제 연결이 계속 실패해요. AST-1050",
+  "pred": {
+   "asset_id": "AST-1050",
+   "os": "iOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1953,
+  "out_tok": 286,
+  "latency": 1.3342647552490234,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPhone 14 iOS 17.5\" → iOS. 자산 번호 단서: \"AST-1050\" → AST-1050. 증상 단서: \"결제 연결이 계속 실패해요\" → 서버·네트워크 연결 실패 → 연결문제.', 'asset_id': {'value': 'AST-1050', 'evidence': 'AST-1050'}, 'os': {'value': 'iOS', 'evidence': 'iPhone 14 iOS 17.5'}, 'symptom': {'value': '연결문제', 'evidence': '결제 연결이 계속 실패해요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 70,
+  "inquiry": "Windows 10, AST-1060. 저장 중 멈춤, 응답 안 함",
+  "pred": {
+   "asset_id": "AST-1060",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1947,
+  "out_tok": 273,
+  "latency": 1.2923803329467773,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10\" → Windows. 자산 번호 단서: \"AST-1060\" → AST-1060. 증상 단서: \"저장 중 멈춤, 응답 안 함\" → 멈춘 채 반응 없음 → 응답없음.', 'asset_id': {'value': 'AST-1060', 'evidence': 'AST-1060'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10'}, 'symptom': {'value': '응답없음', 'evidence': '저장 중 멈춤, 응답 안 함'}}"
+ },
+ {
+  "run": 0,
+  "idx": 71,
+  "inquiry": "맥에서 글꼴이 깨져 보여요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1935,
+  "out_tok": 261,
+  "latency": 1.324326753616333,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥\"은 macOS를 의미함. 자산 번호 단서: 없음. 증상 단서: \"글꼴이 깨져 보여요\"는 화면이 깨지는 화면오류에 해당.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥에서 글꼴이 깨져 보여요'}, 'symptom': {'value': '화면오류', 'evidence': '글꼴이 깨져 보여요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 72,
+  "inquiry": "Ubuntu 24.04 AST-1070 로그인 화면 빈 화면",
+  "pred": {
+   "asset_id": "AST-1070",
+   "os": "Linux",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1946,
+  "out_tok": 317,
+  "latency": 1.464658260345459,
+  "raw": "{'reasoning': '기기·OS 단서: \"Ubuntu 24.04\" → Ubuntu는 Linux 배포판이므로 os는 Linux. 자산 번호 단서: \"AST-1070\" → asset_id AST-1070. 증상 단서: \"로그인 화면 빈 화면\" → 화면이 비어 보이는 화면 오류(흰 화면 등)에 해당하므로 화면오류.', 'asset_id': {'value': 'AST-1070', 'evidence': 'AST-1070'}, 'os': {'value': 'Linux', 'evidence': 'Ubuntu 24.04'}, 'symptom': {'value': '화면오류', 'evidence': '로그인 화면 빈 화면'}}"
+ },
+ {
+  "run": 0,
+  "idx": 73,
+  "inquiry": "서버 점검 중인지 연결이 안 돼요. Windows 11",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Windows",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1942,
+  "out_tok": 266,
+  "latency": 1.3560020923614502,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\"이 명시됨 → Windows. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: \"서버 점검 중인지 연결이 안 돼요\" → 서버 연결 실패 → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '연결문제', 'evidence': '연결이 안 돼요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 74,
+  "inquiry": "Android 13 Samsung, AST-1080. 앱 실행하면 바로 꺼져요.",
+  "pred": {
+   "asset_id": "AST-1080",
+   "os": "Android",
+   "symptom": "크래시"
+  },
+  "in_tok": 1951,
+  "out_tok": 280,
+  "latency": 1.2929306030273438,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 13 Samsung\" → Android. 자산 번호 단서: \"AST-1080\" 문장에 존재 → AST-1080. 증상 단서: \"앱 실행하면 바로 꺼져요\" → 앱이 꺼짐 → 크래시.', 'asset_id': {'value': 'AST-1080', 'evidence': 'AST-1080'}, 'os': {'value': 'Android', 'evidence': 'Android 13 Samsung'}, 'symptom': {'value': '크래시', 'evidence': '앱 실행하면 바로 꺼져요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 75,
+  "inquiry": "iOS 17 AST-1090 알림 설정 버튼 눌러도 반응 없음",
+  "pred": {
+   "asset_id": "AST-1090",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1949,
+  "out_tok": 284,
+  "latency": 1.3315486907958984,
+  "raw": "{'reasoning': '기기·OS 단서: \"iOS 17\" → os iOS. 자산 번호 단서: \"AST-1090\" → asset_id AST-1090. 증상 단서: \"알림 설정 버튼 눌러도 반응 없음\" → 버튼이 반응하지 않음 → 응답없음.', 'asset_id': {'value': 'AST-1090', 'evidence': 'AST-1090'}, 'os': {'value': 'iOS', 'evidence': 'iOS 17'}, 'symptom': {'value': '응답없음', 'evidence': '알림 설정 버튼 눌러도 반응 없음'}}"
+ },
+ {
+  "run": 0,
+  "idx": 76,
+  "inquiry": "업데이트 이후 목록이 겹쳐서 보여요. macOS 14",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1945,
+  "out_tok": 293,
+  "latency": 1.4145586490631104,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 14\"가 명시되어 있음 → macOS. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: \"목록이 겹쳐서 보여요\"는 화면이 깨지거나 글자·요소가 겹치는 현상 → 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'macOS 14'}, 'symptom': {'value': '화면오류', 'evidence': '업데이트 이후 목록이 겹쳐서 보여요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 77,
+  "inquiry": "네트워크 장비 교체 후 앱이 서버와 연결 못해요 (Windows 11) AST-1100",
+  "pred": {
+   "asset_id": "AST-1100",
+   "os": "Windows",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1957,
+  "out_tok": 271,
+  "latency": 1.235999345779419,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" 명시 → Windows.\\n자산 번호 단서: \"AST-1100\" 문장에 존재 → AST-1100.\\n증상 단서: \"서버와 연결 못해요\" → 서버 연결 실패 → 연결문제.', 'asset_id': {'value': 'AST-1100', 'evidence': 'AST-1100'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '연결문제', 'evidence': '앱이 서버와 연결 못해요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 78,
+  "inquiry": "앱이 가끔 멈추는데 재현은 안 돼요. AST-1110, Android 12",
+  "pred": {
+   "asset_id": "AST-1110",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1951,
+  "out_tok": 292,
+  "latency": 1.404817819595337,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 12\" → Android. 자산 번호 단서: \"AST-1110\" → AST-1110. 증상 단서: \"앱이 가끔 멈추는데\" → 멈춤은 응답없음에 해당하며 종료·튕김 언급 없음.', 'asset_id': {'value': 'AST-1110', 'evidence': 'AST-1110, Android 12'}, 'os': {'value': 'Android', 'evidence': 'AST-1110, Android 12'}, 'symptom': {'value': '응답없음', 'evidence': '앱이 가끔 멈추는데 재현은 안 돼요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 79,
+  "inquiry": "자산번호 AST-1120 장비 화면이 번쩍거려요. OS는 Windows 10",
+  "pred": "ERR",
+  "met": null,
+  "in_tok": 0,
+  "out_tok": 0,
+  "latency": 0.0,
+  "raw": "",
+  "error": "AttributeError: 'str' object has no attribute 'get'"
+ },
+ {
+  "run": 0,
+  "idx": 80,
+  "inquiry": "맥 OS 14, 실행 중 갑자기 종료. AST-1130",
+  "pred": {
+   "asset_id": "AST-1130",
+   "os": "macOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1944,
+  "out_tok": 262,
+  "latency": 1.377046823501587,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥 OS 14\" → macOS. 자산 번호 단서: \"AST-1130\" 문장에 존재. 증상 단서: \"실행 중 갑자기 종료\" → 앱이 꺼짐, 크래시.', 'asset_id': {'value': 'AST-1130', 'evidence': 'AST-1130'}, 'os': {'value': 'macOS', 'evidence': '맥 OS 14'}, 'symptom': {'value': '크래시', 'evidence': '실행 중 갑자기 종료'}}"
+ },
+ {
+  "run": 0,
+  "idx": 81,
+  "inquiry": "Chrome OS에서 로딩이 끝나지 않아요 AST-1140",
+  "pred": {
+   "asset_id": "AST-1140",
+   "os": "기타",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1945,
+  "out_tok": 296,
+  "latency": 1.3906800746917725,
+  "raw": "{'reasoning': '기기·OS 단서: \"Chrome OS\"는 규칙상 기타에 해당한다. 자산 번호 단서: \"AST-1140\"이 문장에 있다. 증상 단서: \"로딩이 끝나지 않아요\"는 무한 로딩이므로 응답없음에 해당한다.', 'os': {'value': '기타', 'evidence': 'Chrome OS에서 로딩이 끝나지 않아요'}, 'asset_id': {'value': 'AST-1140', 'evidence': 'AST-1140'}, 'symptom': {'value': '응답없음', 'evidence': '로딩이 끝나지 않아요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 82,
+  "inquiry": "iPadOS 17.2에서 키보드가 화면을 가려요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1942,
+  "out_tok": 311,
+  "latency": 1.4399380683898926,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPadOS 17.2\"는 iPadOS이므로 iOS로 분류. 자산 번호 단서: 문장에 AST-숫자 형식이 없으므로 없음. 증상 단서: \"키보드가 화면을 가려요\"는 화면 요소가 가려지는 화면 배치 문제이므로 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': 'iPadOS 17.2에서 키보드가 화면을 가려요.'}, 'symptom': {'value': '화면오류', 'evidence': '키보드가 화면을 가려요.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 83,
+  "inquiry": "안드로이드 태블릿 Android 12, 자산 AST-1150, 연결이 끊어짐",
+  "pred": {
+   "asset_id": "AST-1150",
+   "os": "Android",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1953,
+  "out_tok": 285,
+  "latency": 1.3432178497314453,
+  "raw": "{'reasoning': '기기·OS 단서: \"안드로이드 태블릿 Android 12\" → Android.\\n자산 번호 단서: \"자산 AST-1150\" → AST-1150.\\n증상 단서: \"연결이 끊어짐\" → 서버·네트워크 연결 실패에 해당, 연결문제.', 'asset_id': {'value': 'AST-1150', 'evidence': '자산 AST-1150'}, 'os': {'value': 'Android', 'evidence': '안드로이드 태블릿 Android 12'}, 'symptom': {'value': '연결문제', 'evidence': '연결이 끊어짐'}}"
+ },
+ {
+  "run": 0,
+  "idx": 84,
+  "inquiry": "Windows 11, 프로그램 시작하자마자 에러 창이 떠요. 크래시로 보임 AST-1160",
+  "pred": {
+   "asset_id": "AST-1160",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1960,
+  "out_tok": 288,
+  "latency": 1.3637421131134033,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" → Windows\\n자산 번호 단서: \"AST-1160\" → AST-1160\\n증상 단서: \"프로그램 시작하자마자 에러 창이 떠요\", \"크래시로 보임\" → 에러 창 표시와 문의자의 크래시 판단이 명시되어 있으므로 크래시', 'asset_id': {'value': 'AST-1160', 'evidence': 'AST-1160'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '크래시', 'evidence': '크래시로 보임'}}"
+ },
+ {
+  "run": 0,
+  "idx": 85,
+  "inquiry": "맥북프로 macOS 15에서 화면 색이 이상해요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1942,
+  "out_tok": 295,
+  "latency": 1.5079360008239746,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥북프로 macOS 15\"→ macOS. 자산 번호 단서: 없음(AST-숫자 형식 없음). 증상 단서: \"화면 색이 이상해요\" → 글자 겹침·깨짐이 아닌 색상 이상이지만 화면 표시 오류에 해당하므로 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥북프로 macOS 15에서'}, 'symptom': {'value': '화면오류', 'evidence': '화면 색이 이상해요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 86,
+  "inquiry": "자산 AST-1170, Ubuntu 저장이 안 돼서 앱이 멈춰요.",
+  "pred": {
+   "asset_id": "AST-1170",
+   "os": "Linux",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1953,
+  "out_tok": 347,
+  "latency": 1.5981347560882568,
+  "raw": "{'reasoning': '기기·OS 단서: \"Ubuntu\"는 Linux 배포판이므로 os는 Linux. 자산 번호 단서: \"AST-1170\"이 문장에 명시됨. 증상 단서: \"저장이 안 돼서 앱이 멈춰요\"는 앱이 꺼지지 않고 멈춘 상태이므로 응답없음.', 'asset_id': {'value': 'AST-1170', 'evidence': '자산 AST-1170, Ubuntu 저장이 안 돼서 앱이 멈춰요.'}, 'os': {'value': 'Linux', 'evidence': 'Ubuntu 저장이 안 돼서 앱이 멈춰요.'}, 'symptom': {'value': '응답없음', 'evidence': '앱이 멈춰요.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 87,
+  "inquiry": "iPhone, iOS 18: 인터넷 연결 확인 중 계속 실패.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1948,
+  "out_tok": 285,
+  "latency": 1.3820667266845703,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPhone, iOS 18\" → os는 iOS. 자산 번호 단서: AST-숫자 형식 없음 → asset_id 없음. 증상 단서: \"인터넷 연결 확인 중 계속 실패\" → 네트워크 연결 실패라 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': 'iPhone, iOS 18'}, 'symptom': {'value': '연결문제', 'evidence': '인터넷 연결 확인 중 계속 실패'}}"
+ },
+ {
+  "run": 0,
+  "idx": 88,
+  "inquiry": "문의합니다. 자산 AST-1180. 앱 실행 후 3초 뒤 강제 종료.",
+  "pred": {
+   "asset_id": "AST-1180",
+   "os": "없음",
+   "symptom": "크래시"
+  },
+  "in_tok": 1955,
+  "out_tok": 277,
+  "latency": 1.400444746017456,
+  "raw": "{'reasoning': '기기·OS 단서: 명시되지 않음 → 없음. 자산 번호 단서: \"자산 AST-1180\" → AST-1180. 증상 단서: \"앱 실행 후 3초 뒤 강제 종료\" → 앱이 강제 종료되므로 크래시.', 'asset_id': {'value': 'AST-1180', 'evidence': '자산 AST-1180.'}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '크래시', 'evidence': '앱 실행 후 3초 뒤 강제 종료.'}}"
+ },
+ {
+  "run": 0,
+  "idx": 89,
+  "inquiry": "Windows 11에서 이미지 미리보기가 깨져 보임. 자산 AST-1190",
+  "pred": {
+   "asset_id": "AST-1190",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1951,
+  "out_tok": 294,
+  "latency": 1.2900068759918213,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11에서\" → Windows. 자산 번호 단서: \"자산 AST-1190\" → AST-1190. 증상 단서: \"이미지 미리보기가 깨져 보임\" → 화면이 깨짐 → 화면오류.', 'asset_id': {'value': 'AST-1190', 'evidence': '자산 AST-1190'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11에서 이미지 미리보기가 깨져 보임'}, 'symptom': {'value': '화면오류', 'evidence': '이미지 미리보기가 깨져 보임'}}"
+ },
+ {
+  "run": 0,
+  "idx": 90,
+  "inquiry": "사용 기기: Android 14 / 증상: 음성 인식 누르면 아무 반응 없음 / AST-1200",
+  "pred": {
+   "asset_id": "AST-1200",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1959,
+  "out_tok": 321,
+  "latency": 1.4550883769989014,
+  "raw": "{'reasoning': '기기·OS 단서: \"사용 기기: Android 14\" → Android. 자산 번호 단서: \"AST-1200\" 문장에 존재 → AST-1200. 증상 단서: \"음성 인식 누르면 아무 반응 없음\" → 버튼이 반응하지 않음 = 응답없음 (앱이 꺼지는 내용 없음, 연결 문제 언급 없음).', 'asset_id': {'value': 'AST-1200', 'evidence': 'AST-1200'}, 'os': {'value': 'Android', 'evidence': '사용 기기: Android 14'}, 'symptom': {'value': '응답없음', 'evidence': '음성 인식 누르면 아무 반응 없음'}}"
+ },
+ {
+  "run": 0,
+  "idx": 91,
+  "inquiry": "맥 OS에서 Wi-Fi 연결 실패. 자산 AST-1210",
+  "pred": {
+   "asset_id": "AST-1210",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1948,
+  "out_tok": 300,
+  "latency": 1.4340221881866455,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥 OS\"는 macOS를 가리킴. 자산 번호 단서: \"AST-1210\"이 문장에 명시됨. 증상 단서: \"Wi-Fi 연결 실패\"는 서버·네트워크 연결 실패에 해당하여 연결문제.', 'asset_id': {'value': 'AST-1210', 'evidence': '자산 AST-1210'}, 'os': {'value': 'macOS', 'evidence': '맥 OS에서 Wi-Fi 연결 실패'}, 'symptom': {'value': '연결문제', 'evidence': 'Wi-Fi 연결 실패'}}"
+ },
+ {
+  "run": 0,
+  "idx": 92,
+  "inquiry": "요즘 로딩이 너무 오래 걸려요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "기타"
+  },
+  "in_tok": 1936,
+  "out_tok": 269,
+  "latency": 1.2864835262298584,
+  "raw": "{'reasoning': '기기·OS 단서: 없음 (언급 없음). 자산 번호 단서: 없음 (AST-숫자 형식 없음). 증상 단서: \"로딩이 너무 오래 걸려요\"는 느림에 해당하며 멈춤·무한 로딩 단정은 아니므로 기타.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': '로딩이 너무 오래 걸려요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 93,
+  "inquiry": "Windows 10, AST-1220, 실행하면 검은 화면만 뜸.",
+  "pred": {
+   "asset_id": "AST-1220",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1946,
+  "out_tok": 310,
+  "latency": 1.471252202987671,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10\" → Windows. 자산 번호 단서: \"AST-1220\" 문장에 명시됨. 증상 단서: \"실행하면 검은 화면만 뜸\" → 화면이 깨지거나 정상 표시되지 않는 화면오류(검은 화면)로 판단, 꺼짐이나 멈춤 언급은 없음.', 'asset_id': {'value': 'AST-1220', 'evidence': 'AST-1220'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10'}, 'symptom': {'value': '화면오류', 'evidence': '실행하면 검은 화면만 뜸'}}"
+ },
+ {
+  "run": 0,
+  "idx": 94,
+  "inquiry": "iOS 17, AST-1230 — 실행 직후 무한 로딩.",
+  "pred": {
+   "asset_id": "AST-1230",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1944,
+  "out_tok": 309,
+  "latency": 1.4711508750915527,
+  "raw": "{'reasoning': '기기·OS 단서: \"iOS 17\"이라는 명시가 있어 os는 iOS. 자산 번호 단서: \"AST-1230\"이 문장에 있어 asset_id는 AST-1230. 증상 단서: \"실행 직후 무한 로딩\"은 멈춤·무한 로딩에 해당하므로 응답없음(종료나 튕김 언급은 없음).', 'asset_id': {'value': 'AST-1230', 'evidence': 'AST-1230'}, 'os': {'value': 'iOS', 'evidence': 'iOS 17'}, 'symptom': {'value': '응답없음', 'evidence': '실행 직후 무한 로딩'}}"
+ },
+ {
+  "run": 0,
+  "idx": 95,
+  "inquiry": "Linux 배포판 Arch, AST-1240, 소켓 연결 오류 발생",
+  "pred": {
+   "asset_id": "AST-1240",
+   "os": "Linux",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1948,
+  "out_tok": 281,
+  "latency": 1.3619968891143799,
+  "raw": "{'reasoning': '기기·OS 단서: \"Linux 배포판 Arch\" → Linux. 자산 번호 단서: \"AST-1240\" → AST-1240. 증상 단서: \"소켓 연결 오류 발생\" → 서버·네트워크 연결 실패에 해당하므로 연결문제.', 'asset_id': {'value': 'AST-1240', 'evidence': 'AST-1240'}, 'os': {'value': 'Linux', 'evidence': 'Linux 배포판 Arch'}, 'symptom': {'value': '연결문제', 'evidence': '소켓 연결 오류 발생'}}"
+ },
+ {
+  "run": 0,
+  "idx": 96,
+  "inquiry": "Android 15 AST-1250 앱이 시작되다가 꺼져요",
+  "pred": {
+   "asset_id": "AST-1250",
+   "os": "Android",
+   "symptom": "크래시"
+  },
+  "in_tok": 1943,
+  "out_tok": 309,
+  "latency": 1.40828275680542,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 15\"로 os는 Android. 자산 번호 단서: \"AST-1250\"이 문장에 명시. 증상 단서: \"앱이 시작되다가 꺼져요\"는 앱이 강제 종료되는 것이므로 크래시.', 'asset_id': {'value': 'AST-1250', 'evidence': 'AST-1250 앱이 시작되다가 꺼져요'}, 'os': {'value': 'Android', 'evidence': 'Android 15 AST-1250 앱이 시작되다가 꺼져요'}, 'symptom': {'value': '크래시', 'evidence': '앱이 시작되다가 꺼져요'}}"
+ },
+ {
+  "run": 0,
+  "idx": 97,
+  "inquiry": "앱 사용법이 궁금해요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "없음"
+  },
+  "in_tok": 1930,
+  "out_tok": 194,
+  "latency": 1.026862382888794,
+  "raw": "{'reasoning': '기기·OS 단서: 없음. 자산 번호 단서: 없음. 증상 단서: 없음 (사용법 질문only).', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+ },
+ {
+  "run": 0,
+  "idx": 98,
+  "inquiry": "Windows 11 AST-1260 화면 가장자리 글자 잘림",
+  "pred": {
+   "asset_id": "AST-1260",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1943,
+  "out_tok": 268,
+  "latency": 1.2596421241760254,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" → Windows. 자산 번호 단서: \"AST-1260\" 문장에 존재 → AST-1260. 증상 단서: \"화면 가장자리 글자 잘림\" → 글자 잘림은 화면오류.', 'asset_id': {'value': 'AST-1260', 'evidence': 'AST-1260'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '화면오류', 'evidence': '화면 가장자리 글자 잘림'}}"
+ },
+ {
+  "run": 0,
+  "idx": 99,
+  "inquiry": "macOS 14 AST-1270 응답 없음 상태로 멈춤",
+  "pred": {
+   "asset_id": "AST-1270",
+   "os": "macOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1943,
+  "out_tok": 311,
+  "latency": 1.456482172012329,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 14\" → os는 macOS. 자산 번호 단서: \"AST-1270\" 문장에 명시. 증상 단서: \"응답 없음 상태로 멈춤\" → 멈춤·반응 없음으로 응답없음.', 'asset_id': {'value': 'AST-1270', 'evidence': 'macOS 14 AST-1270 응답 없음 상태로 멈춤'}, 'os': {'value': 'macOS', 'evidence': 'macOS 14 AST-1270 응답 없음 상태로 멈춤'}, 'symptom': {'value': '응답없음', 'evidence': '응답 없음 상태로 멈춤'}}"
+ },
+ {
+  "run": 1,
+  "idx": 0,
+  "inquiry": "Windows 11에서 파일 저장할 때 앱이 강제 종료돼요. 자산번호 AST-2041 입니다.",
+  "pred": {
+   "asset_id": "AST-2041",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1963,
+  "out_tok": 302,
+  "latency": 1.3941726684570312,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11에서\" → Windows. 자산 번호 단서: \"자산번호 AST-2041\" → AST-2041. 증상 단서: \"파일 저장할 때 앱이 강제 종료돼요\" → 강제 종료는 크래시.', 'asset_id': {'value': 'AST-2041', 'evidence': '자산번호 AST-2041 입니다.'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11에서 파일 저장할 때 앱이 강제 종료돼요.'}, 'symptom': {'value': '크래시', 'evidence': '앱이 강제 종료돼요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 1,
+  "inquiry": "아이폰 iOS 17.4 쓰는데 로그인 화면에서 한참 빙글빙글 돌기만 해요. AST-1187.",
+  "pred": {
+   "asset_id": "AST-1187",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1969,
+  "out_tok": 319,
+  "latency": 1.4112954139709473,
+  "raw": "{'reasoning': '기기·OS 단서: \"아이폰 iOS 17.4\" → iOS. 자산 번호 단서: \"AST-1187\" 문장에 존재 → AST-1187. 증상 단서: \"로그인 화면에서 한참 빙글빙글 돌기만 해요\" → 무한 로딩, 멈춤 → 응답없음.', 'asset_id': {'value': 'AST-1187', 'evidence': 'AST-1187'}, 'os': {'value': 'iOS', 'evidence': '아이폰 iOS 17.4 쓰는데'}, 'symptom': {'value': '응답없음', 'evidence': '로그인 화면에서 한참 빙글빙글 돌기만 해요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 2,
+  "inquiry": "macOS 14.5에서 Wi-Fi 연결이 끊기면 서버 연결 오류가 계속 떠요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1961,
+  "out_tok": 298,
+  "latency": 1.4272327423095703,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 14.5\"에서 발생 → os macOS. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: \"서버 연결 오류가 계속 떠요\" → 서버·네트워크 연결 실패 → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'macOS 14.5에서 Wi-Fi 연결이 끊기면'}, 'symptom': {'value': '연결문제', 'evidence': '서버 연결 오류가 계속 떠요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 3,
+  "inquiry": "갤럭시 S24(Android 14)에서 메뉴를 누르면 화면이 깨져서 글자가 겹쳐 보입니다. 자산번호 AST-3310.",
+  "pred": {
+   "asset_id": "AST-3310",
+   "os": "Android",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1980,
+  "out_tok": 332,
+  "latency": 1.5853776931762695,
+  "raw": "{'reasoning': '기기·OS 단서: \"갤럭시 S24(Android 14)\"에서 Android로 판단됨. 자산 번호 단서: \"자산번호 AST-3310\"이 문장에 명시됨. 증상 단서: \"화면이 깨져서 글자가 겹쳐 보입니다\"는 화면오류에 해당하며 크래시·응답없음 표현은 없음.', 'asset_id': {'value': 'AST-3310', 'evidence': '자산번호 AST-3310'}, 'os': {'value': 'Android', 'evidence': '갤럭시 S24(Android 14)에서'}, 'symptom': {'value': '화면오류', 'evidence': '화면이 깨져서 글자가 겹쳐 보입니다'}}"
+ },
+ {
+  "run": 1,
+  "idx": 4,
+  "inquiry": "Ubuntu 22.04에서 설치 후 실행하면 아무 반응이 없어요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Linux",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1951,
+  "out_tok": 313,
+  "latency": 1.4744641780853271,
+  "raw": "{'reasoning': '기기·OS 단서: Ubuntu 22.04는 Linux 배포판이므로 os는 Linux. 자산 번호 단서: AST-숫자 형식이 문장에 없으므로 asset_id 없음. 증상 단서: \"실행하면 아무 반응이 없어요\"는 멈춤·반응 없음에 해당하므로 응답없음.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Linux', 'evidence': 'Ubuntu 22.04에서 설치 후 실행하면'}, 'symptom': {'value': '응답없음', 'evidence': '실행하면 아무 반응이 없어요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 5,
+  "inquiry": "업데이트 후 설정 화면이 하얗게 뜨고 버튼이 안 보여요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1952,
+  "out_tok": 274,
+  "latency": 1.3961303234100342,
+  "raw": "{'reasoning': '기기·OS 단서: 없음 (OS 명시 없음). 자산 번호 단서: 없음. 증상 단서: \"설정 화면이 하얗게 뜨고 버튼이 안 보여요\" → 흰 화면, 버튼 미표시이므로 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '화면오류', 'evidence': '설정 화면이 하얗게 뜨고 버튼이 안 보여요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 6,
+  "inquiry": "Windows 10 PC, 자산 AST-0450. 검색창에 입력하면 앱이 멈춘 것처럼 응답이 없어요.",
+  "pred": {
+   "asset_id": "AST-0450",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1969,
+  "out_tok": 325,
+  "latency": 1.6077687740325928,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10 PC\"에서 Windows로 판단. 자산 번호 단서: \"자산 AST-0450\"이 문장에 있으므로 AST-0450. 증상 단서: \"앱이 멈춘 것처럼 응답이 없어요\"는 멈춤·무반응으로 응답없음에 해당하며 종료·튕김 언급은 없음.', 'asset_id': {'value': 'AST-0450', 'evidence': '자산 AST-0450'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10 PC'}, 'symptom': {'value': '응답없음', 'evidence': '앱이 멈춘 것처럼 응답이 없어요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 7,
+  "inquiry": "iPad OS 17에서 사진 업로드하면 갑자기 꺼져요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1947,
+  "out_tok": 273,
+  "latency": 1.4527366161346436,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPad OS 17\" → iPadOS는 iOS로 분류. 자산 번호 단서: 없음. 증상 단서: \"갑자기 꺼져요\" → 앱이 강제 종료되는 크래시.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': 'iPad OS 17에서 사진 업로드하면 갑자기 꺼져요.'}, 'symptom': {'value': '크래시', 'evidence': '갑자기 꺼져요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 8,
+  "inquiry": "Chromebook에서 접속이 안 돼요. 연결 시간 초과가 떠요. AST-7788",
+  "pred": {
+   "asset_id": "AST-7788",
+   "os": "기타",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1955,
+  "out_tok": 324,
+  "latency": 1.4208481311798096,
+  "raw": "{'reasoning': '기기·OS 단서: Chromebook은 ChromeOS이므로 os는 기타다. 자산 번호 단서: \"AST-7788\"이 문장에 있으므로 asset_id는 AST-7788. 증상 단서: \"접속이 안 돼요\", \"연결 시간 초과\"는 서버·네트워크 연결 실패 및 타임아웃에 해당하므로 연결문제.', 'asset_id': {'value': 'AST-7788', 'evidence': 'AST-7788'}, 'os': {'value': '기타', 'evidence': 'Chromebook에서 접속이 안 돼요'}, 'symptom': {'value': '연결문제', 'evidence': '연결 시간 초과가 떠요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 9,
+  "inquiry": "안드로이드 13에서 로그인하면 튕겨요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "크래시"
+  },
+  "in_tok": 1939,
+  "out_tok": 282,
+  "latency": 1.3708133697509766,
+  "raw": "{'reasoning': '기기·OS 단서: \"안드로이드 13\"으로 Android 명시. 자산 번호 단서: 없음(AST-숫자 형식 없음). 증상 단서: \"로그인하면 튕겨요\" → 앱이 꺼지거나 튕기는 현상이므로 크래시.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': '안드로이드 13에서 로그인하면 튕겨요.'}, 'symptom': {'value': '크래시', 'evidence': '로그인하면 튕겨요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 10,
+  "inquiry": "Windows 11, 자산 AST-1205. 목록 화면이 가끔 글자가 안 보여요.",
+  "pred": {
+   "asset_id": "AST-1205",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1955,
+  "out_tok": 297,
+  "latency": 1.3915421962738037,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" → os Windows. 자산 번호 단서: \"자산 AST-1205\" → asset_id AST-1205. 증상 단서: \"목록 화면이 가끔 글자가 안 보여요\" → 글자가 안 보임은 화면 표시 문제이므로 화면오류.', 'asset_id': {'value': 'AST-1205', 'evidence': '자산 AST-1205'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '화면오류', 'evidence': '목록 화면이 가끔 글자가 안 보여요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 11,
+  "inquiry": "Linux Mint에서 빌드 후 실행하니 흰 화면만 나와요. AST-6612",
+  "pred": {
+   "asset_id": "AST-6612",
+   "os": "Linux",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1953,
+  "out_tok": 289,
+  "latency": 1.4047915935516357,
+  "raw": "{'reasoning': '기기·OS 단서: \"Linux Mint에서\" → Linux 배포판이므로 Linux.\\n자산 번호 단서: \"AST-6612\" 문장에 명시됨 → AST-6612.\\n증상 단서: \"흰 화면만 나와요\" → 흰 화면은 화면오류.', 'asset_id': {'value': 'AST-6612', 'evidence': 'AST-6612'}, 'os': {'value': 'Linux', 'evidence': 'Linux Mint에서 빌드 후 실행하니'}, 'symptom': {'value': '화면오류', 'evidence': '흰 화면만 나와요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 12,
+  "inquiry": "맥북에서 파일 열면 프로그램이 응답하지 않아요. 자산 AST-9921",
+  "pred": {
+   "asset_id": "AST-9921",
+   "os": "macOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1953,
+  "out_tok": 296,
+  "latency": 1.460050344467163,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥북\"은 macOS다. 자산 번호 단서: \"AST-9921\"이 문장에 있다. 증상 단서: \"프로그램이 응답하지 않아요\"는 멈춤·반응 없음으로 응답없음에 해당하며 종료·튕김 언급은 없다.', 'asset_id': {'value': 'AST-9921', 'evidence': '자산 AST-9921'}, 'os': {'value': 'macOS', 'evidence': '맥북에서 파일 열면'}, 'symptom': {'value': '응답없음', 'evidence': '프로그램이 응답하지 않아요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 13,
+  "inquiry": "앱이 자꾸 꺼져요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "크래시"
+  },
+  "in_tok": 1932,
+  "out_tok": 269,
+  "latency": 1.3311374187469482,
+  "raw": "{'reasoning': '기기·OS 단서: 문의에 기기나 OS 언급 없음 → 없음. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: \"앱이 자꾸 꺼져요\"는 앱이 꺼지는 것으로 크래시에 해당.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '크래시', 'evidence': '앱이 자꾸 꺼져요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 14,
+  "inquiry": "서버에 접속이 안 돼요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1930,
+  "out_tok": 252,
+  "latency": 1.2164621353149414,
+  "raw": "{'reasoning': '기기·OS 단서: 없음 (OS 언급 없음). 자산 번호 단서: 없음 (AST-숫자 형식 없음). 증상 단서: \"서버에 접속이 안 돼요\" → 서버 연결 실패, 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '연결문제', 'evidence': '서버에 접속이 안 돼요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 15,
+  "inquiry": "iOS 16 아이폰 SE에서 글씨가 잘려요. 자산번호 AST-4420",
+  "pred": {
+   "asset_id": "AST-4420",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1954,
+  "out_tok": 287,
+  "latency": 1.3933348655700684,
+  "raw": "{'reasoning': '기기·OS 단서: \"iOS 16 아이폰 SE\" → os는 iOS. 자산 번호 단서: \"AST-4420\" → asset_id AST-4420. 증상 단서: \"글씨가 잘려요\" → 글자 잘림은 화면오류 기준에 해당.', 'asset_id': {'value': 'AST-4420', 'evidence': '자산번호 AST-4420'}, 'os': {'value': 'iOS', 'evidence': 'iOS 16 아이폰 SE에서'}, 'symptom': {'value': '화면오류', 'evidence': '글씨가 잘려요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 16,
+  "inquiry": "Windows 11 노트북이 결제 화면에서 무한 로딩이에요. 자산 AST-3001",
+  "pred": {
+   "asset_id": "AST-3001",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1955,
+  "out_tok": 281,
+  "latency": 1.3302745819091797,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11 노트북\" → Windows\\n자산 번호 단서: \"자산 AST-3001\" → AST-3001\\n증상 단서: \"결제 화면에서 무한 로딩\" → 멈춤·무한 로딩은 응답없음\\n', 'asset_id': {'value': 'AST-3001', 'evidence': '자산 AST-3001'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11 노트북이'}, 'symptom': {'value': '응답없음', 'evidence': '결제 화면에서 무한 로딩이에요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 17,
+  "inquiry": "Android 12 기기에서 사진 저장하면 갑자기 종료돼요. AST-8812",
+  "pred": {
+   "asset_id": "AST-8812",
+   "os": "Android",
+   "symptom": "크래시"
+  },
+  "in_tok": 1951,
+  "out_tok": 256,
+  "latency": 1.2401385307312012,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 12 기기\" → Android. 자산 번호 단서: \"AST-8812\" → AST-8812. 증상 단서: \"갑자기 종료돼요\" → 앱이 꺼지는 크래시.', 'asset_id': {'value': 'AST-8812', 'evidence': 'AST-8812'}, 'os': {'value': 'Android', 'evidence': 'Android 12 기기에서'}, 'symptom': {'value': '크래시', 'evidence': '갑자기 종료돼요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 18,
+  "inquiry": "macOS Sonoma에서 네트워크가 자주 끊겨요. 타임아웃 에러 떠요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1957,
+  "out_tok": 306,
+  "latency": 1.4242513179779053,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS Sonoma\" → macOS. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"네트워크가 자주 끊겨요\", \"타임아웃 에러\" → 서버·네트워크 연결 실패/타임아웃 → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'macOS Sonoma에서 네트워크가 자주 끊겨요'}, 'symptom': {'value': '연결문제', 'evidence': '타임아웃 에러 떠요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 19,
+  "inquiry": "아이패드에서 버튼 위치가 엉망이에요.",
+  "pred": "ERR",
+  "met": null,
+  "in_tok": 0,
+  "out_tok": 0,
+  "latency": 0.0,
+  "raw": "",
+  "error": "AttributeError: 'str' object has no attribute 'get'"
+ },
+ {
+  "run": 1,
+  "idx": 20,
+  "inquiry": "갤럭시 탭 Android 13: 업로드 진행 중 멈춤. AST-5530",
+  "pred": {
+   "asset_id": "AST-5530",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1951,
+  "out_tok": 290,
+  "latency": 1.3990445137023926,
+  "raw": "{'reasoning': '기기·OS 단서: \"갤럭시 탭 Android 13\"으로 Android 명시. 자산 번호 단서: \"AST-5530\" 문장에 있음. 증상 단서: \"업로드 진행 중 멈춤\"은 멈춘 채 반응 없음에 해당하므로 응답없음.', 'asset_id': {'value': 'AST-5530', 'evidence': 'AST-5530'}, 'os': {'value': 'Android', 'evidence': '갤럭시 탭 Android 13'}, 'symptom': {'value': '응답없음', 'evidence': '업로드 진행 중 멈춤'}}"
+ },
+ {
+  "run": 1,
+  "idx": 21,
+  "inquiry": "Windows 10에서 한글 깨짐 현상. 자산번호 AST-6670",
+  "pred": {
+   "asset_id": "AST-6670",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1947,
+  "out_tok": 282,
+  "latency": 1.3645107746124268,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10에서\" → Windows. 자산 번호 단서: \"자산번호 AST-6670\" → AST-6670. 증상 단서: \"한글 깨짐 현상\" → 글자 깨짐은 화면오류에 해당.', 'asset_id': {'value': 'AST-6670', 'evidence': '자산번호 AST-6670'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10에서 한글 깨짐 현상'}, 'symptom': {'value': '화면오류', 'evidence': '한글 깨짐 현상'}}"
+ },
+ {
+  "run": 1,
+  "idx": 22,
+  "inquiry": "프린터 연결이 안 돼요. 맥이랑 연결 실패합니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1947,
+  "out_tok": 285,
+  "latency": 1.440943717956543,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥\"은 macOS를 가리킴. 자산 번호 단서: AST-숫자 형식 문구 없음 → 없음. 증상 단서: \"프린터 연결이 안 돼요\", \"연결 실패\" → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥이랑 연결 실패합니다.'}, 'symptom': {'value': '연결문제', 'evidence': '프린터 연결이 안 돼요. 맥이랑 연결 실패합니다.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 23,
+  "inquiry": "ChromeOS에서 앱이 이상하게 동작해요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "기타",
+   "symptom": "없음"
+  },
+  "in_tok": 1940,
+  "out_tok": 320,
+  "latency": 1.6461296081542969,
+  "raw": "{'reasoning': '기기·OS 단서: ChromeOS는 기타에 해당함. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"앱이 이상하게 동작해요\"는 구체적 증상이 특정되지 않음 → 기타도 없음도 아닌 모호함이나, 위 증상 어디에도 명확히 해당하지 않으므로 없음으로 둠.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '기타', 'evidence': 'ChromeOS에서 앱이 이상하게 동작해요.'}, 'symptom': {'value': '없음', 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 24,
+  "inquiry": "Windows 11 사용자 AST-1777, 로그인 후 바로 앱이 죽어요.",
+  "pred": {
+   "asset_id": "AST-1777",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1952,
+  "out_tok": 278,
+  "latency": 1.3007798194885254,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11 사용자\" → Windows. 자산 번호 단서: \"AST-1777\" → AST-1777. 증상 단서: \"로그인 후 바로 앱이 죽어요\" → 앱이 꺼지는 것으로 크래시.', 'asset_id': {'value': 'AST-1777', 'evidence': 'AST-1777'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11 사용자'}, 'symptom': {'value': '크래시', 'evidence': '로그인 후 바로 앱이 죽어요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 25,
+  "inquiry": "iPhone 15 Pro, 자산 AST-2290. 알림 화면 글자가 겹쳐요.",
+  "pred": {
+   "asset_id": "AST-2290",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1956,
+  "out_tok": 293,
+  "latency": 1.345323085784912,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPhone 15 Pro\"는 iPhone이므로 iOS. 자산 번호 단서: \"자산 AST-2290\"이 문장에 있음. 증상 단서: \"알림 화면 글자가 겹쳐요\"는 글자 겹침이므로 화면오류.', 'asset_id': {'value': 'AST-2290', 'evidence': '자산 AST-2290'}, 'os': {'value': 'iOS', 'evidence': 'iPhone 15 Pro'}, 'symptom': {'value': '화면오류', 'evidence': '알림 화면 글자가 겹쳐요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 26,
+  "inquiry": "안드로이드 14 앱 실행 시 서버 응답이 없어서 로딩만 돌아요. AST-0077",
+  "pred": {
+   "asset_id": "AST-0077",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1959,
+  "out_tok": 351,
+  "latency": 1.7326111793518066,
+  "raw": "{'reasoning': '기기·OS 단서: \"안드로이드 14\" → Android. 자산 번호 단서: \"AST-0077\" → AST-0077. 증상 단서: \"서버 응답이 없어서 로딩만 돌아요\" → 무한 로딩/멈춤으로 응답없음에 해당하며, 서버 응답 없음이 언급되어 연결문제와도 겹치지만 핵심 증상은 무한 로딩이므로 응답없음으로 분류.', 'asset_id': {'value': 'AST-0077', 'evidence': 'AST-0077'}, 'os': {'value': 'Android', 'evidence': '안드로이드 14 앱 실행 시'}, 'symptom': {'value': '응답없음', 'evidence': '서버 응답이 없어서 로딩만 돌아요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 27,
+  "inquiry": "Ubuntu에서 네트워크 드라이브 연결이 끊어져요. AST-5005",
+  "pred": {
+   "asset_id": "AST-5005",
+   "os": "Linux",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1951,
+  "out_tok": 316,
+  "latency": 1.4038310050964355,
+  "raw": "{'reasoning': '기기·OS 단서: \"Ubuntu\"는 Linux 배포판이므로 os는 Linux. 자산 번호 단서: \"AST-5005\"가 문장에 있음. 증상 단서: \"네트워크 드라이브 연결이 끊어져요\"는 연결 실패에 해당하므로 연결문제.', 'asset_id': {'value': 'AST-5005', 'evidence': 'AST-5005'}, 'os': {'value': 'Linux', 'evidence': 'Ubuntu에서 네트워크 드라이브 연결이 끊어져요'}, 'symptom': {'value': '연결문제', 'evidence': '네트워크 드라이브 연결이 끊어져요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 28,
+  "inquiry": "맥에서 저장 버튼이 안 눌려요. 화면은 정상입니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1948,
+  "out_tok": 312,
+  "latency": 1.515866756439209,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥\"은 macOS를 가리킴. 자산 번호 단서: 문장에 AST-숫자 형식 없음. 증상 단서: \"저장 버튼이 안 눌려요\"는 버튼이 반응하지 않는 응답없음에 해당하며, \"화면은 정상입니다\"라고 명시해 화면오류는 아님.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥에서 저장 버튼이 안 눌려요'}, 'symptom': {'value': '응답없음', 'evidence': '저장 버튼이 안 눌려요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 29,
+  "inquiry": "윈도우에서 실행하면 바로 꺼져요 AST-9000",
+  "pred": {
+   "asset_id": "AST-9000",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1943,
+  "out_tok": 264,
+  "latency": 1.2972824573516846,
+  "raw": "{'reasoning': '기기·OS 단서: \"윈도우에서 실행하면\" → Windows. 자산 번호 단서: \"AST-9000\" → AST-9000. 증상 단서: \"바로 꺼져요\" → 앱이 종료되는 크래시.', 'asset_id': {'value': 'AST-9000', 'evidence': 'AST-9000'}, 'os': {'value': 'Windows', 'evidence': '윈도우에서 실행하면'}, 'symptom': {'value': '크래시', 'evidence': '실행하면 바로 꺼져요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 30,
+  "inquiry": "그냥 불편해요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "없음"
+  },
+  "in_tok": 1926,
+  "out_tok": 216,
+  "latency": 1.1266510486602783,
+  "raw": "{'reasoning': '기기·OS 단서: 없음. 자산 번호 단서: 없음. 증상 단서: \"불편해요\"는 구체적 증상이 드러나지 않음 → 해당 항목 없음.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 31,
+  "inquiry": "AST-3344 장비에서 데이터 동기화가 안 돼요.",
+  "pred": {
+   "asset_id": "AST-3344",
+   "os": "없음",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1943,
+  "out_tok": 295,
+  "latency": 1.3559391498565674,
+  "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 종류 언급 없음 → 없음. 자산 번호 단서: \"AST-3344 장비\" → AST-3344. 증상 단서: \"데이터 동기화가 안 돼요\" → 동기화 실패는 연결문제에 해당.', 'asset_id': {'value': 'AST-3344', 'evidence': 'AST-3344 장비에서 데이터 동기화가 안 돼요.'}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '연결문제', 'evidence': '데이터 동기화가 안 돼요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 32,
+  "inquiry": "Samsung 갤럭시 A54, Android 14. 카메라 화면이 검게 나와요. AST-6789",
+  "pred": {
+   "asset_id": "AST-6789",
+   "os": "Android",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1957,
+  "out_tok": 305,
+  "latency": 1.434126853942871,
+  "raw": "{'reasoning': '기기·OS 단서: \"Samsung 갤럭시 A54, Android 14\" → Android. 자산 번호 단서: \"AST-6789\" 문장에 명시됨. 증상 단서: \"카메라 화면이 검게 나와요\" → 화면이 검게 나오는 것은 화면 표시 이상이므로 화면오류.', 'asset_id': {'value': 'AST-6789', 'evidence': 'AST-6789'}, 'os': {'value': 'Android', 'evidence': 'Samsung 갤럭시 A54, Android 14'}, 'symptom': {'value': '화면오류', 'evidence': '카메라 화면이 검게 나와요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 33,
+  "inquiry": "macOS 13에서 앱 시작 시 충돌(크래시)이 납니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1947,
+  "out_tok": 294,
+  "latency": 1.3548500537872314,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 13\" → os macOS. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → asset_id 없음. 증상 단서: \"앱 시작 시 충돌(크래시)이 납니다\" → 크래시.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'macOS 13에서 앱 시작 시 충돌(크래시)이 납니다.'}, 'symptom': {'value': '크래시', 'evidence': '앱 시작 시 충돌(크래시)이 납니다.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 34,
+  "inquiry": "아이폰에서 메시지 전송 버튼이 무반응이에요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1943,
+  "out_tok": 279,
+  "latency": 1.3032824993133545,
+  "raw": "{'reasoning': '기기·OS 단서: \"아이폰\"은 iOS로 해석됨. 자산 번호 단서: 문장에 AST-숫자 형식 없음. 증상 단서: \"메시지 전송 버튼이 무반응\" → 버튼이 반응하지 않음으로 응답없음에 해당.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': '아이폰에서'}, 'symptom': {'value': '응답없음', 'evidence': '메시지 전송 버튼이 무반응이에요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 35,
+  "inquiry": "Windows 11 Pro, AST-1212. 시작하면 로딩 화면에서 멈춰요.",
+  "pred": {
+   "asset_id": "AST-1212",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1954,
+  "out_tok": 301,
+  "latency": 1.4036142826080322,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11 Pro\" → Windows. 자산 번호 단서: \"AST-1212\" → AST-1212. 증상 단서: \"시작하면 로딩 화면에서 멈춰요\" → 멈춤·무한 로딩으로 응답없음에 해당, 종료나 튕김은 없음.', 'asset_id': {'value': 'AST-1212', 'evidence': 'AST-1212'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11 Pro'}, 'symptom': {'value': '응답없음', 'evidence': '시작하면 로딩 화면에서 멈춰요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 36,
+  "inquiry": "리눅스 데스크탑에서 화면 해상도가 깨져 보여요. 자산 AST-8080",
+  "pred": {
+   "asset_id": "AST-8080",
+   "os": "Linux",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1955,
+  "out_tok": 281,
+  "latency": 1.2774622440338135,
+  "raw": "{'reasoning': '기기·OS 단서: \"리눅스 데스크탑\" → Linux. 자산 번호 단서: \"AST-8080\" → AST-8080. 증상 단서: \"화면 해상도가 깨져 보여요\" → 화면이 깨져 보이는 화면오류.', 'asset_id': {'value': 'AST-8080', 'evidence': '자산 AST-8080'}, 'os': {'value': 'Linux', 'evidence': '리눅스 데스크탑에서'}, 'symptom': {'value': '화면오류', 'evidence': '화면 해상도가 깨져 보여요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 37,
+  "inquiry": "인터넷은 되는데 앱만 서버에 연결이 안 돼요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1945,
+  "out_tok": 275,
+  "latency": 1.3266031742095947,
+  "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음. 자산 번호 단서: AST-숫자 형식이 없음. 증상 단서: \"인터넷은 되는데 앱만 서버에 연결이 안 돼요\"로 서버 연결 실패에 해당, 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '연결문제', 'evidence': '앱만 서버에 연결이 안 돼요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 38,
+  "inquiry": "Android 11, 자산 AST-0606. 메뉴 누르면 아무것도 안 열려요.",
+  "pred": {
+   "asset_id": "AST-0606",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1953,
+  "out_tok": 280,
+  "latency": 1.2786023616790771,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 11\" → os Android. 자산 번호 단서: \"AST-0606\" → asset_id AST-0606. 증상 단서: \"메뉴 누르면 아무것도 안 열려요\" → 버튼이 반응하지 않음, 응답없음.', 'asset_id': {'value': 'AST-0606', 'evidence': '자산 AST-0606'}, 'os': {'value': 'Android', 'evidence': 'Android 11'}, 'symptom': {'value': '응답없음', 'evidence': '메뉴 누르면 아무것도 안 열려요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 39,
+  "inquiry": "iOS 17 자산번호 AST-7010, 앱 실행하면 하얀 화면만 떠요.",
+  "pred": {
+   "asset_id": "AST-7010",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1955,
+  "out_tok": 286,
+  "latency": 1.3310072422027588,
+  "raw": "{'reasoning': '기기·OS 단서: \"iOS 17\" → os iOS. 자산 번호 단서: \"AST-7010\" → asset_id AST-7010. 증상 단서: \"앱 실행하면 하얀 화면만 떠요\" → 흰 화면은 화면오류 기준에 해당.', 'asset_id': {'value': 'AST-7010', 'evidence': '자산번호 AST-7010'}, 'os': {'value': 'iOS', 'evidence': 'iOS 17'}, 'symptom': {'value': '화면오류', 'evidence': '앱 실행하면 하얀 화면만 떠요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 40,
+  "inquiry": "Windows 10 계정으로 로그인하면 계속 연결 시도 중이라고만 떠요. AST-2233",
+  "pred": {
+   "asset_id": "AST-2233",
+   "os": "Windows",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1958,
+  "out_tok": 333,
+  "latency": 1.6426465511322021,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10 계정으로 로그인\" → Windows. 자산 번호 단서: \"AST-2233\" → AST-2233. 증상 단서: \"계속 연결 시도 중이라고만 떠요\" → 서버 연결 실패가 아니라 연결을 시도하는 상태가 계속되는 것으로, 연결 관련 증상이므로 연결문제로 본다.', 'asset_id': {'value': 'AST-2233', 'evidence': 'AST-2233'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10 계정으로 로그인하면'}, 'symptom': {'value': '연결문제', 'evidence': '계속 연결 시도 중이라고만 떠요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 41,
+  "inquiry": "안녕하세요, 문의드립니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "없음"
+  },
+  "in_tok": 1932,
+  "out_tok": 236,
+  "latency": 1.2241873741149902,
+  "raw": "{'reasoning': '기기·OS 단서: 없음 (문의 본문에 기기나 OS 언급 없음). 자산 번호 단서: 없음. 증상 단서: 없음 (인사말만 있음). 따라서 모든 항목을 없음으로 둔다.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 42,
+  "inquiry": "macOS 14.4 / 자산 AST-5151 / 파일 공유 누르면 앱이 강제 종료돼요.",
+  "pred": {
+   "asset_id": "AST-5151",
+   "os": "macOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1961,
+  "out_tok": 278,
+  "latency": 1.277951955795288,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 14.4\"로 macOS. 자산 번호 단서: \"AST-5151\"이 문장에 명시됨. 증상 단서: \"파일 공유 누르면 앱이 강제 종료돼요\"로 앱이 꺼지는 크래시.', 'asset_id': {'value': 'AST-5151', 'evidence': '자산 AST-5151'}, 'os': {'value': 'macOS', 'evidence': 'macOS 14.4'}, 'symptom': {'value': '크래시', 'evidence': '앱이 강제 종료돼요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 43,
+  "inquiry": "Linux 서버 콘솔에서 앱이 응답을 안 해요. AST-4040",
+  "pred": {
+   "asset_id": "AST-4040",
+   "os": "Linux",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1949,
+  "out_tok": 291,
+  "latency": 1.3219408988952637,
+  "raw": "{'reasoning': '기기·OS 단서: \"Linux 서버 콘솔\" → Linux. 자산 번호 단서: \"AST-4040\" 문장에 명시됨. 증상 단서: \"앱이 응답을 안 해요\" → 멈춤/반응 없음 → 응답없음.', 'asset_id': {'value': 'AST-4040', 'evidence': 'AST-4040'}, 'os': {'value': 'Linux', 'evidence': 'Linux 서버 콘솔에서 앱이 응답을 안 해요.'}, 'symptom': {'value': '응답없음', 'evidence': '앱이 응답을 안 해요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 44,
+  "inquiry": "Android 13에서 채팅이 자꾸 끊겨요. 연결 오류 떠요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1951,
+  "out_tok": 296,
+  "latency": 1.3926713466644287,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 13에서\" → Android. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"채팅이 자꾸 끊겨요\", \"연결 오류 떠요\" → 서버·네트워크 연결 실패에 해당 → 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android 13에서 채팅이 자꾸 끊겨요.'}, 'symptom': {'value': '연결문제', 'evidence': '연결 오류 떠요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 45,
+  "inquiry": "윈도우 11, 대시보드 차트 글자가 안 보여요. AST-7373",
+  "pred": {
+   "asset_id": "AST-7373",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1948,
+  "out_tok": 291,
+  "latency": 1.3617422580718994,
+  "raw": "{'reasoning': '기기·OS 단서: \"윈도우 11\" → Windows. 자산 번호 단서: \"AST-7373\" 문장에 존재. 증상 단서: \"대시보드 차트 글자가 안 보여요\" → 글자 표시 문제로 화면이 정상적으로 나타나지 않음 → 화면오류.', 'asset_id': {'value': 'AST-7373', 'evidence': 'AST-7373'}, 'os': {'value': 'Windows', 'evidence': '윈도우 11'}, 'symptom': {'value': '화면오류', 'evidence': '대시보드 차트 글자가 안 보여요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 46,
+  "inquiry": "iPad mini, iPadOS 17, 앱이 실행 직후 꺼집니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1949,
+  "out_tok": 281,
+  "latency": 1.45884108543396,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPad mini, iPadOS 17\" → iOS 해당\\n자산 번호 단서: AST-숫자 형식 문장 없음 → 없음\\n증상 단서: \"앱이 실행 직후 꺼집니다\" → 앱이 꺼짐 = 크래시', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': 'iPad mini, iPadOS 17'}, 'symptom': {'value': '크래시', 'evidence': '앱이 실행 직후 꺼집니다'}}"
+ },
+ {
+  "run": 1,
+  "idx": 47,
+  "inquiry": "AST-8686 맥 미니에서 화면이 깜빡거리며 깨져요.",
+  "pred": {
+   "asset_id": "AST-8686",
+   "os": "macOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1948,
+  "out_tok": 297,
+  "latency": 1.4274036884307861,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥 미니\"는 macOS 기기로 볼 수 있음. 자산 번호 단서: \"AST-8686\" 명시. 증상 단서: \"화면이 깜빡거리며 깨져요\"는 화면이 깨지는 증상이므로 화면오류.', 'asset_id': {'value': 'AST-8686', 'evidence': 'AST-8686 맥 미니에서'}, 'os': {'value': 'macOS', 'evidence': 'AST-8686 맥 미니에서'}, 'symptom': {'value': '화면오류', 'evidence': '화면이 깜빡거리며 깨져요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 48,
+  "inquiry": "앱을 열면 항상 로딩 스피너만 돌아요. 기기는 Android 12입니다.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1954,
+  "out_tok": 316,
+  "latency": 1.5159926414489746,
+  "raw": "{'reasoning': '기기·OS 단서: \"기기는 Android 12입니다.\" → Android. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"앱을 열면 항상 로딩 스피너만 돌아요.\" → 무한 로딩, 멈춤에 해당하므로 응답없음 (종료나 튕김 언급 없음).', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': '기기는 Android 12입니다.'}, 'symptom': {'value': '응답없음', 'evidence': '앱을 열면 항상 로딩 스피너만 돌아요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 49,
+  "inquiry": "업로드 실패 — 서버 연결 타임아웃. Windows 11. AST-9191",
+  "pred": {
+   "asset_id": "AST-9191",
+   "os": "Windows",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1949,
+  "out_tok": 290,
+  "latency": 1.4247617721557617,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\"이 명시되어 있음 → Windows. 자산 번호 단서: \"AST-9191\" 문장에 존재 → AST-9191. 증상 단서: \"서버 연결 타임아웃\" → 서버·네트워크 연결 실패/타임아웃에 해당 → 연결문제.', 'asset_id': {'value': 'AST-9191', 'evidence': 'AST-9191'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '연결문제', 'evidence': '서버 연결 타임아웃'}}"
+ },
+ {
+  "run": 1,
+  "idx": 50,
+  "inquiry": "맥북 에어 M2, 자산 AST-1313. 창을 여러 개 열면 멈춰요.",
+  "pred": {
+   "asset_id": "AST-1313",
+   "os": "macOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1955,
+  "out_tok": 322,
+  "latency": 1.5677292346954346,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥북 에어 M2\"는 macOS 기기로 볼 수 있음. 자산 번호 단서: \"AST-1313\"이 문장에 명시됨. 증상 단서: \"창을 여러 개 열면 멈춰요\"는 멈춤·반응 없음으로 응답없음에 해당하며 종료나 연결 실패는 언급되지 않음.', 'asset_id': {'value': 'AST-1313', 'evidence': '자산 AST-1313'}, 'os': {'value': 'macOS', 'evidence': '맥북 에어 M2'}, 'symptom': {'value': '응답없음', 'evidence': '창을 여러 개 열면 멈춰요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 51,
+  "inquiry": "갤럭시 S22 (Android 13) 화면 하단 버튼이 겹쳐 보여요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1954,
+  "out_tok": 289,
+  "latency": 1.342442512512207,
+  "raw": "{'reasoning': '기기·OS 단서: \"갤럭시 S22 (Android 13)\" → Android. 자산 번호 단서: 없음 (AST-숫자 형식 없음). 증상 단서: \"화면 하단 버튼이 겹쳐 보여요\" → 글자/요소 겹침은 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': '갤럭시 S22 (Android 13)'}, 'symptom': {'value': '화면오류', 'evidence': '화면 하단 버튼이 겹쳐 보여요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 52,
+  "inquiry": "Windows 10 자산번호 AST-2020, 실행 즉시 튕김.",
+  "pred": {
+   "asset_id": "AST-2020",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1946,
+  "out_tok": 286,
+  "latency": 1.3202099800109863,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10\" → Windows. 자산 번호 단서: \"AST-2020\" → AST-2020. 증상 단서: \"실행 즉시 튕김\" → 앱이 꺼지거나 튕기는 증상이므로 크래시.', 'asset_id': {'value': 'AST-2020', 'evidence': 'Windows 10 자산번호 AST-2020'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10 자산번호 AST-2020'}, 'symptom': {'value': '크래시', 'evidence': '실행 즉시 튕김'}}"
+ },
+ {
+  "run": 1,
+  "idx": 53,
+  "inquiry": "네트워크 상태가 불안정하다고 떠요. 연결 재시도 중.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1947,
+  "out_tok": 279,
+  "latency": 1.3336546421051025,
+  "raw": "{'reasoning': '기기·OS 단서: 없음 (OS 언급 없음). 자산 번호 단서: 없음 (AST-숫자 형식 없음). 증상 단서: \"네트워크 상태가 불안정하다고 떠요\", \"연결 재시도 중\" → 연결 문제로 판단.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '연결문제', 'evidence': '네트워크 상태가 불안정하다고 떠요. 연결 재시도 중.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 54,
+  "inquiry": "iPhone 13, iOS 17.1 / AST-3030 / 설정 화면에서 아무것도 안 눌려요.",
+  "pred": {
+   "asset_id": "AST-3030",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1961,
+  "out_tok": 303,
+  "latency": 1.3724079132080078,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPhone 13, iOS 17.1\" → iOS. 자산 번호 단서: \"AST-3030\" 문장에 존재 → AST-3030. 증상 단서: \"설정 화면에서 아무것도 안 눌려요\" → 버튼이 반응하지 않음 → 응답없음.', 'asset_id': {'value': 'AST-3030', 'evidence': 'AST-3030'}, 'os': {'value': 'iOS', 'evidence': 'iPhone 13, iOS 17.1'}, 'symptom': {'value': '응답없음', 'evidence': '설정 화면에서 아무것도 안 눌려요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 55,
+  "inquiry": "우분투 22.04, AST-4141. 자막 글자가 상자 밖으로 나가요.",
+  "pred": {
+   "asset_id": "AST-4141",
+   "os": "Linux",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1951,
+  "out_tok": 306,
+  "latency": 1.4518446922302246,
+  "raw": "{'reasoning': '기기·OS 단서: \"우분투 22.04\"는 Ubuntu 배포판이므로 Linux. 자산 번호 단서: \"AST-4141\" 문장 존재. 증상 단서: \"자막 글자가 상자 밖으로 나가요\"는 글자 잘림·깨짐에 해당하므로 화면오류.', 'asset_id': {'value': 'AST-4141', 'evidence': '우분투 22.04, AST-4141.'}, 'os': {'value': 'Linux', 'evidence': '우분투 22.04'}, 'symptom': {'value': '화면오류', 'evidence': '자막 글자가 상자 밖으로 나가요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 56,
+  "inquiry": "맥OS 13에서 프로그램을 실행하면 바로 종료돼요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1946,
+  "out_tok": 266,
+  "latency": 1.3603816032409668,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥OS 13\"으로 macOS 명시. 자산 번호 단서: 없음. 증상 단서: \"바로 종료돼요\"는 앱이 꺼지는 것이므로 크래시.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥OS 13에서 프로그램을 실행하면'}, 'symptom': {'value': '크래시', 'evidence': '프로그램을 실행하면 바로 종료돼요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 57,
+  "inquiry": "Windows 11 / AST-5858 / 일정 저장 누르면 아무 반응 없음",
+  "pred": {
+   "asset_id": "AST-5858",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1950,
+  "out_tok": 279,
+  "latency": 1.2715773582458496,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" → Windows. 자산 번호 단서: \"AST-5858\" → AST-5858. 증상 단서: \"일정 저장 누르면 아무 반응 없음\" → 버튼을 눌러도 반응이 없음 → 응답없음.', 'asset_id': {'value': 'AST-5858', 'evidence': 'AST-5858'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '응답없음', 'evidence': '일정 저장 누르면 아무 반응 없음'}}"
+ },
+ {
+  "run": 1,
+  "idx": 58,
+  "inquiry": "요즘 자꾸 느려요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "기타"
+  },
+  "in_tok": 1929,
+  "out_tok": 241,
+  "latency": 1.239246129989624,
+  "raw": "{'reasoning': '기기·OS 단서: 없음. 자산 번호 단서: 없음. 증상 단서: \"자꾸 느려요\"는 느림이며 크래시·응답없음·화면오류·연결문제에 해당하지 않아 기타.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': '요즘 자꾸 느려요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 59,
+  "inquiry": "안드로이드 기기에서 사진이 흐리게 보여요. AST-6161",
+  "pred": {
+   "asset_id": "AST-6161",
+   "os": "Android",
+   "symptom": "기타"
+  },
+  "in_tok": 1946,
+  "out_tok": 377,
+  "latency": 1.8214375972747803,
+  "raw": "{'reasoning': '기기·OS 단서: \"안드로이드 기기\" → Android. 자산 번호 단서: \"AST-6161\" 문장에 명시 → AST-6161. 증상 단서: \"사진이 흐리게 보여요\" → 화면이 흐릿하게 보이는 표시 문제로 화면오류에 가까우나, 화면이 깨지거나 흰 화면, 글자 겹침·잘림에 해당하지 않고 연결·크래시·응답없음도 아니므로 기타(느림 등 위 증상 외)에 해당.', 'asset_id': {'value': 'AST-6161', 'evidence': 'AST-6161'}, 'os': {'value': 'Android', 'evidence': '안드로이드 기기에서 사진이 흐리게 보여요'}, 'symptom': {'value': '기타', 'evidence': '사진이 흐리게 보여요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 60,
+  "inquiry": "Windows 11에서 앱이 뜨긴 하는데 버튼이 전부 안 눌려요 AST-7171",
+  "pred": {
+   "asset_id": "AST-7171",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1959,
+  "out_tok": 325,
+  "latency": 1.6078159809112549,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11에서\"로 Windows 명시. 자산 번호 단서: \"AST-7171\"이 문장에 있음. 증상 단서: \"앱이 뜨긴 하는데 버튼이 전부 안 눌려요\"는 버튼이 반응하지 않는 상태로 응답없음에 해당하며, 앱이 종료된다는 내용은 없어 크래시가 아님.', 'asset_id': {'value': 'AST-7171', 'evidence': 'AST-7171'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11에서'}, 'symptom': {'value': '응답없음', 'evidence': '버튼이 전부 안 눌려요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 61,
+  "inquiry": "자산 AST-8181, OS 정보 모르겠어요. 실행하면 튕겨요.",
+  "pred": {
+   "asset_id": "AST-8181",
+   "os": "없음",
+   "symptom": "크래시"
+  },
+  "in_tok": 1951,
+  "out_tok": 293,
+  "latency": 1.388519287109375,
+  "raw": "{'reasoning': \"기기·OS 단서: 'OS 정보 모르겠어요'라고 명시되어 있어 OS 단서 없음. 자산 번호 단서: 'AST-8181'이 문장에 있음. 증상 단서: '실행하면 튕겨요'는 앱이 강제 종료되는 크래시에 해당.\", 'asset_id': {'value': 'AST-8181', 'evidence': '자산 AST-8181'}, 'os': {'value': '없음', 'evidence': 'OS 정보 모르겠어요'}, 'symptom': {'value': '크래시', 'evidence': '실행하면 튕겨요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 62,
+  "inquiry": "macOS Ventura, 인터넷 연결 끊김 반복. AST-9292",
+  "pred": {
+   "asset_id": "AST-9292",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1946,
+  "out_tok": 282,
+  "latency": 1.316387414932251,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS Ventura\" → os macOS. 자산 번호 단서: \"AST-9292\" → asset_id AST-9292. 증상 단서: \"인터넷 연결 끊김 반복\" → 서버·네트워크 연결 실패에 해당하므로 연결문제.', 'asset_id': {'value': 'AST-9292', 'evidence': 'AST-9292'}, 'os': {'value': 'macOS', 'evidence': 'macOS Ventura'}, 'symptom': {'value': '연결문제', 'evidence': '인터넷 연결 끊김 반복'}}"
+ },
+ {
+  "run": 1,
+  "idx": 63,
+  "inquiry": "Android 14, 카카오맵 연결 안 돼요. 앱 자체는 켜져요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Android",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1950,
+  "out_tok": 310,
+  "latency": 1.523481845855713,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 14\" → os Android. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"카카오맵 연결 안 돼요\" → 서버·네트워크 연결 실패로 연결문제; \"앱 자체는 켜져요\"는 크래시가 아님을 뜻함.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Android', 'evidence': 'Android 14, 카카오맵 연결 안 돼요.'}, 'symptom': {'value': '연결문제', 'evidence': '카카오맵 연결 안 돼요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 64,
+  "inquiry": "아이패드 OS 16.6 메뉴 글자가 잘려요.",
+  "pred": "ERR",
+  "met": null,
+  "in_tok": 0,
+  "out_tok": 0,
+  "latency": 0.0,
+  "raw": "",
+  "error": "AttributeError: 'str' object has no attribute 'get'"
+ },
+ {
+  "run": 1,
+  "idx": 65,
+  "inquiry": "Windows 11에서 캡처 기능 쓰면 앱이 죽어요. AST-1010",
+  "pred": {
+   "asset_id": "AST-1010",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1951,
+  "out_tok": 269,
+  "latency": 1.3421523571014404,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11에서\" → Windows. 자산 번호 단서: \"AST-1010\" → AST-1010. 증상 단서: \"앱이 죽어요\" → 앱이 꺼지는 것이므로 크래시.', 'asset_id': {'value': 'AST-1010', 'evidence': 'AST-1010'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11에서 캡처 기능 쓰면'}, 'symptom': {'value': '크래시', 'evidence': '앱이 죽어요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 66,
+  "inquiry": "자산 AST-1020, 화면 전환할 때 앱이 멈춰요.",
+  "pred": {
+   "asset_id": "AST-1020",
+   "os": "없음",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1946,
+  "out_tok": 288,
+  "latency": 1.3555641174316406,
+  "raw": "{'reasoning': '기기·OS 단서: 문의에 OS 언급 없음 → 없음. 자산 번호 단서: \"AST-1020\" 명시 → AST-1020. 증상 단서: \"앱이 멈춰요\"는 멈춤(반응 없음)이므로 응답없음. 종료·튕김 언급 없음.', 'asset_id': {'value': 'AST-1020', 'evidence': '자산 AST-1020'}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '응답없음', 'evidence': '화면 전환할 때 앱이 멈춰요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 67,
+  "inquiry": "Linux Fedora에서 프로그램이 죽어요 AST-1030",
+  "pred": {
+   "asset_id": "AST-1030",
+   "os": "Linux",
+   "symptom": "크래시"
+  },
+  "in_tok": 1943,
+  "out_tok": 288,
+  "latency": 1.3116464614868164,
+  "raw": "{'reasoning': '기기·OS 단서: \"Linux Fedora\" → Linux (Fedora는 Linux 배포판). 자산 번호 단서: \"AST-1030\" 문장에 존재. 증상 단서: \"프로그램이 죽어요\" → 앱이 꺼짐/종료, 크래시.', 'asset_id': {'value': 'AST-1030', 'evidence': 'AST-1030'}, 'os': {'value': 'Linux', 'evidence': 'Linux Fedora에서 프로그램이 죽어요'}, 'symptom': {'value': '크래시', 'evidence': '프로그램이 죽어요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 68,
+  "inquiry": "Galaxy Z Flip, Android 14 — 폴더블 펼치면 화면이 반쪽 나와요. AST-1040",
+  "pred": {
+   "asset_id": "AST-1040",
+   "os": "Android",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1963,
+  "out_tok": 317,
+  "latency": 1.4916801452636719,
+  "raw": "{'reasoning': '기기·OS 단서: \"Galaxy Z Flip\", \"Android 14\" → Android. 자산 번호 단서: \"AST-1040\" 문장에 명시됨. 증상 단서: \"폴더블 펼치면 화면이 반쪽 나와요\" → 화면이 일부만 표시되는 화면 깨짐 증상이므로 화면오류.', 'asset_id': {'value': 'AST-1040', 'evidence': 'AST-1040'}, 'os': {'value': 'Android', 'evidence': 'Galaxy Z Flip, Android 14'}, 'symptom': {'value': '화면오류', 'evidence': '폴더블 펼치면 화면이 반쪽 나와요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 69,
+  "inquiry": "iPhone 14 iOS 17.5, 결제 연결이 계속 실패해요. AST-1050",
+  "pred": {
+   "asset_id": "AST-1050",
+   "os": "iOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1953,
+  "out_tok": 307,
+  "latency": 1.3660142421722412,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPhone 14 iOS 17.5\"는 iOS에 해당한다.\\n자산 번호 단서: \"AST-1050\"이 문장에 명시되어 있다.\\n증상 단서: \"결제 연결이 계속 실패해요\"는 서버·네트워크 연결 실패에 해당하므로 연결문제이다.', 'asset_id': {'value': 'AST-1050', 'evidence': 'AST-1050'}, 'os': {'value': 'iOS', 'evidence': 'iPhone 14 iOS 17.5'}, 'symptom': {'value': '연결문제', 'evidence': '결제 연결이 계속 실패해요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 70,
+  "inquiry": "Windows 10, AST-1060. 저장 중 멈춤, 응답 안 함",
+  "pred": {
+   "asset_id": "AST-1060",
+   "os": "Windows",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1947,
+  "out_tok": 288,
+  "latency": 1.342500925064087,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10\" → Windows. 자산 번호 단서: \"AST-1060\" → AST-1060. 증상 단서: \"저장 중 멈춤, 응답 안 함\" → 멈춘 채 반응이 없음 → 응답없음 (종료·튕김 언급 없음).', 'asset_id': {'value': 'AST-1060', 'evidence': 'AST-1060'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10'}, 'symptom': {'value': '응답없음', 'evidence': '저장 중 멈춤, 응답 안 함'}}"
+ },
+ {
+  "run": 1,
+  "idx": 71,
+  "inquiry": "맥에서 글꼴이 깨져 보여요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1935,
+  "out_tok": 251,
+  "latency": 1.229707956314087,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥\" → macOS. 자산 번호 단서: 없음. 증상 단서: \"글꼴이 깨져 보여요\" → 글자 깨짐은 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥에서 글꼴이 깨져 보여요'}, 'symptom': {'value': '화면오류', 'evidence': '글꼴이 깨져 보여요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 72,
+  "inquiry": "Ubuntu 24.04 AST-1070 로그인 화면 빈 화면",
+  "pred": {
+   "asset_id": "AST-1070",
+   "os": "Linux",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1946,
+  "out_tok": 313,
+  "latency": 1.4585201740264893,
+  "raw": "{'reasoning': '기기·OS 단서: \"Ubuntu 24.04\" → Ubuntu는 Linux 배포판이므로 os는 Linux. 자산 번호 단서: \"AST-1070\" → asset_id AST-1070. 증상 단서: \"로그인 화면 빈 화면\" → 화면이 비어 보이는 화면 오류(흰 화면)에 해당, 화면오류.', 'asset_id': {'value': 'AST-1070', 'evidence': 'AST-1070'}, 'os': {'value': 'Linux', 'evidence': 'Ubuntu 24.04'}, 'symptom': {'value': '화면오류', 'evidence': '로그인 화면 빈 화면'}}"
+ },
+ {
+  "run": 1,
+  "idx": 73,
+  "inquiry": "서버 점검 중인지 연결이 안 돼요. Windows 11",
+  "pred": {
+   "asset_id": "없음",
+   "os": "Windows",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1942,
+  "out_tok": 261,
+  "latency": 1.3369550704956055,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\"이라는 명시가 있음. 자산 번호 단서: AST-숫자 형식 없음. 증상 단서: \"연결이 안 돼요\"라는 서버 연결 실패 표현이 있음.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '연결문제', 'evidence': '서버 점검 중인지 연결이 안 돼요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 74,
+  "inquiry": "Android 13 Samsung, AST-1080. 앱 실행하면 바로 꺼져요.",
+  "pred": {
+   "asset_id": "AST-1080",
+   "os": "Android",
+   "symptom": "크래시"
+  },
+  "in_tok": 1951,
+  "out_tok": 280,
+  "latency": 1.2877404689788818,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 13 Samsung\" → Android. 자산 번호 단서: \"AST-1080\" 문장에 존재 → AST-1080. 증상 단서: \"앱 실행하면 바로 꺼져요\" → 앱이 꺼짐 = 크래시.', 'asset_id': {'value': 'AST-1080', 'evidence': 'AST-1080'}, 'os': {'value': 'Android', 'evidence': 'Android 13 Samsung'}, 'symptom': {'value': '크래시', 'evidence': '앱 실행하면 바로 꺼져요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 75,
+  "inquiry": "iOS 17 AST-1090 알림 설정 버튼 눌러도 반응 없음",
+  "pred": {
+   "asset_id": "AST-1090",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1949,
+  "out_tok": 299,
+  "latency": 1.3836328983306885,
+  "raw": "{'reasoning': '기기·OS 단서: \"iOS 17\" → os는 iOS. 자산 번호 단서: \"AST-1090\" 문장에 존재 → asset_id AST-1090. 증상 단서: \"알림 설정 버튼 눌러도 반응 없음\" → 버튼이 반응하지 않음에 해당하므로 응답없음.', 'asset_id': {'value': 'AST-1090', 'evidence': 'AST-1090'}, 'os': {'value': 'iOS', 'evidence': 'iOS 17'}, 'symptom': {'value': '응답없음', 'evidence': '알림 설정 버튼 눌러도 반응 없음'}}"
+ },
+ {
+  "run": 1,
+  "idx": 76,
+  "inquiry": "업데이트 이후 목록이 겹쳐서 보여요. macOS 14",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1945,
+  "out_tok": 272,
+  "latency": 1.3537981510162354,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 14\"가 명시됨 → os macOS. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"목록이 겹쳐서 보여요\" → 글자/요소 겹침은 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': 'macOS 14'}, 'symptom': {'value': '화면오류', 'evidence': '목록이 겹쳐서 보여요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 77,
+  "inquiry": "네트워크 장비 교체 후 앱이 서버와 연결 못해요 (Windows 11) AST-1100",
+  "pred": {
+   "asset_id": "AST-1100",
+   "os": "Windows",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1957,
+  "out_tok": 283,
+  "latency": 1.3615436553955078,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\"이 명시되어 있어 Windows.\\n자산 번호 단서: \"AST-1100\" 형식이 문장에 있어 asset_id로 추출.\\n증상 단서: \"서버와 연결 못해요\"는 서버 연결 실패이므로 연결문제.', 'asset_id': {'value': 'AST-1100', 'evidence': 'AST-1100'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '연결문제', 'evidence': '앱이 서버와 연결 못해요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 78,
+  "inquiry": "앱이 가끔 멈추는데 재현은 안 돼요. AST-1110, Android 12",
+  "pred": {
+   "asset_id": "AST-1110",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1951,
+  "out_tok": 275,
+  "latency": 1.2674427032470703,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 12\" → Android. 자산 번호 단서: \"AST-1110\" → AST-1110. 증상 단서: \"앱이 가끔 멈추는데\" → 멈춤은 응답없음에 해당, 종료·튕김 언급 없음.', 'asset_id': {'value': 'AST-1110', 'evidence': 'AST-1110, Android 12'}, 'os': {'value': 'Android', 'evidence': 'Android 12'}, 'symptom': {'value': '응답없음', 'evidence': '앱이 가끔 멈추는데'}}"
+ },
+ {
+  "run": 1,
+  "idx": 79,
+  "inquiry": "자산번호 AST-1120 장비 화면이 번쩍거려요. OS는 Windows 10",
+  "pred": "ERR",
+  "met": null,
+  "in_tok": 0,
+  "out_tok": 0,
+  "latency": 0.0,
+  "raw": "",
+  "error": "AttributeError: 'str' object has no attribute 'get'"
+ },
+ {
+  "run": 1,
+  "idx": 80,
+  "inquiry": "맥 OS 14, 실행 중 갑자기 종료. AST-1130",
+  "pred": {
+   "asset_id": "AST-1130",
+   "os": "macOS",
+   "symptom": "크래시"
+  },
+  "in_tok": 1944,
+  "out_tok": 272,
+  "latency": 1.3167951107025146,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥 OS 14\"는 macOS이다. 자산 번호 단서: \"AST-1130\"이 문장에 있다. 증상 단서: \"실행 중 갑자기 종료\"는 앱이 꺼지는 것이므로 크래시이다.', 'asset_id': {'value': 'AST-1130', 'evidence': 'AST-1130'}, 'os': {'value': 'macOS', 'evidence': '맥 OS 14'}, 'symptom': {'value': '크래시', 'evidence': '실행 중 갑자기 종료'}}"
+ },
+ {
+  "run": 1,
+  "idx": 81,
+  "inquiry": "Chrome OS에서 로딩이 끝나지 않아요 AST-1140",
+  "pred": {
+   "asset_id": "AST-1140",
+   "os": "기타",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1945,
+  "out_tok": 294,
+  "latency": 1.3577346801757812,
+  "raw": "{'reasoning': '기기·OS 단서: \"Chrome OS\" → ChromeOS는 기타에 해당. 자산 번호 단서: \"AST-1140\" 문장에 존재. 증상 단서: \"로딩이 끝나지 않아요\" → 멈춤·무한 로딩이므로 응답없음.', 'asset_id': {'value': 'AST-1140', 'evidence': 'AST-1140'}, 'os': {'value': '기타', 'evidence': 'Chrome OS에서 로딩이 끝나지 않아요'}, 'symptom': {'value': '응답없음', 'evidence': '로딩이 끝나지 않아요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 82,
+  "inquiry": "iPadOS 17.2에서 키보드가 화면을 가려요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1942,
+  "out_tok": 293,
+  "latency": 1.4043810367584229,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPadOS 17.2\"로 iOS 계열이므로 os는 iOS. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: \"키보드가 화면을 가려요\"는 화면이 가려지는 표시 문제로 화면오류에 해당.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': 'iPadOS 17.2에서'}, 'symptom': {'value': '화면오류', 'evidence': '키보드가 화면을 가려요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 83,
+  "inquiry": "안드로이드 태블릿 Android 12, 자산 AST-1150, 연결이 끊어짐",
+  "pred": {
+   "asset_id": "AST-1150",
+   "os": "Android",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1953,
+  "out_tok": 287,
+  "latency": 1.330665111541748,
+  "raw": "{'reasoning': '기기·OS 단서: \"안드로이드 태블릿 Android 12\" → os Android.\\n자산 번호 단서: \"자산 AST-1150\" → asset_id AST-1150.\\n증상 단서: \"연결이 끊어짐\" → 서버·네트워크 연결 문제 → 연결문제.', 'asset_id': {'value': 'AST-1150', 'evidence': '자산 AST-1150'}, 'os': {'value': 'Android', 'evidence': '안드로이드 태블릿 Android 12'}, 'symptom': {'value': '연결문제', 'evidence': '연결이 끊어짐'}}"
+ },
+ {
+  "run": 1,
+  "idx": 84,
+  "inquiry": "Windows 11, 프로그램 시작하자마자 에러 창이 떠요. 크래시로 보임 AST-1160",
+  "pred": {
+   "asset_id": "AST-1160",
+   "os": "Windows",
+   "symptom": "크래시"
+  },
+  "in_tok": 1960,
+  "out_tok": 284,
+  "latency": 1.4488868713378906,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" → Windows. 자산 번호 단서: \"AST-1160\" 문장에 존재 → AST-1160. 증상 단서: \"프로그램 시작하자마자 에러 창이 떠요\", \"크래시로 보임\" → 앱이 오류로 종료되는 크래시로 판단.', 'asset_id': {'value': 'AST-1160', 'evidence': 'AST-1160'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '크래시', 'evidence': '크래시로 보임'}}"
+ },
+ {
+  "run": 1,
+  "idx": 85,
+  "inquiry": "맥북프로 macOS 15에서 화면 색이 이상해요.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "macOS",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1942,
+  "out_tok": 294,
+  "latency": 1.5869624614715576,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥북프로 macOS 15\"로 macOS. 자산 번호 단서: 문장에 AST-숫자 형식 없음. 증상 단서: \"화면 색이 이상해요\"는 화면이 깨지거나 정상이 아닌 표시에 해당하므로 화면오류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'macOS', 'evidence': '맥북프로 macOS 15에서 화면 색이 이상해요.'}, 'symptom': {'value': '화면오류', 'evidence': '화면 색이 이상해요.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 86,
+  "inquiry": "자산 AST-1170, Ubuntu 저장이 안 돼서 앱이 멈춰요.",
+  "pred": {
+   "asset_id": "AST-1170",
+   "os": "Linux",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1953,
+  "out_tok": 333,
+  "latency": 1.5945007801055908,
+  "raw": "{'reasoning': '기기·OS 단서: Ubuntu는 Linux 배포판이므로 os는 Linux. 자산 번호 단서: \"AST-1170\"이 문장에 명시됨. 증상 단서: \"저장이 안 돼서 앱이 멈춰요\"는 앱이 멈춘 상태로 반응이 없다는 뜻이므로 응답없음 (꺼지거나 튕긴다는 표현 없음).', 'asset_id': {'value': 'AST-1170', 'evidence': '자산 AST-1170'}, 'os': {'value': 'Linux', 'evidence': 'Ubuntu 저장이 안 돼서'}, 'symptom': {'value': '응답없음', 'evidence': '앱이 멈춰요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 87,
+  "inquiry": "iPhone, iOS 18: 인터넷 연결 확인 중 계속 실패.",
+  "pred": {
+   "asset_id": "없음",
+   "os": "iOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1948,
+  "out_tok": 287,
+  "latency": 1.3765387535095215,
+  "raw": "{'reasoning': '기기·OS 단서: \"iPhone, iOS 18\" → os는 iOS. 자산 번호 단서: AST-숫자 형식 없음 → asset_id 없음. 증상 단서: \"인터넷 연결 확인 중 계속 실패\" → 네트워크 연결 실패이므로 연결문제.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': 'iOS', 'evidence': 'iPhone, iOS 18'}, 'symptom': {'value': '연결문제', 'evidence': '인터넷 연결 확인 중 계속 실패'}}"
+ },
+ {
+  "run": 1,
+  "idx": 88,
+  "inquiry": "문의합니다. 자산 AST-1180. 앱 실행 후 3초 뒤 강제 종료.",
+  "pred": {
+   "asset_id": "AST-1180",
+   "os": "없음",
+   "symptom": "크래시"
+  },
+  "in_tok": 1955,
+  "out_tok": 300,
+  "latency": 1.4787883758544922,
+  "raw": "{'reasoning': '기기·OS 단서: 명시된 OS 정보 없음 → 없음. 자산 번호 단서: \"자산 AST-1180\" 문장에 AST-숫자 형식 존재 → AST-1180. 증상 단서: \"앱 실행 후 3초 뒤 강제 종료\" → 앱이 강제 종료되므로 크래시.', 'asset_id': {'value': 'AST-1180', 'evidence': '자산 AST-1180.'}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '크래시', 'evidence': '앱 실행 후 3초 뒤 강제 종료.'}}"
+ },
+ {
+  "run": 1,
+  "idx": 89,
+  "inquiry": "Windows 11에서 이미지 미리보기가 깨져 보임. 자산 AST-1190",
+  "pred": {
+   "asset_id": "AST-1190",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1951,
+  "out_tok": 294,
+  "latency": 1.3407964706420898,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11에서\" → Windows. 자산 번호 단서: \"자산 AST-1190\" → AST-1190. 증상 단서: \"이미지 미리보기가 깨져 보임\" → 화면이 깨짐 → 화면오류.', 'asset_id': {'value': 'AST-1190', 'evidence': '자산 AST-1190'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11에서 이미지 미리보기가 깨져 보임'}, 'symptom': {'value': '화면오류', 'evidence': '이미지 미리보기가 깨져 보임'}}"
+ },
+ {
+  "run": 1,
+  "idx": 90,
+  "inquiry": "사용 기기: Android 14 / 증상: 음성 인식 누르면 아무 반응 없음 / AST-1200",
+  "pred": {
+   "asset_id": "AST-1200",
+   "os": "Android",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1959,
+  "out_tok": 291,
+  "latency": 1.355271816253662,
+  "raw": "{'reasoning': '기기·OS 단서: \"사용 기기: Android 14\" → os Android. 자산 번호 단서: \"AST-1200\" → asset_id AST-1200. 증상 단서: \"음성 인식 누르면 아무 반응 없음\" → 버튼이 반응하지 않음, 응답없음에 해당.', 'asset_id': {'value': 'AST-1200', 'evidence': 'AST-1200'}, 'os': {'value': 'Android', 'evidence': '사용 기기: Android 14'}, 'symptom': {'value': '응답없음', 'evidence': '음성 인식 누르면 아무 반응 없음'}}"
+ },
+ {
+  "run": 1,
+  "idx": 91,
+  "inquiry": "맥 OS에서 Wi-Fi 연결 실패. 자산 AST-1210",
+  "pred": {
+   "asset_id": "AST-1210",
+   "os": "macOS",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1948,
+  "out_tok": 293,
+  "latency": 1.3512320518493652,
+  "raw": "{'reasoning': '기기·OS 단서: \"맥 OS\"는 macOS이다. 자산 번호 단서: \"AST-1210\"이 문장에 있다. 증상 단서: \"Wi-Fi 연결 실패\"는 서버·네트워크 연결 실패이므로 연결문제이다.', 'asset_id': {'value': 'AST-1210', 'evidence': '자산 AST-1210'}, 'os': {'value': 'macOS', 'evidence': '맥 OS에서 Wi-Fi 연결 실패'}, 'symptom': {'value': '연결문제', 'evidence': 'Wi-Fi 연결 실패'}}"
+ },
+ {
+  "run": 1,
+  "idx": 92,
+  "inquiry": "요즘 로딩이 너무 오래 걸려요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "기타"
+  },
+  "in_tok": 1936,
+  "out_tok": 254,
+  "latency": 1.246424913406372,
+  "raw": "{'reasoning': '기기·OS 단서: 없음. 자산 번호 단서: 없음. 증상 단서: \"로딩이 너무 오래 걸려요\"는 느림에 해당하며 멈춤·무한 로딩으로 단정할 수 없어 기타로 분류.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '기타', 'evidence': '로딩이 너무 오래 걸려요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 93,
+  "inquiry": "Windows 10, AST-1220, 실행하면 검은 화면만 뜸.",
+  "pred": {
+   "asset_id": "AST-1220",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1946,
+  "out_tok": 287,
+  "latency": 1.395521879196167,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 10\" → Windows. 자산 번호 단서: \"AST-1220\" 문장에 있음. 증상 단서: \"실행하면 검은 화면만 뜸\" → 화면이 깨지거나 정상 표시되지 않는 화면오류(검은 화면)로 판단.', 'asset_id': {'value': 'AST-1220', 'evidence': 'AST-1220'}, 'os': {'value': 'Windows', 'evidence': 'Windows 10'}, 'symptom': {'value': '화면오류', 'evidence': '실행하면 검은 화면만 뜸'}}"
+ },
+ {
+  "run": 1,
+  "idx": 94,
+  "inquiry": "iOS 17, AST-1230 — 실행 직후 무한 로딩.",
+  "pred": {
+   "asset_id": "AST-1230",
+   "os": "iOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1944,
+  "out_tok": 278,
+  "latency": 1.2941489219665527,
+  "raw": "{'reasoning': '기기·OS 단서: \"iOS 17\" → iOS. 자산 번호 단서: \"AST-1230\" → AST-1230. 증상 단서: \"실행 직후 무한 로딩\" → 멈춘 채 로딩만 이어지는 응답없음 (종료되는 크래시 아님).', 'asset_id': {'value': 'AST-1230', 'evidence': 'AST-1230'}, 'os': {'value': 'iOS', 'evidence': 'iOS 17'}, 'symptom': {'value': '응답없음', 'evidence': '실행 직후 무한 로딩'}}"
+ },
+ {
+  "run": 1,
+  "idx": 95,
+  "inquiry": "Linux 배포판 Arch, AST-1240, 소켓 연결 오류 발생",
+  "pred": {
+   "asset_id": "AST-1240",
+   "os": "Linux",
+   "symptom": "연결문제"
+  },
+  "in_tok": 1948,
+  "out_tok": 285,
+  "latency": 1.295238971710205,
+  "raw": "{'reasoning': '기기·OS 단서: \"Linux 배포판 Arch\" → Linux. 자산 번호 단서: \"AST-1240\" 명시 → AST-1240. 증상 단서: \"소켓 연결 오류 발생\" → 서버·네트워크 연결 실패에 해당하므로 연결문제.', 'asset_id': {'value': 'AST-1240', 'evidence': 'AST-1240'}, 'os': {'value': 'Linux', 'evidence': 'Linux 배포판 Arch'}, 'symptom': {'value': '연결문제', 'evidence': '소켓 연결 오류 발생'}}"
+ },
+ {
+  "run": 1,
+  "idx": 96,
+  "inquiry": "Android 15 AST-1250 앱이 시작되다가 꺼져요",
+  "pred": {
+   "asset_id": "AST-1250",
+   "os": "Android",
+   "symptom": "크래시"
+  },
+  "in_tok": 1943,
+  "out_tok": 280,
+  "latency": 1.3607048988342285,
+  "raw": "{'reasoning': '기기·OS 단서: \"Android 15\" → Android. 자산 번호 단서: \"AST-1250\" → AST-1250. 증상 단서: \"앱이 시작되다가 꺼져요\" → 앱이 종료됨, 크래시.', 'asset_id': {'value': 'AST-1250', 'evidence': 'AST-1250 앱이 시작되다가 꺼져요'}, 'os': {'value': 'Android', 'evidence': 'Android 15 AST-1250'}, 'symptom': {'value': '크래시', 'evidence': '앱이 시작되다가 꺼져요'}}"
+ },
+ {
+  "run": 1,
+  "idx": 97,
+  "inquiry": "앱 사용법이 궁금해요",
+  "pred": {
+   "asset_id": "없음",
+   "os": "없음",
+   "symptom": "없음"
+  },
+  "in_tok": 1930,
+  "out_tok": 205,
+  "latency": 1.1524183750152588,
+  "raw": "{'reasoning': '기기·OS 단서: 없음. 자산 번호 단서: 없음. 증상 단서: 사용법 질문만 있고 오류·증상 언급 없음.', 'asset_id': {'value': '없음', 'evidence': ''}, 'os': {'value': '없음', 'evidence': ''}, 'symptom': {'value': '없음', 'evidence': ''}}"
+ },
+ {
+  "run": 1,
+  "idx": 98,
+  "inquiry": "Windows 11 AST-1260 화면 가장자리 글자 잘림",
+  "pred": {
+   "asset_id": "AST-1260",
+   "os": "Windows",
+   "symptom": "화면오류"
+  },
+  "in_tok": 1943,
+  "out_tok": 260,
+  "latency": 1.2321877479553223,
+  "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\" → Windows. 자산 번호 단서: \"AST-1260\" → AST-1260. 증상 단서: \"화면 가장자리 글자 잘림\" → 글자 잘림은 화면오류.', 'asset_id': {'value': 'AST-1260', 'evidence': 'AST-1260'}, 'os': {'value': 'Windows', 'evidence': 'Windows 11'}, 'symptom': {'value': '화면오류', 'evidence': '화면 가장자리 글자 잘림'}}"
+ },
+ {
+  "run": 1,
+  "idx": 99,
+  "inquiry": "macOS 14 AST-1270 응답 없음 상태로 멈춤",
+  "pred": {
+   "asset_id": "AST-1270",
+   "os": "macOS",
+   "symptom": "응답없음"
+  },
+  "in_tok": 1943,
+  "out_tok": 260,
+  "latency": 1.2897109985351562,
+  "raw": "{'reasoning': '기기·OS 단서: \"macOS 14\" → os는 macOS. 자산 번호 단서: \"AST-1270\" → asset_id AST-1270. 증상 단서: \"응답 없음 상태로 멈춤\" → 응답없음.', 'asset_id': {'value': 'AST-1270', 'evidence': 'AST-1270'}, 'os': {'value': 'macOS', 'evidence': 'macOS 14'}, 'symptom': {'value': '응답없음', 'evidence': '응답 없음 상태로 멈춤'}}"
+ }
+]
