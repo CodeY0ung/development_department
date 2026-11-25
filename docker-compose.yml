@@ -1,7 +1,7 @@
 services:
   app:
     build: .
-    container_name: bug-report-eval
+    container_name: vscode-triage
     ports:
       - "8001:8001"
     # Claude Code 인증 토큰(CLAUDE_CODE_OAUTH_TOKEN)을 이미지에 넣지 않고 실행 시 .env에서 주입한다.
@@ -10,5 +10,5 @@ services:
     volumes:
       # 소스·평가 결과를 호스트와 공유 (코드 수정 즉시 반영, 결과 보존)
       - .:/app
-    command: uvicorn app:app --host 0.0.0.0 --port 8001 --reload
+    command: uvicorn service.app:app --host 0.0.0.0 --port 8001 --reload
     restart: unless-stopped

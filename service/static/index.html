@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><title>VS Code 이슈 트리아지</title>
+<style>
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#1b2b34}
+textarea{width:100%;height:200px;font:13px monospace;padding:.6rem;box-sizing:border-box}
+select,button{font:inherit;padding:.4rem .8rem;margin:.4rem .4rem .4rem 0}
+pre{background:#f4f6f8;padding:.8rem;overflow:auto;white-space:pre-wrap}
+.row b{display:inline-block;min-width:5rem}
+</style>
+<h2>VS Code 이슈 트리아지</h2>
+<p>GitHub 이슈 글(제목+본문, 영어)을 붙여 넣으면 분류·점수·추출·알려진 이슈 연결·답변 초안(한국어)을 만듭니다.</p>
+<textarea id="issue" placeholder="Title and body of a VS Code issue"></textarea><br>
+<select id="mode"><option>separate</option><option>merged</option><option>gated</option></select>
+<label><input type="checkbox" id="link" checked> 연결·답변</label>
+<button onclick="run()">트리아지</button>
+<div id="out"></div>
+<script>
+async function run(){
+  const o=document.getElementById('out'); o.innerHTML='<p>처리 중…</p>';
+  const r=await fetch('/api/triage',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({issue:issue.value,mode:mode.value,link:link.checked})});
+  const d=await r.json();
+  if(d.error){o.innerHTML='<pre>'+d.error+'</pre>';return}
+  const ex=d.extract||{};
+  o.innerHTML=`<div class=row><b>분류</b>${d.classify??'-'}</div>
+  <div class=row><b>점수</b>${d.score??'-'} <small>${d.missing_fields?('빠진 정보: '+(d.missing_fields.join(', ')||'없음')):''}</small></div>
+  <div class=row><b>추출</b>OS ${ex.os??'-'} / 증상 ${ex.symptom??'-'}</div>
+  <div class=row><b>호출</b>${d.stats.llm_calls}회, 입력 ${d.stats.in_tok}, 출력 ${d.stats.out_tok}, 캐시읽기 ${d.stats.cache_read_tok}, ${d.stats.latency}s</div>
+  <h4>답변 초안</h4><pre>${d.answer??'(연결 안 함)'}</pre>`;
+}
+</script></html>
