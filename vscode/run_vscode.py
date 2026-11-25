@@ -19,6 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 AB = os.path.join(ROOT, "ablation")
 sys.path.insert(0, AB)
+sys.path.insert(0, HERE)
 
 import cls_vscode as V  # noqa: E402
 import grid  # noqa: E402
@@ -73,10 +74,16 @@ def activate():
         setattr(grid, name, obj)
 
 
-def limit_cot():
-    """분류 CoT는 압축 하나만 비교한다(전체 CoT 제외). Bugzilla 때와 같은 기법에서 CoT 변형만 줄인 것이다."""
-    orig = grid.CONFIGS["cls"]
-    grid.CONFIGS["cls"] = lambda: [c for c in orig() if c.factors["C"] != "full"]
+def use_combo_v1():
+    """v1 조합(기법 7개 전수, 과제당 128개)으로 조합 생성기·예측기·요인 목록을 바꿔 끼운다."""
+    import combo_v1 as C1
+    sys.path.insert(0, HERE)
+    for t in ("cls", "scoring", "extract"):
+        grid.CONFIGS[t] = (lambda t=t: C1.make_configs(t))
+    grid.predict = lambda cfg, inquiry: C1.PREDICT[cfg.task](cfg, inquiry)
+    R.predict_cls_multi = lambda cfg, inquiry: C1.PREDICT["cls"](cfg, inquiry)
+    for t in F.FACTOR_ORDER:
+        F.FACTOR_ORDER[t] = list(C1.FACTORS)
 
 
 def v0_configs():
@@ -103,7 +110,8 @@ def run_v0(items):
 
 def main(mode):
     activate()
-    limit_cot()
+    if mode != "v0":
+        use_combo_v1()
     items = load_items()
     frozen = os.path.join(FULL, "screen_idx.json")
     if os.path.exists(frozen):
