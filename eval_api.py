@@ -4,6 +4,7 @@ GET /results              평가 결과 화면 (results.html)
 GET /api/eval/{task}      과제(cls|scoring|extract)별 요약·요인 효과·최종 후보·지표 설명
 """
 import csv
+import json
 import math
 import sys
 from pathlib import Path
@@ -152,10 +153,12 @@ def eval_data(task: str) -> dict:
         if not r.get("version_name") and r.get("version_name") != "":
             r["version_name"] = V.version_name(task, cid)
         r["version_id"] = V.version_id(task, cid)
-        if not r.get("combo_label"):
-            r["combo_label"] = V.combo_label(task, {k: r.get(k) if r.get(k) is not None else "0" for k in keys})
+        r["combo_label"] = V.combo_label(task, V.factors_from_cid(task, cid))  # 조합 ID에서 복원 (CSV 숫자 열은 쓰지 않음)
     for r in finalists:
-        r["version_id"] = V.version_id(task, r["config_id"])
+        cid = r["config_id"]
+        r["version_id"] = V.version_id(task, cid)
+        r["version_name"] = V.version_name(task, cid)
+        r["combo_label"] = V.combo_label(task, V.factors_from_cid(task, cid))
     meta = TASK_META[task]
     return {
         "task": task,
@@ -170,3 +173,83 @@ def eval_data(task: str) -> dict:
         "ready": bool(summary),
         "finalists_ready": bool(finalists),
     }
+
+
+# ------------------------------------------------------------------ 프롬프트 버전별 성능 (ablation/prompt_versions)
+
+VERS_DIR = ROOT / "ablation" / "prompt_versions"
+VERS_SEL = {"cls": "R1E0F1M0Cnone", "scoring": "CL1SEC1FEW0EVID0M0", "extract": "R1A1F0EV0C0M0"}
+VERS_METRICS = {
+    "cls": [("exact_set_acc", "집합 정확도", "pct"), ("macro_f1", "macro-F1", "pct"), ("cost_idx", "비용지수", "int")],
+    "scoring": [("qwk", "QWK", "dec"), ("exact", "완전일치", "pct"), ("item_acc(5항목)", "항목 정확도", "pct"), ("cost_idx", "비용지수", "int")],
+    "extract": [("acc_os_and_symptom", "동시 정확도", "pct"), ("acc_os", "OS 정확도", "pct"), ("acc_symptom", "증상 정확도", "pct"),
+                ("macro_f1_symptom", "증상 macro-F1", "pct"), ("cost_idx", "비용지수", "int")],
+}
+VERS_TITLE = {"cls": "분류", "scoring": "점수", "extract": "추출"}
+
+
+GOLDEN_PATH = ROOT / "ablation" / "prompt_opt" / "data" / "golden_sets.json"
+GOLDEN = json.loads(GOLDEN_PATH.read_text(encoding="utf-8"))["sets"] if GOLDEN_PATH.exists() else []
+
+
+@router.get("/api/versions")
+def versions_api() -> dict:
+    """프롬프트 조각 버전별 성능 변화. 원본은 prompt_versions/{과제}/{버전}/ 스냅샷과 log.jsonl이다."""
+    import difflib
+    log_path = VERS_DIR / "log.jsonl"
+    log = [json.loads(l) for l in open(log_path, encoding="utf-8")] if log_path.exists() else []
+    out = {}
+    for task in ("cls", "scoring", "extract"):
+        tdir = VERS_DIR / task
+        if not tdir.exists():
+            continue
+        mans = {}
+        for d in sorted(p for p in tdir.iterdir() if p.is_dir()):
+            mp = d / "manifest.json"
+            if mp.exists():
+                mans[d.name] = json.loads(mp.read_text(encoding="utf-8"))
+
+        def piece(ver, name):
+            f = tdir / ver / f"{name}.txt"
+            return f.read_text(encoding="utf-8") if f.exists() else ""
+
+        versions = []
+        for ver, man in sorted(mans.items(), key=lambda kv: int(kv[0][1:])):
+            dev, test, notes = {}, {}, []
+            for rec in log:
+                if rec["과제"] != task or rec["버전"] != ver:
+                    continue
+                if rec["이벤트"] == "dev_result" and isinstance(rec.get("DEV결과"), dict):
+                    dev.update(rec["DEV결과"])
+                elif rec["이벤트"] == "test_result" and isinstance(rec.get("TEST결과"), dict):
+                    test.update(rec["TEST결과"])
+                if rec.get("비고"):
+                    notes.append(f"{rec['시각']} {rec['이벤트']}: {rec['비고']}")
+            parent = man.get("parent")
+            pieces, diffs = {}, {}
+            for name in man["sha256"]:
+                pieces[name] = piece(ver, name)
+            for name in (man["changed"] if parent else []):
+                diffs[name] = list(difflib.unified_diff(piece(parent, name).splitlines(), piece(ver, name).splitlines(),
+                                                        lineterm="", n=1))[2:]
+            golden = None
+            for g in GOLDEN:
+                if g["task"] == task and test.get("split") in g["splits"]:
+                    golden = g
+            versions.append({"version": ver, "golden": golden, "parent": parent, "round": man.get("round"), "created": man.get("created"),
+                             "changed": man.get("changed", []), "reason": man.get("reason", ""), "dev": dev, "test": test,
+                             "notes": notes, "pieces": pieces, "diffs": diffs})
+        gl = next((v["golden"] for v in versions if v["golden"]), None)
+        for v in versions:  # 원래 버전(v1)은 같은 골든셋에서 기준선으로 함께 측정된다
+            if v["version"] == "v1" and gl and not v["golden"]:
+                v["golden"] = gl
+        out[task] = {"title": VERS_TITLE[task], "selected": VERS_SEL[task], "primary": VERS_METRICS[task][0][0],
+                     "metrics": [dict(zip(("key", "label", "fmt"), m)) for m in VERS_METRICS[task]], "versions": versions}
+    return out
+
+
+@router.get("/api/versions/analysis")
+def versions_analysis() -> dict:
+    """버전별 혼동 행렬·클래스별 지표·종합 지표 (ablation/prompt_opt/build_version_analysis.py가 만든 파일)."""
+    p = VERS_DIR / "analysis.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}

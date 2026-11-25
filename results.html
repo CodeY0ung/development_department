@@ -70,17 +70,22 @@
                    background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; max-height: 460px; overflow: auto; }
   details.pv .meta { font-size: 12px; color: var(--sub); margin: 6px 0 2px; }
   details.pv button.cp { border: 1px solid var(--line); background: #fff; border-radius: 5px; padding: 2px 9px; font: inherit; font-size: 12px; cursor: pointer; margin-left: 8px; }
+  /* ?shot=finalists: 발표 캡처용으로 최종 후보 표만 보여 준다 */
+  .shot header, .shot #main > section:not(#finsec), .shot #main > .note { display: none; }
+  .shot tbody tr:nth-child(n+9) { display: none; }
+  .shot .scroll { max-height: none; overflow: visible; }
   .up { color: var(--good); } .down { color: var(--bad); }
 </style>
 </head>
 <body>
 <header>
   <h1>프롬프트 기법 조합 평가 결과</h1>
-  <div class="sub">실제 버그 리포트(Bugzilla) 290건 · 스크리닝 60건에서 전체 조합 평가 → 상위 조합을 나머지 230건(홀드아웃)에서 확인</div>
+  <div class="sub">실제 버그 리포트(Bugzilla) · 스크리닝에서 전체 조합 평가 → 후보를 선정에 쓰지 않은 나머지 건(홀드아웃)에서 확인 · 건수와 정답 기준은 탭마다 표시</div>
   <div class="tabs" id="tabs">
     <button class="tab active" data-task="cls">분류</button>
     <button class="tab" data-task="scoring">점수</button>
     <button class="tab" data-task="extract">추출</button>
+    <button class="tab" data-task="versions">프롬프트 개선</button>
   </div>
 </header>
 <main id="main"><div class="empty">불러오는 중…</div></main>
@@ -137,7 +142,7 @@ function render() {
     <div class="d"><b>${esc(r.version_id)}</b>${r.version_name ? " · " + esc(r.version_name) : ""}<br>${esc(r.combo_label)}${extra}</div></div>`;
 
   let html = `<section><h2>${esc(d.title)} · 요약</h2>
-    <p class="hint">대표 지표: <b>${esc(pm.label)}</b> (스크리닝 60건 기준). ${esc(pm.desc)}</p>
+    <p class="hint">대표 지표: <b>${esc(pm.label)}</b> (스크리닝 기준). ${esc(pm.desc)}${(d.finalists || [])[0] ? ` · 평가 건수: 스크리닝 ${(d.finalists[0].n_screen)}건, 홀드아웃 ${(d.finalists[0].n_holdout)}건` : ""}</p>
     <div class="kpis">
       ${kpi("최고 성능 조합", best, `<br>비용지수 ${fmt(best.cost_idx, "int")}`)}
       ${kpi("가장 저렴한 조합", cheap, `<br>비용지수 ${fmt(cheap.cost_idx, "int")}`)}
@@ -152,41 +157,51 @@ function render() {
   html += renderTable(d, rows);
   html += renderEffects(d);
   html += renderHelp(d);
-  html += `<div class="note">정답 라벨은 제가 직접 판정했고, 독립 판정자와의 일치도는 확인하지 못했습니다. 스크리닝은 60건이라 5%p 안팎의 차이는 노이즈일 수 있습니다.
-    성능 저하(8건)·빈값(2건) 등 정답이 적은 라벨은 지표가 크게 흔들립니다. 버전 이름은 같은 기법 구성이라는 뜻이며, 이후 수정된 프롬프트 문구까지 같다는 뜻은 아닙니다.</div>`;
+  const notes = {
+    cls: "정답은 Bugzilla의 type(결함·개선 요청·작업)이며, 내용과 어긋나 보이는 건 76건은 버리고 342건을 썼습니다. 정답에 빈값이 없어서 빈값 응답은 오답으로 집계됩니다. 입력 양식 머리글(Steps to reproduce 등)은 클래스 간 차이로 새지 않도록 모든 건에서 지웠습니다.",
+    scoring: "정답(체크리스트 충족 여부)은 제가 본문을 읽고 판정했고 독립 판정자와의 일치도는 확인하지 못했습니다. 정답이 의심되는 건을 뺀 273건을 썼습니다.",
+    extract: "정답(OS·증상)은 제가 본문을 읽고 판정했고 독립 판정자와의 일치도는 확인하지 못했습니다. 증상은 '기타'가 절반 이상이라 세부 증상 지표가 흔들립니다. 정답이 의심되는 건을 뺀 273건을 썼습니다.",
+  };
+  html += `<div class="note">${notes[state.task] || ""} 스크리닝은 60건이라 5%p 안팎의 차이는 노이즈일 수 있고, 최종 판단은 홀드아웃과 짝지어 비교로 합니다. 버전 이름은 같은 기법 구성이라는 뜻이며 프롬프트 문구까지 같다는 뜻은 아닙니다.</div>`;
   $("#main").innerHTML = html;
   bindTable();
   initConfusion();
+  if (new URLSearchParams(location.search).get("shot") === "finalists") document.body.classList.add("shot");
 }
 
 function renderFinalists(d) {
   if (!d.finalists_ready) {
-    return `<section><h2>최종 후보 · 홀드아웃 확인</h2><div class="empty">홀드아웃(230건) 확인이 끝나면 표시됩니다.</div></section>`;
+    return `<section><h2>최종 후보 · 홀드아웃 확인</h2><div class="empty">홀드아웃 확인이 끝나면 표시됩니다.</div></section>`;
   }
   const P = d.primary, pm = d.metrics.find((m) => m.key === P);
   const f = d.finalists.slice();
   const rankS = f.slice().sort((a, b) => b["screen_primary"] - a["screen_primary"]).map((r) => r.config_id);
   const rankH = f.slice().sort((a, b) => b["holdout_primary"] - a["holdout_primary"]).map((r) => r.config_id);
-  f.sort((a, b) => b["holdout_primary"] - a["holdout_primary"]);
+  f.sort((a, b) => (b.selected === 1) - (a.selected === 1) || b["holdout_primary"] - a["holdout_primary"]);  // 선정 조합을 맨 위에
   const rows = f.map((r) => {
     const lo = r.holdout_ci_lo * 100, hi = r.holdout_ci_hi * 100, v = r.holdout_item_acc * 100;
     const rs = rankS.indexOf(r.config_id) + 1, rh = rankH.indexOf(r.config_id) + 1;
     const move = rs === rh ? "–" : rs > rh ? `<span class="up">▲${rs - rh}</span>` : `<span class="down">▼${rh - rs}</span>`;
     const diff = r["holdout_primary"] - r["screen_primary"];
-    return `<tr>
-      <td class="l name"><b>${esc(r.version_id)}</b> ${r.version_name ? `<span class="ver">${esc(r.version_name)}</span>` : ""}${esc(r.combo_label)}<span class="cid">${esc(r.config_id)}</span></td>
+    const base = ["R0E0F0M0Cnone", "base", "R0A0F0EV0C0M0"].includes(r.config_id);
+    const badges = (r.selected === 1 ? '<span class="ver" style="background:#dcfce7;color:#166534">선정</span> ' : "") + (base ? '<span class="ver">기준선</span> ' : "");
+    const dv = r.diff_vs_best, hasD = dv !== undefined && dv !== null && dv !== "";
+    const dtxt = !hasD ? "–" : r.is_best === 1 ? "최고" : `${pm.fmt === "pct" ? (dv * 100).toFixed(1) + "%p" : dv.toFixed(2)}<div style="font-size:11px;color:#667085">(${pm.fmt === "pct" ? (r.diff_ci_lo * 100).toFixed(1) + " ~ " + (r.diff_ci_hi * 100).toFixed(1) : r.diff_ci_lo.toFixed(2) + " ~ " + r.diff_ci_hi.toFixed(2)})${r.indistinguishable_from_best === 1 ? " 구분 불가" : " 최고보다 낮음"}</div>`;
+    return `<tr${r.selected === 1 ? ' style="background:#f0fdf4"' : ""}>
+      <td class="l name">${badges}<b>${esc(r.version_id)}</b> ${r.version_name ? `<span class="ver">${esc(r.version_name)}</span>` : ""}${esc(r.combo_label)}<span class="cid">${esc(r.config_id)}</span></td>
       <td>${fmt(r["screen_primary"], pm.fmt)}</td>
       <td><b>${fmt(r["holdout_primary"], pm.fmt)}</b></td>
       <td class="${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "+" : ""}${pm.fmt === "pct" ? (diff * 100).toFixed(1) + "%p" : diff.toFixed(2)}</td>
+      <td>${dtxt}</td>
       <td>${rs} → ${rh} ${move}</td>
       <td><div class="bar" title="${lo.toFixed(1)}% ~ ${hi.toFixed(1)}%"><div class="ci" style="left:${lo}%;width:${Math.max(hi - lo, 1)}%"></div><div class="dot" style="left:${v}%"></div></div>
           <div style="font-size:11px;color:#667085;text-align:left">${v.toFixed(1)}% (${lo.toFixed(0)}~${hi.toFixed(0)}%)</div></td>
       <td>${fmt(r.holdout_cost_idx, "int")}</td></tr>`;
   }).join("");
-  return `<section><h2>최종 후보 · 홀드아웃 확인 (${f[0].n_holdout}건)</h2>
-    <p class="hint">스크리닝 상위 ${f.length}개 조합을 선정에 쓰지 않은 데이터에서 다시 평가했습니다. 막대는 문항 단위 정확도의 95% 신뢰구간입니다.
+  return `<section id="finsec"><h2>최종 후보 · 홀드아웃 확인 (${f[0].n_holdout}건)</h2>
+    <p class="hint">스크리닝 상위·파레토 전선·1등 조합의 이웃 등 후보 ${f.length}개를 선정에 쓰지 않은 데이터에서 다시 평가했습니다. 막대는 문항 단위 정확도의 95% 신뢰구간이고, "최고와의 차이"는 같은 문항끼리 짝지어 비교한 95% 구간입니다. 이 구간이 0을 포함하면 최고와 구분되지 않는다는 뜻이며, 그런 조합 중 가장 싼 것을 선정했습니다.
     ${P === "qwk" ? "점수 과제는 순위 기준이 QWK이고, 막대는 완전일치 정확도입니다." : ""}</p>
-    <div class="scroll"><table><thead><tr><th class="l">조합</th><th>스크리닝 ${esc(pm.label)}</th><th>홀드아웃 ${esc(pm.label)}</th><th>차이</th><th>순위 변동</th><th class="l">정확도 95% 구간</th><th>비용지수</th></tr></thead>
+    <div class="scroll"><table><thead><tr><th class="l">조합</th><th>스크리닝 ${esc(pm.label)}</th><th>홀드아웃 ${esc(pm.label)}</th><th>스크리닝과 차이</th><th>최고와의 차이 (짝지어 비교)</th><th>순위 변동</th><th class="l">정확도 95% 구간</th><th>비용지수</th></tr></thead>
     <tbody>${rows}</tbody></table></div></section>`;
 }
 
@@ -198,7 +213,7 @@ function renderConfusionShell(d) {
   return `<section id="cmsec"><h2>혼동 행렬 · 오답 사례</h2>
     <p class="hint">행은 정답, 열은 모델 예측입니다. 대각선(초록)이 맞은 건수이고, 대각선 밖(빨강)이 틀린 건수입니다. 전체 조합 표에서 행을 누르면 그 조합이 선택됩니다.</p>
     <div class="controls"><label>조합 <select id="cmcfg" style="max-width:640px">${opts}</select></label>
-      <label>평가 데이터 <select id="cmsub"><option value="holdout">홀드아웃 230건</option><option value="screen">스크리닝 60건</option><option value="all">응답이 있는 전체</option></select></label></div>
+      <label>평가 데이터 <select id="cmsub"><option value="holdout">홀드아웃</option><option value="screen">스크리닝 60건</option><option value="all">응답이 있는 전체</option></select></label></div>
     <details class="pv" id="pv"><summary>시스템 프롬프트 보기 <span class="hint" style="margin:0">(위에서 선택한 조합)</span></summary><div id="pvbody"><div class="empty">불러오는 중…</div></div></details>
     <div id="cmbody"><div class="empty">불러오는 중…</div></div></section>`;
 }
@@ -400,14 +415,173 @@ function renderHelp(d) {
     `<dt>${esc(m.label)}${m.higher_better ? "" : " (낮을수록 좋음)"}</dt><dd>${esc(m.desc)}</dd>`).join("")}</dl></section>`;
 }
 
-document.querySelectorAll(".tab").forEach((b) => b.onclick = () => {
-  document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x === b));
-  load(b.dataset.task);
+
+// ------------------------------------------------------------------ 프롬프트 개선: 버전별 탭
+let VS = { data: null, an: {}, task: "cls", ver: "compare", cmb: null, split: "dev" };
+
+async function loadVersions() {
+  state.task = "versions";
+  $("#main").innerHTML = '<div class="empty">불러오는 중…</div>';
+  if (!VS.data) {
+    VS.data = await (await fetch("/api/versions")).json();
+    VS.an = await (await fetch("/api/versions/analysis")).json();
+    const q = new URLSearchParams(location.search);  // ?task=versions&vt=scoring&vv=v3 로 바로 열기
+    if (q.get("vt")) VS.task = q.get("vt");
+    if (q.get("vv")) VS.ver = q.get("vv");
+  }
+  renderVersions();
+}
+
+function vFmt(v, f) { return v === undefined || v === null ? "–" : fmt(v, f); }
+
+function deltaTxt(d, f) {
+  if (d === null || d === undefined || Number.isNaN(d)) return "–";
+  const s = f === "pct" ? (d * 100).toFixed(1) + "%p" : d.toFixed(3);
+  return `<span class="${d > 0.0005 ? "up" : d < -0.0005 ? "down" : ""}">${d > 0 ? "+" : ""}${s}</span>`;
+}
+
+function renderVersions() {
+  const T = VS.data[VS.task];
+  if (!T) { $("#main").innerHTML = '<div class="empty">프롬프트 버전 기록이 없습니다.</div>'; return; }
+  const ids = T.versions.map((v) => v.version);
+  if (VS.ver !== "compare" && !ids.includes(VS.ver)) VS.ver = "compare";
+  const taskBtns = Object.entries(VS.data).map(([k, t]) =>
+    `<button class="tab ${k === VS.task ? "active" : ""}" data-vt="${k}">${esc(t.title)}</button>`).join("");
+  const verBtns = [`<button class="tab ${VS.ver === "compare" ? "active" : ""}" data-vv="compare">전체 비교</button>`]
+    .concat(T.versions.map((v) => `<button class="tab ${VS.ver === v.version ? "active" : ""}" data-vv="${v.version}">${esc(v.version)}${v.version === "v1" ? " (원래)" : ""}${v.golden ? ' <span class="ver" style="background:#fef3c7;color:#92400e;font-size:11px">골든셋 ' + esc(v.golden.label) + '</span>' : ""}</button>`)).join("");
+  const body = VS.ver === "compare" ? renderVCompare(T) : renderVOne(T, T.versions.find((v) => v.version === VS.ver));
+  $("#main").innerHTML = `<section><h2>프롬프트 개선 · 버전별 성능 변화</h2>
+    <p class="hint">기법별 프롬프트 조각을 오류 분석으로 고쳐 가며 만든 버전입니다. 버전 폴더는 수정하지 않고 새 버전만 추가합니다(<code>ablation/prompt_versions/</code>). 성능은 개발용 데이터(오답 분석에 쓰는 데이터)에서 선정 조합 하나로 측정한 값이고, 최종 시험 결과는 측정 후 버전 탭에 추가됩니다.</p>
+    <div class="tabs" id="vt" style="margin-bottom:6px">${taskBtns}</div>
+    <div class="tabs" id="vv" style="margin-bottom:14px;flex-wrap:wrap">${verBtns}</div></section>${body}`;
+  document.querySelectorAll("#vt .tab").forEach((b) => b.onclick = () => { VS.task = b.dataset.vt; VS.ver = "compare"; renderVersions(); });
+  document.querySelectorAll("#vv .tab").forEach((b) => b.onclick = () => { VS.ver = b.dataset.vv; renderVersions(); });
+  const vc = $("#vcmb"), vs = $("#vsplit");
+  if (vc) vc.onchange = (e) => { VS.cmb = e.target.value; renderVersions(); };
+  if (vs) vs.onchange = (e) => { VS.split = e.target.value; renderVersions(); };
+  document.querySelectorAll("#vtbl tr.clickable").forEach((tr) => tr.onclick = () => { VS.ver = tr.dataset.go; renderVersions(); });
+}
+
+function renderVCompare(T) {
+  const sel = T.selected, pk = T.primary, pm = T.metrics.find((m) => m.key === pk);
+  const maxv = pm.fmt === "pct" ? 1 : 1;
+  const rows = T.versions.map((v, i) => {
+    const cur = v.dev[sel], prev = i > 0 ? T.versions.find((x) => x.version === v.parent) : null;
+    const pcur = prev ? prev.dev[sel] : null;
+    const first = T.versions[0].dev[sel];
+    const val = cur ? cur[pk] : null;
+    const bar = val === null || val === undefined ? "" : `<div class="bar" style="width:220px"><div class="ci" style="left:0;width:${Math.max(0, Math.min(100, (val / maxv) * 100))}%;background:#bcd0f7"></div></div>`;
+    const tests = Object.keys(v.test).filter((k) => typeof v.test[k] === "object");
+    const t = tests.includes(sel) ? v.test[sel] : null;
+    return `<tr class="clickable" data-go="${v.version}">
+      <td class="l"><b>${esc(v.version)}</b>${v.version === "v1" ? ' <span class="ver">원래</span>' : ""}${v.golden ? ' <span class="ver" style="background:#fef3c7;color:#92400e">골든셋 ' + esc(v.golden.label) + '</span>' : ""}</td>
+      <td>${esc(v.parent || "–")}</td><td>${v.round ?? "–"}</td>
+      <td class="l" title="${esc(v.changed.join(", "))}">${!v.parent ? "(전체)" : v.changed.length > 3 ? esc(v.changed.slice(0, 3).join(", ")) + ` 외 ${v.changed.length - 3}개` : esc(v.changed.join(", "))}</td>
+      ${T.metrics.map((m) => `<td>${cur ? vFmt(cur[m.key], m.fmt) : "–"}</td>`).join("")}
+      <td>${cur && pcur ? deltaTxt(cur[pk] - pcur[pk], pm.fmt) : "–"}</td>
+      <td>${cur && first && v.version !== "v1" ? deltaTxt(cur[pk] - first[pk], pm.fmt) : "–"}</td>
+      <td class="l">${bar}</td>
+      <td>${t ? vFmt(t.primary, pm.fmt) + `<div style="font-size:11px;color:#667085">${t.significant ? "유의" : "구분 불가"} ${deltaTxt(t.diff_vs_v1, "pct")}</div>` : "–"}</td></tr>`;
+  }).join("");
+  return `<section><h2>${esc(T.title)} · 버전별 비교 <span class="hint" style="margin:0">(개발용 데이터, 선정 조합 ${esc(sel)})</span></h2>
+    <div class="scroll"><table id="vtbl"><thead><tr><th class="l">버전</th><th>부모</th><th>라운드</th><th class="l">바뀐 조각</th>
+      ${T.metrics.map((m) => `<th>${esc(m.label)}</th>`).join("")}<th>부모 대비</th><th>원래 대비</th><th class="l">${esc(pm.label)}</th><th>최종 시험</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+    <p class="hint">행을 누르면 그 버전의 상세(변경 이유, 이전 버전과의 차이, 혼동 행렬, 조각 전체)를 봅니다. 최종 시험 열은 측정 전이면 비어 있습니다.</p></section>` + renderVClassF1(T);
+}
+
+function renderVClassF1(T) {
+  const an = (VS.an[VS.task] || {}), sel = T.selected, vers = T.versions.map((v) => v.version).filter((x) => an[x] && an[x][sel] && an[x][sel].dev);
+  if (!vers.length) return "";
+  const fm = (v) => (v === null || v === undefined ? "–" : (v * 100).toFixed(0) + "%");
+  const fields = an[vers[0]][sel].dev.fields;
+  return fields.map((f, fi) => {
+    const labs = f.per_label.filter((p) => p.support);
+    const head = `<tr><th class="l">클래스 (정답 수)</th>${vers.map((x) => `<th>${esc(x)} 재현율</th><th>${esc(x)} 정밀도</th><th>${esc(x)} F1</th>`).join("")}</tr>`;
+    const body = labs.map((p) => `<tr><td class="l">${esc(p.label)} (${p.support})</td>${vers.map((x) => {
+      const q = an[x][sel].dev.fields[fi].per_label.find((z) => z.label === p.label) || {};
+      return `<td>${fm(q.recall)}</td><td>${fm(q.precision)}</td><td><b>${fm(q.f1)}</b></td>`;
+    }).join("")}</tr>`).join("");
+    return `<section><h2>${esc(T.title)} · 클래스별 지표의 버전 변화 <span class="hint" style="margin:0">(${esc(f.name)}, 개발용 데이터, 선정 조합)</span></h2><div class="scroll"><table><thead>${head}</thead><tbody>${body}</tbody></table></div></section>`;
+  }).join("");
+}
+
+function renderVAnalysis(T, v) {
+  const an = (VS.an[VS.task] || {})[v.version];
+  if (!an) return `<section><h2>혼동 행렬과 평가 지표</h2><div class="empty">이 버전의 분석 자료가 없습니다.</div></section>`;
+  const cids = Object.keys(an);
+  if (!VS.cmb || !an[VS.cmb]) VS.cmb = an[T.selected] ? T.selected : cids[0];
+  const splits = Object.keys(an[VS.cmb]);
+  if (!an[VS.cmb][VS.split]) VS.split = splits[0];
+  const a = an[VS.cmb][VS.split], parentA = v.parent && VS.an[VS.task][v.parent] && VS.an[VS.task][v.parent][VS.cmb] ? VS.an[VS.task][v.parent][VS.cmb][VS.split] : null;
+  const fm = (x) => (x === null || x === undefined ? "–" : (x * 100).toFixed(0) + "%");
+  const mets = [...T.metrics, { key: "parse_fail", label: "형식 실패", fmt: "int" }];
+  const kp = mets.map((m) => {
+    const cur = a.metrics[m.key], pv = parentA ? parentA.metrics[m.key] : null;
+    const d = typeof cur === "number" && typeof pv === "number" && m.key !== "cost_idx" && m.key !== "parse_fail" ? deltaTxt(cur - pv, m.fmt === "pct" ? "pct" : "dec") : "";
+    return `<div class="kpi" style="padding:8px 12px"><div class="t">${esc(m.label)}${m.key === T.primary ? " ★" : ""}</div><div class="v" style="font-size:18px">${vFmt(cur, m.fmt)}</div><div style="font-size:11px">${d ? "부모 대비 " + d : ""}</div></div>`;
+  }).join("");
+  const mats = a.fields.map((f) => {
+    const head = `<tr><th>정답 \\ 예측</th>${f.columns.map((x) => `<th>${esc(x)}</th>`).join("")}<th>합계</th></tr>`;
+    const body = f.matrix.map((row, i) => {
+      const tot = row.reduce((x, y) => x + y, 0);
+      const cells = row.map((c, j) => {
+        const share = tot ? c / tot : 0, diag = i === j;
+        const bg = c === 0 ? "" : diag ? `background:rgba(31,157,85,${(0.12 + 0.5 * share).toFixed(2)})` : `background:rgba(192,57,43,${(0.12 + 0.6 * share).toFixed(2)})`;
+        return `<td class="${diag ? "diag" : ""}" style="${bg}">${c || "·"}</td>`;
+      }).join("");
+      return `<tr><td class="rowh">${esc(f.labels[i])}</td>${cells}<td>${tot}</td></tr>`;
+    }).join("");
+    const per = f.per_label.filter((p) => p.support || p.precision !== null).map((p) =>
+      `<tr><td class="l">${esc(p.label)}</td><td>${p.support}</td><td>${fm(p.recall)}</td><td>${fm(p.precision)}</td><td>${fm(p.f1)}</td></tr>`).join("");
+    return `<div class="cm-wrap"><h4>${esc(f.name)}</h4><div class="cm-side"><table class="cm"><thead>${head}</thead><tbody>${body}</tbody></table>
+      <table><thead><tr><th class="l">클래스</th><th>정답 수</th><th>재현율</th><th>정밀도</th><th>F1</th></tr></thead><tbody>${per}</tbody></table></div></div>`;
+  }).join("");
+  const opts = cids.map((c) => `<option value="${esc(c)}"${c === VS.cmb ? " selected" : ""}>${esc(c)}${c === T.selected ? " (선정 조합)" : ""}</option>`).join("");
+  const sopts = splits.map((s) => `<option value="${s}"${s === VS.split ? " selected" : ""}>${s === "dev" ? "개발용 데이터" : "최종 시험"}</option>`).join("");
+  return `<section><h2>혼동 행렬과 평가 지표</h2>
+    <div class="controls"><label>조합 <select id="vcmb">${opts}</select></label> <label>평가 데이터 <select id="vsplit">${sopts}</select></label> <span class="hint" style="margin:0">${a.n}건</span></div>
+    <div class="kpis" style="margin:10px 0 14px">${kp}</div>${mats}</section>`;
+}
+
+function renderVOne(T, v) {
+  const sel = T.selected, pk = T.primary, pm = T.metrics.find((m) => m.key === pk);
+  const parent = T.versions.find((x) => x.version === v.parent);
+  const cands = Object.keys(v.dev);
+  const devRows = cands.map((cid) => {
+    const r = v.dev[cid], pr = parent && parent.dev[cid] ? parent.dev[cid][pk] : null;
+    return `<tr${cid === sel ? ' style="background:#f0fdf4"' : ""}><td class="l name">${cid === sel ? '<span class="ver" style="background:#dcfce7;color:#166534">선정 조합</span> ' : ""}<span class="cid">${esc(cid)}</span></td>
+      ${T.metrics.map((m) => `<td>${vFmt(r[m.key], m.fmt)}</td>`).join("")}<td>${pr !== null ? deltaTxt(r[pk] - pr, pm.fmt) : "–"}</td><td>${r.n ?? "–"}</td></tr>`;
+  }).join("");
+  const testKeys = Object.keys(v.test).filter((k) => typeof v.test[k] === "object");
+  const testRows = testKeys.map((cid) => {
+    const r = v.test[cid];
+    return `<tr><td class="l name"><span class="cid">${esc(cid)}</span></td><td>${vFmt(r.acc, "pct")}</td><td>${vFmt(r.primary, pm.fmt)}</td>
+      <td>${deltaTxt(r.diff_vs_v1, "pct")} <span style="font-size:11px;color:#667085">(${(r.ci_lo * 100).toFixed(1)} ~ ${(r.ci_hi * 100).toFixed(1)})</span></td>
+      <td>${r.significant ? '<b class="up">유의</b>' : "구분 불가"}</td><td>${vFmt(r.cost_idx, "int")}</td></tr>`;
+  }).join("");
+  const diffs = Object.entries(v.diffs).map(([name, lines]) => `<details class="pv" open><summary>${esc(name)} · 이전 버전(${esc(v.parent)})과 다른 부분</summary>
+    <pre>${lines.map((l) => l.startsWith("+") ? `<span style="background:#dcfce7">${esc(l)}</span>` : l.startsWith("-") ? `<span style="background:#fee2e2">${esc(l)}</span>` : esc(l)).join("\n")}</pre></details>`).join("");
+  const pieces = Object.entries(v.pieces).map(([name, txt]) => `<details class="pv"><summary>${esc(name)} <span class="hint" style="margin:0">(${txt.length.toLocaleString()}자${v.changed.includes(name) ? " · 이 버전에서 바뀜" : ""})</span></summary><pre>${esc(txt)}</pre></details>`).join("");
+  return `<section><h2>${esc(T.title)} ${esc(v.version)}${v.version === "v1" ? " · 원래 프롬프트" : ""}</h2>
+    <p class="hint" style="margin-top:0">부모 ${esc(v.parent || "–")} · 라운드 ${v.round ?? "–"} · 만든 시각 ${esc(v.created || "")} · 바뀐 조각: ${v.changed.length ? esc(v.changed.join(", ")) : "(전체)"}</p>
+    <div class="note" style="margin:8px 0 0">${esc(v.reason)}</div>
+    ${v.golden ? `<div class="note" style="margin:8px 0 0;background:#fffbeb;border-color:#fcd34d;color:#78350f"><b>골든셋 ${esc(v.golden.label)}로 시험한 버전</b> · ${esc(v.golden.composition)} (${v.golden.n}건)<br>${esc(v.golden.status_note)}</div>` : ""}</section>
+    <section><h2>개발용 데이터 성능</h2>${cands.length ? `<div class="scroll"><table><thead><tr><th class="l">조합</th>${T.metrics.map((m) => `<th>${esc(m.label)}</th>`).join("")}<th>부모 대비 ${esc(pm.label)}</th><th>건수</th></tr></thead><tbody>${devRows}</tbody></table></div>` : '<div class="empty">측정 기록이 없습니다.</div>'}</section>
+    ${testRows ? `<section><h2>최종 시험 (한 번 측정) · 원래(v1) 대비</h2><div class="scroll"><table><thead><tr><th class="l">조합</th><th>정확도</th><th>${esc(pm.label)}</th><th>v1 대비 차이 (95% 구간, %p)</th><th>판정</th><th>비용지수</th></tr></thead><tbody>${testRows}</tbody></table></div></section>` : ""}
+    ${diffs ? `<section><h2>이전 버전과의 차이</h2>${diffs}</section>` : ""}
+    ${renderVAnalysis(T, v)}
+    <section><h2>조각 전체 (${Object.keys(v.pieces).length}개)</h2>${pieces}</section>`;
+}
+
+document.querySelectorAll("#tabs .tab").forEach((b) => b.onclick = () => {
+  document.querySelectorAll("#tabs .tab").forEach((x) => x.classList.toggle("active", x === b));
+  if (b.dataset.task === "versions") loadVersions(); else load(b.dataset.task);
 });
 const initial = new URLSearchParams(location.search).get("task");
-const startTask = ["cls", "scoring", "extract"].includes(initial) ? initial : "cls";
-document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x.dataset.task === startTask));
-load(startTask);
+const startTask = ["cls", "scoring", "extract", "versions"].includes(initial) ? initial : "cls";
+document.querySelectorAll("#tabs .tab").forEach((x) => x.classList.toggle("active", x.dataset.task === startTask));
+if (startTask === "versions") loadVersions(); else load(startTask);
 </script>
 </body>
 </html>
