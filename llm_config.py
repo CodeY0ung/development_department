@@ -11,10 +11,45 @@ import os
 import shutil
 import subprocess
 import tempfile
+import time
+from dataclasses import dataclass, replace
 from types import SimpleNamespace
 
 MODEL = "claude-haiku-5-5"
 TIMEOUT_SEC = 300
+
+
+@dataclass(frozen=True)
+class CallParams:
+    """호출 파라미터. 헤드리스 `claude -p`가 지원하는 것만 둔다.
+
+    - max_tokens: 출력 토큰 상한 (CLAUDE_CODE_MAX_OUTPUT_TOKENS)
+    - effort: 추론 강도 low|medium|high|None(기본값). 기법 비교에서는 같은 값으로 고정한다.
+    - timeout_sec: 호출 하나의 제한 시간
+    - retries: 실패(호출 오류, 구조화 출력 누락) 시 다시 시도하는 횟수
+    temperature, top_p는 헤드리스 모드가 받지 않으므로 파라미터로 두지 않는다(요청하면 오류).
+    """
+    max_tokens: int = 1024
+    effort: str | None = None
+    timeout_sec: int = 120
+    retries: int = 1
+
+
+# 과제별 호출 파라미터의 단일 출처. 다른 파일에 max_tokens 같은 값을 흩어 두지 않는다.
+TASK_PARAMS = {
+    "classify": CallParams(max_tokens=3000),
+    "score": CallParams(max_tokens=3000),
+    "extract": CallParams(max_tokens=2500),
+    "triage": CallParams(max_tokens=4000),          # 분류+점수+추출 합친 호출
+    "analyze": CallParams(max_tokens=3000),         # 연쇄(Chaining) 1단계 분석
+    "agent_step": CallParams(max_tokens=2500),      # 도구 호출 루프의 한 턴
+    "answer": CallParams(max_tokens=2500),
+    "default": CallParams(),
+}
+
+
+def params_for(task: str) -> CallParams:
+    return TASK_PARAMS.get(task, TASK_PARAMS["default"])
 
 # 헤드리스 호출을 계정 로그인으로만 하도록, 키 환경변수는 자식 프로세스에 넘기지 않는다.
 _STRIP_ENV = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")
@@ -76,10 +111,12 @@ class _Messages:
             if tool is not None:
                 cmd += ["--json-schema", json.dumps(tool["input_schema"], ensure_ascii=False)]
             env = {k: v for k, v in os.environ.items() if k not in _STRIP_ENV}
+            if kwargs.get("effort"):
+                cmd += ["--effort", kwargs["effort"]]
             if kwargs.get("max_tokens"):
                 env["CLAUDE_CODE_MAX_OUTPUT_TOKENS"] = str(kwargs["max_tokens"])
             proc = subprocess.run(cmd, input=_prompt_of(kwargs["messages"]), capture_output=True, text=True,
-                                  encoding="utf-8", timeout=TIMEOUT_SEC, cwd=_NEUTRAL_CWD, env=env)
+                                  encoding="utf-8", timeout=kwargs.get("timeout") or TIMEOUT_SEC, cwd=_NEUTRAL_CWD, env=env)
         finally:
             if sys_file:
                 try:
@@ -107,7 +144,9 @@ class _Messages:
         u = out.get("usage", {})
         # 캐시로 읽거나 만든 입력 토큰도 입력으로 센다.
         in_tok = (u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0) + u.get("cache_read_input_tokens", 0))
-        usage = SimpleNamespace(input_tokens=in_tok, output_tokens=u.get("output_tokens", 0))
+        usage = SimpleNamespace(input_tokens=in_tok, output_tokens=u.get("output_tokens", 0),
+                                cache_read_tokens=u.get("cache_read_input_tokens", 0),
+                                cache_write_tokens=u.get("cache_creation_input_tokens", 0))
         if tool is not None:
             if out.get("structured_output") is None:
                 raise RuntimeError("구조화 출력이 없습니다: " + str(out.get("result"))[:300])
@@ -117,11 +156,53 @@ class _Messages:
         return SimpleNamespace(content=[block], usage=usage, stop_reason=out.get("stop_reason"))
 
 
+@dataclass
+class LLMResult:
+    """call()의 결과. data는 schema를 줬을 때 구조화 출력(dict), 안 줬을 때 None. text는 평문 응답."""
+    data: dict | None
+    text: str
+    in_tok: int
+    out_tok: int
+    cache_read_tok: int
+    cache_write_tok: int
+    latency: float
+    stop_reason: str | None = None
+
+
 class HeadlessClient:
-    """Anthropic SDK의 `client.messages.create`와 같은 모양을 제공하는 Claude Code 헤드리스 클라이언트."""
+    """Anthropic SDK의 `client.messages.create`와 같은 모양을 제공하는 Claude Code 헤드리스 클라이언트.
+
+    `call()`은 이 프로젝트의 표준 진입점이다: 시스템 프롬프트와 유저 프롬프트를 분리해서 받고,
+    JSON Schema를 주면 구조화 출력으로 강제하며, 과제별 CallParams를 적용한다.
+    """
 
     def __init__(self):
         self.messages = _Messages()
+
+    def call(self, system: str, user: str, schema: dict | None = None, task: str = "default",
+             params: CallParams | None = None, schema_name: str = "submit") -> LLMResult:
+        p = params or params_for(task)
+        kwargs = {"model": MODEL, "max_tokens": p.max_tokens, "effort": p.effort, "timeout": p.timeout_sec,
+                  "system": system, "messages": [{"role": "user", "content": user}]}
+        if schema is not None:
+            tool = {"name": schema_name, "description": "결과를 이 스키마대로 제출한다.", "input_schema": schema}
+            kwargs.update(tools=[tool], tool_choice={"type": "tool", "name": schema_name})
+        last = None
+        for attempt in range(p.retries + 1):
+            t0 = time.time()
+            try:
+                r = self.messages.create(**kwargs)
+            except Exception as e:  # noqa: BLE001  (재시도 대상: 호출 오류, 구조화 출력 누락)
+                last = e
+                continue
+            block = r.content[0]
+            return LLMResult(
+                data=block.input if block.type == "tool_use" else None,
+                text=getattr(block, "text", "") if block.type == "text" else "",
+                in_tok=r.usage.input_tokens, out_tok=r.usage.output_tokens,
+                cache_read_tok=r.usage.cache_read_tokens, cache_write_tok=r.usage.cache_write_tokens,
+                latency=time.time() - t0, stop_reason=r.stop_reason)
+        raise RuntimeError(f"LLM 호출 실패({task}, 재시도 {p.retries}회): {last}")
 
 
 def get_client() -> HeadlessClient:
