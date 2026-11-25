@@ -31,7 +31,7 @@ CSV_DIR = os.path.join(OUT, "csv")
 CM_DIR = os.path.join(CSV_DIR, "confusion")
 os.makedirs(CM_DIR, exist_ok=True)
 
-CLS_LABELS = ["기능 오류", "성능 저하", "UI/표시", "기타"]
+CLS_LABELS = ["결함", "개선 요청", "작업"]
 SYMPTOM_LABELS = ["크래시", "응답없음", "화면오류", "연결문제", "기타"]
 OS_LABELS = ["Windows", "macOS", "Linux", "Android", "iOS", "기타", "없음"]
 PRIMARY = {"cls": "exact_set_acc", "scoring": "qwk", "extract": "acc_os_and_symptom"}
@@ -47,7 +47,16 @@ def real_grid_cids():
 DEFAULT_CIDS = real_grid_cids()
 
 
-def load_items():
+def load_items(task=None):
+    # 분류는 클래스 확장 평가셋(6개 라벨 + 빈값, 353건)을 쓴다. 앞 290건의 번호는 다른 과제의 평가셋과 같다.
+    if task == "cls" and os.path.exists(os.path.join(DATA_DIR, "labels_intent.jsonl")):  # 문의 의도(결함/개선 요청/작업) 평가셋
+        rows = [json.loads(l) for l in open(os.path.join(DATA_DIR, "bugzilla_intent.jsonl"), encoding="utf-8")]
+        multi = [json.loads(l) for l in open(os.path.join(DATA_DIR, "labels_intent.jsonl"), encoding="utf-8")]
+        return [(f"{r['summary']}\n{r['body']}", m) for r, m in zip(rows, multi)]
+    if task == "cls" and os.path.exists(os.path.join(DATA_DIR, "labels_cls_v2.jsonl")):
+        rows = [json.loads(l) for l in open(os.path.join(DATA_DIR, "bugzilla_cls_v2.jsonl"), encoding="utf-8")]
+        multi = [json.loads(l) for l in open(os.path.join(DATA_DIR, "labels_cls_v2.jsonl"), encoding="utf-8")]
+        return [(f"{r['summary']}\n{r['body']}", m) for r, m in zip(rows, multi)]
     # 확장 평가셋(250 + 보강 40)이 있으면 그것을 쓴다. 앞 250건의 번호는 같다.
     suffix = "all" if os.path.exists(os.path.join(DATA_DIR, "labels_all_multi.jsonl")) else "250"
     rows = [json.loads(l) for l in open(os.path.join(DATA_DIR, f"bugzilla_eval_{suffix}.jsonl"), encoding="utf-8")]
@@ -57,7 +66,7 @@ def load_items():
 
 # ------------------------------------------------------------ 예측
 
-BOLD = re.compile(r"\*\*(기능 오류|성능 저하|UI/표시|기타|빈값)\*\*")
+BOLD = re.compile(r"\*\*(결함|개선 요청|작업|빈값)\*\*")
 
 
 def predict_cls_multi(cfg, inquiry):

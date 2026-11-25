@@ -117,3 +117,14 @@ def version_ids(task):
 
 def version_id(task, cid):
     return version_ids(task).get(cid, "")
+
+
+def factors_from_cid(task: str, cid: str) -> dict:
+    """조합 ID에서 요인 값을 복원한다(CSV의 숫자 열을 쓰지 않아 0.0 같은 표기 문제가 없다)."""
+    import re
+    if task == "scoring" and cid == "base":
+        return {"CL": "0", "SEC": "0", "FEW": "0", "EVID": "0", "MD": "0"}
+    rx = {"cls": r"R(\d)E(\d)F(\d)M(\d)C(none|full|short)",
+          "scoring": r"CL(\d)SEC(\d)FEW(\d)EVID(\d)M(\d)",
+          "extract": r"R(\d)A(\d)F(\d)EV(\d)C(\d)M(\d)"}[task]
+    return dict(zip(FACTOR_KEYS[task], re.fullmatch(rx, cid).groups()))

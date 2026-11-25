@@ -7,14 +7,13 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-import anthropic  # noqa: E402
 from llm_config import MODEL, get_client  # noqa: E402
 
 
 _client = None
 
 
-def client() -> anthropic.Anthropic:
+def client():
     global _client
     if _client is None:
         _client = get_client()
@@ -49,6 +48,7 @@ def tool_call(system: str, user: str, tool: dict, max_tokens: int = 1024):
     return use.input, r.usage.input_tokens, r.usage.output_tokens, time.time() - t0
 
 
-def parallel(fn, items, workers: int = 24):
+def parallel(fn, items, workers: int = 0):
+    workers = workers or int(os.environ.get("EVAL_WORKERS", "24"))
     with ThreadPoolExecutor(max_workers=workers) as ex:
         return list(ex.map(fn, items))

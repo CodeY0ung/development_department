@@ -54,8 +54,8 @@ def load_store(task, cid):
     path = os.path.join(FULL, f"{task}_{cid}.json")
     if os.path.exists(path):
         return {r["idx"]: r for r in json.load(open(path, encoding="utf-8"))["rows"]}
-    old = os.path.join(OLD, f"{task}_{cid}.json")  # 250건 결과 재사용
-    if os.path.exists(old):
+    old = os.path.join(OLD, f"{task}_{cid}.json")  # 250건 결과 재사용 (분류는 라벨이 바뀌어 재사용하지 않는다)
+    if False and os.path.exists(old):  # API 키 시절 결과는 재사용하지 않는다(헤드리스로 모두 다시 측정)
         return {r["idx"]: r for r in json.load(open(old, encoding="utf-8"))["rows"]}
     return {}
 
@@ -70,7 +70,7 @@ def save_store(task, cid, store):
 def ensure(task, cfg, idx_list, items):
     """idx_list에 해당하는 응답이 없으면 호출해서 채운다."""
     store = load_store(task, cfg.cid)
-    missing = [i for i in idx_list if i not in store]
+    missing = [i for i in idx_list if i not in store or store[i].get("pred") == "ERR"]
     if missing:
         outs = parallel(lambda i: R._safe(cfg, items[i][0]), missing)
         for i, out in zip(missing, outs):

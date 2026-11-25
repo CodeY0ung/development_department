@@ -15,7 +15,7 @@ FULL = os.path.join(HERE, "results", "real_full")
 OLD = os.path.join(HERE, "results", "real")
 sys.path.insert(0, ROOT)
 
-CLS_LABELS = ["기능 오류", "성능 저하", "UI/표시", "기타", "빈값"]
+CLS_LABELS = ["결함", "개선 요청", "작업", "빈값"]
 SYMPTOM_LABELS = ["크래시", "응답없음", "화면오류", "연결문제", "기타", "없음"]
 OS_LABELS = ["Windows", "macOS", "Linux", "Android", "iOS", "기타", "없음"]
 FAIL = "실패"
@@ -23,17 +23,27 @@ FAIL = "실패"
 _cache = {}
 
 
-def _labels():
-    if "labels" not in _cache:
-        lab = "labels_all_multi.jsonl" if os.path.exists(os.path.join(DATA, "labels_all_multi.jsonl")) else "labels_250_multi.jsonl"
-        _cache["labels"] = [json.loads(l) for l in open(os.path.join(DATA, lab), encoding="utf-8")]
+def _labels(task=None):
+    use_intent = task == "cls" and os.path.exists(os.path.join(DATA, "labels_intent.jsonl"))
+    key = "cls" if task == "cls" and (use_intent or os.path.exists(os.path.join(DATA, "labels_cls_v2.jsonl"))) else "base"
+    if key not in _cache:
+        if key == "cls":
+            lf, bf = ("labels_intent.jsonl", "bugzilla_intent.jsonl") if use_intent else ("labels_cls_v2.jsonl", "bugzilla_cls_v2.jsonl")
+            labels = [json.loads(l) for l in open(os.path.join(DATA, lf), encoding="utf-8")]
+            en = {r["id"]: r["summary"] for r in (json.loads(l) for l in open(os.path.join(DATA, bf), encoding="utf-8"))}
+        else:
+            lab = "labels_all_multi.jsonl" if os.path.exists(os.path.join(DATA, "labels_all_multi.jsonl")) else "labels_250_multi.jsonl"
+            labels = [json.loads(l) for l in open(os.path.join(DATA, lab), encoding="utf-8")]
+            en = {}
         ko = {}
         for name in ("bugzilla_eval_250_ko.jsonl", "bugzilla_eval_all_ko.jsonl"):  # 뒤의 파일이 우선
             p = os.path.join(DATA, name)
             if os.path.exists(p):
                 ko.update({json.loads(l)["id"]: json.loads(l) for l in open(p, encoding="utf-8")})
-        _cache["titles"] = {m["id"]: ko.get(m["id"], {}).get("summary_ko", "") for m in _cache["labels"]}
-    return _cache["labels"], _cache["titles"]
+        # 번역이 없는 새 수집 건은 영문 제목을 쓴다.
+        titles = {m["id"]: ko.get(m["id"], {}).get("summary_ko", "") or en.get(m["id"], "") for m in labels}
+        _cache[key] = (labels, titles)
+    return _cache[key]
 
 
 def _to_score():
@@ -42,16 +52,17 @@ def _to_score():
 
 
 def load_rows(task, cid):
-    for base in (FULL, OLD):
+    for base in (FULL,):
         p = os.path.join(base, f"{task}_{cid}.json")
         if os.path.exists(p):
             return {r["idx"]: r for r in json.load(open(p, encoding="utf-8"))["rows"]}
     return {}
 
 
-def subset_idx(name, n=None):
-    n = n or len(_labels()[0])
-    screen = json.load(open(os.path.join(FULL, "screen_idx.json"), encoding="utf-8"))
+def subset_idx(name, n=None, task=None):
+    n = n or len(_labels(task)[0])
+    sfile = f"screen_idx_{task}.json" if os.path.exists(os.path.join(FULL, f"screen_idx_{task}.json")) else "screen_idx.json"
+    screen = json.load(open(os.path.join(FULL, sfile), encoding="utf-8"))
     if name == "screen":
         return screen
     if name == "holdout":
@@ -95,9 +106,9 @@ def _fields(task, r, m):
 
 
 def build(task, cid, subset="holdout", max_errors=60):
-    labels, titles = _labels()
+    labels, titles = _labels(task)
     rows = load_rows(task, cid)
-    idxs = [i for i in subset_idx(subset) if i in rows]
+    idxs = [i for i in subset_idx(subset, task=task) if i in rows]
     fields = {}
     errors = []
     for i in idxs:
@@ -134,7 +145,7 @@ def _overall_metrics(task, sub_rows):
     if not sub_rows:
         return {}
     import real_eval as R  # 평가 스크립트와 같은 계산식을 쓴다
-    items = R.load_items()
+    items = R.load_items(task)
     m = R.METRICS[task](sub_rows, items)
     m.update(R.cost_of(sub_rows))
     return {k: (None if isinstance(v, float) and v != v else v) for k, v in m.items()}
