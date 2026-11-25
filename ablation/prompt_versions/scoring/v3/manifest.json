@@ -1,0 +1,23 @@
+{
+ "task": "scoring",
+ "version": "v3",
+ "parent": "v2",
+ "round": 2,
+ "created": "2026-11-25T15:21:01",
+ "changed": [
+  "CHECKLIST",
+  "FEWSHOT",
+  "RULE_BASE"
+ ],
+ "sha256": {
+  "ROLE": "a26da1485e42ec22b78e4e69455b50c761b036ae7ac168025b9e560bbec430d2",
+  "CHECKLIST": "19fef4acb383b23b6659eca684f82bee63009308c3067beba4273bf42b3c790a",
+  "RULE_BASE": "9bc26743856128b8823f68feded2ebfeff0fbbda4a7ea87d0425f98692ca07dc",
+  "RULE_EVIDENCE": "4c5b6fd14100c5f8de705f2f611cd0056f8f4754ed22142dbd08c51e4b35a75e",
+  "SECURITY": "e49a6bba6683af02816d460b27870605b4000e472943625d8d5097de8cc2eaa7",
+  "FEWSHOT": "2069fa89581f544e81fb08d6674443a053093dfc800e3e9dc8355d34d1f5448a",
+  "OUTPUT_EVIDENCE": "5716e3aa41f93f66671a4976ce6901fd283242dcc10e917c6782e850ddb53d7f",
+  "OUTPUT_MET": "2a1adacbad3cf0ab251144f9991ba2fcab2c21ac131d9650427dc61b8d731951"
+ },
+ "reason": "DEV: v2가 과교정되어 충족 항목을 미충족으로 보는 오류가 많다(steps 15, expected 13, env 8). v2의 '애매하면 미충족'을 없애고 라벨링 가이드 기준(steps 두 단계 이상, expected 문맥상 둘 다 드러남, env 하나라도 구체적)에 맞춰 긍정 경계 사례를 보강. 변화만·수정 요청만 쓴 경우는 expected가 아니라는 v2 규칙은 유지."
+}

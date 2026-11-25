@@ -1,0 +1,8 @@
+## 예시 (Few-shot)
+
+- "Windows 11 PC에서 첨부 파일을 저장하면 앱이 꺼져요. AST-1001" → asset_id AST-1001, os Windows, symptom 크래시
+- "Linux 데스크탑에서 로그인 후 서버에 붙지 못해요." → asset_id 없음, os Linux, symptom 연결문제
+- "macOS 15에서 글꼴이 작게 보여요. AST-1002" → asset_id AST-1002, os macOS, symptom 화면오류
+- "Android 기기에서 화면이 얼어붙고 복구가 안 돼요." → asset_id 없음, os Android, symptom 응답없음
+- "iOS 17 기기에서 앱 첫 화면이 흰색으로만 보여요." → asset_id 없음, os iOS, symptom 화면오류
+- "사용법 질문이 있어요." → asset_id 없음, os 없음, symptom 없음

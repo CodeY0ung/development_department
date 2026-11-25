@@ -1,0 +1,24 @@
+{
+ "task": "cls",
+ "version": "v3",
+ "parent": "v2",
+ "round": 2,
+ "created": "2026-11-25T15:17:29",
+ "changed": [
+  "FEWSHOT",
+  "RUBRIC"
+ ],
+ "sha256": {
+  "ROLE": "499ef63f0a7137d5fe5faa74e922124709a317b3b5205cc9b0ef44b8c9f6957f",
+  "RUBRIC": "856c07fed4ab5eff3d736bd4b9abea3e0ace087767b05429bbb590652385ef10",
+  "LABEL_SIMPLE": "79b673da2274624ec8c9e56524ab7c28c273b39a2ef38c77ee2c937e1cc16a01",
+  "FEWSHOT": "28047540b49d202af878077ea09211d8bbc5a33b33992ce0bd517d106c2a7137",
+  "EMPTY": "6d5caba9d7cc3d468a73d36578b25885736cf9323c33f301708633bfdcd9d543",
+  "NATURAL_FORMAT": "e161fb81079379762dc8f89cb5a34c11f46c413e2d55749f5cbd783518ad3c18",
+  "COT_FULL": "2772600105b957324da72193787a9e312899530af80cd3b98e919e157426fae1",
+  "COT_SHORT": "04e2b5c31ff345128655591a59b1ebc627e26869212ed64340a8ecbce286439e",
+  "FINAL_EMPTY": "50b1f8ae95d1ec966e6e76e9a8f4127496a479b9e6044f81cfcac1b79dcb7969",
+  "FINAL_NO_EMPTY": "afc1d41e26b47fd2413c31675922f91fe1df458ee420a29fdab85149c7e6f5b2"
+ },
+ "reason": "DEV 오답 분석(선정 조합 36건): 작업->개선 요청 14건이 가장 많다(텔레메트리·문구·스펙 따르는 하위 구현 티켓·공용 컴포넌트 교체). 접근성 오류를 개선 요청으로 읽은 4건은 v2 루브릭이 '접근성 개선'을 개선 요청에 넣은 탓. v2 Few-shot이 루브릭과 모순되는 점 정리. 제목 신호(Port bug, wpt-sync, spike, Land strings)는 본문이 오류처럼 보여도 작업."
+}

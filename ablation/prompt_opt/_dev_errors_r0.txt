@@ -1,0 +1,192 @@
+#6 id2094994 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Use the ARM64 BCJ filter when compressing Windows and Linux aarch64 MARs
+  본문: Our Windows and Linux aarch64 MARs are compressed with no BCJ filter. `aarch64` maps to an empty list in `_BCJ_OPTIONS` in `python/mozbuild/mozbuild/repackaging/mar.py` and in `BCJ_OPTIONS` in `taskcluster/docker/funsize-update-generator/scripts/funsize.py` and `tools/update-packaging/make_incremental_zucchini.py`, while x86 and
+
+#8 id2097329 정답:작업 | CoT전체:결함 | 선정:결함
+  제목: [wpt-sync] Sync PR 65643 - WebKit export of https://bugs.webkit.org/show_bug.cgi?id=329796
+  본문: Sync web-platform-tests PR 65643 into mozilla-central (this bug is closed when the sync is complete). PR: https://github.com/web-platform-tests/wpt/pull/65643 Details from upstream follow. Youenn Fablet <[이메일]> wrote: > WebKit export of https://bugs.webkit.org/show_bug.cgi?id=329796 > > WebKit export from bug: [Safari 27\.<!----
+
+#10 id2094355 정답:개선 요청 | CoT전체:결함 | 선정:결함
+  제목: Include user region (country) to travel endpoint
+  본문: The travel widget has no way to know the user's home region, so it falls back to the region in the browser language. That region drives both the autocomplete market and which partner site a search opens on, and it often does not match where the user is (for example an Irish user on en-US or en-GB Firefox, or a Canadian user on f
+
+#12 id2096166 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Scoped view transitions part 1: pref, Element.startViewTransition() and scoped ViewTransition lifecycle
+  본문: Add dom.viewTransitions.scoped.enabled (default off), the pref-gated Element.startViewTransition() / Element.activeViewTransition / ViewTransition.transitionRoot API surface, a transition root element on ViewTransition, per-element active-transition bookkeeping on Document and skip handling for disconnected scope roots (css-view
+
+#20 id2095196 정답:개선 요청 | CoT전체:개선 요청 | 선정:결함
+  제목: We shouldn't allow speeding up live videos
+  본문: It's kind of odd to be able to speed up live videos - it works for a bit sometimes and stops (probably because we're past what's available to stream). I can see it being used, but it can appear odd as an option to have for a live stream (ideally we're at the most live point, how do we speed up something like that?) it can go eit
+
+#25 id2092580 정답:개선 요청 | CoT전체:개선 요청 | 선정:결함
+  제목: Allow more than 4 rows of Shortcuts (top sites) on the New Tab page (about:newtab)
+  본문: 1. Open a new tab (about:newtab). 2. Open New Tab settings: the gear/"Customize" button on the new tab page, or about:preferences#home → "Shortcuts". 3. With "Shortcuts" enabled, open the "Number of rows" dropdown (Ukrainian UI: "Ярлики" → "Кількість рядків"). 4. Try to select more than 4 rows. The dropdown only offers 1–4 rows,
+
+#32 id2094428 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Ensure error page actions work on GeckoView
+  본문: Currently, error pages are only designed to work on Desktop, but in bug 2094390, we're expanding them to also be used on Android. It is likely that some changes will need to be made to the error page code in places which are currently depending on Desktop-specific APIs to function correctly. If possible, we should also enable de
+
+#52 id2095323 정답:작업 | CoT전체:결함 | 선정:결함
+  제목: Port bug 2094911 - Fix port and IPv6 host parsing in the Proxy policy
+  본문: Thunderbird’s Proxy policy has the same parsing issues as Firefox. For example, [::1]:443 stores the IPv6 host with brackets and drops the explicit port 443. A proxy address without a port can silently reuse the previous port. Port the Firefox fix from bug 2094911 to Thunderbird’s ProxyPolicies.sys.mjs so IPv6 hosts are stored w
+
+#65 id2095823 정답:작업 | CoT전체:개선 요청 | 선정:개선 요청
+  제목: [spike] Browser Long press menu - Long press website preview
+  본문: Investigate a future direction for the long press contextual menu: showing a preview of the linked website on long press. Desired outcome: feasibility and options to implement.
+
+#66 id2095771 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Consider making boundsCheckLimit a compile-time constant if min == max
+  본문: The `boundsCheckLimit` in a WebAssembly memory is constant-ish in some situations today: if the memory has a known max size, then moving grows are disabled, `mappedSize` remains constant, and `boundsCheckLimit` also remains constant for the lifetime of the memory. (See [`[SMDOC] WASM Linear Memory structure`](https://searchfox.o
+
+#70 id2095763 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Tweak test parameters for a few WebTransport tests to avoid pre-existing Test-Verify issues
+  본문: test_webtransport_simple.js has a latent bug triggered by making it run the test in TestVerify mode: - The 10 sequential runs pass. The concurrent phase fails for most of its 10 instances on every platform. - http3server keeps one server-wide received_datagram: Option<Bytes> slot, and the test's /get_webtransport_datagram fetch 
+
+#92 id2076561 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Add missing policy documentation and add test to make sure all policies *are* documented
+  본문: Since the policies.yaml file was created, a few more policies have been added, which are not yet documented. Some even are documented wrongly. The purpose of this test is to add tests that ensure all policies are documented and documented correctly. FYI: The shape of the policies.yaml file will change soon and become much less c
+
+#96 id1881851 정답:결함 | CoT전체:개선 요청 | 선정:결함
+  제목: Toolbarbuttons should have a visible border in prefers-contrast/forced-colors
+  본문: Our button specs for forced-colors mode depend on buttons having a border since in Windows default HCM themes the ButtonFace and Canvas colours are quite similar. The border is required to provide correct contrast. Update the `toolbarbutton` styles to include a border (or potentially an outline) so that they can use our HCM styl
+
+#103 id2089980 정답:작업 | CoT전체:작업 | 선정:결함
+  제목: Remove the unused nsProfileLock copy constructor
+  본문: Filing as a good first bug to learn workflows. `nsProfileLock(nsProfileLock& src)` is implemented as `*this = src;`, which calls `operator=` and therefore `Unlock()` on uninitialized members. Nothing uses this constructor, so delete it (declaration in `nsProfileLock.h` and definition in `nsProfileLock.cpp`) or mark it `= delete`
+
+#114 id2095218 정답:작업 | CoT전체:결함 | 선정:작업
+  제목: updateTopSites() in urlbar browser tests leaves a pushed pref env behind for its callers
+  본문: `updateTopSites()` (`browser/components/urlbar/tests/browser/head-common.js`) toggles the Top Sites prefs with `SpecialPowers.pushPrefEnv()`. Since bug 2011291 it returns a cleanup function that pops that env, and `addTopSites()` forwards it, but only the `browser-engagementTelemetry` callers call it. About 40 callers in the oth
+
+#118 id2094120 정답:개선 요청 | CoT전체:결함 | 선정:결함
+  제목: [import passwords] The user is informed that nothing was imported
+  본문: 1. Go to Settings - Secret Settings - turn 'Enable Import Passwords' toggle ON. 2. Set a device screen lock (PIN or fingerprint). 3. Import passwords from an empty .csv file or a file with invalid login data (username without password). 4. Observe. ### Expected behavior An error message or prompt is displayed announcing the user
+
+#124 id2094837 정답:작업 | CoT전체:개선 요청 | 선정:개선 요청
+  제목: Downloads panel: Create buttons and add logic to show them behind pref and if Firefox is default
+  본문: [Tech spec](https://docs.google.com/document/d/1acvrHKpr7UbOaOx33fHh7eWpET0eDpESvrRRqcT0EiY/edit?usp=sharing) [Figma](https://www.figma.com/design/fawxeMT6gDYH9ahJJmmRdU/First-48-HNT-Onboarding?node-id=5263-100050&t=WjbjoXU8J9DoMM0l-4) - The buttons will always show assuming the pref is set to true and Firefox is not the default
+
+#128 id2094823 정답:작업 | CoT전체:작업 | 선정:결함
+  제목: Fix JSDoc type annotations that jsdoc cannot parse when running mach tb-doc
+  본문: When running `./mach tb-doc`, 186 jsdoc related errors show up, none of which prevents the build from succeeding. Example: ``` RROR: Unable to parse a tag's type expression for source file /home/kryoseu/Dev/work/thunderbird-desktop/comm/mailnews/test/resources/ MailTestUtils.sys.mjs in line 461 with tag title "param" and text "{
+
+#134 id2092602 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Consider adding px based space scale for chrome stylesheets only
+  본문: As we've been going through and tokenizing chrome stylesheets, we've been having to add a lot of stylelint ignores for px based space units. This is due to the fact that the base font size is different across platforms, so using relative units yields different spacing on different devices. See bug 2088614 for details on how we'r
+
+#138 id2094825 정답:작업 | CoT전체:개선 요청 | 선정:개선 요청
+  제목: PDF info bar: Create new moz-message-bar component with kit image as seen in figma
+  본문: [Tech spec](https://docs.google.com/document/d/1acvrHKpr7UbOaOx33fHh7eWpET0eDpESvrRRqcT0EiY/edit?usp=sharing) [Figma](https://www.figma.com/design/fawxeMT6gDYH9ahJJmmRdU/First-48-HNT-Onboarding?node-id=5255-85&t=WjbjoXU8J9DoMM0l-4) Should just need to extend moz-message-bar to show the kit image as seen in figma. The code will l
+
+#144 id2095295 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Remove unnecessary data from data.safe.bin
+  본문: I was expecting Bug 2095177 to reduce the on-disk size of data.safe.bin, but RemoteSecuritySettings deletes a OneCRL key-value pair by setting the value to `STATE_UNSET` ([here](https://searchfox.org/firefox-main/rev/ed467ab812c04500de90029785eca5493deb260a/security/manager/ssl/RemoteSecuritySettings.sys.mjs#192)). While investi
+
+#146 id2095818 정답:작업 | CoT전체:작업 | 선정:결함
+  제목: [Tab Groups] Browser Long press menu - Remove "Copy image location" from the menu items
+  본문: As part of the long press contextual menu redesign, remove the "Copy image location" item from the list of context menu candidates shown on image long presses.
+
+#150 id2077370 정답:개선 요청 | CoT전체:결함 | 선정:개선 요청
+  제목: The shortcut key commands should still be passed to the add-on, even when the focus is on the header pane
+  본문: If the focus is on the header pane of an email, the shortcut key commands will not be passed to the add-on. Would there be any problems with enabling the shortcut key commands in that case? N/A N/A
+
+#154 id2083810 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Add semantic closeness telemetry config  to Places semantic search
+  본문: In our semantic search experiments, we've struggled to find the correct distance (cosine embedding similarity) threshold for choosing content. We ideally want a dynamic ranking based on number of input chars / exact match / frecency / semantic distance. To further this we're collecting some telemetry in an experiment to understa
+
+#160 id2094996 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Set `MOZ_DISABLE_UPDATE_PROCESSING` automatically when Firefox is launched by an AI Agent
+  본문: If an AI agent launches Firefox and there are pending updates, those updates will be applied. This has the side effect of forcing an already running Firefox instance to require a restart (see Bug 1480452). Setting the `MOZ_DISABLE_UPDATE_PROCESSING` environmental will prevent any pending update from being processed; this is set 
+
+#164 id2070912 정답:개선 요청 | CoT전체:결함 | 선정:작업
+  제목: macOS: Only generic message shown for granting access to local network - Port Bug 1936468 - Add NSLocalNetworkUsageDescription to Info.plist.in
+  본문: Copy of Firefox bug https://bugzilla.mozilla.org/show_bug.cgi?id=1936468 (Set NSLocalNetworkUsageDescription in Firefox's plist). Use Thunderbird on macOS where the mail server IP is in the “local network”. Try to set up account or communicate with email server (SMTP/IMAP). The server is not reached, as the user did not grant th
+
+#168 id2093972 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Consider unifying context menu search behaviour from all omniboxes
+  본문: open in new tab cm.mov * Nightly 162.0a1 2026-11-16; * Firefox Nightly 162.0a1; * Affected platform: macOS 15, Win 11, Ubuntu 24; * Unaffected platforms: N/A; browser.search.region set to US browser.urlbar.contextmenu.featureGate is set to true Go to "Customize Toolbar" and drag the search bar to toolbar. 1. Launch Firefox and e
+
+#192 id2096617 정답:개선 요청 | CoT전체:결함 | 선정:작업
+  제목: Set the busy timeout earlier when initializing asynchronous storage connections, and record busy open failures
+  본문: Two small improvements to storage connection opening, found while investigating bug 2078521 (Places connections failing to open). 1. `Connection::RecordOpenStatus` has no case for `NS_ERROR_STORAGE_BUSY`, so a busy failure while opening is counted as `failure` in `sqlite_store.open`, even though the metric defines a `busy` label
+
+#193 id2088632 정답:작업 | CoT전체:결함 | 선정:결함
+  제목: When ML is enabled, don't add setup dynamic handling when no fields are present
+  본문: This matches the non-ML behaviour at https://searchfox.org/firefox-main/rev/28b7a7bffb5f82828143d9ad63839ad263b598be/toolkit/components/formautofill/FormAutofillChild.sys.mjs#315
+
+#194 id2095156 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Tighten codnition for sending animations for potential-anchors to compositor
+  본문: Fix in bug 2057631 is a bit conservative, and technically, anchors that nothing anchors to should have its animation sent to the compositor. That said, the effect is mostly visual, and we're looking for pretty explicit markers, so we should see how it behaves out in the field.
+
+#197 id2097330 정답:작업 | CoT전체:개선 요청 | 선정:개선 요청
+  제목: Bundle Lit into generated widget packages
+  본문: So that we can create widgets that look more consistent with the existing ones, and also allow the model to create better interactions we need to bundle lit or react as default files. Since the reusable components use lit, and react needs a built step to use JSX we should try lit first even if the model is likely more familiar w
+
+#198 id2091987 정답:작업 | CoT전체:작업 | 선정:결함
+  제목: browser_installssl.js fails when run twice in the same browser
+  본문: `toolkit/mozapps/extensions/test/browser/browser_installssl.js` fails on its second run in the same browser (mochitest-browser-chrome-repeat, test-verify) with "Should have seen the right result for an install from https://expired.example.com/ - Got +0, expected -1" and similar. The XPIs downloaded from nocert/self-signed/untrus
+
+#202 id2095454 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Run remote Android ImageReader frame timeouts on a background task queue
+  본문: The remote Android ImageReader timeout handler takes the reader monitor and makes one final attempt to acquire an image. Running it on the main thread can delay unrelated work if the monitor is contended.
+
+#224 id2076613 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Add expandAll and collapseAll functions to TreeView
+  본문: Tree expansion and collapse should be a function of the tree, not of the backing view. I'm adding expandAll/collapseAll so that I can (eventually) remove `gDBView.doCommand(Ci.nsMsgViewCommandType.expandAll)` etc..
+
+#228 id2086624 정답:개선 요청 | CoT전체:개선 요청 | 선정:결함
+  제목: Account hub: "Enter your email account password" is ambiguous
+  본문: I was adding an account to Thunderbird It prompts me for "Enter your email account password" It should have clarified whether it is asking for my SMTP or IMAP password, since in my case these are different. This could either be in the title, in a subtitle, or even in the "Authentication error" error message.
+
+#238 id2097032 정답:작업 | CoT전체:결함 | 선정:결함
+  제목: [wpt-sync] Sync PR 65647 - webrtc: derive getSenders() and getReceivers() from transceivers
+  본문: Sync web-platform-tests PR 65647 into mozilla-central (this bug is closed when the sync is complete). PR: https://github.com/web-platform-tests/wpt/pull/65647 Details from upstream follow. Philipp Hancke <[이메일]> wrote: > webrtc: derive getSenders() and getReceivers() from transceivers > > The separate sender and receiver lists w
+
+#250 id1902255 정답:결함 | CoT전체:결함 | 선정:개선 요청
+  제목: Number of messages still missing in group summary (dummy) headers
+  본문: When I sort my INBOX by date and also enable "Grouped by sort" ... ... TB versions before the UI redesign showed the number of messages in the time period "(#unread/#total)" in the separator line. Unfortunately, this has been removed in the new UI and I'm still missing it. Please bring back this feature.
+
+#258 id2079158 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Update the search messages dialog to work the same way as about:3pane's thread pane
+  본문: The search dialog is still stuck in the pre-115 days, using a XUL tree to list messages. If we update it to work the same way as the thread pane in about:3pane, we can remove a lot of code that only remains to keep the dialog alive, and it will be easier to convert the UI to use the new database.
+
+#274 id2092751 정답:개선 요청 | CoT전체:결함 | 선정:결함
+  제목: Reading the bookmarks tree is slow on large profiles because it always looks up favicons
+  본문: `PlacesUtils.promiseBookmarksTree` runs a favicon subquery for every bookmark (`moz_pages_w_icons`, `moz_icons_to_pages`, then the `moz_icons` candidates to sort by flags and width). `moz_icons` rows contain the icon data, so each candidate lands on a different page, and with the 2 MiB cache of the read-only connection almost ev
+
+#284 id2095740 정답:작업 | CoT전체:작업 | 선정:결함
+  제목: test_subresources_prompts.html times out when run twice in the same browser because its HTTP auth credentials stay cached
+  본문: `toolkit/components/prompts/test/test_subresources_prompts.html` logs in to `authenticate.sjs` on two origins in `runTestAuth` and never clears the HTTP auth cache. When the test runs a second time in the same browser (the upcoming mochitest-plain-repeat jobs), the cached credentials are sent without a 401, so no auth prompt ope
+
+#286 id2096167 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Scoped view transitions part 2: view-transition pseudo-elements on arbitrary originating elements
+  본문: Allow the ::view-transition* pseudo tree to be generated for and matched against a non-root transition root element: selector parsing/matching, UA sheet de-rooting plus contain:layout on scoped roots, :active-view-transition on scope elements, and resolving the originating element for pseudo animations. Depends on part 1.
+
+#290 id2095510 정답:개선 요청 | CoT전체:작업 | 선정:작업
+  제목: Treat curly quotation marks as nonbreaking in nsLineBreaker and improve memset behaviour
+  본문: try: https://treeherder.mozilla.org/jobs?repo=try&revision=1702c0dd8a0e92bbb03b3d6ad14090176961f32f sp3+talos perf: https://perf.compare/compare-results?baseRev=530c3bbfdb3ec1a0986a40b252414e4a2da0f4d7&baseRepo=try&newRev=048deec3faf050400f15ed5c0e1540dd9af88365&newRepo=try&framework=1&framework=13&sort=median-diff%7Casc&initial
+
+#296 id2087693 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Allow evaluating messages with local `triggerContext`, like on Desktop
+  본문: The Mobile Messaging system is heading towards a "trigger, then messaging response" system in which different navigations and actions within the app broadcast themselves ("a bookmark was added") and then the Messaging System determines if there's a message to display that fits the current context, taking into account the "trigge
+
+#298 id2086226 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Show a focus ring on the initial focus of more dialogs when opened with the keyboard
+  본문: Bug 1708261 lets `SubDialog` show a focus ring on a dialog's initial focus when the user opened it with the keyboard, but only if the opener passes the event that opened it: the `triggeringEvent` option of `SubDialog.open()`, `SubDialogManager.open()` and `TabDialogBox.open()`, or the third argument of `gDialogBox.open()`. Witho
+
+#300 id2089982 정답:작업 | CoT전체:결함 | 선정:작업
+  제목: Check the Base64Decode result when building threat entries in nsUrlClassifierUtils.cpp
+  본문: Filing as a good first bug to learn workflows. When setting the threat entries, `rv = Base64Decode(prefix, prefixBinary);` is not checked, so an invalid prefix would add an empty hash. Add `NS_ENSURE_SUCCESS(rv, rv);` like the other `Base64Decode` calls in the file. Current code: ``` nsCString prefixBinary; rv = Base64Decode(pre
+
+#306 id2092541 정답:작업 | CoT전체:개선 요청 | 선정:작업
+  제목: Port bug 2092318 - Add Authentication.DisabledSchemes enterprise policy to Thunderbird
+  본문: Port the changes from bug 2092318 to add DisabledSchemes to Thunderbird's existing Authentication enterprise policy. This option allows administrators to disable specific HTTP authentication schemes (basic, digest, ntlm, and negotiate) by setting network.http.auth.disabled-schemes. Update the policy implementation, schemas, desc
+
+#314 id2094948 정답:개선 요청 | CoT전체:개선 요청 | 선정:작업
+  제목: Enable selecting the word or link under the pointer on right-click on all channels on macOS
+  본문: Bug 1751335 made a right-click on macOS select the word or link under the pointer, like other macOS apps do. It's behind `ui.mouse.right_click.select_under_cursor`, which currently defaults to `true` on Nightly only. This bug enables it on Beta and Release as well by changing the macOS default to `true`. Other platforms keep `fa
+
+#330 id2096689 정답:작업 | CoT전체:개선 요청 | 선정:작업
+  제목: Add debug drawer for testing IPProtection GPI support
+  본문: Add these to the debug drawer on Nightly and debug builds. All of them only change what the UI shows. None changes real bandwidth or contacts the proxy or Google Play. 1. A switch that simulates every GPI (Google Play Integrity) warm-up as successful. It is off by default. 2. A control that simulates a bandwidth refill, so the b
+

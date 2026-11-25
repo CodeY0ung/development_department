@@ -1,0 +1,24 @@
+{
+ "task": "cls",
+ "version": "v4",
+ "parent": "v3",
+ "round": 3,
+ "created": "2026-11-25T15:22:40",
+ "changed": [
+  "FEWSHOT",
+  "RUBRIC"
+ ],
+ "sha256": {
+  "ROLE": "499ef63f0a7137d5fe5faa74e922124709a317b3b5205cc9b0ef44b8c9f6957f",
+  "RUBRIC": "d83c14a48da5174bab69667a53f12419e0fbcfef7e36983efc7afd43323dfae2",
+  "LABEL_SIMPLE": "79b673da2274624ec8c9e56524ab7c28c273b39a2ef38c77ee2c937e1cc16a01",
+  "FEWSHOT": "eadc8506868cadd6231a0a42532d8ee5833134d20cdb2fecc63d4c25f379fbc0",
+  "EMPTY": "6d5caba9d7cc3d468a73d36578b25885736cf9323c33f301708633bfdcd9d543",
+  "NATURAL_FORMAT": "e161fb81079379762dc8f89cb5a34c11f46c413e2d55749f5cbd783518ad3c18",
+  "COT_FULL": "2772600105b957324da72193787a9e312899530af80cd3b98e919e157426fae1",
+  "COT_SHORT": "04e2b5c31ff345128655591a59b1ebc627e26869212ed64340a8ecbce286439e",
+  "FINAL_EMPTY": "50b1f8ae95d1ec966e6e76e9a8f4127496a479b9e6044f81cfcac1b79dcb7969",
+  "FINAL_NO_EMPTY": "afc1d41e26b47fd2413c31675922f91fe1df458ee420a29fdab85149c7e6f5b2"
+ },
+ "reason": "DEV: v3의 개선 요청->작업 오답 17건. '스펙 따르는 하위 구현 티켓 = 작업' 규칙이 너무 넓었다. 스펙 링크 유무가 아니라 '사용자에게 보이는 변화인가'로 가르도록 수정하고, 보이지 않는 준비 작업만 작업으로 남김. Few-shot의 스펙 컴포넌트 예시를 보이는 기능 예시로 바꾸고 보이지 않는 스캐폴딩 예시를 추가."
+}

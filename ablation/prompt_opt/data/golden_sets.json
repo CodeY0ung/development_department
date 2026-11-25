@@ -1,0 +1,17 @@
+{
+  "note": "골든셋 = 프롬프트를 고칠 때 오답을 보지 않고, 최종 시험에서만 재는 실제 데이터. 한 번 보고 고친 골든셋은 개발용으로 편입하고 새 골든셋을 만든다.",
+  "sets": [
+    {"id": "cls-G1", "task": "cls", "label": "G1", "file": "ablation/prompt_opt/data/cls_test.jsonl", "n": 300,
+     "composition": "Bugzilla 신규 수집 300건(결함·개선 요청·작업 각 100). 정답은 Bugzilla type", "created": "2026-11-25",
+     "status": "used", "status_note": "v1·v2 비교에 사용 완료. 이후 개선 라운드의 시험용으로는 쓰지 않는다", "splits": []},
+    {"id": "cls-G2", "task": "cls", "label": "G2", "file": "ablation/prompt_opt/data/cls_test2.jsonl", "n": 300,
+     "composition": "G1·평가셋·알려진 이슈와 겹치지 않는 Bugzilla 추가 수집 300건(각 100)", "created": "2026-11-25",
+     "status": "used", "status_note": "v1·v2·v4 최종 시험에 사용(1회). 같은 시험 결과를 보고 고치면 개발용으로 편입하고 새 골든셋을 만든다", "splits": ["fresh2"]},
+    {"id": "scoring-G1", "task": "scoring", "label": "G1", "file": "ablation/data_raw (홀드아웃 홀수 번째)", "n": 98,
+     "composition": "평가셋의 홀드아웃 중 홀수 번째. 후보 선정 단계에서 한 번 쓰인 재사용 데이터(완전히 새것 아님)", "created": "2026-11-25",
+     "status": "reused", "status_note": "재사용 한계 있음. 점수 v2는 이미 이 시험에서 측정된 결과를 불러옴", "splits": ["test"]},
+    {"id": "extract-G1", "task": "extract", "label": "G1", "file": "ablation/data_raw (홀드아웃 홀수 번째)", "n": 98,
+     "composition": "평가셋의 홀드아웃 중 홀수 번째. 후보 선정 단계에서 한 번 쓰인 재사용 데이터(완전히 새것 아님)", "created": "2026-11-25",
+     "status": "reused", "status_note": "재사용 한계 있음", "splits": ["test"]}
+  ]
+}

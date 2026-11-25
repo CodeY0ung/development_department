@@ -1,0 +1,22 @@
+{
+ "task": "extract",
+ "version": "v4",
+ "parent": "v3",
+ "round": 3,
+ "created": "2026-11-25T15:22:41",
+ "changed": [
+  "RUBRIC"
+ ],
+ "sha256": {
+  "ROLE": "5456956f1950da1ecb1e3500fe9d306e38e8f04c9c84f62566e64ae86b7db0a4",
+  "FIELDS_SECTION": "5f1ccc648c1449449a0920609359e96fdbd2c245173394d3ed2c2a6ad5547677",
+  "RUBRIC": "3befa4906abfbcff8d36f3df61c6c2b0175f2864c643f995d6756ab613c45798",
+  "ABSENT": "7fb05f8f7a2a5a0240b39211a201124f39041537645b3cc880ab7340454e7000",
+  "FEWSHOT": "6dec212aec54c4a22ad9ae4ba8541c34bef5fb0012032206efb5ae80219b0da2",
+  "COT": "6080ee1b65390fea80082d57ee1b4fd090e60dfafb5cf048f19e23271693ebe6",
+  "OUTPUT_EVIDENCE": "3934782e822fcf40105cb9a31985b30655e27f983530592138cfbd7c156f5fe1",
+  "OUTPUT_FLAT": "24b9c8fed43715b368978e7499096931ab8d5e5725942b921ef44729b2f9a6c3",
+  "REASON_LINE": "5ef994d44096bcd6dca85c210276fe2149eb4c2b7d926e37f4cf0b59a8c0c854"
+ },
+ "reason": "DEV: v3 증상 오답 중 기타->화면오류 18건(v2는 화면오류->기타 8건). 화면오류 정의를 넓힌 v3가 동작·값 문제까지 끌어들임. 화면오류는 '보이는 모양 자체'의 문제로 한정하고, 클릭·포커스·호버·목록 누락·잘못된 값 같은 동작 문제는 기타임을 부정 사례로 명시."
+}
