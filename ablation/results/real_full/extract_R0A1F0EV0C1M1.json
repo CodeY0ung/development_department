@@ -3,6 +3,136 @@
  "config_id": "R0A1F0EV0C1M1",
  "rows": [
   {
+   "idx": 0,
+   "id": 1891314,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5668,
+   "out_tok": 661,
+   "latency": 9.497808456420898,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 X11 Linux x86_64이고 첨부 영상 파일명도 Linux 환경을 가리킨다 → Linux. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: 북마크 도구모음에서 탭을 폴더로 드래그할 때 시작 위치에 따라 폴더가 열리지 않아 추가가 안 되는 UI 동작 문제 → 크래시나 응답없음이 아니라 화면 표시·상호작용 오류에 가까우므로 화면오류.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 1,
+   "id": 1879104,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1967,
+   "out_tok": 905,
+   "latency": 9.551040410995483,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 특정 OS 언급 없음(Affected platforms: All, 첨부 영상만 존재) → 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: 하이라이트 Delete/Colors 서브메뉴 버튼 클릭 시 동작하지 않고, 대신 아래에 있는 하이라이트에 포커스가 잡힘 → 크래시나 응답없음(멈춤)이 아니라 클릭이 잘못된 요소로 전달되는 기능 동작 문제이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 2,
+   "id": 1880199,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2413,
+   "out_tok": 588,
+   "latency": 8.154428482055664,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 사용자의 기기나 OS를 특정하는 표현이 없고, \"모든 데스크톱 플랫폼\"과 macOS 언급은 일반적인 영향 범위일 뿐 제보자 환경이 아님 → 없음\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 고정된 탭(pinned tab)의 고정 상태가 접근성 API(Accessibility API)에 노출되지 않음. 크래시, 응답없음, 연결 문제가 아니며 화면 표시 오류라기보다 접근성 상태 정보 누락이므로 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 3,
+   "id": 1883890,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1947,
+   "out_tok": 669,
+   "latency": 8.544942617416382,
+   "raw": "{'reasoning': \"기기·OS 단서: 'Affected platforms'에 Win 10x64, Ubuntu 22, MacOS 14가 모두 나열되어 있고 특정 단일 OS로 한정되지 않아 추측하지 않고 없음으로 둔다.\\n자산 번호 단서: 'AST-숫자' 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 고대비(High Contrast) 모드에서 고정 탭의 미디어 표시기가 마우스 호버 시 보이지 않는다는 내용으로, 기대 결과가 '시각적 문제 없음'이므로 화면 표시 문제에 해당하여 화면오류로 분류한다.\", 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 4,
+   "id": 1893979,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5713,
+   "out_tok": 661,
+   "latency": 7.921687841415405,
+   "raw": "{'reasoning': '기기·OS 단서: 재현 플랫폼으로 Windows 11 x64, macOS 13.6.2, Ubuntu 22.04 x64가 모두 나열되어 있어 단일 OS를 특정할 수 없음 → 기타\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음\\n증상 단서: 기대 결과는 \"Say \\'Hola\\' to Firefox translations\" WNP 표시이나 실제로는 \"No account required...\" WNP가 표시되는 잘못된 콘텐츠 노출 → 화면오류 (크래시·응답없음·연결문제 아님)', 'asset_id': '없음', 'os': '기타', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 5,
+   "id": 1880480,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1864,
+   "out_tok": 284,
+   "latency": 6.284641981124878,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 OS나 기기 언급 없음 → 없음. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: Esc 키로 취소했는데 수정 내용이 저장됨 → 의도와 다르게 동작하는 현상이지만 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 정확히 해당하지 않아 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 6,
+   "id": 1886753,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2000,
+   "out_tok": 621,
+   "latency": 8.51675820350647,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 \"seen on macOS\"라고 명시되어 있고, 제목과 본문은 Firefox nightly 사이드바 웹익스텐션 환경을 다룬다. OS는 macOS로 추출한다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 사이드바 컨텍스트 메뉴가 깨지고, Fluent 메시지 누락으로 콘솔 경고가 발생하며, 메뉴 항목이 비거나 크래시할 수 있다고 서술된다. 실제 크래시가 관찰된 것은 아니고 예상이며, 메뉴 표시가 깨지는 문제이므로 화면오류로 분류한다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 7,
+   "id": 1889206,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 2021,
+   "out_tok": 696,
+   "latency": 8.167984008789062,
+   "raw": "{'reasoning': '기기·OS 단서: \"Nightly MacOS 126.0a1 (2024-04-02) (64-bit)\"이므로 os는 macOS다. 자산 번호 단서: 문장에 AST-숫자 형식이 없고, \"Created attachment 9394602\"는 첨부파일 ID라서 asset_id는 없음이다. 증상 단서: 편집 시 번역이 바뀌지 않고, 새로고침 후 다른 무의미한 번역이 나온다. 크래시·응답없음·연결문제 언급은 없다. 번역 기능의 동작 오류라서 네 가지 증상 중 맞는 항목이 없어 기타로 분류한다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 8,
+   "id": 1879655,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1995,
+   "out_tok": 566,
+   "latency": 7.077681064605713,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 운영체제나 기기 정보가 없음(Firefox Shopping 사이드바, searchfox 링크만 있음) → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 만족도 설문의 라디오 버튼에 name 속성이 없고 radiogroup/fieldset 컨테이너가 없어, 각 버튼이 Tab으로 개별 포커스를 받음. 접근성(키보드 탐색, 화살표 키 그룹 이동) 문제이며 크래시, 응답없음, 화면 깨짐, 연결 문제 중 어디에도 정확히 맞지 않아 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 9,
+   "id": 1874693,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1847,
+   "out_tok": 573,
+   "latency": 6.876883029937744,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 OS나 기기 정보가 없음 (실행 환경의 Windows는 제보 내용이 아니므로 사용하지 않음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: \"The favicon is flickering\" (파비콘이 깜빡임), 기대 결과는 \"Not so\" → 화면 표시 이상이므로 화면오류\\n나머지 항목: os는 명시되지 않아 없음, asset_id는 형식이 없어 없음, symptom은 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
    "idx": 10,
    "id": 1874599,
    "pred": {
@@ -10,10 +140,23 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1326,
-   "out_tok": 344,
-   "latency": 2.256092071533203,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Linux, Android, iOS 등 OS나 기기 언급이 없음 (Firefox 및 Multi-Account Containers 애드온만 언급) → 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: 외부 앱에서 연 링크가 \"Always Open This Site In...\" 설정을 무시하고 컨테이너(Work)로 열리는 잘못된 동작이 발생함. 크래시, 응답없음, 화면 깨짐, 연결 실패가 아니라 동작/설정 오동작이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1926,
+   "out_tok": 525,
+   "latency": 6.0610997676849365,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음(Firefox와 Multi Account Container 애드온만 언급) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 외부 앱에서 연 링크가 \"Always Open This Site In...\" 설정을 무시하고 컨테이너(Work)로 열림. 크래시, 응답없음, 화면 깨짐, 연결 실패가 아닌 라우팅 동작 오류이므로 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 11,
+   "id": 1879815,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2054,
+   "out_tok": 554,
+   "latency": 7.767651796340942,
+   "raw": "{'reasoning': '기기·OS 단서: \"orange on Ubuntu\"이라는 언급이 있어 OS는 Linux로 판단한다. 자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음. 증상 단서: 다크 모드에서 체크박스/라디오 테두리가 검은색이라 대비가 낮고, 시스템 색상이 사용되어 테마 색상과 맞지 않는다는 시각적 표시 문제이므로 화면오류. 크래시, 응답없음, 연결문제에 해당하는 내용은 없다.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
   },
   {
    "idx": 12,
@@ -23,10 +166,36 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1485,
-   "out_tok": 277,
-   "latency": 1.8571417331695557,
-   "raw": "{'reasoning': '기기/OS 단서: \"Tested platforms\"에 \"All\"로만 적혀 있고 특정 OS 명시 없음 → 없음. 자산 번호 단서: AST-숫자 형식 없음 (첨부 파일 \"Screen Shot...\"과 Bugzilla 첨부 ID만 있음) → 없음. 증상 단서: 재시작 후 top sites의 이름과 아이콘이 불일치 (순서 오류/화면 표시 문제) → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 2526,
+   "out_tok": 632,
+   "latency": 8.142356395721436,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS가 명시되어 있지 않음. 첨부 파일명(\"Screen Shot ... PM\")은 macOS 스크린샷 명명 방식과 비슷하지만 본문에 OS를 밝힌 내용이 없으므로 추측하지 않고 없음 처리. 자산 번호 단서: AST-숫자 형식의 자산 번호가 없음(첨부 ID 9399163은 AST 형식이 아님). 증상 단서: 재시작 후 Top Sites의 이름과 아이콘이 서로 맞지 않음, 즉 표시가 잘못 나오는 화면 오류로 판단. 크래시나 응답없음, 연결 문제 언급은 없음.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 13,
+   "id": 1886023,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1941,
+   "out_tok": 604,
+   "latency": 8.075809001922607,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 Windows, macOS, Linux, Android, iOS 등 OS 언급이 없음. Firefox 실행만 언급되어 OS는 없음으로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음. asset_id는 없음.\\n증상 단서: 종료 시 DumpLeakedURLs 소멸자에서 URL 누출(leaked URL) 로그가 찍힘. 크래시, 응답없음, 화면 오류, 연결 문제는 언급되지 않았고, 메모리/리소스 누출 로그에 해당하므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 14,
+   "id": 1884094,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2133,
+   "out_tok": 528,
+   "latency": 6.791377544403076,
+   "raw": "{'reasoning': '기기·OS 단서: \"Tested platforms\"에 macOS 14.3, Windows 11, Ubuntu 22가 모두 적혀 있어 단일 OS를 특정할 수 없음 → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 주소창에 Bookmarks/Tabs/History 제안 결과가 표시되지 않음(결과 미표시) → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 15,
@@ -36,10 +205,88 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1337,
-   "out_tok": 234,
-   "latency": 2.304155111312866,
-   "raw": "{'reasoning': '기기·OS 단서: \"All\" platforms로만 기재, 특정 OS 명시 없음 → os는 없음. 자산 번호 단서: AST-숫자 형식 없음 → asset_id는 없음. 증상 단서: \"highlight element jumps across the PDF\" (요소가 위치를 벗어나 튀는 현상) → 화면오류로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1937,
+   "out_tok": 569,
+   "latency": 8.996834516525269,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: All\"은 특정 OS를 지정하지 않으며, 사용 기기나 OS가 명시되지 않았으므로 추측하지 않고 없음으로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 회전된 PDF에서 Highlight 요소의 두께를 바꾸면 요소가 위치를 벗어나 튀는(jumps) 현상으로, 표시 위치가 잘못 나타나는 화면 오류에 해당한다. 크래시나 응답없음, 연결 문제는 언급되지 않았다.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 16,
+   "id": 1889374,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2022,
+   "out_tok": 898,
+   "latency": 9.808061838150024,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 \"Affected platforms: Windows 10x64, Ubuntu 22\"와 \"Unaffected platforms: macOS 12\"가 있으나 단일 제보 기기를 특정하지 않고 여러 OS가 언급되어 있어 하나로 확정할 수 없음 → 없음. 자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: 탭에 빠르게 호버할 때 아래 요소(URL 바 요소)가 잠깐 보였다 사라지는 깜빡임 현상으로, 크래시·응답없음·연결 문제가 아니라 표시가 잘못 그려지는 화면 오류에 해당.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 17,
+   "id": 1879270,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5601,
+   "out_tok": 763,
+   "latency": 9.282122135162354,
+   "raw": "{'reasoning': '기기·OS 단서: 영향받는 플랫폼으로 Windows 11 x64, Ubuntu 22가 명시되고 macOS는 간헐적으로 발생한다고 적혀 있다. 정상 동작은 Windows 10으로 보고되었다. 여러 OS가 언급되지만 영향받는 플랫폼 목록에서 먼저 나온 Windows를 선택한다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: 탭 호버 미리보기가 보이지 않고 빈 화면(blank)으로 나타난다고 기술되어 있다. 프로그램이 종료되거나 멈추는 내용은 없으므로 화면오류로 분류한다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 18,
+   "id": 1874663,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2129,
+   "out_tok": 408,
+   "latency": 5.903998613357544,
+   "raw": "{'reasoning': '기기·OS 단서: \"Windows 10 x64\" 명시, 따라서 os는 Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음, 따라서 asset_id는 없음.\\n증상 단서: \"Save\" 버튼의 텍스트가 보이지 않고 hover 효과가 없음, 즉 표시·시각 요소 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 19,
+   "id": 1875831,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1884,
+   "out_tok": 463,
+   "latency": 7.018920421600342,
+   "raw": "{'reasoning': '기기·OS 단서: \"In Nightly on macOS\"라고 명시되어 있어 os는 macOS. 자산 번호 단서: 문장에 AST-숫자 형식이 없으므로 asset_id는 없음. 증상 단서: 탭 미리보기 카드가 뜨면 해당 창이 다른 창들 위로 올라와 창 순서가 바뀐다는 내용으로, 크래시나 응답없음, 연결문제는 아니고 창 z-order가 잘못 표시되는 화면 동작 오류이므로 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 20,
+   "id": 1881219,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5660,
+   "out_tok": 654,
+   "latency": 9.861644744873047,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 특정 기기나 OS 정보가 없고, \"Affected platforms: All\"은 영향 범위이지 제보자의 환경이 아니므로 os는 없음으로 둔다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 asset_id는 없음.\\n증상 단서: Highlight 도구 사용 후 Thickness 레벨이 잠겨 편집할 수 없는 상태가 유지됨. 크래시, 응답없음, 연결 문제는 언급되지 않았고, UI 컨트롤의 활성/비활성 상태 오류이므로 화면오류로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 21,
+   "id": 1894542,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5714,
+   "out_tok": 588,
+   "latency": 8.266738414764404,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 사용자의 OS 언급이 없음(Firefox 테마 Dark/Alpenglow만 언급, 첨부는 스크린샷). 추측하지 않으므로 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: textarea 크기 조절 핸들(///)이 배경과 대비가 부족해 식별하기 어렵고, 조작 가능한 요소인지 불분명하다는 표시(렌더링) 문제 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 22,
@@ -49,10 +296,36 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1269,
-   "out_tok": 312,
-   "latency": 2.424997091293335,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 OS나 기기 정보 없음 (Android, iOS, Windows 등 언급 없음) -> 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 -> 없음. 증상 단서: \"No engagement event is registered\" (engagement 이벤트가 기록되지 않음)과 search submit 이벤트가 잘못 캐시되는 문제는 이벤트 추적 오류로, 크래시·응답없음·화면오류·연결문제 어디에도 해당하지 않음 -> 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1869,
+   "out_tok": 548,
+   "latency": 7.351135015487671,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 검색 제출 이벤트가 잘못 캐시되어 engagement 이벤트가 등록되지 않음(기대값: non_ads_link로 등록). 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 해당하지 않는 이벤트 추적 로직 결함이므로 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 23,
+   "id": 1886964,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5561,
+   "out_tok": 873,
+   "latency": 9.05242395401001,
+   "raw": "{'reasoning': '기기·OS 단서: 보고서에 OS를 직접 명시한 문장은 없고 \"Affected platforms: ALL\"로만 적혀 있다. NVDA는 Windows 전용 스크린 리더이지만 OS를 명시하지 않았으므로 추측하지 않고 없음으로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 마우스를 Highlight 플로팅 버튼 위에 올렸을 때 NVDA가 버튼을 읽어주지 않는다는 내용으로, 충돌이나 응답 없음, 화면 깨짐, 연결 문제가 아니라 스크린 리더 접근성 문제이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 24,
+   "id": 1893871,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5570,
+   "out_tok": 791,
+   "latency": 9.432896375656128,
+   "raw": "{'reasoning': '기기·OS 단서: 제보에 OS 언급 없음(Chrome 비교만 있음), 추측하지 않고 없음 처리. 자산 번호 단서: AST-숫자 형식 문구 없음, 없음 처리. 증상 단서: 주소창에서 부분 선택 시 프로토콜(https://)까지 선택에 포함되어 잘못된 선택 영역이 표시됨, 화면 표시 동작 오류이므로 화면오류로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 25,
@@ -60,12 +333,142 @@
    "pred": {
     "asset_id": "없음",
     "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1915,
+   "out_tok": 337,
+   "latency": 6.3250346183776855,
+   "raw": "{'reasoning': '기기·OS 단서: \"User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64...) Firefox/121.0\" → Windows. 자산 번호 단서: AST-숫자 형식 문구 없음 → 없음. 증상 단서: 알림 권한을 차단했는데도 사이트가 알림 허용 요청을 계속 표시함 → 화면오류 계열로 볼 수 있으나 크래시/응답없음/연결문제에 해당하지 않음. 가장 가까운 항목은 화면오류(의도와 다른 권한 팝업 표시).', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 26,
+   "id": 1884322,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
     "symptom": "기타"
    },
-   "in_tok": 1315,
-   "out_tok": 320,
-   "latency": 2.2731971740722656,
-   "raw": "{'reasoning': '기기·OS 단서: \"User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64...)\" 및 Firefox 사용 언급으로 Windows. 자산 번호 단서: AST-숫자 형식 문자열 없음 (첨부 파일명 firefox-autodoc.se.png는 자산 번호가 아님). 증상 단서: 알림 차단 설정에도 알림 허용 요청 팝업이 계속 뜸. 크래시·응답없음·화면오류·연결문제에 해당하지 않으며 기능 동작 오류에 해당하므로 기타.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+   "in_tok": 1998,
+   "out_tok": 792,
+   "latency": 8.498404741287231,
+   "raw": "{'reasoning': '기기·OS 단서: \"Tested platforms\"에 Ubuntu 22.04, macOS 13.6.4, Windows 10이 모두 명시되어 있어 단일 OS를 特定할 수 없으므로 복수 플랫폼으로 보고 기타로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: Firefox View의 Open Tabs 목록에서 Tab/화살표 키로 이동할 때 미디어 음소거가 토글되는 현상으로, 크래시·응답없음·연결문제·화면 깨짐이 아닌 의도치 않은 동작이므로 기타.', 'asset_id': '없음', 'os': '기타', 'symptom': '기타'}"
+  },
+  {
+   "idx": 27,
+   "id": 1874013,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2332,
+   "out_tok": 733,
+   "latency": 9.32731556892395,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 \"Mozilla/5.0 (X11; Linux x86_64) ... Firefox/115.0\"이므로 OS는 Linux. 다른 뷰어(Acrobat, GIMP, evince, Chromium) 언급은 OS 단서가 아님.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음(첨부 파일명 go_res_el_nl_9.pdf는 자산 번호가 아님) → 없음.\\n증상 단서: Firefox에서 일부 텍스트가 180도 뒤집혀 잘못된 위치에 렌더링됨(화면 표시 오류), 렌더링에 약 10초 소요(속도 저하, 응답 중단이나 크래시는 아님). 주된 증상은 화면오류.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 28,
+   "id": 1891931,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5626,
+   "out_tok": 614,
+   "latency": 9.129826307296753,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS 명시 없음 (Firefox Nightly, ctrl+l/ctrl+c 단축키만 언급되어 OS를 단정할 수 없음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 주소창에 붙여넣은 URL의 일부(https:, 도메인 일부, 쿼리 일부)가 잘못 회색으로 강조 표시되는 표시 문제 → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 29,
+   "id": 1879559,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1807,
+   "out_tok": 668,
+   "latency": 8.563997745513916,
+   "raw": "{'reasoning': '기기·OS 단서: \"HCM(고대비 모드)\"이라는 언급은 있으나 OS를 명시하지 않았으므로 추측하지 않고 없음으로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: PDF에서 텍스트 선택 영역이 거의 보이지 않는 표시 문제이므로 화면오류에 해당하며, 크래시·응답없음·연결문제 언급은 없다.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 30,
+   "id": 1889837,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2129,
+   "out_tok": 532,
+   "latency": 7.918755769729614,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 언급이 없고 첨부는 스크린샷(missing-error-message.png)뿐이므로 os는 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 asset_id는 없음.\\n증상 단서: 오류 콜아웃에 오류 메시지가 표시되지 않음(에러 문자열이 존재하지 않는 ID로 설정되어 빈 메시지로 보임). 크래시나 응답없음이 아닌 화면 표시 오류이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 31,
+   "id": 1886427,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2014,
+   "out_tok": 362,
+   "latency": 7.361746549606323,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: MacOs\", \"Enable Voice Over\" → macOS\\n자산 번호 단서: 문장에 AST-숫자 형식이 없음 → 없음\\n증상 단서: \"Voice Over frame displayed when reaching a Highlighted text is a lot bigger\" → 포커스 프레임 크기가 하이라이트 텍스트와 맞지 않는 화면 표시 문제 → 화면오류', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 33,
+   "id": 1893062,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5414,
+   "out_tok": 506,
+   "latency": 8.592104434967041,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 없음 → 없음\\n증상 단서: Tab 키 탐색 시 SelectTranslationsPanel 설정 버튼이 건너뛰어짐(키보드 접근성 문제). 크래시·응답없음·연결문제·화면 깨짐이 아닌 포커스 순서 문제이므로 기타\\n결론: asset_id 없음, os 없음, symptom 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 34,
+   "id": 1884970,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1960,
+   "out_tok": 756,
+   "latency": 9.193012714385986,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 특정 OS나 기기 정보가 없음(Firefox 소스 링크와 터치·음성인식·스위치 제어 언급만 있음), 따라서 os는 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음, 따라서 asset_id는 없음.\\n증상 단서: 닫기 버튼이 접근성 API에 노출되지 않고, 이름(label)과 button 역할이 없음. 충돌·응답없음·화면 깨짐·연결 문제가 아니라 접근성 시맨틱 누락이므로 열거값 중 가장 가까운 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 35,
+   "id": 1884172,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1800,
+   "out_tok": 484,
+   "latency": 7.088992595672607,
+   "raw": "{'reasoning': '기기·OS 단서: \"my Mac\"이라는 명시적 언급이 있어 macOS. Windows에서는 동작한다는 언급은 있지만 사용자의 기기는 Mac이다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: Firefox 스크린샷 도구로 찍은 이미지를 Slack에 붙여넣을 수 없다는 내용. 크래시, 응답없음, 화면오류, 연결문제 어디에도 정확히 맞지 않으므로 기타.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 36,
+   "id": 1883717,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2125,
+   "out_tok": 666,
+   "latency": 9.114908456802368,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: macOS 13, macOS 14\", \"MacBook Pro 16-inch, 2019\", 그리고 Windows 10/Ubuntu는 정상이라고 명시되어 있으므로 OS는 macOS다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음이다.\\n증상 단서: Screenshots 컴포넌트에서 스크린샷의 픽셀 수 표시가 실제 해상도와 다르게 나오는 잘못된 표시 값 문제다. 크래시, 응답없음, 연결문제는 아니고 화면에 표시되는 값이 잘못된 것이므로 화면오류로 분류한다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
   },
   {
    "idx": 37,
@@ -75,10 +478,23 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1370,
-   "out_tok": 352,
-   "latency": 2.0659830570220947,
-   "raw": "{'reasoning': '기기/OS 단서: 명시된 OS나 기기 정보 없음 (Rust, Sync, neqo, h3 등 기술 용어만 있고 Windows/macOS/Android 등 특정 플랫폼 언급 없음) → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 로그 레벨이 Debug로 설정되어 Rust 로깅이 과도해지고 neqo가 패킷마다 로그를 포맷해 CPU 사용량이 증가함. 크래시, 응답없음, 화면 오류, 연결 문제는 아님. 성능 저하 문제이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1970,
+   "out_tok": 605,
+   "latency": 7.150702953338623,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 사용자의 기기나 OS를 명시한 내용이 없고 \"all builds\"라는 표현만 있어 OS는 특정할 수 없음 → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: Sync 로그 레벨이 Debug로 설정되어 Rust log max_level이 전역으로 바뀌고, neqo가 패킷마다 로그를 포맷해 socket thread CPU 시간이 약 10% 늘어난다는 성능 문제. 크래시·응답없음·화면오류·연결 끊김 중 어느 것에도 해당하지 않으므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 38,
+   "id": 1887739,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "연결문제"
+   },
+   "in_tok": 2080,
+   "out_tok": 748,
+   "latency": 7.950917482376099,
+   "raw": "{'reasoning': '기기·OS 단서: 문서에 OS가 명시되지 않음. 콘솔 로그가 Firefox(FxAccounts) 것이지만 OS 정보는 없으므로 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 외부 비밀번호 변경 후 OAuth 흐름으로 계정 재연결이 실패함. 세션 토큰을 얻지 못해 INVALID_STATE 오류 발생. 크래시나 응답없음, 화면 오류는 언급되지 않았으며, 계정 연결 실패이므로 연결문제로 분류.\\n참고: 추적 버그 여부에 대한 질문은 이 추출 작업의 범위 밖이므로 답하지 않음.', 'asset_id': '없음', 'os': '없음', 'symptom': '연결문제'}"
   },
   {
    "idx": 39,
@@ -88,10 +504,10 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1245,
-   "out_tok": 263,
-   "latency": 1.8410911560058594,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 OS 없음 (Firefox 탭, 마우스 휠/트랙패드 언급만 있음) → 없음. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: 카드 미리보기 표시 중 탭 목록 스크롤 불가, 스크롤이 전혀 일어나지 않음 → 화면 동작 문제이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1845,
+   "out_tok": 299,
+   "latency": 7.564052104949951,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 Windows, macOS 등 OS 언급 없음 (마우스 휠/트랙패드 언급만 있음) → 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: 카드 미리보기 표시 중 탭 목록 스크롤이 안 됨, 실제 결과 \"스크롤이 일어나지 않음\" → 화면오류 (스크롤 동작 오류).', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 40,
@@ -101,10 +517,36 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1212,
-   "out_tok": 289,
-   "latency": 2.1770248413085938,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 OS나 기기 정보 없음 (Firefox urlbar 날씨 레이아웃 CSS 이슈) → os는 없음. 자산 번호 단서: AST-숫자 형식 없음 (Bug 1851481은 버그 번호이지 자산 번호가 아님) → asset_id는 없음. 증상 단서: 날씨 current conditions 박스가 세로 가운데 정렬되지 않음 → 화면 레이아웃 문제이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1812,
+   "out_tok": 470,
+   "latency": 7.480270147323608,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (Bug 1851481, 스크린샷 첨부만 언급) → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 없음. \"Created attachment 9377830\"은 첨부파일 ID일 뿐 자산 번호가 아니므로 → 없음.\\n증상 단서: 날씨 현재 상태 박스가 세로 중앙 정렬되지 않음 (레이아웃/표시 문제) → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 41,
+   "id": 1891100,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1964,
+   "out_tok": 815,
+   "latency": 8.309637784957886,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: Skylight 브랜치 스크린샷 링크가 존재하지 않을 수 있는 Experimenter 페이지 앵커로 연결되고, 깨진 경우 페이지 최상단으로 이동해 사용자에게 혼란을 줌 → 화면 이동 결과가 잘못 표시되는 화면오류로 분류\\n나머지 항목: 크래시, 응답없음, 연결문제에 해당하는 단서 없음. 요청하신 Experimenter 티켓 작성은 이 추출 작업의 범위 밖이므로 수행하지 않음.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 42,
+   "id": 1879345,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2065,
+   "out_tok": 599,
+   "latency": 8.729326963424683,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 특정 OS 명시 없음. \"Affected platforms: All\"은 전체 플랫폼 영향 범위일 뿐 제보자의 기기·OS가 아니므로 추측하지 않고 없음 처리.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 탭 호버 미리보기에 메인 도메인만 표시되어야 하는데 전체 URL과 파라미터가 표시됨 → 표시 내용이 잘못 나오는 화면 오류. 크래시·응답없음·연결문제 단서는 없음.\\n결론: asset_id 없음, os 없음, symptom 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 44,
@@ -114,10 +556,10 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1207,
-   "out_tok": 267,
-   "latency": 2.0205395221710205,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 (migration wizard 링크 동작 문제만 언급) -> 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 -> 없음. 증상 단서: 링크가 현재 탭에서 열림(target=\"_blank\" 누락 문제)으로, 크래시/응답없음/화면오류/연결문제 어디에도 해당하지 않아 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1807,
+   "out_tok": 627,
+   "latency": 7.464511394500732,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 기기나 OS에 대한 언급이 없다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없다.\\n증상 단서: 마이그레이션 마법사의 Extensions 섹션 링크(\"support-text deemphasized-text\")가 현재 탭에서 열리는 링크 동작 문제로, 크래시·응답없음·연결 문제가 아니며 화면 표시 오류라기보다 링크 타깃 동작 오류이므로 기타에 해당한다.\\n나머지 항목: OS와 asset_id는 명시되지 않았으므로 없음으로 둔다.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 45,
@@ -127,10 +569,88 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1249,
-   "out_tok": 270,
-   "latency": 2.239123821258545,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 OS나 기기 정보 없음 → os는 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 → asset_id는 없음. 증상 단서: 캐럿 위치가 잘못됨(위로 이동 시 줄 시작으로 이동) → 크래시나 응답없음, 연결문제가 아닌 화면에 표시되는 위치 오류이므로 화면오류로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1849,
+   "out_tok": 638,
+   "latency": 8.739336490631104,
+   "raw": "{'reasoning': '기기·OS 단서: 보고서 본문에 OS나 기기 정보가 없음 (환경의 Windows는 보고서 내용이 아니므로 사용하지 않음) → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 캐럿 브라우징 모드에서 하이라이트된 텍스트 위로 캐럿을 이동할 때 캐럿이 줄 중간이 아닌 줄 시작 위치에 놓임. 기능 동작이 잘못 표시되는 화면/커서 위치 오류로 판단 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 46,
+   "id": 1881746,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2073,
+   "out_tok": 729,
+   "latency": 8.574904918670654,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: macOS\", \"Enable Voice Over\" 조건이 명시되어 있으므로 os는 macOS다. 자산 번호 단서: 문장에 AST-숫자 형식의 번호가 없으므로 asset_id는 없음이다. 증상 단서: VoiceOver 포커스가 PDF 본문보다 하이라이트 영역을 먼저 읽고 문서 끝까지 진행한 뒤 첫 줄로 돌아가는 포커스 순서 문제다. 크래시, 응답없음, 연결문제는 해당하지 않는다. 화면 표시 및 UI 접근성 동작 오류에 가장 가까워 화면오류로 분류한다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 47,
+   "id": 1894166,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1893,
+   "out_tok": 583,
+   "latency": 5.515742540359497,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 \"X11; Linux x86_64\"이고 Firefox 124.0이므로 OS는 Linux.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: 로컬 PDF 탭 제목에서 마지막 # 뒤의 텍스트만 표시됨(one#two#three.pdf 대신 three.pdf). 크래시나 응답없음, 연결 문제는 없고 표시되는 제목이 잘못된 화면 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 48,
+   "id": 1881963,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2020,
+   "out_tok": 313,
+   "latency": 4.705202579498291,
+   "raw": "{'reasoning': '기기/OS 단서: User Agent에 Windows NT 10.0, Win64 명시 → os는 Windows. 자산 번호 단서: AST-숫자 형식 문자열 없음 → asset_id 없음. 증상 단서: 북마크 툴바가 페이지 이동 시 사라짐/숨겨짐(항상 표시 체크에도 불구) → 화면 요소가 의도와 다르게 표시되는 화면오류로 분류. 크래시나 응답없음, 연결 문제는 언급되지 않음.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 49,
+   "id": 1884232,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1820,
+   "out_tok": 460,
+   "latency": 4.517542362213135,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되지 않음(첨부 스크린샷 파일명만 있음) → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: urlbar 결과 해제 후 표시되는 dismissal acknowledgment tip의 하단 패딩이 상단 패딩과 불균형함. 기능 실패나 크래시가 아닌 레이아웃/여백 시각 문제 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 50,
+   "id": 1875509,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1918,
+   "out_tok": 495,
+   "latency": 4.660973310470581,
+   "raw": "{'reasoning': '기기·OS 단서: \"Android\", \"Fenix\", \"GeckoView Example\" 언급 → Android.\\n자산 번호 단서: AST-숫자 형식 없음 → 없음.\\n증상 단서: 로그에 TypeError(\"can\\'t access property kiosk\", lazy.BrowserHandler is undefined) 발생, TranslationsParent.sys.mjs 463행. 이로 인해 GeckoView가 TranslationsParent:OfferTranslation 메시지를 수신하지 못함. 크래시·응답없음·화면 오류·연결 문제라고 명시되지 않음 → 기타.', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 51,
+   "id": 1879113,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1961,
+   "out_tok": 522,
+   "latency": 4.777281284332275,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: All\"은 특정 OS를 명시하지 않으므로 추측하지 않고 없음으로 둔다. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음. 증상 단서: 회전된 PDF에서 Free Highlight 요소의 툴팁이 잘못 표시된다는 내용이므로 표시 오류에 해당하며, 크래시나 응답없음, 연결문제는 언급되지 않았다. 따라서 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 52,
@@ -140,10 +660,49 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1622,
-   "out_tok": 300,
-   "latency": 1.7934467792510986,
-   "raw": "{'reasoning': '기기·OS 단서: \"Windows 10x64, Windows 11 x64, macOS 13.6, Ubuntu 22.4\" 등 여러 OS가 언급되어 단일 OS로 특정할 수 없음. 제보의 대표 플랫폼이 하나로 명시되지 않으므로 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: \"feature callout is only partially displayed\" 즉 화면이 일부만 표시됨 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 2222,
+   "out_tok": 764,
+   "latency": 6.6359758377075195,
+   "raw": "{'reasoning': '기기·OS 단서: 영향받는 플랫폼으로 Windows 10x64, Windows 11 x64, macOS 13.6, Ubuntu 22.4가 나열되어 있으나 특정 단일 기기를 지목하지 않으므로 OS를 하나로 확정할 수 없음 → 없음\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음\\n증상 단서: 새 탭에서 \"Recommended Add-ons - Staff Pick\" 기능 안내(callout)가 일부만 표시됨(Actual result: only partially displayed) → 화면오류\\n나머지 항목: asset_id는 없음, os는 여러 플랫폼이 나열되어 단일 값으로 특정할 수 없어 없음, symptom은 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 53,
+   "id": 1889606,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2121,
+   "out_tok": 808,
+   "latency": 8.729326963424683,
+   "raw": "{'reasoning': '기기·OS 단서: Windows 10x64, Ubuntu 23, macOS 12가 모두 테스트 대상으로 나열되어 있으나, 증상이 특정 OS에서만 발생했다는 명시가 없어 단일 OS로 특정할 수 없음. 자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음. 증상 단서: 탭 미리보기가 500ms 지연 없이 즉시 표시되는 타이밍 문제이며, 크래시·응답없음·연결문제는 아님. 명확한 카테고리가 없어 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 54,
+   "id": 1883678,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1973,
+   "out_tok": 703,
+   "latency": 6.036323070526123,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS가 명시되지 않음. \"Firefox Nightly\"는 브라우저이지 OS가 아니므로 os는 없음으로 둔다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → asset_id는 없음.\\n증상 단서: 웹 콘텐츠가 Screenshots 컴포넌트 이벤트(Close, Copy, Download 등)를 관찰·발생시켜 클립보드와 다운로드 폴더를 변경할 수 있는 보안 문제. 크래시, 응답없음, 화면 오류, 연결 문제가 아니므로 기타.\\n나머지 항목: 위 근거에 따라 os는 없음, symptom은 기타로 채움.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 55,
+   "id": 1892904,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "연결문제"
+   },
+   "in_tok": 1891,
+   "out_tok": 461,
+   "latency": 5.455696105957031,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 Macintosh; Intel Mac OS X 10.15, Firefox 125.0 이므로 macOS.\\n자산 번호 단서: 문의에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: 비밀번호 변경 후 다시 로그인해도 계정이 연결 해제된 것으로 표시되어 동기화가 안 됨. 크래시나 응답없음, 화면 깨짐이 아니라 계정 연결/동기화 실패이므로 연결문제.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '연결문제'}"
   },
   {
    "idx": 56,
@@ -153,10 +712,62 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1695,
-   "out_tok": 298,
-   "latency": 2.39086651802063,
-   "raw": "{'reasoning': \"기기·OS 단서: 문의에 특정 기기나 OS 언급 없음(빌드 환경은 rustc 1.78 beta 4이며 OS는 명시되지 않음) → 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호 없음 → 없음. 증상 단서: 'method `into_column` is never used' 빌드 에러(dead_code 경고를 -D warnings로 에러 처리) → 크래시/응답없음/화면오류/연결문제 어디에도 해당하지 않으므로 기타.\", 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 2295,
+   "out_tok": 765,
+   "latency": 6.748901844024658,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 사용자 기기나 OS를 직접 밝힌 내용이 없다. 로그의 경로(toolkit/components/...)와 \"rustc 1.78 beta 4\"는 빌드 도구 정보일 뿐 사용자 OS가 아니므로 os는 없음으로 둔다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 asset_id는 없음이다.\\n증상 단서: rustc 1.78 beta 4로 빌드할 때 \"method `into_column` is never used\" 에러로 bookmark_sync 라이브러리 컴파일이 실패한다. 실행 중 크래시·응답없음·화면오류·연결문제에 해당하는 내용은 없고, 빌드 실패라서 목록 중 기타가 가장 가깝다.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 57,
+   "id": 1875486,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1987,
+   "out_tok": 783,
+   "latency": 7.33177638053894,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: macOS 13, Ubuntu 22.04 x64\"로 macOS와 Linux 두 플랫폼이 명시되어 있어 단일 OS로 특정할 수 없음 → 기타\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: Save 버튼이 click selection 완료 후 사라지지 않고 화면에 남는다는 UI 표시 문제 → 화면오류 (크래시나 응답없음 언급 없음)', 'asset_id': '없음', 'os': '기타', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 58,
+   "id": 1880067,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1889,
+   "out_tok": 405,
+   "latency": 5.564026832580566,
+   "raw": "{'reasoning': '기기·OS 단서: \"Mac M1 Pro\"와 \"latest nightly\"의 Firefox 사용 언급 → macOS\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 검색 중 화면이 깜빡이고 입력한 글자가 사라짐(mozsearch → mozearch). 자동 새로고침 타이밍에 따라 발생 → 화면오류', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 59,
+   "id": 1874380,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2089,
+   "out_tok": 673,
+   "latency": 8.768686532974243,
+   "raw": "{'reasoning': '기기·OS 단서: \"Tested platforms\"에 macOS 13, Windows 10 x64, Ubuntu 22.04가 모두 나열되어 있어 특정 단일 OS를 지목하지 않음 → os는 없음\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → asset_id는 없음\\n증상 단서: 고대비 모드에서 스크린샷 오버레이의 안내 문구와 Cancel 버튼이 잘 보이지 않는다는 시각적 표시 문제 → symptom은 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 60,
+   "id": 1894085,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1940,
+   "out_tok": 425,
+   "latency": 5.243662118911743,
+   "raw": "{'reasoning': '기기·OS 단서: \"Firefox Desktop Release for MacOS v125.0.3\" 에서 macOS로 확인됨.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 번역 언어 드롭다운에 언어 이름이 여러 번 반복 표시됨 → 화면에 잘못 표시되는 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
   },
   {
    "idx": 61,
@@ -166,10 +777,36 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1396,
-   "out_tok": 283,
-   "latency": 2.036005735397339,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 기기나 OS 없음 (Skylight 대시보드 링크 관련 버그, Firefox 내부 메시지 템플릿 얘기) → os 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 → asset_id 없음. 증상 단서: 잘못된 대시보드 링크로 결과가 없다는 내용이며 크래시, 응답없음, 화면오류, 연결문제에 해당하지 않음 → 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1996,
+   "out_tok": 744,
+   "latency": 7.0669989585876465,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Android 등 OS나 기기 언급이 없음 (Skylight 대시보드, about:welcome, ASRouter 등 Firefox 관련 용어만 있음) → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: Skylight 대시보드 링크가 소문자 message-id에 대해 잘못된 대문자 버전 대시보드로 연결되어 결과가 없음. 충돌이나 응답없음, 연결 실패가 아니라 링크 대상이 잘못된 문제이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 62,
+   "id": 1887284,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5575,
+   "out_tok": 643,
+   "latency": 7.320684432983398,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (시스템 환경의 Windows 정보는 문의 내용과 무관하므로 사용하지 않음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: IME로 한글/중국어를 입력하면 주소창에 첫 글자만 입력되고 나머지가 잘림 (자동완성 + Tab 검색 모드에서 발생, 입력 기능 이상) → 크래시·응답없음·화면오류·연결문제에 해당하지 않으므로 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 63,
+   "id": 1877548,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2072,
+   "out_tok": 654,
+   "latency": 9.33694839477539,
+   "raw": "{'reasoning': '기기·OS 단서: Firefox Desktop(beta, nightly 채널)이라고만 되어 있고 Windows, macOS, Linux 등 OS는 명시되지 않음 → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: clients·tabs 엔진의 sync 성공률 하락, remote setup failure 및 UTF-8 오류 증가. 크래시, 응답없음, 화면오류, 연결 문제로 명시되지 않음. 동기화 실패 오류이지만 연결 문제라고 단정할 근거가 없으므로 기타로 분류', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 64,
@@ -179,10 +816,10 @@
     "os": "macOS",
     "symptom": "기타"
    },
-   "in_tok": 1398,
-   "out_tok": 303,
-   "latency": 2.2731945514678955,
-   "raw": "{'reasoning': '기기·OS 단서: macOS 명시 (extended attribute com.apple.application-instance, AttributionCode.sys.mjs). 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: DecodeError 기록, 잘못된 처리 등 버그 설명이지만 사용자 기기의 크래시/응답없음/화면오류/연결문제에 해당하는 증상 보고가 아니므로 기타. 문의는 코드 동작에 대한 버그 설명이며 증상 카테고리에 맞지 않음.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+   "in_tok": 1998,
+   "out_tok": 551,
+   "latency": 5.930021047592163,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 \"on macOS\"가 명시되어 있고, macOS의 com.apple.application-instance 확장 속성을 다룬다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없다.\\n증상 단서: 빈 attribution 문자열이나 __MOZCUSTOM__만 있는 경우를 잘못 DecodeError로 기록한다는 텔레메트리 오류 처리 문제다. 크래시, 응답없음, 화면오류, 연결문제는 언급되지 않으므로 기타로 분류한다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
   },
   {
    "idx": 65,
@@ -192,10 +829,10 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1510,
-   "out_tok": 318,
-   "latency": 2.036005735397339,
-   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: Windows 10x64, macOS 12, Ubuntu 23.10\"으로 여러 OS가 나열되어 단일 OS를 특정할 수 없음 → os는 기타 또는 없음 중 선택해야 하나, 특정 단일 플랫폼이 없으므로 없음으로 둠. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: 탭 미리보기(tab preview)가 잘못된 위치에 표시됨 → 화면 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 2110,
+   "out_tok": 724,
+   "latency": 6.990995407104492,
+   "raw": "{'reasoning': '기기·OS 단서: 문서에 Windows 10x64, macOS 12, Ubuntu 23.10이 모두 영향받는 플랫폼으로 나열되어 있으나 제보자의 단일 기기 OS는 특정되지 않음 → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 탭 닫기/열기 시 탭 미리보기(tab preview)가 정상 위치가 아닌 다른 위치에 표시됨 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 66,
@@ -203,12 +840,64 @@
    "pred": {
     "asset_id": "없음",
     "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2191,
+   "out_tok": 833,
+   "latency": 8.852192163467407,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 Windows, macOS, Linux, Android, iOS 등 OS를 특정하는 표현이 없고, Firefox View와 Firefox Sync만 언급됨 → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 탭 목록의 점 세 개 메뉴를 처음 열 때 Firefox Sync 네트워크 요청(api.accounts.firefox.com/v1/account/devices) 때문에 메뉴가 약 500ms 이상 지연됨. 크래시나 화면 오류는 아니고, 클릭에 대한 UI 반응이 늦는 현상이므로 응답없음에 가장 가까움. toggle 메서드의 await this.fetchDevices() 호출이 원인으로 지목됨.', 'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 67,
+   "id": 1883394,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1591,
-   "out_tok": 306,
-   "latency": 2.4889464378356934,
-   "raw": "{'reasoning': \"기기/OS 단서: Firefox 브라우저 버그 제보이나 운영체제(Windows/macOS/Linux 등)는 명시되지 않음 → 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: 메뉴(three dots) 열기가 네트워크 요청(Firefox Sync devices fetch)으로 0.5초 지연됨 → 응답 지연이지만 '응답없음'(멈춤)과는 다르고 화면 오류나 연결 실패도 아니므로 기타.\", 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 2062,
+   "out_tok": 739,
+   "latency": 9.47923755645752,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: All\"만 있고 특정 OS가 명시되지 않음. \\'All\\'을 특정 OS로 바꾸면 추측이므로 없음으로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: Highlight 도구 사용 시 텔레메트리 메트릭이 \"main_toolbar\" 대신 \"__other__\"로 기록됨. 크래시, 응답없음, 화면 표시 오류, 연결 문제가 아니라 계측 라벨 기록 오류이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 68,
+   "id": 1888263,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1891,
+   "out_tok": 320,
+   "latency": 5.210833549499512,
+   "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\", User Agent의 Windows NT 10.0 및 MSIX(Microsoft Store) 버전 Firefox 언급 → os는 Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식이 없음 → asset_id는 없음.\\n증상 단서: \"재부팅 후 Firefox가 시작되지 않음\" → 기대한 동작이 일어나지 않는 것으로, 크래시나 응답없음이 아님. 연결 문제나 화면 오류도 아님 → 기타.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 69,
+   "id": 1879386,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1855,
+   "out_tok": 427,
+   "latency": 6.086900472640991,
+   "raw": "{'reasoning': '기기·OS 단서: \"Windows 10 dark HCM\", \"Windows High Contrast White\", 로그에 Windows 10 Pro 명시 → Windows\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음\\n증상 단서: 체크박스와 라디오 버튼이 SelectedText 색 대신 기본 teal 색으로 표시됨 (색상 렌더링 문제, 크래시나 응답없음 아님) → 화면오류', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 70,
+   "id": 1892101,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5506,
+   "out_tok": 530,
+   "latency": 6.682514429092407,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"와 Firefox 125.0이 명시되어 있어 OS는 Windows이다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음이다.\\n증상 단서: 닫은 탭이 \"Switch to Tab\" 제안 목록에 계속 남아 목록이 갱신되지 않는다는 내용이다. 크래시나 응답없음, 연결 문제는 언급되지 않았고, 표시되는 목록이 실제 상태와 맞지 않는 화면 표시 오류에 해당하므로 화면오류이다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
   },
   {
    "idx": 71,
@@ -218,10 +907,127 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1285,
-   "out_tok": 244,
-   "latency": 1.75398588180542,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 OS 없음(macOS 스크린샷 파일명 등은 추측 불가) → 없음. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: 다른 기기 탭 목록이 첫 로드 시 카드/데이터 없이 빈 화면으로 렌더링됨 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1885,
+   "out_tok": 606,
+   "latency": 6.777990102767944,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 명시되어 있지 않음 (스크린샷 파일명의 시각 형식은 추측이므로 사용하지 않음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: \"다른 기기 탭이 렌더링되지만 카드와 데이터가 표시되지 않음\", 다른 페이지 갔다 오면 정상 표시, 새로고침 시 다시 빈 화면 → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 72,
+   "id": 1886701,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5827,
+   "out_tok": 727,
+   "latency": 8.880091190338135,
+   "raw": "{'reasoning': '기기·OS 단서: 영향받는 플랫폼으로 MacOS 13.6, Ubuntu 22.04.1, Windows 10 x64가 함께 명시되어 있어 단일 OS로 특정할 수 없으므로 기타로 분류함.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: \"Dismiss\" 버튼에 텍스트가 표시되지 않음(missing text), 기대 결과는 텍스트 표시이므로 화면 표시 오류에 해당하며 크래시·응답없음·연결 문제는 언급되지 않음.', 'asset_id': '없음', 'os': '기타', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 73,
+   "id": 1873862,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2088,
+   "out_tok": 706,
+   "latency": 7.032464504241943,
+   "raw": "{'reasoning': '기기·OS 단서: 테스트 플랫폼으로 macOS 13, Ubuntu 22.04, Windows 10 x64가 나열되어 있으나 단일 OS가 특정되지 않아 여러 OS를 가리키므로 기타로 둔다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: 스크린샷 영역 크기 카운터가 잘 보이지 않는다(가독성 문제)는 시각적 표시 문제이며, 크래시나 응답없음, 연결 문제는 언급되지 않으므로 화면오류.', 'asset_id': '없음', 'os': '기타', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 74,
+   "id": 1887320,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 5653,
+   "out_tok": 612,
+   "latency": 7.1798295974731445,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 \"OS: OSX\"가 명시되어 있어 macOS로 분류한다. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음이다. 증상 단서: 보고 내용은 PDF.js 편집 기능에 HTML/CSS를 붙여넣으면 CSS 기반 데이터 유출(data exfiltration)과 referer 유출이 가능하다는 보안 취약점이다. 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 직접 해당하지 않으므로 기타로 분류한다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 75,
+   "id": 1876957,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2051,
+   "out_tok": 587,
+   "latency": 7.565288543701172,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 \"Macintosh; Intel Mac OS X 10_15_7\"이고 Chrome/120 문자열을 포함하므로 macOS. (뒤에 나오는 Agent 문자열은 Firefox/Mac이지만 같은 macOS이므로 OS 판단은 동일.)\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 본문에 없음 → 없음.\\n증상 단서: 북마크 관리자가 \"freezes\"(멈춤), 이후 다른 북마크 삭제 불가, 새 북마크가 관리자에 표시되지 않음. 크래시나 연결 문제가 아니라 멈춤/응답 없음에 해당하므로 응답없음.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 76,
+   "id": 1884479,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1989,
+   "out_tok": 611,
+   "latency": 7.8990607261657715,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 Firefox Desktop(Release 123.0.1, Nightly 125.0a1)만 언급됨. OS를 명시한 문장은 없음 (Android는 별도 버그 bug 1884448을 가리키는 언급일 뿐이므로 제외). 첨부 파일 .mov는 OS 근거로 보지 않음 → 없음.\\n자산 번호 단서: AST-숫자 형식 문자열이 없음 → 없음.\\n증상 단서: 번역 후 다른 \"to\" 언어로 재번역할 때 페이지가 새 번역으로 갱신되지 않고 번역 전 상태에 머무름 → 화면이 갱신되지 않는 표시 오류로 판단하여 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 77,
+   "id": 1886203,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2113,
+   "out_tok": 675,
+   "latency": 8.764660835266113,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: Windows 10 and 11\"으로 명시되어 있고, macOS와 Ubuntu는 영향 없음으로 기재됨 → Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음.\\n증상 단서: infobar에 잘못된 확인 메시지가 표시됨(기대 문구와 실제 문구가 다름). 충돌이나 응답 없음, 연결 문제는 아니고 UI 표시 내용의 오류이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 78,
+   "id": 1880066,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2096,
+   "out_tok": 744,
+   "latency": 8.195205688476562,
+   "raw": "{'reasoning': '기기·OS 단서: 제목과 본문에 \"Windows/Ubuntu\"가 영향받는 플랫폼으로 명시되어 있고, 첨부 파일명이 win10icons.png이며 Windows 10에서 테스트됨. Ubuntu 22(Linux)도 영향받지만 단일 값만 고를 수 있어 제목 첫 항목이자 첨부 근거가 있는 Windows로 선택함. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음. 증상 단서: 탭 컨테이너 아이콘이 흐릿하게(blurry) 표시되는 것으로, 크래시나 응답없음이 아닌 표시 품질 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 79,
+   "id": 1874184,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2225,
+   "out_tok": 629,
+   "latency": 6.573196172714233,
+   "raw": "{'reasoning': '기기·OS 단서: 영향 플랫폼이 Windows 10 x64, macOS 13.6.2, Ubuntu 22.04 x64로 여러 개 나열되어 있고, 특정 한 기기나 OS에서 발생했다고 명시되지 않음 → 없음.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음.\\n증상 단서: \"Manage account\" 메뉴 항목의 라벨에 \"Sign in to Firefox\" 문자열이 덧붙여 표시됨 → 크래시나 응답없음이 아닌 표시 내용 오류이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 80,
+   "id": 1880230,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5676,
+   "out_tok": 615,
+   "latency": 7.882755756378174,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 제보자의 기기나 OS가 명시되어 있지 않다. \"Tested platforms\"의 Windows 10x64, macOS 12, Ubuntu 22는 테스트 환경이지 제보자 기기가 아니므로 추측하지 않고 없음으로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음이다.\\n증상 단서: 일반 브라우징 창에서 overflow 메뉴를 열면 비어 있는 메뉴가 표시된다. 크래시나 응답없음, 연결 문제는 없고 잘못 표시되는 UI 문제이므로 화면오류에 해당한다.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 81,
@@ -231,10 +1037,62 @@
     "os": "없음",
     "symptom": "크래시"
    },
-   "in_tok": 1306,
-   "out_tok": 266,
-   "latency": 2.1284751892089844,
-   "raw": "{'reasoning': \"기기·OS 단서: 명시된 OS 없음 (debug builds, local builds만 언급, Firefox/mozilla-central 관련이며 특정 OS 언급 없음) → 없음.\\n자산 번호 단서: AST-숫자 형식 문자열 없음 (about:asrouter는 페이지 주소이며 자산 번호 아님) → 없음.\\n증상 단서: 'about:asrouter crashes', 'crash when loading' → 크래시.\", 'asset_id': '없음', 'os': '없음', 'symptom': '크래시'}"
+   "in_tok": 1906,
+   "out_tok": 453,
+   "latency": 6.737937688827515,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS 언급 없음(Windows 등 명시 없음, 실행 환경 정보는 문의 내용이 아님) → 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: \"debug builds ... crashes\", \"crash when loading about:asrouter\" → 크래시.', 'asset_id': '없음', 'os': '없음', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 82,
+   "id": 1890721,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5495,
+   "out_tok": 643,
+   "latency": 7.605564117431641,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 사용자의 기기나 OS 언급이 없음 (firefox profiler, bitly 관리자 페이지는 웹 서비스 이름일 뿐) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 메뉴가 열린 상태에서 스크린샷 영역 지정(사각형 드로잉)을 하면 클릭이 페이지로 그대로 전달되어 메뉴가 사라짐. 크래시, 응답없음, 연결문제가 아니며 표시 자체가 깨진 것도 아닌 클릭 이벤트 전달 동작 문제 → 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 83,
+   "id": 1894061,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2080,
+   "out_tok": 611,
+   "latency": 7.7708961963653564,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS 언급이 없음 (local/distributed nightly build만 언급), 따라서 추측하지 않고 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음, 따라서 없음.\\n증상 단서: 브라우저 콘솔에 \"Extra properties should have string values.\" 오류가 스팸처럼 출력됨 (telemetry extra의 can_load 값이 boolean으로 잘못 전달됨). 크래시·응답없음·화면오류·연결문제 어느 범주에도 해당하지 않는 콘솔 에러 로그 문제이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 84,
+   "id": 1875678,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1876,
+   "out_tok": 724,
+   "latency": 7.783843040466309,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 없음(Firefox Nightly, about:support 스크린샷만 언급). 환경의 Windows는 사용자 기기가 아니라 작업 환경이므로 근거로 쓰지 않음 → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: sync 사용 시 prefs.js가 UTF-8 대신 ANSI로 저장되는 파일 인코딩 문제. 크래시, 응답없음, 연결 문제는 아님. about:support의 \"중요한 변경된 설정\" 표시가 깨지지만 근본 원인은 파일 인코딩이므로 화면오류보다 기타가 더 정확함 → 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 85,
+   "id": 1893732,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5657,
+   "out_tok": 609,
+   "latency": 8.794612646102905,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 없다. 첨부가 Accessibility Inspector 스크린샷이라는 점만 있고 OS를 명시하지 않으므로 추측하지 않는다. 자산 번호 단서: AST-숫자 형식의 자산 번호가 없다. 증상 단서: about:newtab 카드의 Save to Pocket 버튼 접근성 이름에 \"Pocket\"이 빠져 스크린 리더가 \"Save\"로만 읽는다는 접근성 레이블 문제다. 크래시, 응답없음, 연결 문제와는 다르고 기존 항목에 딱 맞지 않아 기타로 분류한다.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 86,
@@ -244,10 +1102,49 @@
     "os": "macOS",
     "symptom": "화면오류"
    },
-   "in_tok": 1381,
-   "out_tok": 286,
-   "latency": 3.250356674194336,
-   "raw": "{'reasoning': '기기/OS 단서: 문의에 macOS가 언급됨(HCM on macOS 첨부파일 설명). OS는 macOS. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: Options 버튼에 아이콘이 없고 시각적 표시가 없음(아이콘 누락/시각적 표시 부재). 크래시, 응답없음, 연결문제에 해당하지 않으며 UI 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+   "in_tok": 1981,
+   "out_tok": 591,
+   "latency": 6.7658045291900635,
+   "raw": "{'reasoning': '기기·OS 단서: 첨부파일명에 \"with and without HCM on macOS\"라고 적혀 있어 macOS에서 재현된 것으로 보인다. Windows나 다른 OS 언급은 없다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: Options 버튼에 아이콘이 없고 시각적 표시가 부족하다는 내용으로, 화면 표시 문제이다. 크래시, 응답없음, 연결문제에 해당하는 내용은 없다.\\n결론: asset_id는 없음, os는 macOS, symptom은 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 87,
+   "id": 1890698,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2061,
+   "out_tok": 354,
+   "latency": 6.744014024734497,
+   "raw": "{'reasoning': '기기·OS 단서: Firefox JA 현지화 빌드 사용, Windows 명시 없음(환경 정보의 Windows 10은 작업 환경이며 문의 내용의 OS가 아님) → os는 문의에 명시되지 않으므로 없음.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → asset_id 없음.\\n증상 단서: 검색어가 깨져 잘못된 인코딩(EUC-JP 대신 UTF-8)으로 전달됨 → 화면 표시 오류라기보다 검색 요청 값이 손상되는 기타 증상 → 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 88,
+   "id": 1893840,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1909,
+   "out_tok": 344,
+   "latency": 5.993623733520508,
+   "raw": "{'reasoning': '기기·OS 단서: \"User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0\" 및 \"Windows 10\"으로 명시됨 → Windows. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: 자주 방문하는 도메인이 자동완성되지 않고 다른 북마크가 채워짐, 잘못된 결과 표시 → 화면오류(기능 오작동)로 판단, 크래시/응답없음/연결문제 아님.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 89,
+   "id": 1874824,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1906,
+   "out_tok": 474,
+   "latency": 6.558218240737915,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (autoland 빌드 언급만 있음, 작업 환경의 Windows 정보는 문의 내용이 아니므로 사용하지 않음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: \"Sub-dialog buttons overlap with content\", 기대 결과 \"Should not overlap\" → 버튼이 내용과 겹치는 레이아웃 문제 → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 90,
@@ -257,10 +1154,62 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1231,
-   "out_tok": 337,
-   "latency": 1.9722094535827637,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Linux, Android, iOS 등 기기나 OS를 가리키는 단서가 없음 → os는 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → asset_id는 없음. 증상 단서: 검색 URL의 검색어 인코딩(공백이 +로 치환되고 %20으로 인코딩되어야 함)이 잘못되어 일부 사이트에서 검색이 깨진다는 내용으로, 크래시·응답없음·화면오류·연결문제 어디에도 해당하지 않으며 기타에 해당함.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1831,
+   "out_tok": 536,
+   "latency": 5.837120532989502,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 (정책으로 검색 엔진 추가 언급만 있음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 검색어 특수문자 인코딩 문제(+를 쓰지 말고 %20으로 인코딩해야 함)로 일부 사이트에서 검색이 실패함. 크래시·응답없음·화면오류·연결문제에 해당하지 않으므로 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 91,
+   "id": 1881524,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5598,
+   "out_tok": 502,
+   "latency": 7.590200424194336,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 \"X11; Linux x86_64\"이므로 제보자 환경은 Linux다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음이다.\\n증상 단서: 인증서 보기 화면의 Subject Alt Names에서 IPv6 주소가 잘못된 형식(128비트를 넘는 콜론 구분)으로 표시된다. 크래시나 응답없음이 아니라 표시 내용이 잘못된 것이므로 화면오류다.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 92,
+   "id": 1892053,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2018,
+   "out_tok": 439,
+   "latency": 5.1271445751190186,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 운영체제나 기기 언급이 없음 (Firefox 설정 경로만 있음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 설정한 링크 색상이 적용되지 않고 텍스트 색상으로 표시됨 (화면이 잘못 표시됨) → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 93,
+   "id": 1872739,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2015,
+   "out_tok": 589,
+   "latency": 5.693371295928955,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Linux 등 OS 언급이 없고, Firefox 소스 링크만 있어 OS를 추정하지 않음 → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: Settings UI의 Applications 목록 콤보박스(actionsMenu)에 접근 가능한 이름(라벨)이 없다는 접근성 결함이며, 크래시·응답없음·연결문제·화면 표시 오류는 언급되지 않음 → 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 94,
+   "id": 1886694,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2181,
+   "out_tok": 690,
+   "latency": 6.544836521148682,
+   "raw": "{'reasoning': '기기·OS 단서: 영향 플랫폼으로 Windows 10, macOS 13.1, Linux Mint 20.1이 모두 나열되어 있어 단일 OS를 특정할 수 없음 → 없음\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 날씨 추천 내용(아이콘과 텍스트)이 4행으로 표시될 때 가운데 정렬되지 않는다는 레이아웃 문제 → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 96,
@@ -270,10 +1219,23 @@
     "os": "macOS",
     "symptom": "화면오류"
    },
-   "in_tok": 1351,
-   "out_tok": 239,
-   "latency": 3.919931411743164,
-   "raw": "{'reasoning': '기기·OS 단서: User Agent에 Macintosh; Intel Mac OS X 10.15 명시 → macOS. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: 검색 키워드의 \"@\" 위치가 RTL 로캘에서 잘못 표시됨 → 화면 표시 문제라 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+   "in_tok": 1951,
+   "out_tok": 417,
+   "latency": 4.637578248977661,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Macintosh; Intel Mac OS X 10.15\"가 명시되어 있으므로 macOS.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: 히브리어(RTL) 설정 화면에서 검색 키워드의 \"@\" 기호가 잘못된 위치(google@)에 표시되는 문제로, 크래시나 응답없음이 아닌 표시 방향 오류이므로 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 97,
+   "id": 1893720,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2038,
+   "out_tok": 589,
+   "latency": 5.640801429748535,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (about:newtab, 스크린 리더, 키보드 사용만 언급) → 없음\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: `...` 메뉴 버튼을 열어도 스크린 리더에 expanded 상태가 전달되지 않아 접근성 문제가 발생함. 크래시, 응답없음, 연결문제, 화면 표시 오류 중 어느 것에도 해당하지 않으므로 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 98,
@@ -283,10 +1245,23 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1349,
-   "out_tok": 274,
-   "latency": 2.359588384628296,
-   "raw": "{'reasoning': '기기·OS 단서: \"All\" 플랫폼만 언급되고 특정 OS 명시 없음 → os는 없음. 자산 번호 단서: AST-숫자 형식 없음 → asset_id는 없음. 증상 단서: Delete Highlight 버튼이 Space 키로 선택되지 않음, 기능이 동작하지 않는 현상 → 기존 증상 목록 중 어디에도 정확히 맞지 않으나 \\'기타\\'가 가장 적합.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1949,
+   "out_tok": 661,
+   "latency": 5.747048616409302,
+   "raw": "{'reasoning': '기기·OS 단서: 보고서에 제보자의 기기나 OS 정보가 없다. \"Affected platforms: All\"은 영향받는 플랫폼 목록일 뿐 제보자의 OS가 아니므로 추측하지 않고 없음으로 둔다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음으로 둔다.\\n증상 단서: Tab으로 Delete 버튼에 포커스는 가지만 Space 키로 선택(활성화)되지 않는다는 키보드 조작 동작 문제이다. 크래시, 응답없음, 연결문제에 해당하지 않으며 화면이 깨진다는 내용도 아니므로 목록 중 가장 가까운 기타로 분류한다.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 100,
+   "id": 1882564,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2043,
+   "out_tok": 604,
+   "latency": 6.100106477737427,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음(스크린 리더 사용만 언급), 따라서 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음, 따라서 없음.\\n증상 단서: urlbar-zoom-button의 접근성 이름(accessible name)이 충분히 설명적이지 않아 스크린 리더가 \"90%, button\"처럼만 읽음. 크래시·응답없음·화면오류·연결문제에 해당하지 않는 접근성 라벨 문제이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 101,
@@ -296,10 +1271,23 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1412,
-   "out_tok": 357,
-   "latency": 2.335777997970581,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Linux, Android, iOS 등 OS를 특정하는 표현이 없음 (Firefox 데스크톱 패널 관련 내용이지만 OS는 명시되지 않음) → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: FullPageTranslationsPanel이 언어 목록 드롭다운 로딩 실패 시 오류 메시지를 표시하지 않는 문제. 크래시, 응답없음, 연결문제로 보기 어렵고 화면에 오류 메시지가 표시되지 않는 문제이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 2012,
+   "out_tok": 698,
+   "latency": 6.084848165512085,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 Windows, macOS, Android 등 OS 언급 없음. Firefox 브라우저만 언급되어 OS는 명시되지 않음 → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: FullPageTranslationsPanel이 언어 목록 드롭다운 로드 실패 시 오류 메시지를 표시하지 않음 → 화면에 오류 메시지가 나타나지 않는 화면오류.\\n인터넷 연결 없음은 재현 조건의 가정일 뿐 연결 문제 증상으로 보고된 것이 아니므로 연결문제로 분류하지 않음.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 102,
+   "id": 1881743,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1916,
+   "out_tok": 739,
+   "latency": 6.058228492736816,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: macOS\", VoiceOver 사용(macOS 스크린 리더)이므로 os는 macOS.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 asset_id는 없음.\\n증상 단서: VoiceOver가 하이라이트된 텍스트를 텍스트가 아닌 이미지로 읽는다는 접근성 화면 표시/인식 오류이므로 화면오류. 크래시, 응답없음, 연결문제는 언급되지 않음.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
   },
   {
    "idx": 103,
@@ -309,10 +1297,75 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1240,
-   "out_tok": 283,
-   "latency": 1.7778217792510986,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 기기나 OS 없음 (웹 패널 관련 기술 작업으로 보이나 특정 OS 언급 없음) -> 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 -> 없음. 증상 단서: 패널 에러 상태에서 try-again 버튼에 포커스가 보이지 않는 문제 제기, 이는 화면 표시/포커스 시각화 문제이므로 화면오류로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1840,
+   "out_tok": 514,
+   "latency": 5.56118369102478,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 기기나 OS를 언급한 내용이 없으므로 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 패널 오류 상태에서 다시 시도 버튼에 포커스가 보이지 않는다는 시각적 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 104,
+   "id": 1874253,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1891,
+   "out_tok": 644,
+   "latency": 5.653085708618164,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 운영체제나 기기 정보가 명시되어 있지 않음 (Firefox 사용만 언급) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: about:firefoxview-next 입력 시 오류 페이지가 떠야 하는데 아무 화면도 나오지 않고 입력이 무시됨 (크래시·응답없음·연결문제 아님, 예상된 오류 화면이 표시되지 않는 화면 동작 문제) → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 105,
+   "id": 1879103,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2024,
+   "out_tok": 744,
+   "latency": 6.0225982666015625,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: Windows 10x64, macOS 14\"로 두 OS가 모두 명시되어 단일 OS를 고를 근거가 없음 → 없음\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음\\n증상 단서: 탭 미리보기가 탭 제목·내용 변경 후에도 마우스를 움직이기 전까지 갱신되지 않음(화면 표시가 오래된 상태로 남음) → 화면오류\\n크래시, 응답없음, 연결문제에 해당하는 표현은 없음', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 106,
+   "id": 1873002,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1872,
+   "out_tok": 550,
+   "latency": 6.074682235717773,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 없음(about: 페이지 사용으로 Firefox 계열임은 알 수 있으나 OS는 명시되지 않음) → 없음\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 인증서 관리자 팝업이 내용에 맞춰 커지지 않아 버튼이 화면 밖으로 밀려남, 닫고 다시 열어야 함 → 레이아웃/표시 문제이므로 화면오류 (크래시나 응답없음 아님)', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 107,
+   "id": 1873683,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2139,
+   "out_tok": 830,
+   "latency": 8.807849645614624,
+   "raw": "{'reasoning': '기기·OS 단서: \"Affected platforms: macOS 12, Ubuntu 22, Windows 10\"으로 세 OS가 모두 명시되어 있어 단일 OS를 특정할 수 없음.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음.\\n증상 단서: 접힌(collapsed) 상태의 History 카드 목록이 최소화/최대화 시 펼쳐지는 현상으로, 크래시나 응답없음이 아닌 표시 상태 오류에 해당함 → 화면오류.\\n결론: asset_id는 없음, os는 여러 플랫폼이 섞여 있어 기타, symptom은 화면오류.', 'asset_id': '없음', 'os': '기타', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 109,
+   "id": 1884014,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1874,
+   "out_tok": 603,
+   "latency": 5.436502695083618,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 종류가 명시되지 않음 (Nightly 업데이트, 로컬 빌드 언급만 있음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: Suggest가 스키마 업데이트 후 최대 24시간 동안 제안을 제공하지 않게 됨. 크래시, 응답없음, 화면 오류, 연결 문제 중 어느 항목에도 정확히 해당하지 않음 → 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 110,
@@ -322,10 +1375,36 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1458,
-   "out_tok": 242,
-   "latency": 3.0291459560394287,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 특정 OS나 기기 언급 없음 → os는 없음. 자산 번호 단서: AST-숫자 형식 없음 → asset_id는 없음. 증상 단서: about:newtab 설정 대화상자의 select/checkbox 포커스 표시가 미약하다는 시각적 접근성 문제 → 화면오류로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 2058,
+   "out_tok": 458,
+   "latency": 5.328906297683716,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Linux, Android, iOS 등 OS나 기기를 특정하는 표현이 없다(about:newtab, 키보드 사용자 언급만 있음) → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없다(첨부파일 번호 9398231은 AST 형식이 아님) → 없음.\\n증상 단서: 체크박스와 select 컨트롤의 포커스 표시가 매우 약함(focus indication이 subtle), 포커스 아웃라인 두께·대비 부족 → 화면 표시 문제 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 111,
+   "id": 1878279,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 4342,
+   "out_tok": 1936,
+   "latency": 12.697743654251099,
+   "raw": "{'reasoning': \"기기·OS 단서: Tested/Affected platforms에 macOS 12, Windows 11, Ubuntu 22가 모두 나열되어 있어 단일 OS를 특정할 수 없음. 따라서 os는 없음으로 둠. 자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → asset_id는 없음. 증상 단서: 'Show trending search suggestions' 설정이 회색으로 표시(greyed out)되어 정상 표시되지 않음, 기대 결과는 '제대로 표시'되는 것 → 화면오류.\", 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 112,
+   "id": 1884986,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 4242,
+   "out_tok": 1945,
+   "latency": 12.858588933944702,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 제보자의 기기나 OS가 명시되어 있지 않다. Windows와 Linux 사용자가 가장 영향을 받는다는 내용은 일반적인 영향 범위일 뿐 제보자의 OS가 아니므로 os는 없음으로 둔다. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 asset_id는 없음이다. 증상 단서: Firefox View의 Tabs From Other Devices 빈 카드에서 스크린 리더가 버튼의 문맥(제목과 설명)을 읽지 않는 접근성 마크업 문제이며, 크래시·응답없음·연결문제와 무관하다. 화면이 깨지는 시각적 오류라기보다 aria-labelledby/aria-describedby 누락에 따른 음성 안내 문제이므로 기타로 분류한다.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 113,
@@ -335,10 +1414,23 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1388,
-   "out_tok": 308,
-   "latency": 2.765355110168457,
-   "raw": "{'reasoning': '기기·OS 단서: 여러 플랫폼(Windows 10 x64, Ubuntu 22.04, MacOS 14.3.1)이 나열되어 단일 OS를 특정할 수 없으므로 os는 없음으로 둔다. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 asset_id는 없음. 증상 단서: 새로고침 후 포커스가 Recent Browsing으로 이동하는 현상으로, 기대 동작과 다른 화면 상태 문제이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1988,
+   "out_tok": 625,
+   "latency": 7.5379064083099365,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 Windows 10 x64, Ubuntu 22.04, MacOS 14.3.1이 모두 나열되어 있어 단일 OS를 특정할 수 없음 → 없음. 자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: Firefox View에서 Recent Browsing 외 카테고리를 선택한 뒤 새로고침하면 선택 포커스가 Recent Browsing으로 바뀜. 충돌이나 응답없음, 연결 문제가 아니라 UI 표시 상태가 잘못 바뀌는 문제이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 114,
+   "id": 1886766,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1906,
+   "out_tok": 712,
+   "latency": 6.317121982574463,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS 언급 없음 (Nightly 사용만 명시, 실행 환경은 추측하지 않음)\\n자산 번호 단서: AST-숫자 형식 문자열 없음\\n증상 단서: 주소창 자동완성이 gmail.com 대신 gmanetwork.com을 표시하는 잘못된 자동완성 동작. 크래시, 응답없음, 연결 문제는 언급 없음. 표시 오류에 가깝지만 렌더링 깨짐이 아닌 자동완성 로직 문제이므로 기타로 분류\\n결론: asset_id 없음, os 없음, symptom 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 115,
@@ -348,10 +1440,36 @@
     "os": "macOS",
     "symptom": "화면오류"
    },
-   "in_tok": 1421,
-   "out_tok": 277,
-   "latency": 1.7665202617645264,
-   "raw": "{'reasoning': '기기·OS 단서: \"Affected Platforms: MacOS 14.1\" → os = macOS. 자산 번호 단서: AST-숫자 형식 문장 없음 → asset_id 없음. 증상 단서: 버튼 클릭 시 목록이 접히지 않고 계속 펼쳐짐(토글 기능 부재) → 화면오류(UI 동작 오류)로 분류. 크래시, 응답없음, 연결문제에 해당하는 내용은 없음.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+   "in_tok": 2021,
+   "out_tok": 345,
+   "latency": 4.940272569656372,
+   "raw": "{'reasoning': '기기·OS 단서: \"MacOS 14.1 (23B2073)\"이 명시되어 있으므로 os는 macOS다. 자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음이다. 증상 단서: \"Actual Results\"에서 버튼을 다시 눌러도 목록이 접히지 않고 계속 펼쳐진다고 기술하며, 이는 토글 기능 부재에 해당하므로 화면 동작 오류(화면오류)로 분류한다. 크래시나 응답없음, 연결문제 언급은 없다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 116,
+   "id": 1893940,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1926,
+   "out_tok": 595,
+   "latency": 6.330080270767212,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 사용자의 OS나 기기 정보가 없다. 환경 정보의 Windows는 제보 내용과 무관하므로 추측하지 않고 없음으로 둔다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음이다.\\n증상 단서: 닫기 버튼 컨테이너가 스크롤 시 설정 항목을 가려 콘텐츠가 보이지 않는다는 내용이므로 화면 표시 문제이며, 크래시·응답없음·연결문제에 해당하지 않아 화면오류로 분류한다.\\n결론: asset_id는 없음, os는 없음, symptom은 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 117,
+   "id": 1889851,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 2061,
+   "out_tok": 672,
+   "latency": 6.13803505897522,
+   "raw": "{'reasoning': '기기·OS 단서: 제목 \"[Linux]\", \"Affected platforms: Ubuntu\"로 Linux 명시, Windows10·macOS는 영향 없음으로 기재됨.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: Orca 스크린리더가 저장된 값에 마우스를 올렸을 때 나오는 경고 메시지를 읽어주지 않음. 크래시·응답없음·연결문제는 아니며, 화면 표시 오류라기보다 접근성(스크린리더 음성 출력) 문제이므로 열거형 중 적합한 항목이 없어 기타로 분류.\\n결론: OS는 Linux, asset_id는 없음, symptom은 기타.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
   },
   {
    "idx": 118,
@@ -359,12 +1477,51 @@
    "pred": {
     "asset_id": "없음",
     "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2208,
+   "out_tok": 991,
+   "latency": 10.980057954788208,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 \"Tested platforms\"와 \"Affected platforms\"로 Windows 10, Ubuntu 22, macOS 12가 함께 나열되어 있으나, 제보자가 사용한 단일 OS를 특정할 수 없어 os는 없음으로 둔다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 asset_id는 없음이다.\\n증상 단서: 컨테이너 탭이 Address Bar의 Tabs/Firefox 제안 목록에 계속 표시되고, \"Switch to Tab\" 버튼 클릭이 동작하지 않는다. 충돌이나 응답없음, 연결 문제는 언급되지 않았다. 잘못 남아 있는 탭 항목이라는 점에서 화면 표시 문제로 볼 수도 있으나, 실제 증상의 핵심은 탭 상태 관리 오류와 클릭 무동작이므로 기타로 분류한다.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 119,
+   "id": 1873868,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
     "symptom": "화면오류"
    },
-   "in_tok": 1608,
-   "out_tok": 344,
-   "latency": 1.9877824783325195,
-   "raw": "{'reasoning': '기기·OS 단서: Windows 10, Ubuntu 22, macOS 12가 모두 테스트/영향 플랫폼으로 언급되어 단일 OS를 특정할 수 없음 -> os는 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 -> asset_id는 없음. 증상 단서: 닫힌 컨테이너 탭이 주소창 Tabs 제안에 계속 표시되고, Switch to Tab 클릭 시 아무 동작도 하지 않음 -> 잘못된 항목이 표시되고 동작하지 않는 현상으로 화면오류가 가장 적합.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1937,
+   "out_tok": 320,
+   "latency": 6.437984943389893,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 Windows NT 10.0 Win64 명시, 환경도 Windows 10 → os=Windows. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → asset_id 없음. 증상 단서: 날짜를 DD/MM/YYYY로 입력했는데 MM/DD/YYYY로 자동 변경됨 → 입력값이 잘못 바뀌는 화면 표시 문제로 화면오류. 크래시나 응답없음, 연결문제 언급 없음.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 120,
+   "id": 1880862,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5759,
+   "out_tok": 800,
+   "latency": 10.340320110321045,
+   "raw": "{'reasoning': '기기·OS 단서: 영향받는 플랫폼으로 Windows 10 x64, macOS 12.6.1, Linux Ubuntu 20.04 x64가 모두 나열되어 있으나 실제 제보 기기는 하나로 특정되지 않으므로 os는 없음으로 둔다. 자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음이다. 증상 단서: \"burgers in\" 입력 시 Yelp 제안 문구가 \"burgers in in (city, state)\"로 중복 표시되는 텍스트 표시 오류이며, 크래시·응답없음·연결 문제는 언급되지 않았으므로 symptom은 화면오류이다.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 121,
+   "id": 1879107,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2003,
+   "out_tok": 454,
+   "latency": 5.381691932678223,
+   "raw": "{'reasoning': '기기/OS 단서: \"Affected platforms: Windows\", \"Enable High Contrast mode\" 언급이 있으므로 OS는 Windows.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음. 따라서 없음.\\n증상 단서: PDF Highlight 도구의 Small/Large Thickness 점(DOT)이 고대비(HCM) 모드에서 보이지 않음. 이는 크래시나 응답없음이 아니라 UI 요소가 제대로 표시되지 않는 화면 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
   },
   {
    "idx": 122,
@@ -374,23 +1531,49 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1399,
-   "out_tok": 284,
-   "latency": 2.401256799697876,
-   "raw": "{'reasoning': '기기/OS 단서: \"ALL\" 플랫폼 명시, 특정 OS 언급 없음 → 없음 (Nightly 빌드 정보만 있고 OS는 명시되지 않음). 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: 자유 하이라이트가 커서를 따라가지 못하고 지연되며 끝부분을 놓치는 현상 → 화면 표시 동작 오류로 판단, 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1999,
+   "out_tok": 632,
+   "latency": 5.982104301452637,
+   "raw": "{'reasoning': '기기·OS 단서: 보고서에 특정 OS 명시 없음 (Affected platforms: ALL, Nightly 124.0a1). 추측하지 않으므로 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 하이라이트 드래그 시 커서보다 늦게 따라오고 몇 픽셀 이동 후에야 시작됨, 문서 끝에서 마지막 픽셀을 칠할 수 없음. 충돌·멈춤·연결 문제가 아니라 표시 위치가 어긋나는 렌더링 문제 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
-   "idx": 125,
-   "id": 1875952,
+   "idx": 123,
+   "id": 1881802,
    "pred": {
     "asset_id": "없음",
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1338,
-   "out_tok": 297,
-   "latency": 2.225874662399292,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 특정 기기나 OS 언급 없음 (Firefox/Rust 백엔드 관련 코드 이슈) -> os 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 -> asset_id 없음. 증상 단서: 버그 설명상 devtools 환경이 Rust 컴포넌트에 적용되지 않는 기능 누락/설정 문제이며, 크래시·응답없음·화면오류·연결문제 증상 언급은 없음 -> 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1899,
+   "out_tok": 604,
+   "latency": 6.9740986824035645,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음(pdf.js, caret browsing 언급만 있음) → 없음으로 둠. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: caret browsing 모드에서 Shift+아래 방향키로 텍스트를 선택해도 하이라이트가 적용되지 않음. 크래시나 응답없음 언급은 없고, 기능이 동작하지 않는 문제이므로 화면오류·연결문제에 해당하지 않아 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 124,
+   "id": 1892758,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 2030,
+   "out_tok": 540,
+   "latency": 5.75205397605896,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 \"X11; Linux x86_64\"이고 Gnome Tweaks를 언급하므로 OS는 Linux이다.\\n자산 번호 단서: 문장에 \"AST-숫자\" 형식의 자산 번호가 없으므로 없음이다.\\n증상 단서: 중간 클릭 시 새 탭에서 이전 선택 텍스트가 붙여넣기되어 자동 검색되는 동작이다. middlemouse.paste를 꺼도 적용되지 않는 설정 무시 문제이며, 크래시·응답없음·화면오류·연결문제에 해당하지 않으므로 기타이다.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 126,
+   "id": 1889866,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2002,
+   "out_tok": 426,
+   "latency": 8.478761911392212,
+   "raw": "{'reasoning': '기기·OS 단서: \"[macOS]\" 제목, \"Affected platforms: macOS 12.7.4 / 14.4.1\", Windows·Ubuntu는 영향 없음으로 명시 → os는 macOS.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → asset_id는 없음.\\n증상 단서: 동기화된 탭 사이드바 메시지가 테마 색과 거의 같아 읽기 어려움(텍스트 가독성/색상 문제) → 화면 표시 오류이므로 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
   },
   {
    "idx": 127,
@@ -400,10 +1583,23 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1315,
-   "out_tok": 341,
-   "latency": 2.4073193073272705,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Linux, Android, iOS 등 OS나 기기 언급이 없음 → 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 없음(버그 번호 1880388 등은 자산 번호가 아님) → 없음. 증상 단서: ingest 동시 실행으로 인한 문제, meta 테이블 생성 시도 실패, ingestPromise가 너무 일찍 resolve됨 등 내부 동작 문제는 있으나 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 명확히 맞지 않음 → 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1915,
+   "out_tok": 676,
+   "latency": 6.647391319274902,
+   "raw": "{'reasoning': '기기·OS 단서: 문장에 기기나 OS에 대한 언급이 없음 → 없음\\n자산 번호 단서: AST-숫자 형식이 없음(bug 1880388 등은 버그 번호이므로 자산 번호가 아님) → 없음\\n증상 단서: 동시 ingest로 인한 간헐적 테스트 실패, meta 테이블 중복 생성 오류, #ingestPromise 조기 resolve 문제를 설명함. 크래시·응답없음·화면오류·연결문제 중 어디에도 명확히 해당하지 않아 기타로 분류', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 128,
+   "id": 1889122,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1949,
+   "out_tok": 548,
+   "latency": 7.148884296417236,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0\"과 Firefox 124가 명시되어 있어 os는 Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없어 asset_id는 없음.\\n증상 단서: 우편번호 입력 후 다음 필드로 이동하면 앞의 0이 잘려 01234가 1234로 표시됨. 크래시나 응답없음이 아니라 표시되는 값이 잘못 나오는 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
   },
   {
    "idx": 129,
@@ -413,10 +1609,23 @@
     "os": "Windows",
     "symptom": "화면오류"
    },
-   "in_tok": 1213,
-   "out_tok": 276,
-   "latency": 2.2879395484924316,
-   "raw": "{'reasoning': '기기·OS 단서: Windows 기본 HCM(forced-colors) 테마 언급 → os는 Windows. 자산 번호 단서: AST-숫자 형식 없음 → 없음. 증상 단서: toolbarbutton에 visible border가 없어 HCM 대비가 부족하다는 스타일/요구사항 요청이며 크래시, 응답없음, 연결문제에 해당하지 않음. 화면 표시(대비) 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+   "in_tok": 5409,
+   "out_tok": 947,
+   "latency": 8.927908182144165,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 \"Windows default HCM themes\"가 언급되어 있어 Windows 환경이 명시됨.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: forced-colors/prefers-contrast 모드에서 toolbarbutton에 테두리가 보이지 않아 ButtonFace와 Canvas 색이 비슷할 때 대비가 부족하다는 시각적 표시 문제 → 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 130,
+   "id": 1893180,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1973,
+   "out_tok": 586,
+   "latency": 6.7779436111450195,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 OS나 기기 언급이 없다(Thunderbird 버전 125+ 언급만 있음). 환경의 Windows 정보는 사용자 문의가 아니므로 사용하지 않는다 → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없다(bug 1883506, 1862585은 버그 번호) → 없음.\\n증상 단서: 삭제 후 헤더/부모 메시지의 총 개수가 갱신되지 않아 잘못 표시됨. 충돌이나 응답없음이 아니라 표시 값이 틀리는 현상이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 131,
@@ -424,12 +1633,12 @@
    "pred": {
     "asset_id": "없음",
     "os": "없음",
-    "symptom": "기타"
+    "symptom": "화면오류"
    },
-   "in_tok": 1394,
-   "out_tok": 288,
-   "latency": 2.176111936569214,
-   "raw": "{'reasoning': \"기기·OS 단서: 명시된 OS 정보 없음 (콘솔 로그만 있고 Windows/macOS/Linux 등 언급 없음) → 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: 메시지 누락 로그(Missing message, Couldn't find a message)는 있으나 크래시, 응답없음, 화면 깨짐, 연결 문제 등 명시된 증상과 직접 대응하지 않음 → 기타.\", 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1994,
+   "out_tok": 682,
+   "latency": 6.73667049407959,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (Windows 등 언급 없음, 작업 환경 정보는 추측하지 않음) -> 없음. 자산 번호 단서: AST-숫자 형식의 번호가 문장에 없음 -> 없음. 증상 단서: compose 창의 툴바 사용자 지정 시 en-US 로케일의 fluent 메시지(signing-toggle, text-action-cut 등)가 누락되어 콘솔에 오류가 출력됨. 앱이 꺼지거나 멈추는 내용은 없으므로 크래시/응답없음이 아니라, 누락된 문자열로 인한 UI 표시 문제에 해당 -> 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 132,
@@ -439,10 +1648,10 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1254,
-   "out_tok": 289,
-   "latency": 2.427525281906128,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Linux, Android, iOS 등 OS나 기기 언급이 없음 → 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: 창 너비를 줄였을 때 SMTP identity 선택 메뉴가 줄어들지 않고 고정 너비를 유지하여 섹션이 가로로 넘치는 레이아웃 문제 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1854,
+   "out_tok": 525,
+   "latency": 6.42564058303833,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없다. 작업 환경의 Windows 10은 제보 내용이 아니므로 근거로 쓰지 않는다 → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없다 → 없음.\\n증상 단서: SMTP 아이디 선택 메뉴가 창 너비에 맞춰 줄어들지 않고 고정 폭을 유지해 섹션이 가로로 넘친다. 레이아웃/표시 문제이므로 화면오류. 크래시·응답없음·연결문제 단서는 없다.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 133,
@@ -452,10 +1661,101 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1306,
-   "out_tok": 338,
-   "latency": 2.4658596515655518,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Linux, Android, iOS 등 OS나 기기를 가리키는 언급이 없음 -> os는 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 -> asset_id는 없음.\\n증상 단서: 잘못된 명령어(mach tb-vendor 대신 mach tb-rust vendor)가 출력되는 문제. 빌드가 실패하지만 크래시, 응답없음, 화면오류, 연결문제 중 어느 범주에도 해당하지 않으며 문구/메시지 오류에 가까움 -> 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1906,
+   "out_tok": 548,
+   "latency": 5.861217498779297,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 OS나 기기 정보가 명시되어 있지 않음(Thunderbird 빌드 관련 언급만 있음), 따라서 없음. 작업 환경의 Windows 정보는 문의 내용이 아니므로 사용하지 않음. 자산 번호 단서: AST-숫자 형식 문자열이 없음, 따라서 없음. 증상 단서: mach build 시 Rust 의존성 동기화 오류 메시지가 잘못된 명령(mach tb-vendor)을 출력한다는 빌드 도구 메시지 문제이며, 크래시·응답없음·화면오류·연결문제에 해당하지 않아 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 134,
+   "id": 1900178,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "연결문제"
+   },
+   "in_tok": 1936,
+   "out_tok": 581,
+   "latency": 6.33314847946167,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"가 명시되어 있어 OS는 Windows다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음이다.\\n증상 단서: Exchange AutoDiscover 설정 파일이 잘못 구성되었을 때 Thunderbird가 연결 유형을 평문(plain)으로 기본 설정하는 문제이며, 포트 번호 기반의 보수적 판단을 기대한다고 했다. 이는 계정 연결 설정 문제이므로 연결문제에 해당한다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '연결문제'}"
+  },
+  {
+   "idx": 135,
+   "id": 1897924,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2043,
+   "out_tok": 637,
+   "latency": 6.368611097335815,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 (Thunderbird 프로필 마이그레이션 로그만 있음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: UI 버전 마이그레이션 실패 예외(NS_ERROR_UNEXPECTED, nsIPrefBranch.getCharPref), 마이그레이션이 반복 재시도되며 후속 마이그레이션을 막음. 크래시·응답없음·화면오류·연결문제에 해당하는 표현은 없어 기타로 분류', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 136,
+   "id": 1908299,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1831,
+   "out_tok": 511,
+   "latency": 5.898358106613159,
+   "raw": "{'reasoning': '기기·OS 단서: \"[flatpak]\"과 flatpak 업데이트 언급이 있으므로 Linux. Windows 환경 정보는 문의 본문에 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 128esr에서 115.13.0으로 다운그레이드되었고, 프로필 버전 불일치로 Thunderbird를 실행할 수 없음. 크래시나 응답없음이 아닌 실행 불가·버전 다운그레이드 문제이므로 목록 중 가장 가까운 \"기타\".', 'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 137,
+   "id": 1884661,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1892,
+   "out_tok": 478,
+   "latency": 5.609367609024048,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS 언급 없음(Windows 등 미기재), 첨부 파일명만 있음 → 없음\\n자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음\\n증상 단서: 비밀번호 필터링 후 항목 삭제 시 항목이 비워지고 빈 행이 남으며 목록 끝에 빈 행이 추가됨 → 화면 표시 오류 → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 138,
+   "id": 1915211,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5491,
+   "out_tok": 678,
+   "latency": 7.904378175735474,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS 명시 없음. 첨부 스크린샷 파일명이 macOS 스타일이지만 명시적 근거가 아니므로 추측하지 않고 없음 처리.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: Account Settings의 Server Settings에서 \"Move it to this folder:\" 메뉴리스트가 비어 있거나 이전 계정의 오래된(stale) 데이터로 채워짐. 크래시나 응답없음, 연결 문제는 아니고 표시 내용이 잘못 갱신되는 화면 오류에 해당.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 139,
+   "id": 1908866,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "기타"
+   },
+   "in_tok": 1870,
+   "out_tok": 708,
+   "latency": 7.332509756088257,
+   "raw": "{'reasoning': '기기·OS 단서: 재현 단계에 \"Install Thunderbird 128 release (Mac and Linux)\"가 있어 macOS와 Linux 두 OS가 언급됨. 단일 OS로 특정할 수 없어 기타로 둠.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: Office365 인증 중 Thunderbird가 Exchange Web Services(EWS) 권한을 요청하는 문제. 크래시, 응답없음, 화면 깨짐, 연결 실패가 아닌 권한 요청 동작의 문제이므로 기타로 둠.', 'asset_id': '없음', 'os': '기타', 'symptom': '기타'}"
+  },
+  {
+   "idx": 140,
+   "id": 1896899,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1864,
+   "out_tok": 634,
+   "latency": 6.182086706161499,
+   "raw": "{'reasoning': '기기·OS 단서: 제보문에 OS나 기기 정보가 없음(시스템 환경의 Windows는 문의 내용이 아니므로 사용하지 않음) → os: 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → asset_id: 없음\\n증상 단서: 스레드 패널 헤더의 메시지 수가 선택된 메시지 수와 다르고, 삭제 후에도 값이 바뀌지 않음. 충돌·응답없음·연결 문제는 언급되지 않고, 표시된 카운트 값이 잘못된 화면 표시 오류에 해당 → symptom: 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 141,
@@ -465,10 +1765,10 @@
     "os": "Windows",
     "symptom": "응답없음"
    },
-   "in_tok": 1347,
-   "out_tok": 244,
-   "latency": 2.086197853088379,
-   "raw": "{'reasoning': '기기·OS 단서: User Agent에 Windows NT 10.0; Win64; x64 명시 → Windows.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: \"stalls\", \"not responding for 10-20 seconds\" → 응답없음 (크래시 아님, 프로세스 종료 언급 없음).', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+   "in_tok": 1947,
+   "out_tok": 286,
+   "latency": 4.229284048080444,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"와 Firefox/128.0이 있어 OS는 Windows이다. 자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음. 증상 단서: Thunderbird가 10~20초간 멈추고 Windows에서 \"응답 없음\"으로 표시된다고 했으므로 응답없음이다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
   },
   {
    "idx": 142,
@@ -478,10 +1778,23 @@
     "os": "Linux",
     "symptom": "화면오류"
    },
-   "in_tok": 1358,
-   "out_tok": 223,
-   "latency": 2.1004464626312256,
-   "raw": "{'reasoning': '기기·OS 단서: \"X11; Linux x86_64\", Debian sid 언급 → Linux.\\n자산 번호 단서: AST-숫자 형식 없음 → 없음.\\n증상 단서: 날짜 열 정렬이 나쁨(tnum 미사용으로 숫자 폭 불일치) → 화면오류.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+   "in_tok": 1958,
+   "out_tok": 434,
+   "latency": 5.254724979400635,
+   "raw": "{'reasoning': '기기·OS 단서: \"Debian sid/unstable\", \"Linux x86_64\" User Agent → Linux\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 날짜 열의 정렬이 나쁘게 보임(숫자 1 포함 시 정렬 깨짐), tnum 기능 미사용 → 화면오류\\n나머지 항목: asset_id는 없음, os는 Linux, symptom은 화면오류', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 143,
+   "id": 1874646,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1888,
+   "out_tok": 588,
+   "latency": 6.281638860702515,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (설정 > 개인정보 및 보안 > 저장된 비밀번호 같은 메뉴 경로만 있음) → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 비밀번호 수정 후 필터링된 목록이 전체 비어 보이고, 필터 해제해도 복구되지 않으며 창을 다시 열어야 함. 앱이 꺼지거나 멈추지 않고 목록 표시만 잘못됨 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 144,
@@ -491,10 +1804,140 @@
     "os": "Windows",
     "symptom": "기타"
    },
-   "in_tok": 1375,
-   "out_tok": 294,
-   "latency": 2.4785172939300537,
-   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"가 명시되어 있어 OS는 Windows다. 자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음. 증상 단서: \"New Subfolder...\" 및 \"Rename\" 메뉴를 눌러도 아무 일도 일어나지 않는다는 내용으로, 응답없음이나 크래시가 아닌 기능 동작 불능이므로 기타에 해당한다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+   "in_tok": 1975,
+   "out_tok": 710,
+   "latency": 6.415149211883545,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 Windows NT 10.0 (Win64; x64)이고 Thunderbird 128.0.1esr, 130.0a1 사용 언급이 있으므로 OS는 Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: \"New Subfolder...\" 및 \"Rename\"을 눌러도 아무 일도 일어나지 않음. 크래시나 응답없음 언급은 없고, 항목 목록 중 정확히 맞는 증상이 없어 기타로 분류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 145,
+   "id": 1905912,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1861,
+   "out_tok": 762,
+   "latency": 6.772874593734741,
+   "raw": "{'reasoning': \"기기·OS 단서: 문의에 OS나 기기 정보가 없으므로 os는 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 asset_id는 없음.\\n증상 단서: 'Grouped By Sort' 설정이 통합 받은편지함(unified/virtual 폴더)에서 다른 폴더로 갔다 돌아오면 유지되지 않고 unthreaded로 바뀌는 설정 저장 문제. 크래시, 응답없음, 연결 문제는 아니며, 화면이 잘못 렌더링된다기보다 설정 상태가 저장되지 않는 문제이므로 기타로 분류.\", 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 146,
+   "id": 1905613,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 2074,
+   "out_tok": 340,
+   "latency": 4.801959037780762,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 Macintosh; Intel Mac OS X 10_15_7 명시 → macOS. 본문에 \"keyboard aficionado\", Cmd-Enter, Cmd-Shift-A 등 macOS 단축키 언급. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → 없음. 증상 단서: 이메일은 정상 전송되었으나 첨부파일이 의도치 않게 열림 → 기타(의도하지 않은 동작, 크래시·응답없음·화면오류·연결문제 어디에도 해당하지 않음).', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 147,
+   "id": 1913385,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1926,
+   "out_tok": 478,
+   "latency": 6.276065826416016,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 사용자의 운영체제 언급 없음 (Thunderbird만 언급, 환경 정보의 Windows는 추측하지 않음) → 없음\\n자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음\\n증상 단서: 자식 메시지 삭제 후 재시작 시 단일 메시지 스레드 부모에 여전히 접기 버튼이 표시되는 잘못된 표시 → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 148,
+   "id": 1893249,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1911,
+   "out_tok": 370,
+   "latency": 7.070446252822876,
+   "raw": "{'reasoning': '기기·OS 단서: \"macOS sonoma\", \"Mac OS X 10_15_7\" User Agent, dark mode 사용 → os는 macOS.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → asset_id는 없음.\\n증상 단서: Compose 창 상단 바 색상이 밝게 나와 읽기 어렵다는 표시 오류 → 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 149,
+   "id": 1877962,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1949,
+   "out_tok": 684,
+   "latency": 6.688553810119629,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 없다(Windows, macOS 등 언급 없음) → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없다 → 없음.\\n증상 단서: 새 3pane 창이 열리지만 일부 chrome(UI 요소)이 빠지고, 메시지가 선택되지 않으며, 콘솔에 selectMessage is not a function 오류가 찍힌다. 충돌이나 응답없음은 아니고 화면 구성과 선택 동작이 실패하는 화면 문제이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 150,
+   "id": 1875325,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1972,
+   "out_tok": 523,
+   "latency": 5.600816965103149,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 \"Macintosh; Intel Mac OS X 10.15\"이므로 macOS. 본문에 Windows 등 다른 OS 언급 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 첨부 JPEG 2·3번이 창 너비에 맞춰지지 않고 100% 크기로 표시됨, 돋보기 커서가 첫 이미지에만 나타남 → 표시/렌더링 문제이므로 화면오류. 크래시, 응답없음, 연결문제에 해당하는 내용은 없음.\\n나머지 항목: 위 단서에 따라 os=macOS, symptom=화면오류로 채움.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 151,
+   "id": 1917465,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1948,
+   "out_tok": 436,
+   "latency": 4.902998685836792,
+   "raw": "{'reasoning': '기기·OS 단서: \"I run Thunderbird 128.2.0esr on Windows 10\" → Windows.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 시작 시 받은편지함에서 가장 최신 메시지가 목록 중간에 표시되어 스크롤 위치가 잘못됨. 크래시, 응답없음, 연결문제는 아님. 표시 위치가 틀린 화면 동작 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 152,
+   "id": 1906705,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1891,
+   "out_tok": 697,
+   "latency": 5.811276435852051,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없고, 메뉴바 View 메뉴 언급만 있어 OS를 추측할 수 없음 → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: \"Message Body As\" 메뉴 선택 시 아무 일도 일어나지 않고 ReferenceError(gDisallow_classes_no_html is not defined)가 콘솔에 기록됨. 충돌이나 응답없음은 아니고, 선택한 형식으로 피드 본문이 렌더링되지 않는 화면 표시 문제이므로 화면오류로 분류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 153,
+   "id": 1901547,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1928,
+   "out_tok": 511,
+   "latency": 5.413909673690796,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 없음 (Mozilla 빌드 로그와 이미지 첨부만 언급) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 주소록 팝업에서 선택된 항목의 아이콘이 단색으로 꽉 채워져 표시됨 (fill이 stroke보다 진해야 하는데 그렇지 않음) → 시각적 표시 오류 → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 154,
+   "id": 1903135,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1901,
+   "out_tok": 614,
+   "latency": 5.429184198379517,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 사용자의 OS 언급이 없음(Thunderbird 115.x, 회귀 버그 언급만 있음) → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: hostname 불일치 인증서에서 팝업 메시지는 정상 표시되지만, 클릭해도 예외 추가(override) 제안이 나타나지 않음. 크래시나 응답없음이 아니라 기능이 동작하지 않는 상황이므로 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 155,
@@ -504,10 +1947,62 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1356,
-   "out_tok": 363,
-   "latency": 4.289200305938721,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 OS나 기기 정보 없음 (Thunderbird 류 이메일 클라이언트 버그로 보이나 OS는 언급 안 됨) -> 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 -> 없음. 증상 단서: 접힌 대화 스레드를 드래그앤드롭할 때 루트 메시지만 이동되고 일부 메일이 누락됨. 응답이 멈추거나 크래시한다는 언급은 없고, 이동 결과가 일관되지 않은 기능 오류이므로 화면오류 또는 기타에 가깝다. 목록 상태 및 이동 동작 오류이므로 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1956,
+   "out_tok": 549,
+   "latency": 5.183953762054443,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS 언급 없음. \"125 branch\"는 앱 빌드 브랜치 정보일 뿐 OS 단서가 아니므로 없음으로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 접힌(collapsed) 대화 스레드를 드래그 앤 드롭으로 하위 폴더에 옮길 때 루트 메시지만 이동하고 나머지 메시지가 누락됨. 크래시나 응답없음, 연결 문제, 단순 화면 표시 오류가 아닌 이동 기능 자체의 동작 오류이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 156,
+   "id": 1882032,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1878,
+   "out_tok": 622,
+   "latency": 5.3582470417022705,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"X11; Linux x86_64\"가 명시되어 있으므로 OS는 Linux이다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음이다.\\n증상 단서: 커스텀 헤더 필드가 UI에 나타나지 않고, 일반 헤더로 추가되면 customHeader 배열에서 제거된다는 내용이다. 크래시·응답없음·연결문제에 해당하는 표현은 없고, 화면에 필드가 보이지 않는 UI 표시 문제이므로 화면오류이다.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 157,
+   "id": 1897214,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5964,
+   "out_tok": 2936,
+   "latency": 16.882781505584717,
+   "raw": "{'reasoning': '기기·OS 단서: 명시된 사용자 OS는 없음. 다만 .app 번들 경로(Contents/Frameworks)는 macOS 앱 번들 구조를 가리키지만, 호스트 OS를 직접 말하지 않으므로 추측하지 않음. 자산 번호 단서: AST-숫자 형식 문자열 없음. 증상 단서: `mv` 실패로 빌드가 중단됨(\"Directory not empty\"). 크래시·응답없음·화면오류·연결문제 어느 범주에도 맞지 않아 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 158,
+   "id": 1873607,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1924,
+   "out_tok": 766,
+   "latency": 6.398988246917725,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (Fake Protocol, IMServices.core 언급만 있음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 시작 시 resource:///modules/imThemes.sys.mjs 484행에서 TypeError(aMsg.conversation.account.statusInfo is null) JavaScript 오류 발생, 설정 탭의 채팅 샘플 로딩 시 발생 → 크래시나 응답없음이 아닌 JS 예외 로그이므로 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 159,
+   "id": 1890375,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1804,
+   "out_tok": 557,
+   "latency": 5.6291823387146,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 -> os는 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 없음 (bug 1890374는 버그 번호이지 자산 번호가 아님) -> asset_id는 없음.\\n증상 단서: 이미지 등 특정 컨텍스트에서 우클릭 메뉴에 맞지 않는 항목(예: 휴지통만 있는 상단 버튼 바)이 표시되는 UI 레이아웃 문제 -> 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 160,
@@ -517,23 +2012,36 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1291,
-   "out_tok": 301,
-   "latency": 2.303298234939575,
-   "raw": "{'reasoning': '기기·OS 단서: 없음 (Thomas Mozilla 테스트 실패 관련 개발 문의이며 Windows/macOS/Linux 등 OS 언급 없음). 자산 번호 단서: \"AST-숫자\" 형식 없음 (comm-esr115는 브랜치명이지 자산 번호가 아님). 증상 단서: 테스트 실패(X1)가 ESR 115에서 발생하지만 크래시, 응답없음, 화면오류, 연결문제 중 어느 것으로도 명시되지 않음 → 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1891,
+   "out_tok": 584,
+   "latency": 5.4681525230407715,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 사용자 기기나 OS 언급이 없음. ESR 115는 제품 버전이므로 OS로 보지 않음. 따라서 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음. 따라서 없음.\\n증상 단서: test_accountMgr2.js 테스트가 ESR 115에서 실패(X1)하고, createIncomingServer()가 유니코드 매개변수를 지원하지 않는다는 내용. 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 해당하지 않는 테스트 실패이므로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
-   "idx": 161,
-   "id": 1917993,
+   "idx": 163,
+   "id": 1872632,
    "pred": {
     "asset_id": "없음",
     "os": "없음",
-    "symptom": "기타"
+    "symptom": "화면오류"
    },
-   "in_tok": 1232,
-   "out_tok": 302,
-   "latency": 1.8892669677734375,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 기기나 OS 정보 없음 (Thunderbird 코드 관련 내용뿐) -> os는 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 -> asset_id는 없음.\\n증상 단서: Cards view에서 카드마다 getAllTags()를 호출해 성능이 나빠진다는 내용으로 성능 문제이며, 크래시·응답없음·화면오류·연결문제 중 어디에도 해당하지 않음 -> 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 2079,
+   "out_tok": 516,
+   "latency": 5.540138244628906,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS 언급 없음(Thunderbird 버전 115.5.2, 122.0b1만 언급), 따라서 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음, 따라서 없음. 증상 단서: 설정 network.IDN_show_punycode가 잠기고 비활성화되며, 메일 링크에 마우스를 올리면 punycode 대신 유니코드가 표시됨. 충돌이나 응답없음이 아닌 표시 결과의 오류이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 164,
+   "id": 1891713,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1871,
+   "out_tok": 301,
+   "latency": 5.411765098571777,
+   "raw": "{'reasoning': '기기·OS 단서: \"On Windows 10\" 명시 → os는 Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → asset_id는 없음.\\n증상 단서: 메일 제목 복사 시 \"Subject:\" 접두어가 붙어 Notepad에 붙여넣어짐. 크래시·응답없음·연결문제가 아니라 표시/복사 결과가 잘못된 것이므로 화면오류로 분류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
   },
   {
    "idx": 165,
@@ -543,23 +2051,62 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1200,
-   "out_tok": 256,
-   "latency": 2.0787007808685303,
-   "raw": "{'reasoning': '기기·OS 단서: Windows, macOS, Linux, Android, iOS 등 OS 언급 없음 → 없음. 자산 번호 단서: AST-숫자 형식 문구 없음 → 없음. 증상 단서: \"behaving slowly\"(느리게 동작) 언급이 있으나 크래시/응답없음/화면오류/연결문제 중 정확히 대응하는 항목이 없어 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1800,
+   "out_tok": 599,
+   "latency": 5.26726508140564,
+   "raw": "{'reasoning': '기기·OS 단서: 문장에 운영체제나 기기 정보가 없음 → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 없음 → 없음\\n증상 단서: 3pane 탭에서 browser 요소의 docShellIsActive 상태가 잘못 설정되어 \"behaving slowly\"(느리게 동작)한다고 함. 크래시·응답없음·화면오류·연결문제에 해당하는 표현이 없고 성능 저하이므로 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
-   "idx": 171,
-   "id": 1911045,
+   "idx": 166,
+   "id": 1894375,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1872,
+   "out_tok": 465,
+   "latency": 5.699609041213989,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 \"Mozilla/5.0 (Windows NT 10.0; Win64; x64)\"이고 재현 환경도 Windows로 보임 → Windows\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 비활성화된 애드온 때문에 \"이상한 콘솔 오류\"가 발생한다는 내용. 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 직접 해당하지 않으며 콘솔 오류는 기타로 분류', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 168,
+   "id": 1913224,
    "pred": {
     "asset_id": "없음",
     "os": "없음",
-    "symptom": "없음"
+    "symptom": "화면오류"
    },
-   "in_tok": 1292,
-   "out_tok": 300,
-   "latency": 2.2722008228302,
-   "raw": "{'reasoning': '기기·OS 단서: 없음 (Windows, macOS, Linux, Android, iOS 등 OS 언급 없음, Thunderbird와 IMAP 코드 언급만 있음). 자산 번호 단서: AST-숫자 형식 없음 (Bug 1907269는 버그 번호이지 자산 번호가 아님). 증상 단서: 크래시, 응답없음, 화면오류, 연결문제에 해당하는 증상 설명 없음. 포팅 작업 설명(시그니처 변경, 호출부 수정)만 있음.', 'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+   "in_tok": 1820,
+   "out_tok": 470,
+   "latency": 5.545696258544922,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 없음 → 없음\\n증상 단서: 복구 후 메시지 수(전체/읽지 않음)가 실제와 다르게 표시됨(배수로 표시, 초기화 안 됨) → 화면오류 (크래시나 응답없음 언급 없음)', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 169,
+   "id": 1917461,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2012,
+   "out_tok": 773,
+   "latency": 5.91684889793396,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 사용자의 기기나 OS가 명시되어 있지 않음. \"Thunderbird 128\", \"115\"는 앱 버전이므로 OS로 보지 않음 → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 이미지 삽입 시 \"Attach this image to the message\" 체크박스가 자동으로 체크되지 않는 UI 동작 오류. 크래시, 응답없음, 연결 문제는 아님. 미리보기는 표시되므로 화면 자체 깨짐도 아님. 목록에 정확히 맞는 항목이 없어 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 170,
+   "id": 1890374,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1792,
+   "out_tok": 580,
+   "latency": 6.108187198638916,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 OS나 기기 정보가 없음 (작업 환경의 Windows는 문의 내용이 아니므로 사용하지 않음) → 없음\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 메시지 목록 우클릭 컨텍스트 메뉴에서 모든 항목이 숨겨진 하위 메뉴(Open, Reply, Forward and Redirect, Threads 등)가 숨겨지지 않고 표시됨 → 메뉴가 잘못 표시되는 UI 표시 문제이므로 화면오류 (크래시, 응답없음, 연결문제 아님)', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 172,
@@ -569,10 +2116,23 @@
     "os": "macOS",
     "symptom": "기타"
    },
-   "in_tok": 1282,
-   "out_tok": 290,
-   "latency": 2.9865074157714844,
-   "raw": "{'reasoning': '기기/OS 단서: User Agent에 Macintosh; Intel Mac OS X 10.15 명시 → os는 macOS. 자산 번호 단서: AST-숫자 형식 문자열 없음 → asset_id 없음. 증상 단서: 그룹 요약 헤더에 메시지 수가 표시되지 않는 기능 누락 요청으로, 크래시/응답없음/연결문제/화면오류 어느 것에도 해당하지 않으며 기능 요청에 가까움 → symptom은 기타.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+   "in_tok": 1882,
+   "out_tok": 620,
+   "latency": 7.21881890296936,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Macintosh; Intel Mac OS X 10.15\"가 있어 os는 macOS.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없어 asset_id는 없음.\\n증상 단서: 그룹 요약 헤더의 \"(#unread/#total)\" 메시지 수 표시가 UI 개편 후 제거되어 다시 나오길 원한다는 기능 요청으로, 크래시·응답없음·연결문제가 아님. 제시된 항목 중 맞는 분류가 없어 기타.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 173,
+   "id": 1914887,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1892,
+   "out_tok": 709,
+   "latency": 6.800360202789307,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 명시되어 있지 않음. 스택 trace(MailUtils.sys.mjs, MailLinkParent.sys.mjs)는 Thunderbird 내부 코드이지만 특정 OS를 가리키지 않으므로 추측하지 않고 없음으로 둠.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: .eml 파일의 mailto 링크를 클릭해도 작성 창이 열리지 않고 아무 일도 일어나지 않으며, 콘솔에 TypeError: hdr is null이 출력됨. 앱 전체가 죽거나 멈추는 내용은 없으므로 크래시/응답없음이 아니고, 화면 표시 문제나 연결 문제도 아님 → 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 174,
@@ -582,10 +2142,49 @@
     "os": "Windows",
     "symptom": "화면오류"
    },
-   "in_tok": 1386,
-   "out_tok": 268,
-   "latency": 2.159226417541504,
-   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"가 명시되어 있어 os는 Windows. 자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음. 증상 단서: 글꼴 크기 변경이 일부 창(\"Write\", \"New task\", \"New event\")에 적용되지 않는 화면 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+   "in_tok": 1986,
+   "out_tok": 485,
+   "latency": 5.631201505661011,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent 문자열에 \"Windows NT 10.0; Win64; x64\"가 명시되어 있어 OS는 Windows로 판단한다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: 글꼴 크기 설정이 \"Write\", \"New task\", \"New event\" 등 일부 창에 적용되지 않는다는 내용으로, 화면 표시가 기대와 다른 화면오류에 해당한다. 크래시, 응답없음, 연결문제는 언급되지 않는다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 175,
+   "id": 1903215,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1845,
+   "out_tok": 584,
+   "latency": 6.349966049194336,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 운영체제나 기기 정보가 없음 → os는 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → asset_id는 없음.\\n증상 단서: \"From\" 메뉴 목록에서 계정 이름 라벨을 클릭해도 아무 일이 일어나지 않음. 크래시, 멈춤, 연결 문제는 아니고 UI 요소가 클릭에 반응하지 않는 화면 동작 오류이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 176,
+   "id": 1894360,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1862,
+   "out_tok": 372,
+   "latency": 5.188114643096924,
+   "raw": "{'reasoning': '기기·OS 단서: \"Linux, using today\\'s Daily build, or a local build\" → Linux.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 공용 대화상자(alert)의 OK 버튼이 보이지 않음, 영역을 클릭하면 닫힘 → 화면 표시 오류 → 화면오류.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 178,
+   "id": 1896934,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1869,
+   "out_tok": 717,
+   "latency": 6.509894132614136,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 사용자 기기나 OS 언급이 없음. Treeherder 링크와 mozlint.json 아티팩트는 CI 환경을 가리키지만 실행 OS가 명시되지 않아 추측하지 않으므로 없음. 자산 번호 단서: 문장에 AST-숫자 형식이 없으므로 없음. 증상 단서: rustfmt가 포매팅 오류를 감지하거나 도구 실행에 실패해도 rustfmt 작업이 실패 처리되지 않고 조용히 통과한다는 내용. 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 해당하지 않아 기타로 분류. 부가 내용으로 rustfmt 호출에 --edition 2021 인자가 빠져 async/await 코드 처리가 안 된다는 점도 언급됨.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 179,
@@ -593,12 +2192,12 @@
    "pred": {
     "asset_id": "없음",
     "os": "Windows",
-    "symptom": "기타"
+    "symptom": "화면오류"
    },
-   "in_tok": 1386,
-   "out_tok": 338,
-   "latency": 2.239802360534668,
-   "raw": "{'reasoning': '기기/OS 단서: \"Windows 10 OS\" 명시 → os=Windows. 자산 번호 단서: AST-숫자 형식 문자열 없음 → asset_id 없음. 증상 단서: \"Send unsent messages\" 클릭 시 오프라인 확인 팝업이 나타나야 하는데 아무 일도 일어나지 않음(Nothing occurs) → 응답 없이 동작이 없는 상황이지만 기능 미동작/화면 반응 부재로 보아 기타가 가장 적합. 크래시, 응답없음(앱 멈춤), 화면오류, 연결문제 중 명확히 해당하는 것은 없음.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+   "in_tok": 1986,
+   "out_tok": 343,
+   "latency": 4.845494508743286,
+   "raw": "{'reasoning': '기기/OS 단서: \"Windows 10 OS\" 명시 → Windows. 자산 번호 단서: AST-숫자 형식 문구 없음 → 없음. 증상 단서: \\'Send unsent messages\\' 클릭 시 아무 일도 없음, 오프라인 확인 팝업이 나타나지 않음(기대 동작 미발생). 이는 크래시·응답없음·연결문제가 아닌 UI 동작 누락이므로 화면오류 또는 기타에 해당하나, 화면에 표시되어야 할 팝업이 나타나지 않는 것이므로 화면오류로 분류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
   },
   {
    "idx": 180,
@@ -608,10 +2207,23 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1227,
-   "out_tok": 282,
-   "latency": 2.326598644256592,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 OS나 기기 정보 없음 (Thunderbird 류 메일 클라이언트 관련 내용이지만 OS 언급 없음) -> 없음. 자산 번호 단서: AST-숫자 형식 없음 -> 없음. 증상 단서: 펼침 상태에서 열림이 느림(성능 저하) -> 응답없음/크래시/화면오류/연결문제 어느 항목에도 정확히 해당하지 않음 -> 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1827,
+   "out_tok": 318,
+   "latency": 5.024010896682739,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 사용자 OS나 기기에 대한 명시가 없음 (Unified folders 등 앱 기능 언급만 있음) → 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: 저장된 검색 열기가 전체 펼침 상태에서 약 5배 느림 → 성능 저하이며 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 해당하지 않음 → 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 181,
+   "id": 1908113,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1930,
+   "out_tok": 587,
+   "latency": 5.931957244873047,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"가 명시되어 있어 OS는 Windows다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음이다.\\n증상 단서: 서명 텍스트가 있으면 전송된 OpenPGP 디지털 서명이 무효가 된다는 서명 검증 오류다. 크래시, 응답없음, 연결문제, 화면오류에 해당하지 않으므로 기타다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
   },
   {
    "idx": 182,
@@ -621,10 +2233,88 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1309,
-   "out_tok": 358,
-   "latency": 2.065429210662842,
-   "raw": "{'reasoning': '기기/OS 단서: User Agent에 X11; Linux x86_64 및 Firefox 124가 있으나, 이는 제보자의 브라우저 환경일 뿐 버그가 발생한 기기 OS로 명시되지 않음. 본문은 Flatpak metainfo 검증 문제이며 OS 단서로 쓸 수 있는 명시 문장 없음 → 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: appstreamcli validate 실패, 스크린샷이 image 태그 밖에 있어 검증 실패 → 크래시/응답없음/화면오류/연결문제에 해당하지 않음. 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1909,
+   "out_tok": 457,
+   "latency": 5.752044677734375,
+   "raw": "{'reasoning': '기기·OS 단서: \"User Agent: Mozilla/5.0 (X11; Linux x86_64...)\"는 사용자 브라우저 정보로 Linux 환경을 시사하지만, 문의 본문은 Flatpak/appstreamcli 관련 빌드 검증 이슈이며 사용자가 실행 중인 OS를 직접 명시하지 않았다. 따라서 OS는 추측하지 않고 없음으로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없다. asset_id는 없음.\\n증상 단서: metainfo 파일이 appstreamcli validate를 통과하지 못하고, 스크린샷이 image 태그 안에 없어 검증에 실패한다는 내용이다. 이는 프로그램 동작 중 크래시·응답없음·화면오류·연결문제가 아니라 메타데이터 규격 위반이므로 기타로 분류한다.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 183,
+   "id": 1876691,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1830,
+   "out_tok": 311,
+   "latency": 5.5730881690979,
+   "raw": "{'reasoning': '기기·OS 단서: \"Installed Thunderbird by Windows Store\", \"Windows settings\" 언급 → OS는 Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식 없음 → asset_id 없음.\\n증상 단서: \"Thunderbird does not open when clicking on mailto links\", 결과 \"Loading Spinner, nothing more\" → 실행이 멈추고 반응이 없는 상태이므로 응답없음에 가깝다. 크래시나 연결 문제는 언급되지 않음.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 184,
+   "id": 1880211,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1946,
+   "out_tok": 753,
+   "latency": 6.867529630661011,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (IMAP 계정, OAuth 코드 언급만 있음) → 없음. 자산 번호 단서: AST-숫자 형식의 번호가 없음 → 없음. 증상 단서: 자격 증명이 없거나 잘못된 IMAP 계정에서 OAuth 인증 창이 두 개 연달아 뜸. 크래시, 응답없음, 화면 렌더링 오류, 연결 실패와는 다른 중복 인증 창 문제이므로 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 185,
+   "id": 1903100,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1898,
+   "out_tok": 710,
+   "latency": 6.236130714416504,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 \"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0) Gecko/20100101 Firefox/127.0\"로 Windows 환경임이 명시됨.\\n자산 번호 단서: 문의에 AST-숫자 형식의 자산 번호가 없음 → 없음.\\n증상 단서: Shift-클릭으로 \"Compose Message To\"를 실행했을 때 일반 텍스트가 아닌 HTML 형식으로 작성되는 현상으로, 기대 동작(plain text)과 다름. 크래시·응답없음·연결문제와 무관하고, 화면 렌더링 오류라기보다 작성 형식 동작 오류이므로 목록의 어느 항목에도 정확히 맞지 않아 기타로 분류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 186,
+   "id": 1913889,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1892,
+   "out_tok": 450,
+   "latency": 5.341439485549927,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS 언급 없음 (Chrome 문서, 127.0a1 버전 표기만 있음) → 없음\\n자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음\\n증상 단서: 비밀번호 필드에 표시/숨김 버튼이 두 개 겹쳐 보이고 아이콘이 반대로 되어 혼란스럽다는 UI 표시 문제 → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 187,
+   "id": 1888116,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1810,
+   "out_tok": 398,
+   "latency": 5.799499750137329,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: References 헤더 표시가 잘못됨, 마지막 reference가 제대로 동작하지 않음(두 ID가 붙어 표시됨) → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 188,
+   "id": 1919469,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "연결문제"
+   },
+   "in_tok": 2045,
+   "out_tok": 529,
+   "latency": 5.752895355224609,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 (Thunderbird 계정 설정 관련 코드 경로만 언급) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 계정 설정 중 TLS 인증서 오류로 포트 연결이 실패했을 때 콘솔에 실패가 보고되지 않음 (연결 실패 관련) → 연결문제', 'asset_id': '없음', 'os': '없음', 'symptom': '연결문제'}"
   },
   {
    "idx": 189,
@@ -634,10 +2324,101 @@
     "os": "Linux",
     "symptom": "기타"
    },
-   "in_tok": 1275,
-   "out_tok": 276,
-   "latency": 1.769505500793457,
-   "raw": "{'reasoning': '기기·OS 단서: User Agent에 X11; Linux x86_64 및 Flatpak 언급 → Linux.\\n자산 번호 단서: AST-숫자 형식의 자산 번호 없음 → 없음.\\n증상 단서: 맞춤법 사전 중 en-US만 표시되고 다른 언어가 나타나지 않음 → 화면 표시 관련 기능 문제이나 크래시, 응답없음, 연결문제에 해당하지 않음 → 기타.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+   "in_tok": 1875,
+   "out_tok": 438,
+   "latency": 6.086835622787476,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 \"X11; Linux x86_64\"이고 Flatpak 설치 언급이 있으므로 os는 Linux.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 맞춤법 검사 사전(en-US 외 언어)이 우클릭 철자 제안 메뉴에 표시되지 않는 문제. 크래시·응답없음·연결문제가 아니고 화면 표시 누락이지만 화면오류 범주보다는 기능 누락이므로 기타.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 190,
+   "id": 1876325,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1815,
+   "out_tok": 305,
+   "latency": 4.8371076583862305,
+   "raw": "{'reasoning': '기기·OS 단서: \"Windows 11\"이 명시됨 → os=Windows. 자산 번호 단서: AST-숫자 형식 없음 → asset_id=없음. 증상 단서: \"포커스를 빼앗는다(steals focus)\", \"독립 대화창으로 인식되어 Meta+TAB 전환 목록에 나타남\" → 화면/창 동작 문제이며 응답없음, 크래시, 연결문제에 해당하지 않으므로 화면오류가 가장 가깝다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 191,
+   "id": 1896009,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1981,
+   "out_tok": 603,
+   "latency": 6.626072645187378,
+   "raw": "{'reasoning': '기기·OS 단서: 본문의 User Agent에 \"X11; Linux x86_64\"가 명시되어 있어 OS는 Linux로 판단한다. 시스템 환경의 Windows는 제보자의 기기가 아니므로 사용하지 않는다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 메일 수신함을 열 때 스크롤 위치가 1번 메일이 아닌 2번 메일로 고정되어 최신 메일이 보이지 않는다는 내용. 충돌이나 무응답, 연결 문제는 언급되지 않았고 표시 위치가 잘못된 화면 동작 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 192,
+   "id": 1888655,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "연결문제"
+   },
+   "in_tok": 6579,
+   "out_tok": 2874,
+   "latency": 17.437324285507202,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음(로그의 resource:// 모듈 경로만 있음) → 추측하지 않고 없음 처리.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 메일 전송 실패 후 \"Sync encountered a login error\" 로그와 Sync 오류 발생, 그리고 SearchIntegration의 TypeError(msgsMoveCopyCompleted) 기록. 계정 동기화 로그인 오류가 핵심이라 연결문제로 분류. 크래시나 화면 멈춤은 명시되지 않음.', 'asset_id': '없음', 'os': '없음', 'symptom': '연결문제'}"
+  },
+  {
+   "idx": 193,
+   "id": 1910603,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 5452,
+   "out_tok": 553,
+   "latency": 6.969407320022583,
+   "raw": "{'reasoning': '기기·OS 단서: \"Mozilla Maintenance Service\"(Windows 전용 구성요소)와 \".\\\\distribution\\\\policies.json\" 백슬래시 경로가 있어 Windows로 판단한다. 자산 번호 단서: AST-숫자 형식의 문자열이 문장에 없으므로 없음. 증상 단서: 정책 AppUpdatePin(\"115.\")이 무시되어 Thunderbird가 128로 자동 업데이트됨. 크래시·응답없음·화면오류·연결문제에 해당하는 표현은 없고, 정책 미적용 동작이므로 기타.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 194,
+   "id": 1910483,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1933,
+   "out_tok": 414,
+   "latency": 5.29594874382019,
+   "raw": "{'reasoning': '기기·OS 단서: \"One user is on Windows 11\"으로 명시됨. 다른 사용자의 OS는 미확인. 따라서 os는 Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식이 없음. asset_id는 없음.\\n증상 단서: messenger.messages.deleteAttachment() 호출이 반환되지 않고 멈춤(\"never returns\", \"The call hangs\"). 응답이 없는 상태이므로 응답없음.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 195,
+   "id": 1897412,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2040,
+   "out_tok": 577,
+   "latency": 6.480361461639404,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent가 Windows NT 10.0 (Win64; x64)이고 Firefox 126 기반이며, 제보자는 Thunderbird 115.11.0 (64-bit)을 사용 중이라고 명시함 → Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음.\\n증상 단서: \"Empty Trash on Exit\" 설정 사용 시 POP3 계정이 폴더 트리에서 확장되어 보이는 현상 → 크래시나 응답없음, 연결 문제가 아니라 UI 표시가 잘못된 것이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 196,
+   "id": 1892896,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5454,
+   "out_tok": 609,
+   "latency": 7.080565452575684,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 없다. \"window 상단의 전역 검색창\"만 언급되어 있어 OS는 없음으로 둔다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없다. 따라서 없음.\\n증상 단서: 검색어를 지운 뒤 지우기 버튼을 누르면 입력 필드의 시각적 포커스가 검색창 밖으로 빠진다. 크래시나 응답없음이 아니라 포커스 표시가 잘못 이동하는 화면 동작 문제이므로 화면오류로 분류한다.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 197,
@@ -647,10 +2428,88 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1194,
-   "out_tok": 291,
-   "latency": 2.0414786338806152,
-   "raw": "{'reasoning': '기기/OS 단서: 없음 (언급된 OS나 기기 정보 없음). 자산 번호 단서: AST-숫자 형식 없음. 증상 단서: 조직 필드를 지워도 title, role 필드가 갱신되지 않는다는 버그 — 특정 기능 동작 오류이며 크래시, 응답없음, 연결문제에 해당하지 않음. 화면오류로 보기에는 표시 문제가 아니라 저장 시 데이터 미삭제 문제이므로 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1794,
+   "out_tok": 633,
+   "latency": 5.9487464427948,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없으므로 os는 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음.\\n증상 단서: 조직(organization) 필드를 삭제해도 직함(title)과 역할(role)이 함께 지워지지 않고 남는 데이터 갱신 오류. 크래시, 응답없음, 연결문제는 아님. 화면 표시 문제라기보다 저장·갱신 로직의 문제이므로 목록 중 가장 가까운 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 198,
+   "id": 1906758,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1905,
+   "out_tok": 588,
+   "latency": 5.855863332748413,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Macintosh; Intel Mac OS X 10.15\"가 있고 Firefox 127 사용 → os는 macOS. (작업 환경의 Windows는 버그 제보자의 기기가 아니므로 사용하지 않음)\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → asset_id는 없음.\\n증상 단서: 메시지를 드래그하는 동안 폴더 목록이 메시지 윤곽선에 가려져 대상 폴더가 잘 보이지 않음, 하이라이트가 더 뚜렷해야 한다고 기대 → 화면 표시 문제이므로 화면오류. 크래시·응답없음·연결문제는 언급되지 않음.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 199,
+   "id": 1912393,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1821,
+   "out_tok": 460,
+   "latency": 5.525527000427246,
+   "raw": "{'reasoning': '기기·OS 단서: 문장에 Windows, macOS, Linux, Android, iOS 등 기기나 OS 언급이 없음 → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 없음 → 없음.\\n증상 단서: 크래시, 응답없음, 화면오류, 연결문제 같은 증상 표현이 없음. 내용은 RSS 계정이 WebExtension API에서 built-in으로 선언되지 않아 experiment 계정으로 잘못 표시되는 구현 변경 설명이므로 버그 증상으로 분류할 근거가 없음 → 없음.', 'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 200,
+   "id": 1881087,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1855,
+   "out_tok": 575,
+   "latency": 5.8423662185668945,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 없음 → 없음\\n증상 단서: 오프라인 상태에서 IMAP 하위 폴더 생성 시 UI에 알림이 없고 아무 일도 일어나지 않음(크래시·응답없음·화면 깨짐과 다름). 코드(legacy/webext API) 경로는 \"unknown error\"만 반환 → 명확한 분류가 없어 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 201,
+   "id": 1898691,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 2004,
+   "out_tok": 710,
+   "latency": 6.727302312850952,
+   "raw": "{'reasoning': '기기·OS 단서: 보고자가 \"linux x86_64\"를 사용하며, Windows의 ESR Thunderbird도 같은 동작이라고 언급하지만 주 환경은 Linux로 본다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: 폴더 우클릭 컨텍스트 메뉴에서 \"Copy to\"와 \"Compact\"가 같은 액세스 키(\"c\")를 공유해 키 조합이 모호하다는 UI/접근성 문제다. 크래시, 응답없음, 연결문제가 아니고 화면이 깨지는 문제도 아니므로 기타로 분류한다.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 202,
+   "id": 1917278,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1885,
+   "out_tok": 586,
+   "latency": 5.81777811050415,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS 언급 없음(Thunderbird만 언급, Firefox는 비교 대상). 따라서 없음.\\n자산 번호 단서: AST-숫자 형식 문자열 없음(msg.eml 첨부 표기만 있음). 따라서 없음.\\n증상 단서: 링크 버튼 클릭 시 링크로 이동하지 않고 버튼 이미지가 확대됨. 크래시·응답없음·연결 문제가 아닌 표시 동작 오류이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 203,
+   "id": 1911887,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1911,
+   "out_tok": 508,
+   "latency": 6.597710847854614,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"가 있어 Windows. 원문 본문에도 Windows 관련 표기는 없지만 UA 기반으로 Windows로 판단.\\n자산 번호 단서: \"AST-숫자\" 형식의 문자열이 없으므로 없음.\\n증상 단서: Thunderbird 128 업그레이드 후 독일어 언어팩이 설치·활성화되어 있어도 UI의 80% 이상이 영어로 표시되고, 재시작 전까지 지속됨. 크래시나 응답없음, 연결 문제는 언급 없음. 표시 언어가 잘못 나오는 화면 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
   },
   {
    "idx": 204,
@@ -660,10 +2519,49 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1443,
-   "out_tok": 291,
-   "latency": 1.8147311210632324,
-   "raw": "{'reasoning': \"기기·OS 단서: 문의에 OS나 기기 정보가 명시되지 않음 (Thunderbird 관련 mozregression 언급만 있음) -> 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 없음 -> 없음.\\n증상 단서: 접힌 스레드 선택 시 스레드 보기가 최대 3초 걸려 로드됨, 성능 회귀 -> 응답없음이나 크래시가 아닌 지연 문제로 '기타'에 해당.\", 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 2043,
+   "out_tok": 577,
+   "latency": 6.0712950229644775,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (Thunderbird/comm-central, MozRegression 사용만 언급) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 접힌 스레드를 선택하면 스레드 보기가 최대 3초까지 느리게 로드됨 (성능 회귀). 크래시, 응답없음, 화면 오류, 연결 문제 중 어디에도 정확히 해당하지 않으므로 기타\\n나머지 항목: asset_id와 os는 명시되지 않았으므로 추측하지 않고 없음으로 둠', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 205,
+   "id": 1919144,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1947,
+   "out_tok": 602,
+   "latency": 6.5856406688690186,
+   "raw": "{'reasoning': '기기·OS 단서: \"Windows NT 10.0\", \"Windows Version 10.0.19045\", \"Win64\" 명시 → Windows\\n자산 번호 단서: 문장에 AST-숫자 형식이 없음 → 없음\\n증상 단서: mailto 링크의 bcc 값이 누락되고 to 필드에 잘못 들어감. 크래시나 응답없음은 아니고, 작성 창의 필드 값이 잘못 표시되는 문제이므로 화면오류로 분류\\n나머지 항목: 위 단서에 따라 asset_id=없음, os=Windows, symptom=화면오류', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 206,
+   "id": 1881788,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1846,
+   "out_tok": 591,
+   "latency": 6.61638617515564,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Android 등 OS나 기기 정보가 명시되어 있지 않음 → 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: \"Show all headers\" 옵션을 해제하면 Message Header Settings 대화상자가 예상과 달리 닫힘. 다른 옵션을 바꿀 때는 열린 상태가 유지되므로 UI 동작 오류이며 크래시나 응답없음은 아님 → 화면오류로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 207,
+   "id": 1893876,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1956,
+   "out_tok": 660,
+   "latency": 6.792681932449341,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"와 Firefox/125.0이 명시되어 있어 OS는 Windows다. (Thunderbird 사용 언급도 있음)\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음이다.\\n증상 단서: CardDAV 주소록이 가져오기(Import) 대상으로 나타나지 않는 기능/옵션 누락 문제다. 크래시, 응답없음, 연결 오류 문구는 없고, 화면 표시 오류라고 보기도 어려워 기타로 분류한다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
   },
   {
    "idx": 208,
@@ -673,23 +2571,23 @@
     "os": "macOS",
     "symptom": "화면오류"
    },
-   "in_tok": 1263,
-   "out_tok": 235,
-   "latency": 2.1776392459869385,
-   "raw": "{'reasoning': '기기·OS 단서: \"MacOS 13.6.3\" 명시 → macOS. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: 접힌 스레드에 새 메일 밑줄 표시가 사라짐, 즉 표시 기능 누락/화면 표시 문제 → 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+   "in_tok": 1863,
+   "out_tok": 449,
+   "latency": 5.576618671417236,
+   "raw": "{'reasoning': '기기·OS 단서: \"MacOS 13.6.3\"이 명시되어 있으므로 os는 macOS.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 asset_id는 없음.\\n증상 단서: 접힌 스레드의 밑줄(unread/new 표시)이 사라졌다는 표시 문제이며, 크래시·응답없음·연결문제는 언급되지 않음. 따라서 symptom은 화면오류.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
   },
   {
-   "idx": 210,
-   "id": 1885667,
+   "idx": 209,
+   "id": 1918774,
    "pred": {
     "asset_id": "없음",
     "os": "없음",
-    "symptom": "없음"
+    "symptom": "화면오류"
    },
-   "in_tok": 1372,
-   "out_tok": 231,
-   "latency": 2.8737282752990723,
-   "raw": "{'reasoning': '기기·OS 단서: 명시된 OS나 기기 정보 없음 (Figma 링크만 있음) -> 없음. 자산 번호 단서: AST-숫자 형식 없음 -> 없음. 증상 단서: 패딩 위치 조정 요청(디자인 수정 작업)으로 버그 증상 언급 없음 -> 없음.', 'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+   "in_tok": 1960,
+   "out_tok": 712,
+   "latency": 7.125288486480713,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 없음 (Thunderbird 128은 앱 버전이며 OS가 아님) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 없음 → 없음\\n증상 단서: mail.compose.attach_http_images 설정 시 이미지 삽입 창의 \"이 이미지를 메시지에 첨부\" 체크박스가 자동으로 체크되지 않음 (115에서는 정상, 128에서 회귀). 크래시나 응답없음, 연결 문제는 없고 UI 상태 표시가 잘못된 화면 동작 문제임 → 화면오류', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 211,
@@ -699,10 +2597,10 @@
     "os": "없음",
     "symptom": "화면오류"
    },
-   "in_tok": 1200,
-   "out_tok": 289,
-   "latency": 1.9327600002288818,
-   "raw": "{'reasoning': '기기·OS 단서: \"Android device model\", \"Android OS version\" 항목 제목만 있고 값은 비어 있음. 본문에 명시된 OS는 없음 → 없음. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: 스크롤 시 콘텐츠가 주소창 아래에 위치하는 클리핑 동작 문제. 크래시, 응답없음, 연결 문제가 아니라 화면 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+   "in_tok": 1800,
+   "out_tok": 617,
+   "latency": 6.7031402587890625,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않다. Device information 항목은 모두 비어 있고, Android 관련 값도 채워져 있지 않아 추측하지 않는다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없다.\\n증상 단서: 주소창 뒤로 콘텐츠가 가려져야 하는데 아래에 표시된다는 레이아웃/클리핑 동작 오류다. 크래시, 응답없음, 연결문제에 해당하지 않고 화면 표시 문제이므로 화면오류이다.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
   },
   {
    "idx": 212,
@@ -712,10 +2610,49 @@
     "os": "Android",
     "symptom": "화면오류"
    },
-   "in_tok": 1362,
-   "out_tok": 310,
-   "latency": 2.2721469402313232,
-   "raw": "{'reasoning': '기기·OS 단서: \"Samsung S devices\", \"Firefox for Android\"로 Android 기기이며, User Agent에 X11; Linux가 있으나 실제 기기는 Android이므로 OS는 Android로 판단. 자산 번호 단서: AST-숫자 형식의 문자열 없음 -> 없음. 증상 단서: \"The video stutters like it\\'s 10FPS playback\" 으로 영상 끊김/버벅임. 크래시, 응답없음, 연결문제에 해당하지 않고 화면 재생 품질 문제이므로 화면오류로 분류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+   "in_tok": 5558,
+   "out_tok": 595,
+   "latency": 8.132247924804688,
+   "raw": "{'reasoning': '기기·OS 단서: \"Firefox for Android\", \"Samsung S devices\"라고 명시되어 있으므로 OS는 Android. User Agent의 Linux x86_64는 데스크톱 UA 문자열이므로 OS 판단 근거로 쓰지 않음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: \"video stutters like it\\'s 10FPS playback\"으로 영상 끊김/버벅임이 발생. 크래시나 응답없음, 연결 문제는 아님. 재생 렌더링 표시 문제이므로 화면오류로 분류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 213,
+   "id": 1881066,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1820,
+   "out_tok": 534,
+   "latency": 6.107345104217529,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 기기나 OS를 언급한 부분이 없음 (ui-test-apk-screenshots-arm 태스크 이름의 arm은 아키텍처 표기이며 OS 단서가 아님) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 크래시, 응답없음, 화면오류, 연결문제 등 제품 증상에 대한 설명이 없음. 요청 내용은 Cron 스케줄 해제이며 Bugzilla 링크(1880546)는 별도 조사 필요성을 언급할 뿐 증상을 기술하지 않음 → 없음', 'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 214,
+   "id": 1873528,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1973,
+   "out_tok": 537,
+   "latency": 5.8747382164001465,
+   "raw": "{'reasoning': '기기·OS 단서: \"Firefox Android version 121.0.1\"이라고 명시되어 있으므로 os는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음.\\n증상 단서: 이스케이프 문자가 포함된 파일을 다운로드하면 다운로드 기록에 표시되지 않아 사용자가 혼란을 겪는다는 내용. 충돌이나 응답없음, 연결 문제는 언급되지 않았고, 목록에 누락되어 보이지 않는 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 215,
+   "id": 1883318,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1961,
+   "out_tok": 449,
+   "latency": 5.7057130336761475,
+   "raw": "{'reasoning': '기기·OS 단서: \"Samsung Galaxy S23 Ultra (Android 14)\"으로 명시되어 있어 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 번호가 없어 없음.\\n증상 단서: 주소 선택 드롭다운이 첫 시도에 표시되지 않는다는 내용으로, 화면 표시 자체가 잘못된 것이므로 화면오류. 크래시나 응답없음, 연결문제 언급은 없음.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
   },
   {
    "idx": 216,
@@ -725,10 +2662,10 @@
     "os": "없음",
     "symptom": "기타"
    },
-   "in_tok": 1274,
-   "out_tok": 334,
-   "latency": 2.197533130645752,
-   "raw": "{'reasoning': '기기·OS 단서: \"Long tab\", \"Tab on\", \"Delete browsing data\" 등 모바일 UI 용어가 사용되었고 설정 메뉴 구조가 Firefox for Android/iOS 계열이나 OS를 명시한 문장은 없음 → 추측하지 않고 없음 처리. 자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음. 증상 단서: 다운로드한 파일이 \\'삭제\\'됨 (데이터 삭제 후 파일 사라짐). 응답없음/크래시/화면오류/연결문제 어느 범주에도 정확히 맞지 않아 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+   "in_tok": 1874,
+   "out_tok": 783,
+   "latency": 7.370586395263672,
+   "raw": "{'reasoning': \"기기·OS 단서: 문의에 OS나 기기 종류가 명시되어 있지 않음 (브라우저 설정 메뉴 경로만 언급되어 있어 추측하지 않음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 비공개 탭에서 저장한 이미지 파일이 '브라우징 데이터 삭제' 후 다운로드 폴더에서 사라짐. 크래시, 응답없음, 화면오류, 연결문제 중 어느 항목에도 해당하지 않으므로 기타\", 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
   },
   {
    "idx": 217,
@@ -738,23 +2675,244 @@
     "os": "Android",
     "symptom": "화면오류"
    },
-   "in_tok": 1346,
-   "out_tok": 286,
-   "latency": 1.684868335723877,
-   "raw": "{'reasoning': '기기·OS 단서: \"Firefox for Android\", \"Android device model: Samsung Galaxy A23, Pixel 7\", \"Android OS version: Android 13\" → os는 Android.\\n자산 번호 단서: 문의에 AST-숫자 형식의 자산 번호가 없음 → asset_id는 없음.\\n증상 단서: \"The keyboard is hidden and the search term is not highlighted\" (키보드가 사라지고 검색어가 강조되지 않음) → 화면 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+   "in_tok": 1946,
+   "out_tok": 296,
+   "latency": 4.834386348724365,
+   "raw": "{'reasoning': '기기/OS 단서: \"Install and launch Firefox for Android\", \"Samsung Galaxy A23, Pixel 7\", \"Android 13\" → os는 Android. 자산 번호 단서: 문장에 \"AST-숫자\" 형식이 없음 → asset_id 없음. 증상 단서: \"The keyboard is hidden and the search term is not highlighted\" → 키보드가 숨겨지고 검색어 하이라이트가 안 되는 화면 표시 문제 → 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
   },
   {
-   "idx": 228,
-   "id": 1880912,
+   "idx": 218,
+   "id": 1886123,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2052,
+   "out_tok": 446,
+   "latency": 5.317284822463989,
+   "raw": "{'reasoning': '기기·OS 단서: Samsung Galaxy S23 Ultra, Android 14 → Android\\n자산 번호 단서: 문장에 AST-숫자 형식이 없음 → 없음\\n증상 단서: 커스텀 탭 접근 후 다크 테마를 설정할 수 없고 라이트 테마만 적용됨 → 화면오류(테마 표시·설정 오류)\\n', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 219,
+   "id": 1884459,
    "pred": {
     "asset_id": "없음",
     "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1830,
+   "out_tok": 690,
+   "latency": 6.918952226638794,
+   "raw": "{'reasoning': \"기기·OS 단서: 문의에 OS나 기기 정보가 없음 (첨부 영상 파일명만 있음) -> 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 -> 없음\\n증상 단서: 번역 제안 대화상자가 너무 자주/과하게 뜨며, 번역 후에도 다시 나타남. 크래시나 응답없음, 연결 문제는 아님. 화면 렌더링 오류가 아니라 대화상자 표시 동작이 잘못된 것이므로 목록 중 가장 가까운 '기타'로 분류.\", 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 220,
+   "id": 1877973,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1993,
+   "out_tok": 553,
+   "latency": 5.837658166885376,
+   "raw": "{'reasoning': '기기·OS 단서: \"Google Pixel 7 Pro (Android 14)\"가 명시되어 있으므로 os는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음.\\n증상 단서: 카드 선택 시 만료일(Expiration Date) 필드가 자동으로 채워지지 않는다는 필드 값 미입력 문제이며, 크래시·응답없음·연결 문제는 언급되지 않음. 따라서 화면오류로 분류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 221,
+   "id": 1882029,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "크래시"
+   },
+   "in_tok": 2058,
+   "out_tok": 402,
+   "latency": 5.140851736068726,
+   "raw": "{'reasoning': '기기·OS 단서: \"android.app.LoadedApk\", \"ActivityThread\", \"ZygoteInit\" 등 Android 프레임워크 스택 트레이스가 있으므로 OS는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: \"Crash in\", \"java.lang.RuntimeException\" 예외가 발생한 크래시 리포트이므로 크래시.', 'asset_id': '없음', 'os': 'Android', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 222,
+   "id": 1883065,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1959,
+   "out_tok": 443,
+   "latency": 5.572789430618286,
+   "raw": "{'reasoning': '기기·OS 단서: \"tablet\", \"Fenix\" (Firefox for Android), \"custom tab\", \"tab strip secret settings\" → Android로 판단. Windows, macOS, iOS 등 다른 OS 언급 없음.\\n자산 번호 단서: \"AST-숫자\" 형식 문자열이 문장에 없음 → 없음.\\n증상 단서: \"extra padding on top of custom tab toolbar\", \"tab strip view is visible but not initialized\" → 크래시·응답없음·연결문제가 아닌 레이아웃/표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 223,
+   "id": 1883834,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2046,
+   "out_tok": 316,
+   "latency": 4.715422630310059,
+   "raw": "{'reasoning': '기기/OS 단서: \"Samsung Galaxy S23 Ultra (Android 14)\" → os는 Android. 자산 번호 단서: 문장에 AST-숫자 형식이 없음 → asset_id는 없음. 증상 단서: Accessibility Scanner가 대비 개선 제안을 표시하는 내용으로, 크래시/응답없음/연결문제가 아니라 화면 표시(명암 대비) 관련 문제 → 화면오류. 따라서 os=Android, asset_id=없음, symptom=화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 225,
+   "id": 1885336,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1805,
+   "out_tok": 523,
+   "latency": 5.822159051895142,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음(about:about 언급만 있음, OS 추측 금지) → 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: \"Couldn\\'t load languages\" 오류 메시지가 기대한 상황에서 표시되지 않음, 리듀서가 null 케이스에서 에러를 전달하지 않는 것으로 추정 → 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 226,
+   "id": 1885125,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2032,
+   "out_tok": 454,
+   "latency": 5.066724538803101,
+   "raw": "{'reasoning': '기기·OS 단서: \"Android device model: Realme C35\", \"Android OS version: Android 12\"이므로 os는 Android.\\n자산 번호 단서: 문장에 \"AST-숫자\" 형식의 자산 번호가 없으므로 asset_id는 없음.\\n증상 단서: 번역 바텀시트를 \"Not Now\"로 닫아도 반복해서 다시 표시됨. 크래시, 응답없음, 연결 문제는 언급되지 않았고, 화면에 잘못된 UI가 계속 나타나는 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 227,
+   "id": 1875360,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1872,
+   "out_tok": 561,
+   "latency": 5.848965883255005,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 사용자 기기나 OS 언급이 없고, GitHub README 문서 링크 문제만 다룸 → 없음\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: fenix/README.md의 \\'Good First Issue\\' 링크가 Bugzilla가 아닌 GitHub Issues 검색으로 연결되는 잘못된 링크 문제. 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 해당하지 않아 기타로 분류', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 229,
+   "id": 1885167,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 2080,
+   "out_tok": 604,
+   "latency": 5.5583176612854,
+   "raw": "{'reasoning': '기기·OS 단서: Pixel 8 / Samsung S24, Android 14 명시 → Android\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 다운로드 완료 알림을 탭해도 파일이 열리지 않음(아무 동작 없음), 로그에 trampoline 차단 오류 기록. 크래시나 응답없음이 아닌 알림 동작 실패 → 기타\\n나머지 항목: asset_id는 없음, os는 Android, symptom은 기타로 채움', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 230,
+   "id": 1885321,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2115,
+   "out_tok": 431,
+   "latency": 5.251026391983032,
+   "raw": "{'reasoning': '기기·OS 단서: \"Android device: Google Pixel 6 (Android 14)\", \"Fenix Nightly\" 언급으로 Android 확인.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: \"Done\" 버튼과 \"Not now\" 버튼의 텍스트가 Figma 디자인과 달리 대문자(DONE, NOT NOW)로 표시됨. 충돌이나 응답 없음이 아닌 화면 표시 불일치 → 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 231,
+   "id": 1882961,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1988,
+   "out_tok": 377,
+   "latency": 4.432283401489258,
+   "raw": "{'reasoning': '기기·OS 단서: \"Samsung Galaxy S23 Ultra (Android 14)\"로 Android 명시.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: \"주소 선택 드롭다운 목록이 첫 시도에 표시되지 않음\" → 요소가 화면에 나타나지 않는 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 232,
+   "id": 1885977,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
     "symptom": "없음"
    },
-   "in_tok": 1298,
-   "out_tok": 328,
-   "latency": 2.428002119064331,
-   "raw": "{'reasoning': '기기·OS 단서: 문의에 Android 기기나 OS 언급은 없고, ui-test-apk, focus-arm-beta, fenix-arm-beta 등 APK 빌드/테스트 관련 명칭만 있음. 명시되지 않으므로 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 크래시, 응답없음, 화면오류, 연결문제에 해당하는 버그 증상 언급이 없고, TestRail 스크립트 제거 및 Taskcluster 태스크 변경 요청임 → 없음.', 'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+   "in_tok": 1865,
+   "out_tok": 729,
+   "latency": 6.43731164932251,
+   "raw": "{'reasoning': '기기·OS 단서: \"Fenix/Focus\", \"Google Play Store\", \"versionName\"이 언급되어 Android 앱임을 알 수 있음 → Android. 자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 → 없음. 증상 단서: 크래시, 응답없음, 화면 오류, 연결 문제에 해당하는 내용이 없고, 빌드 ID가 버전 이름(versionName)에 포함되는 표시 문제에 대한 기능/정리 요청임 → 증상 없음.', 'asset_id': '없음', 'os': 'Android', 'symptom': '없음'}"
+  },
+  {
+   "idx": 233,
+   "id": 1876742,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1998,
+   "out_tok": 663,
+   "latency": 6.178120136260986,
+   "raw": "{'reasoning': '기기·OS 단서: \"Firefox for Android\", User-Agent의 \"Android 10; Mobile\" 표기로 OS는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: Citrix 포털 로그인이 Duo 신뢰 엔드포인트 OS 버전 검사에서 차단되어 접근이 거부됨. 크래시나 응답없음, 화면 깨짐은 언급되지 않았고, 네트워크 연결 장애가 아니라 정책상 접근 거부이므로 연결문제보다는 기타가 가장 가깝다.', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 234,
+   "id": 1876723,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2015,
+   "out_tok": 526,
+   "latency": 5.47433066368103,
+   "raw": "{'reasoning': '기기·OS 단서: \"Android device model: Motorola G9 plus, Android 11\"이 명시되어 있으므로 os는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음.\\n증상 단서: 접근성 스캐너가 CFR(컨텍스추얼 추천) 문구의 텍스트 대비율 개선을 제안하는 화면 표시 문제이며, 크래시나 응답없음, 연결 문제는 언급되지 않음. 따라서 symptom은 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 236,
+   "id": 1877881,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "크래시"
+   },
+   "in_tok": 2227,
+   "out_tok": 383,
+   "latency": 6.118480205535889,
+   "raw": "{'reasoning': '기기·OS 단서: 스택 트레이스의 android.app.LoadedApk, ActivityThread, ZygoteInit 등 Android 프레임워크 클래스 → Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음.\\n증상 단서: java.lang.RuntimeException이 발생하며 앱 프로세스가 예외로 종료되는 스택 트레이스, 제목에 \"Crash\" 명시 → 크래시.', 'asset_id': '없음', 'os': 'Android', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 238,
+   "id": 1876928,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5626,
+   "out_tok": 557,
+   "latency": 7.507711410522461,
+   "raw": "{'reasoning': '기기·OS 단서: Google Pixel 7a, Android 14, Android Firefox 122.0 이므로 os는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식이 없으므로 asset_id는 없음.\\n증상 단서: 가로 모드에서 메뉴(점 세 개) 버튼을 눌러도 메뉴가 나타나지 않고, 탭 하이라이트만 보임. 앱이 멈추거나 종료되지 않으므로 크래시·응답없음이 아니고, 연결 문제도 아님. 메뉴가 표시되지 않는 UI 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 239,
+   "id": 1886083,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1977,
+   "out_tok": 492,
+   "latency": 5.694741249084473,
+   "raw": "{'reasoning': '기기·OS 단서: \"Google Pixel Tablet\", \"Android 14\", Firefox Nightly 125.0a1 on Android → os는 Android.\\n자산 번호 단서: 문장에 \"AST-숫자\" 형식의 자산 번호가 없음 → asset_id는 없음.\\n증상 단서: 전체 화면 버튼을 누르면 PiP로 잠깐 전환된 뒤 영상이 사라지고 백그라운드에서만 재생됨 → 영상이 화면에 표시되지 않는 표시 문제이므로 화면오류. 크래시나 응답없음, 연결문제는 언급되지 않음.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
   },
   {
    "idx": 240,
@@ -764,10 +2922,114 @@
     "os": "Android",
     "symptom": "화면오류"
    },
-   "in_tok": 1447,
-   "out_tok": 272,
-   "latency": 1.6249315738677979,
-   "raw": "{'reasoning': '기기·OS 단서: \"Firefox for Android\", Samsung A32 (Android 13), Sony Xperia Z5 (Android 7.1.1) → os는 Android. 자산 번호 단서: AST-숫자 형식 문자열 없음 → asset_id 없음. 증상 단서: 커스텀 탭 툴바 색상이 프라이빗 모드 보라색이 아니라 앱 테마를 따름 → 화면 표시 오류 → 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+   "in_tok": 2047,
+   "out_tok": 448,
+   "latency": 5.3654491901397705,
+   "raw": "{'reasoning': '기기·OS 단서: Samsung A32 (Android 13), Sony Xperia Z5 (Android 7.1.1) 기기 명시, OS는 Android.\\n자산 번호 단서: 문의에 AST-숫자 형식의 자산 번호가 없음 -> 없음.\\n증상 단서: 프라이빗 모드 커스텀 탭의 툴바 색상이 보라색이 아니라 앱 테마(다크/라이트)를 따르는 표시 오류 -> 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 241,
+   "id": 1884359,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "크래시"
+   },
+   "in_tok": 1928,
+   "out_tok": 426,
+   "latency": 5.37451958656311,
+   "raw": "{'reasoning': '기기·OS 단서: \"Android device: Huawei P40 Lite (Android 10)\"이 명시되어 있어 os는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없어 asset_id는 없음.\\n증상 단서: \"Fenix crashes\", \"Fenix crashes when tapping on Security Connection icon\" 등 앱 강제 종료가 명시되어 symptom은 크래시.', 'asset_id': '없음', 'os': 'Android', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 242,
+   "id": 1873367,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1953,
+   "out_tok": 474,
+   "latency": 5.751152515411377,
+   "raw": "{'reasoning': '기기·OS 단서: \"Firefox Android browser (version 121.0.1)\"이라고 명시되어 Android로 판단한다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: Google Drive 링크 팝업이 전체 화면 알림(fullscreen notification)을 가려 화면이 잘못 표시되는 현상이므로 화면오류에 해당한다. 크래시·응답없음·연결문제 단서는 없다.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 243,
+   "id": 1884666,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1949,
+   "out_tok": 445,
+   "latency": 5.531278371810913,
+   "raw": "{'reasoning': '기기·OS 단서: \"Android device model: Samsung Galaxy S23 Ultra (Android 14), Poco F5 Pro (Android 13)\"으로 두 기기 모두 Android이므로 os는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음.\\n증상 단서: \"The https://www.google.com/a/mozilla.com/acs page is blank.\" 즉 로그인 후 페이지가 비어 보이는 현상이며 화면이 제대로 표시되지 않으므로 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 244,
+   "id": 1875187,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1937,
+   "out_tok": 801,
+   "latency": 6.670508861541748,
+   "raw": "{'reasoning': '기기·OS 단서: 문구에 OS 이름은 없지만 \"HomeActivity::openToBrowserAndLoad\"는 Android 전용 Activity 클래스명이므로 Android로 판단.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음 -> 없음.\\n증상 단서: 액션으로 BrowsingMode를 바꾼 직후 탭을 열면 탭이 잘못된 모드(일반/비공개)로 열리는 상태 경쟁(race condition). 크래시나 응답없음이 아니고 화면 렌더링 오류라기보다 모드 상태 동기화 문제이므로 기타.', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 245,
+   "id": 1877583,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1989,
+   "out_tok": 533,
+   "latency": 5.756139278411865,
+   "raw": "{'reasoning': '기기·OS 단서: \"Android device model: redmi note 9 pro\", \"Android OS version: miui global 14.0.3\"이 명시되어 있어 os는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음.\\n증상 단서: 링크가 \"Ask before opening\" 설정을 무시하고 Firefox에서 열리지 않고 앱으로 즉시 되돌아감. 크래시, 응답없음, 화면 깨짐, 네트워크 연결 실패와는 다른 링크 라우팅/설정 동작 문제이므로 기타.', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 246,
+   "id": 1875225,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1823,
+   "out_tok": 285,
+   "latency": 4.90432333946228,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 사용 기기나 OS에 대한 명시가 없음 → os는 없음. 자산 번호 단서: AST-숫자 형식의 자산 번호가 없음 → asset_id는 없음. 증상 단서: 주소창에 楽天市場 검색어를 입력하면 검색어가 깨진다고 보고됨(InputEncoding 오류) → 화면 표시 문제로 화면오류에 해당.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 247,
+   "id": 1872600,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1950,
+   "out_tok": 527,
+   "latency": 6.919279336929321,
+   "raw": "{'reasoning': \"기기·OS 단서: Firefox for Android(및 Firefox Beta for Android)에서 발생, 데스크톱 Firefox에서는 정상이라고 명시됨 → os는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → asset_id는 없음.\\n증상 단서: 콘텐츠 스크립트가 팝업 메뉴를 열기 전까지 페이지에 주입되지 않아 카운트다운 타이머가 나타나지 않음. 크래시·응답없음·연결문제는 아니고, 화면이 깨진 것이 아니라 기능 미동작이므로 목록 중 가장 가까운 '기타'로 분류.\", 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 248,
+   "id": 1880023,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1880,
+   "out_tok": 313,
+   "latency": 5.457727909088135,
+   "raw": "{'reasoning': '기기/OS 단서: User Agent에 \"Android 9; Mobile\"이 명시되어 있어 os는 Android. 자산 번호 단서: 문장에 AST-숫자 형식이 없고, URL의 media 번호(3292489332571783131)는 AST-숫자 형식이 아니므로 asset_id는 없음. 증상 단서: \"Download fails\"로 다운로드 실패가 나타나며, 크래시·응답없음·화면오류·연결문제 중 어디에도 직접 해당하지 않아 기타로 분류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
   },
   {
    "idx": 249,
@@ -777,10 +3039,517 @@
     "os": "Android",
     "symptom": "화면오류"
    },
-   "in_tok": 1313,
-   "out_tok": 381,
-   "latency": 3.6942825317382812,
-   "raw": "{'reasoning': '기기·OS 단서: \"Android\", \"Galaxy S series Android 14 OneUI 6.0\" → os는 Android.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 (Bugzilla 링크의 show_bug.cgi?id=1865238는 버그 번호이지 자산 번호가 아님) → asset_id 없음.\\n증상 단서: about:about 접속 시 글자가 확대되고 화면이 고정되어 아래로 이동 불가 (화면 고정/이동 불가는 응답없음 가능성이 있으나 명확한 멈춤 표현 없음), 한국어 웹페이지의 글꼴이 이상하게 바뀌어 가독성 저하 → 화면 표시 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+   "in_tok": 1913,
+   "out_tok": 670,
+   "latency": 6.399258852005005,
+   "raw": "{'reasoning': '기기·OS 단서: \"Galaxy S series Android 14 OneUI 6.0\"과 \"android firefox\"가 명시되어 있으므로 os는 Android.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음(bugzilla 링크의 show_bug.cgi?id=1865238은 버그 번호이지 자산 번호가 아님), 따라서 asset_id는 없음.\\n증상 단서: about:about 페이지에서 글자가 커지고 화면이 고정되어 하단으로 이동할 수 없음, 한국어 웹페이지에서 웹 글꼴이 이상하게 바뀌어 가독성이 떨어짐. 충돌이나 응답없음 언급은 없고, 표시 자체가 잘못된 문제이므로 화면오류.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 250,
+   "id": 1911022,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1930,
+   "out_tok": 518,
+   "latency": 5.983582973480225,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 없음(프로필 링크 share.firefox.dev만 있음), 따라서 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음, 따라서 없음.\\n증상 단서: 주소창에 대량 텍스트를 드래그 앤 드롭하면 브라우저 전체가 7초간 멈춤(freeze), 기대 동작은 없음. 멈춤 증상은 응답없음에 해당하며 크래시나 화면 오류 설명은 없음.', 'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 251,
+   "id": 1924193,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1986,
+   "out_tok": 871,
+   "latency": 7.4590904712677,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 OS나 기기 정보가 명시되어 있지 않음(Dublin, 프로필 링크만 언급). 시스템 환경의 Windows 정보는 문의 내용이 아니므로 추측하지 않고 없음 처리.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음.\\n증상 단서: 세로 탭(vertical tabs)에서 마우스 휠 스크롤이 매우 느리고 끊기며, 스크롤이 안 되거나 한두 개 탭만 움직임. 크래시나 멈춤(응답없음), 화면 깨짐, 연결 문제에 해당하지 않는 성능 저하이므로 기타.\\n나머지 항목: os는 명시가 없어 없음, symptom은 성능/스크롤 끊김으로 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 252,
+   "id": 1927094,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2046,
+   "out_tok": 549,
+   "latency": 5.519793510437012,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음(searchfox 링크, Firefox 소스 경로, 프로파일 언급만 있음) → 없음.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: on_wheel 핸들러가 lineScrollAmount getter를 통해 allTabs 필터를 반복 호출해 스크롤 처리가 느림(성능 저하). 크래시·멈춤·화면 깨짐·연결 문제는 아님 → 기타.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 253,
+   "id": 1949451,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5483,
+   "out_tok": 639,
+   "latency": 7.412822246551514,
+   "raw": "{'reasoning': '기기·OS 단서: \"linux and windows\"에서 모두 발생한다고 명시되어 있어 단일 OS를 고를 수 없음. 여러 OS가 언급되어 os는 기타로 둠.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 가로 탭 닫기 애니메이션 끝부분에서 끊기고 멈칫하다가 갑자기 사라짐 → 시각적 동작 이상이므로 화면오류. 크래시, 응답없음, 연결문제와는 무관.', 'asset_id': '없음', 'os': '기타', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 254,
+   "id": 2027860,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1966,
+   "out_tok": 578,
+   "latency": 5.950429201126099,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS 언급 없음 (Firefox 및 file:// 사용만 언급) → 없음.\\n자산 번호 단서: AST-숫자 형식 문자열 없음 → 없음.\\n증상 단서: 존재하지 않는 파일의 file:// 페이지에서 \"File not found\" UI가 뜨기 전까지 약 0.5초간 콘텐츠 영역이 비어 보임 → 화면 표시 지연/빈 화면이므로 화면오류. 크래시나 완전 응답없음, 연결 실패는 아님.\\n결론: asset_id 없음, os 없음, symptom 화면오류.', 'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 255,
+   "id": 2056929,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2024,
+   "out_tok": 450,
+   "latency": 5.956361770629883,
+   "raw": "{'reasoning': '기기·OS 단서: \"Ubuntu 26.04\"라고 명시되어 있으므로 OS는 Linux이다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음이다.\\n증상 단서: \"Interface has become slow and unresponsive\", \"stuck in state of jank\", \"CPU at 100% making it unusable\"라고 되어 있어 응답없음에 해당한다. 크래시나 연결 문제는 언급되지 않았다.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 256,
+   "id": 2059393,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2073,
+   "out_tok": 341,
+   "latency": 5.723595857620239,
+   "raw": "{'reasoning': '기기·OS 단서: \"Ubuntu 26.04\"에서 snap으로 설치한 Firefox Nightly 155.0a1 실행 → os는 Linux.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → asset_id 없음.\\n증상 단서: 햄버거 메뉴가 열릴 때 약 500ms 지연(jank), 메뉴 팝업이 느리게 뜸 → 응답없음이 가장 가까우나, 크래시나 화면 깨짐이 아닌 지연 현상이므로 응답없음으로 분류.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 257,
+   "id": 2073539,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1963,
+   "out_tok": 708,
+   "latency": 7.593762397766113,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"와 Firefox 156.0이 명시되어 있으므로 os는 Windows.\\n자산 번호 단서: 문장에 \"AST-숫자\" 형식의 자산 번호가 없다. \"8697\"은 열려 있는 탭 개수이므로 자산 번호가 아니다. 따라서 asset_id는 없음.\\n증상 단서: 여러 탭을 선택해 Ctrl+W로 닫을 때 수 초간 지연(jank)이 발생하고 \"process was extremely slow\"라고 되어 있다. 크래시나 연결 문제는 없고, 화면이 멈추는 현상이므로 응답없음에 가장 가깝다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 258,
+   "id": 2086580,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1929,
+   "out_tok": 599,
+   "latency": 6.926027536392212,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 Windows, macOS, Linux, Android, iOS 등 OS 언급이 없다. DPR 1.5 언급만 있어 OS는 특정할 수 없음.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없다. issue14982.pdf는 파일명이므로 자산 번호가 아님.\\n증상 단서: 타일/큰 페이지 렌더링이 느리다(약 2초 대 40ms). 크래시, 응답없음, 화면 깨짐, 연결 문제는 아니고 성능 저하이므로 목록 중 가장 가까운 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 259,
+   "id": 1923585,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 5453,
+   "out_tok": 523,
+   "latency": 6.729301929473877,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (환경 정보의 Windows는 문의 내용이 아니므로 사용하지 않음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: 검색 조건 변경 후 메시지 로딩에 수 분이 걸리며 Thunderbird가 응답하지 않음 → 응답없음 (크래시나 화면 깨짐, 연결 문제는 언급되지 않음)', 'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 260,
+   "id": 1993760,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1967,
+   "out_tok": 674,
+   "latency": 6.376408815383911,
+   "raw": "{'reasoning': '기기·OS 단서: \"User Agent: Mozilla/5.0 (X11; Linux x86_64...)\", \"I am now on fedora 42\" → Linux\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 (버그 번호 1971648은 Bugzilla 번호이지 자산 번호가 아님) → 없음\\n증상 단서: 메일 작업 후 상태 표시줄이 계속 활성 상태로 남고 CPU 100%를 사용함, 기대 결과는 활동이 끝나면 상태 표시줄이 지워져야 함 → 표시 상태가 잘못 남는 화면 문제로 판단하여 화면오류\\n나머지 항목: 자산 번호는 문장에 없으므로 추측하지 않고 없음으로 둠', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 261,
+   "id": 1924841,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 5516,
+   "out_tok": 687,
+   "latency": 7.599117040634155,
+   "raw": "{'reasoning': '기기·OS 단서: \"Fenix\"는 Android용 Firefox 앱의 이름이므로 OS는 Android로 본다. simpleperf 사용 언급도 Android 프로파일링 맥락이다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 썸네일을 불필요하게 WebP 인코딩해 CPU 시간을 과다 소비한다는 성능 문제다. 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 해당하지 않아 기타로 분류한다.', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 262,
+   "id": 1904623,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1911,
+   "out_tok": 591,
+   "latency": 6.525481939315796,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS나 기기 정보가 명시되어 있지 않음 (chrome:// 스택과 Firefox 프로파일러 링크만 있음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: YouTube 번역이 느리다는 성능 문제이며, 크래시·응답없음·화면오류·연결문제 어디에도 정확히 해당하지 않음 → 기타', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 263,
+   "id": 1986711,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2020,
+   "out_tok": 608,
+   "latency": 6.080902576446533,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS 언급 없음(Windows는 환경 정보일 뿐 제보 내용에 없음) → 없음\\n자산 번호 단서: AST-숫자 형식 없음 → 없음\\n증상 단서: 긴 툴팁 표시 후 부모 프로세스가 영구적으로 느려져 새 탭 열기, 툴바 호버, 주소창 클릭 등이 여러 초 지연됨 → 응답없음(느려짐/멈춤 계열)', 'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 264,
+   "id": 2027571,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1925,
+   "out_tok": 534,
+   "latency": 5.721739292144775,
+   "raw": "{'reasoning': '기기·OS 단서: \"Android 13 on google pixel4a device\"라고 명시되어 있으므로 os는 Android다. User Agent의 Windows는 데스크톱 정보라 제보된 재현 기기와 다르므로 os 판단에 쓰지 않았다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음이다.\\n증상 단서: 스크롤이 끊기고(jerky) 살짝 깜빡인다(flickers)는 내용이라 화면 렌더링 문제에 해당하며, 크래시나 응답없음, 연결 문제는 언급되지 않았다. 따라서 symptom은 화면오류다.', 'asset_id': '없음', 'os': 'Android', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 265,
+   "id": 2052169,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1841,
+   "out_tok": 547,
+   "latency": 6.031939744949341,
+   "raw": "{'reasoning': '기기·OS 단서: \"my Android phone\" 명시, about:logging 프로필 언급은 Firefox for Android 맥락이며 OS는 Android. 자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음(공유 링크 share.firefox.dev/4wgGlyf는 자산 번호가 아님) → 없음. 증상 단서: \"Process creation is super slow\" 즉 프로세스 생성 지연 성능 문제이며, 크래시·응답없음·화면오류·연결문제 어디에도 직접 해당하지 않음 → 기타.', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 266,
+   "id": 2054085,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2072,
+   "out_tok": 726,
+   "latency": 6.53978157043457,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS가 명시되지 않음 (Firefox Nightly 154.0a1, F11 전체 화면만 언급). 추측하지 않고 없음 처리.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 전체 화면에서 마우스를 상단 가장자리로 가져갔을 때 툴바가 자동 표시되기까지 수 초가 걸리는 지연 현상. 탭 수에 비례해 느려지며 즉각 응답해야 하는 동작이 응답하지 않는 상태이므로 응답없음으로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 267,
+   "id": 1893784,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1886,
+   "out_tok": 728,
+   "latency": 7.214878797531128,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Linux; Android 13\"이 명시되어 있으므로 os는 Android다. 자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음이다. 증상 단서: \"탭 닫을 때 지연(lag/delay)\"이 보고되었고 탭이 더 빨리 닫혀야 한다고 기대된다. 크래시나 연결 문제는 언급되지 않았다. 완전한 멈춤이라기보다 반응 지연이므로 가장 가까운 응답없음으로 분류한다.', 'asset_id': '없음', 'os': 'Android', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 268,
+   "id": 2046301,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2012,
+   "out_tok": 511,
+   "latency": 5.940600395202637,
+   "raw": "{'reasoning': '기기·OS 단서: \"User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) ... Firefox/151.0\" 와 \"Windows\" 언급 없이 다른 브라우저 비교만 있음. User Agent에 Windows NT 10.0이 명시되어 있으므로 OS는 Windows.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음.\\n증상 단서: 탭이 최대 10분간 얼어붙고 blank 상태가 되며, 다른 탭이 열리면 또 다른 탭이 완전히 멈춤. 크래시(종료)가 아니라 멈춤/무응답에 해당 → 응답없음.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 269,
+   "id": 2049845,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2027,
+   "out_tok": 324,
+   "latency": 4.559061050415039,
+   "raw": "{'reasoning': '기기·OS 단서: \"Linux (bluefin)\", User Agent의 X11; Linux x86_64, Flatpak 패키지 org.mozilla.firefox → os는 Linux.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → asset_id는 없음.\\n증상 단서: \"10+ GiB RAM 사용\", \"UI 완전히 멈춰 클릭 불가\" → 메모리 과다 사용과 응답 없음 상태. 크래시 언급 없음. 응답없음이 가장 적합.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 270,
+   "id": 1918208,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2249,
+   "out_tok": 746,
+   "latency": 6.9062981605529785,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 OS나 기기 정보가 명시되어 있지 않음(Firefox 프로필 링크와 빌드 bisect 로그만 있음) → os는 없음으로 둔다. 자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → asset_id는 없음. 증상 단서: Firefox 시작 시 세션 복원에 15분 이상 걸린다는 지연 현상이며, 크래시·정지 응답·화면 깨짐·연결 문제는 언급되지 않음 → 기존 분류에 정확히 맞지 않아 기타로 분류.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 271,
+   "id": 1996984,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1946,
+   "out_tok": 550,
+   "latency": 5.6899638175964355,
+   "raw": "{'reasoning': '기기·OS 단서: 문의에 OS 명시 없음 (Firefox 프로필 링크만 있음), 따라서 없음.\\n자산 번호 단서: AST-숫자 형식 문자열 없음, 따라서 없음.\\n증상 단서: 탭 그룹 드래그 시 브라우저 전체가 약 30초 동안 멈춤(hang), 이후 정상 동작 → 응답없음.', 'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 272,
+   "id": 2040055,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2027,
+   "out_tok": 472,
+   "latency": 5.98120641708374,
+   "raw": "{'reasoning': '기기·OS 단서: 문의 본문에 OS나 기기 정보가 없음 (첨부 영상 파일명에 날짜만 있고 OS 언급 없음) → 없음\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없음 → 없음\\n증상 단서: Create Share Link CTA 클릭 후 모달이 몇 초에서 30초 이상 지연되어 나타나고, UI가 응답하지 않는 것처럼 보임 → 응답없음 (크래시나 연결 오류 언급 없음)', 'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 273,
+   "id": 1879310,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 1849,
+   "out_tok": 378,
+   "latency": 4.93355131149292,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Android 10\"이 명시되어 있으므로 os는 Android다.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음이다.\\n증상 단서: 증상은 배터리 소모 과다이며, 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 해당하지 않으므로 기타다.', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 274,
+   "id": 1915757,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1854,
+   "out_tok": 427,
+   "latency": 5.193005800247192,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Macintosh; Intel Mac OS X 10.15\"가 있어 macOS로 판단한다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음이다.\\n증상 단서: 메모리 사용량이 0.5GB에서 1.4GB로 점진적으로 증가하는 메모리 누수다. 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 해당하지 않으므로 기타로 분류한다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 275,
+   "id": 1875634,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1897,
+   "out_tok": 467,
+   "latency": 5.08484673500061,
+   "raw": "{'reasoning': '기기·OS 단서: \"Mac OS X 10.15\", \"macOS\", \"macbook\" 언급이 있어 os는 macOS다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 asset_id는 없음이다.\\n증상 단서: Thunderbird가 시간이 지나도 CPU를 계속 과도하게 사용하고 노트북이 과열된다는 내용이다. 크래시, 응답없음, 화면오류, 연결문제 중 어디에도 직접 해당하지 않으므로 symptom은 기타다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 276,
+   "id": 1931751,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1875,
+   "out_tok": 368,
+   "latency": 4.635484457015991,
+   "raw": "{'reasoning': '기기·OS 단서: \"Linux 128.4.3esr (64-bit)\", User Agent에 X11; Linux x86_64 → OS는 Linux.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음.\\n증상 단서: 실행 시 \\'No messages\\'가 6~7초간 표시되고 이메일이 나타나지 않음, 이전 버전에서는 즉시 표시됨 → 응답 지연/로딩 지연이며 화면에 메시지가 잘못 표시되는 화면오류로 분류. 크래시·응답없음·연결문제 단서는 없음. 가장 가까운 항목은 화면오류.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 277,
+   "id": 1931780,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1934,
+   "out_tok": 283,
+   "latency": 4.198408126831055,
+   "raw": "{'reasoning': '기기·OS 단서: \"Windows NT 10.0\", \"Version 128.4.3esr (32-bit), Windows 10\" → os는 Windows.\\n자산 번호 단서: 문장에 \"AST-숫자\" 형식의 자산 번호가 없음 → asset_id는 없음.\\n증상 단서: \"takes about a minute to delete a message\", \"freeze Thunderbird\" → 응답 지연 후 멈춤 현상이므로 응답없음.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 278,
+   "id": 1922778,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1924,
+   "out_tok": 252,
+   "latency": 5.30343222618103,
+   "raw": "{'reasoning': '기기·OS 단서: \"Windows 10\", \"Win64\" 명시 → os는 Windows. 자산 번호 단서: 문장에 AST-숫자 형식 없음 → asset_id 없음. 증상 단서: \"unresponsive\", \"mouse moves very slowly\", \"run slow\" → 응답없음 (크래시 아님, 연결 문제 아님).', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 279,
+   "id": 1911875,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1825,
+   "out_tok": 663,
+   "latency": 6.720852613449097,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 \"flatpack\"(Flatpak 패키지로 실행 중인 Thunderbird)이 언급되어 있어 Linux 환경으로 볼 수 있다. Windows는 환경 정보일 뿐 문의 본문에 없다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 압축(compaction) 중 UI가 멈추고 스크롤, 메시지·받은편지함 전환 등 모든 클릭이 반응하지 않는다고 하므로 응답없음. 크래시나 화면 깨짐은 언급되지 않았다.', 'asset_id': '없음', 'os': 'Linux', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 280,
+   "id": 1925851,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1860,
+   "out_tok": 543,
+   "latency": 6.093398809432983,
+   "raw": "{'reasoning': '기기·OS 단서: \"Windows 10\", \"Version 132.0b5 (packaged beta download for Windows x64)\"에서 Windows가 확인됨.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없음. 메일함 크기(13GB)와 FastMail/Cyrus IMAP은 자산 번호가 아니므로 asset_id는 없음.\\n증상 단서: \"Complete UI freeze\", \"Windows offers to terminate the program\", \"random long pauses freezing UI\"로 UI가 멈추고 Windows가 종료 여부를 묻는 상태이므로 응답없음에 해당. 크래시(종료)나 연결문제(다운로드 중단)가 주 증상은 아님.\\n결론: asset_id는 없음, os는 Windows, symptom은 응답없음.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 281,
+   "id": 1912408,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1892,
+   "out_tok": 312,
+   "latency": 5.10519552230835,
+   "raw": "{'reasoning': '기기·OS 단서: \"Windows NT 10.0; Win64; x64\" User Agent, Windows 10 Pro 기록 → os는 Windows. 자산 번호 단서: 문의에 AST-숫자 형식 문장 없음 → asset_id 없음. 증상 단서: \"freezes\", \"not responding for a few seconds\" → 응답없음; 폴더 복구 후 메시지가 HTML 평문으로 표시됨은 화면오류 성격이지만, 주요 증상은 멈춤(응답없음)이다.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 282,
+   "id": 1938030,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1871,
+   "out_tok": 560,
+   "latency": 6.0043487548828125,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Macintosh; Intel Mac OS X 10_15_7\"이 명시되어 있어 macOS로 판단한다. 이 환경의 Windows 정보는 제보자 기기가 아니므로 사용하지 않는다.\\n자산 번호 단서: 문의에 AST-숫자 형식의 자산 번호가 없으므로 없음.\\n증상 단서: \"becomes Unresponsive after a few minutes\"라는 표현이 있어 응답없음에 해당한다. 크래시나 화면 오류 언급은 없다.\\n결과: asset_id는 없음, os는 macOS, symptom은 응답없음.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 283,
+   "id": 1931810,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1733,
+   "out_tok": 733,
+   "latency": 6.653454780578613,
+   "raw": "{'reasoning': '기기·OS 단서: \"company computers\"라고만 되어 있고 OS는 명시되지 않았으므로 없음으로 둔다. 참고로 Thunderbird는 여러 OS에서 쓰이는 앱이다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음이다.\\n증상 단서: 업데이트 후 메일 열기가 느리다는 성능 저하만 언급되어 있다. 크래시, 응답없음, 화면 오류, 연결 문제는 언급되지 않았으므로 기타로 분류한다.', 'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 284,
+   "id": 1887578,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1820,
+   "out_tok": 815,
+   "latency": 7.123414039611816,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Macintosh; Intel Mac OS X 10_15_7\", Safari 17.4 표기가 있으므로 os는 macOS.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없으므로 asset_id는 없음.\\n증상 단서: \"box-show cannot be used normally\"(CSS 속성이 정상적으로 동작하지 않음)만 적혀 있고, 크래시·응답없음·연결 문제·구체적 화면 오류 내용은 언급되지 않음. 특정 범주에 명확히 들어가지 않으므로 기타.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 285,
+   "id": 1914708,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1818,
+   "out_tok": 502,
+   "latency": 5.277490139007568,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Windows NT 10.0; Win64; x64\"와 Firefox 129.0이 명시되어 있어 OS는 Windows.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: 저장된 비밀번호에 접근하여 변경할 수 없다는 내용이며, \"며칠 전 화면(마스크)이 바뀌고 휴지통 위치가 달라졌다\"고 설명함. 크래시나 응답없음, 연결 문제가 아니라 UI 배치 변화이므로 화면오류.', 'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 286,
+   "id": 1894609,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Android",
+    "symptom": "기타"
+   },
+   "in_tok": 5634,
+   "out_tok": 2822,
+   "latency": 18.286745309829712,
+   "raw": "{'reasoning': '기기·OS 단서: 본문에 \"Firefox for Android\"라고 명시되어 있으나, User Agent 문자열은 Windows NT 10.0 데스크톱 값이라 서로 충돌한다. 명시된 브라우저 정보를 따라 Android로 판단하되 충돌이 있음을 기록한다.\\n자산 번호 단서: AST-숫자 형식의 자산 번호가 문장에 없으므로 없음.\\n증상 단서: Facebook, Google, Yahoo 로그인이 되지 않고, 이메일과 비밀번호 입력 후 어떤 코드 번호가 표시된다고 함. 크래시나 응답없음 언급은 없고, 연결 문제로 단정할 근거도 없다. 표시되는 내용이 무엇인지 불분명하므로 기타로 둔다.', 'asset_id': '없음', 'os': 'Android', 'symptom': '기타'}"
+  },
+  {
+   "idx": 287,
+   "id": 1913355,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1889,
+   "out_tok": 351,
+   "latency": 4.425502777099609,
+   "raw": "{'reasoning': '기기/OS 단서: \"Windows NT 10.0; Win64; x64\" User Agent 및 Thunderbird 130.0b1 (64-bit)에서 Windows 환경으로 판단됨 → Windows.\\n자산 번호 단서: 문장에 AST-숫자 형식의 자산 번호가 없음 → 없음.\\n증상 단서: \"Saw unknown errors of various types\" 및 기대 결과 \"No errors should show\"로 보아 Error Console에 여러 오류가 표시되는 현상. 크래시·응답없음·화면 깨짐·연결 문제는 언급되지 않음 → 기타 (오류 로그 출력).', 'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 288,
+   "id": 1894493,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1768,
+   "out_tok": 654,
+   "latency": 5.644936800003052,
+   "raw": "{'reasoning': '기기·OS 단서: User Agent에 \"Macintosh; Intel Mac OS X 10_15_7\"이 있어 os는 macOS다.\\n자산 번호 단서: \"AST-숫자\" 형식의 자산 번호가 문장에 없으므로 없음이다.\\n증상 단서: \"page를 열 수 없다\"는 내용만 있다. 크래시, 응답없음, 화면오류, 연결문제 중 어느 것인지 명시되지 않아 추측하지 않고 기타로 둔다.', 'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
   }
  ]
 }

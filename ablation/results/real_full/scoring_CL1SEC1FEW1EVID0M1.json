@@ -3,8 +3,42 @@
  "config_id": "CL1SEC1FEW1EVID0M1",
  "rows": [
   {
-   "idx": 10,
-   "id": 1874599,
+   "idx": 0,
+   "id": 1891314,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2894,
+   "out_tok": 392,
+   "latency": 7.081015586853027,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 1,
+   "id": 1879104,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2789,
+   "out_tok": 477,
+   "latency": 7.686367511749268,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 2,
+   "id": 1880199,
    "pred": 0,
    "met": {
     "env": false,
@@ -14,10 +48,163 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2146,
-   "out_tok": 171,
-   "latency": 0.9560694694519043,
+   "in_tok": 6390,
+   "out_tok": 996,
+   "latency": 9.815593957901001,
    "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 3,
+   "id": 1883890,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2769,
+   "out_tok": 442,
+   "latency": 7.416314125061035,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 4,
+   "id": 1893979,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2939,
+   "out_tok": 574,
+   "latency": 7.0086963176727295,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 5,
+   "id": 1880480,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2686,
+   "out_tok": 342,
+   "latency": 7.1053102016448975,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 6,
+   "id": 1886753,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2820,
+   "out_tok": 741,
+   "latency": 6.014500856399536,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 7,
+   "id": 1889206,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2843,
+   "out_tok": 563,
+   "latency": 6.645961761474609,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 8,
+   "id": 1879655,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2817,
+   "out_tok": 621,
+   "latency": 7.336019039154053,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 9,
+   "id": 1874693,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2669,
+   "out_tok": 736,
+   "latency": 7.824967622756958,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 10,
+   "id": 1874599,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2748,
+   "out_tok": 415,
+   "latency": 6.602956771850586,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 11,
+   "id": 1879815,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2876,
+   "out_tok": 538,
+   "latency": 8.079598903656006,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 12,
@@ -31,14 +218,150 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2305,
-   "out_tok": 171,
-   "latency": 0.9395220279693604,
+   "in_tok": 2907,
+   "out_tok": 531,
+   "latency": 7.09483003616333,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 13,
+   "id": 1886023,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2763,
+   "out_tok": 741,
+   "latency": 7.716906785964966,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 14,
+   "id": 1884094,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2955,
+   "out_tok": 482,
+   "latency": 6.224680662155151,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 15,
    "id": 1879108,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2759,
+   "out_tok": 557,
+   "latency": 6.636302471160889,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 16,
+   "id": 1889374,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6440,
+   "out_tok": 498,
+   "latency": 7.419618368148804,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 17,
+   "id": 1879270,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6423,
+   "out_tok": 774,
+   "latency": 8.432867050170898,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 18,
+   "id": 1874663,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2951,
+   "out_tok": 427,
+   "latency": 7.185950517654419,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 19,
+   "id": 1875831,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2706,
+   "out_tok": 531,
+   "latency": 8.947520971298218,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 20,
+   "id": 1881219,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2886,
+   "out_tok": 603,
+   "latency": 7.13293981552124,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 21,
+   "id": 1894542,
    "pred": 1,
    "met": {
     "env": false,
@@ -48,9 +371,9 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2157,
-   "out_tok": 171,
-   "latency": 0.9844889640808105,
+   "in_tok": 3381,
+   "out_tok": 500,
+   "latency": 8.735053539276123,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -65,9 +388,43 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2089,
-   "out_tok": 171,
-   "latency": 0.9395220279693604,
+   "in_tok": 2691,
+   "out_tok": 380,
+   "latency": 6.9515790939331055,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 23,
+   "id": 1886964,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2787,
+   "out_tok": 703,
+   "latency": 8.072611570358276,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 24,
+   "id": 1893871,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2796,
+   "out_tok": 430,
+   "latency": 6.064260244369507,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -82,14 +439,82 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2135,
-   "out_tok": 171,
-   "latency": 0.9560694694519043,
+   "in_tok": 2737,
+   "out_tok": 515,
+   "latency": 7.262132883071899,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 37,
-   "id": 1874215,
+   "idx": 26,
+   "id": 1884322,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2820,
+   "out_tok": 413,
+   "latency": 6.086884021759033,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 27,
+   "id": 1874013,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2713,
+   "out_tok": 545,
+   "latency": 8.220445156097412,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 28,
+   "id": 1891931,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2852,
+   "out_tok": 420,
+   "latency": 6.633456468582153,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 29,
+   "id": 1879559,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2629,
+   "out_tok": 545,
+   "latency": 6.558936357498169,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 30,
+   "id": 1889837,
    "pred": 0,
    "met": {
     "env": false,
@@ -99,10 +524,129 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2190,
-   "out_tok": 171,
-   "latency": 1.0158030986785889,
+   "in_tok": 2951,
+   "out_tok": 844,
+   "latency": 7.4859983921051025,
    "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 31,
+   "id": 1886427,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2836,
+   "out_tok": 485,
+   "latency": 6.450924634933472,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 33,
+   "id": 1893062,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2640,
+   "out_tok": 761,
+   "latency": 8.080508470535278,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 34,
+   "id": 1884970,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2782,
+   "out_tok": 759,
+   "latency": 8.415563344955444,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 35,
+   "id": 1884172,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2622,
+   "out_tok": 820,
+   "latency": 7.219548225402832,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 36,
+   "id": 1883717,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2947,
+   "out_tok": 490,
+   "latency": 5.965761184692383,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 37,
+   "id": 1874215,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6388,
+   "out_tok": 753,
+   "latency": 8.678740978240967,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 38,
+   "id": 1887739,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2902,
+   "out_tok": 540,
+   "latency": 7.177412986755371,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
   },
   {
    "idx": 39,
@@ -116,9 +660,9 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2065,
-   "out_tok": 171,
-   "latency": 1.0001404285430908,
+   "in_tok": 6263,
+   "out_tok": 559,
+   "latency": 9.47176218032837,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -128,15 +672,49 @@
    "met": {
     "env": false,
     "steps": false,
-    "expected": false,
+    "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2032,
-   "out_tok": 171,
-   "latency": 1.0158030986785889,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 6230,
+   "out_tok": 703,
+   "latency": 10.130235195159912,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 41,
+   "id": 1891100,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2786,
+   "out_tok": 795,
+   "latency": 7.28324294090271,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 42,
+   "id": 1879345,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6483,
+   "out_tok": 590,
+   "latency": 8.821058511734009,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 44,
@@ -145,15 +723,15 @@
    "met": {
     "env": false,
     "steps": false,
-    "expected": false,
+    "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2027,
-   "out_tok": 171,
-   "latency": 0.9560694694519043,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 6225,
+   "out_tok": 706,
+   "latency": 8.907615900039673,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 45,
@@ -167,10 +745,112 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2069,
-   "out_tok": 171,
-   "latency": 1.0001404285430908,
+   "in_tok": 2671,
+   "out_tok": 338,
+   "latency": 7.220945358276367,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 46,
+   "id": 1881746,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2895,
+   "out_tok": 531,
+   "latency": 6.2264533042907715,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 47,
+   "id": 1894166,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2715,
+   "out_tok": 450,
+   "latency": 6.116319894790649,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 48,
+   "id": 1881963,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2842,
+   "out_tok": 491,
+   "latency": 6.99495267868042,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 49,
+   "id": 1884232,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2642,
+   "out_tok": 661,
+   "latency": 7.978692293167114,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 50,
+   "id": 1875509,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2740,
+   "out_tok": 667,
+   "latency": 6.795598268508911,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 51,
+   "id": 1879113,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2783,
+   "out_tok": 573,
+   "latency": 6.780542373657227,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 52,
@@ -184,9 +864,60 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2442,
-   "out_tok": 171,
-   "latency": 1.0001404285430908,
+   "in_tok": 3044,
+   "out_tok": 478,
+   "latency": 8.52998971939087,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 53,
+   "id": 1889606,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2943,
+   "out_tok": 460,
+   "latency": 8.428563356399536,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 54,
+   "id": 1883678,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2795,
+   "out_tok": 410,
+   "latency": 8.364710569381714,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 55,
+   "id": 1892904,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2713,
+   "out_tok": 572,
+   "latency": 8.103595495223999,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -201,10 +932,78 @@
     "error": true,
     "asset": false
    },
-   "in_tok": 2515,
-   "out_tok": 171,
-   "latency": 0.9242415428161621,
+   "in_tok": 3117,
+   "out_tok": 472,
+   "latency": 7.4861838817596436,
    "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 57,
+   "id": 1875486,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6405,
+   "out_tok": 190,
+   "latency": 7.50986647605896,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 58,
+   "id": 1880067,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2711,
+   "out_tok": 696,
+   "latency": 7.080715656280518,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 59,
+   "id": 1874380,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2911,
+   "out_tok": 427,
+   "latency": 6.460411787033081,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 60,
+   "id": 1894085,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6358,
+   "out_tok": 806,
+   "latency": 10.268988132476807,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 61,
@@ -218,14 +1017,31 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2216,
-   "out_tok": 171,
-   "latency": 0.9824802875518799,
+   "in_tok": 2818,
+   "out_tok": 721,
+   "latency": 9.094041109085083,
    "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 64,
-   "id": 1874944,
+   "idx": 62,
+   "id": 1887284,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2801,
+   "out_tok": 665,
+   "latency": 7.065458536148071,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 63,
+   "id": 1877548,
    "pred": 0,
    "met": {
     "env": false,
@@ -235,27 +1051,44 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2218,
-   "out_tok": 171,
-   "latency": 1.0324759483337402,
+   "in_tok": 2894,
+   "out_tok": 466,
+   "latency": 6.603780746459961,
    "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 64,
+   "id": 1874944,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2820,
+   "out_tok": 925,
+   "latency": 8.002249479293823,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': True}, 'asset': {'met': False}}"
   },
   {
    "idx": 65,
    "id": 1889586,
-   "pred": 1,
+   "pred": 2,
    "met": {
     "env": true,
     "steps": true,
     "expected": true,
-    "timing": false,
+    "timing": true,
     "error": false,
     "asset": false
    },
-   "in_tok": 2330,
-   "out_tok": 171,
-   "latency": 0.9846186637878418,
-   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2932,
+   "out_tok": 485,
+   "latency": 5.4034905433654785,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 66,
@@ -269,10 +1102,78 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2411,
-   "out_tok": 171,
-   "latency": 0.9689671993255615,
+   "in_tok": 3013,
+   "out_tok": 729,
+   "latency": 7.388212442398071,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 67,
+   "id": 1883394,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2884,
+   "out_tok": 617,
+   "latency": 6.9851367473602295,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 68,
+   "id": 1888263,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2713,
+   "out_tok": 379,
+   "latency": 5.042012691497803,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 69,
+   "id": 1879386,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2677,
+   "out_tok": 592,
+   "latency": 6.425830841064453,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 70,
+   "id": 1892101,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2732,
+   "out_tok": 393,
+   "latency": 5.2173011302948,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 71,
@@ -286,10 +1187,163 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2105,
-   "out_tok": 171,
-   "latency": 1.0002813339233398,
+   "in_tok": 2707,
+   "out_tok": 537,
+   "latency": 5.875893592834473,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 72,
+   "id": 1886701,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 3053,
+   "out_tok": 462,
+   "latency": 5.090701580047607,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 73,
+   "id": 1873862,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 5867,
+   "out_tok": 608,
+   "latency": 9.150420427322388,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 74,
+   "id": 1887320,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2879,
+   "out_tok": 409,
+   "latency": 5.147651672363281,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 75,
+   "id": 1876957,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2873,
+   "out_tok": 611,
+   "latency": 5.545019865036011,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 76,
+   "id": 1884479,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2811,
+   "out_tok": 730,
+   "latency": 9.305625200271606,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 77,
+   "id": 1886203,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6531,
+   "out_tok": 685,
+   "latency": 9.479350328445435,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 78,
+   "id": 1880066,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6514,
+   "out_tok": 544,
+   "latency": 8.095920085906982,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 79,
+   "id": 1874184,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 3047,
+   "out_tok": 467,
+   "latency": 8.517496824264526,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 80,
+   "id": 1880230,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2902,
+   "out_tok": 639,
+   "latency": 8.485873699188232,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 81,
@@ -297,20 +1351,20 @@
    "pred": 0,
    "met": {
     "env": false,
-    "steps": false,
+    "steps": true,
     "expected": false,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2126,
-   "out_tok": 171,
-   "latency": 0.9846186637878418,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 19206,
+   "out_tok": 2954,
+   "latency": 22.424903392791748,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 86,
-   "id": 1884170,
+   "idx": 82,
+   "id": 1890721,
    "pred": 1,
    "met": {
     "env": false,
@@ -320,27 +1374,214 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2201,
-   "out_tok": 171,
-   "latency": 0.9846186637878418,
+   "in_tok": 2721,
+   "out_tok": 510,
+   "latency": 8.48932933807373,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 90,
-   "id": 1878781,
-   "pred": 0,
+   "idx": 83,
+   "id": 1894061,
+   "pred": 1,
    "met": {
     "env": false,
     "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2902,
+   "out_tok": 631,
+   "latency": 8.881695032119751,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 84,
+   "id": 1875678,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
     "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2051,
-   "out_tok": 171,
-   "latency": 0.9405477046966553,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2698,
+   "out_tok": 388,
+   "latency": 7.156761884689331,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 85,
+   "id": 1893732,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2883,
+   "out_tok": 423,
+   "latency": 6.7397472858428955,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 86,
+   "id": 1884170,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2803,
+   "out_tok": 584,
+   "latency": 8.158282995223999,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 87,
+   "id": 1890698,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2883,
+   "out_tok": 531,
+   "latency": 6.852880001068115,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 88,
+   "id": 1893840,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2731,
+   "out_tok": 765,
+   "latency": 6.701154470443726,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 89,
+   "id": 1874824,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2728,
+   "out_tok": 388,
+   "latency": 7.355890989303589,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 90,
+   "id": 1878781,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2653,
+   "out_tok": 398,
+   "latency": 7.571134090423584,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 91,
+   "id": 1881524,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2824,
+   "out_tok": 353,
+   "latency": 5.900787353515625,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 92,
+   "id": 1892053,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2840,
+   "out_tok": 381,
+   "latency": 7.4684672355651855,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 93,
+   "id": 1872739,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6433,
+   "out_tok": 614,
+   "latency": 7.752635955810547,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 94,
+   "id": 1886694,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 3003,
+   "out_tok": 415,
+   "latency": 8.271121978759766,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 96,
@@ -354,14 +1595,14 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2171,
-   "out_tok": 171,
-   "latency": 0.9846186637878418,
+   "in_tok": 2773,
+   "out_tok": 434,
+   "latency": 7.548707008361816,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 98,
-   "id": 1882248,
+   "idx": 97,
+   "id": 1893720,
    "pred": 1,
    "met": {
     "env": false,
@@ -371,14 +1612,133 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2169,
-   "out_tok": 171,
-   "latency": 1.0159130096435547,
+   "in_tok": 2860,
+   "out_tok": 355,
+   "latency": 6.289931297302246,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 98,
+   "id": 1882248,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2771,
+   "out_tok": 599,
+   "latency": 7.197948694229126,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 100,
+   "id": 1882564,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2865,
+   "out_tok": 343,
+   "latency": 7.649447441101074,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 101,
    "id": 1892541,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2834,
+   "out_tok": 949,
+   "latency": 9.962052583694458,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 102,
+   "id": 1881743,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2738,
+   "out_tok": 487,
+   "latency": 7.028697490692139,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 103,
+   "id": 1894484,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2662,
+   "out_tok": 414,
+   "latency": 7.426396369934082,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 104,
+   "id": 1874253,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2713,
+   "out_tok": 458,
+   "latency": 6.774572849273682,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 105,
+   "id": 1879103,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6442,
+   "out_tok": 573,
+   "latency": 7.033819913864136,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 106,
+   "id": 1873002,
    "pred": 0,
    "met": {
     "env": false,
@@ -388,27 +1748,44 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2232,
-   "out_tok": 171,
-   "latency": 0.9559271335601807,
+   "in_tok": 2694,
+   "out_tok": 512,
+   "latency": 7.437415838241577,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 103,
-   "id": 1894484,
-   "pred": 0,
+   "idx": 107,
+   "id": 1873683,
+   "pred": 1,
    "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
+    "env": true,
+    "steps": true,
+    "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2060,
-   "out_tok": 171,
-   "latency": 0.9240002632141113,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2961,
+   "out_tok": 423,
+   "latency": 6.581393241882324,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 109,
+   "id": 1884014,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2696,
+   "out_tok": 762,
+   "latency": 8.282764196395874,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 110,
@@ -417,15 +1794,49 @@
    "met": {
     "env": false,
     "steps": false,
-    "expected": false,
+    "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2278,
-   "out_tok": 171,
-   "latency": 1.0477814674377441,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2880,
+   "out_tok": 624,
+   "latency": 6.810680866241455,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 111,
+   "id": 1878279,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2954,
+   "out_tok": 454,
+   "latency": 6.050663232803345,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 112,
+   "id": 1884986,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2904,
+   "out_tok": 702,
+   "latency": 7.2759363651275635,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 113,
@@ -439,10 +1850,27 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2208,
-   "out_tok": 171,
-   "latency": 0.9687020778656006,
+   "in_tok": 2810,
+   "out_tok": 474,
+   "latency": 6.938079833984375,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 114,
+   "id": 1886766,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6324,
+   "out_tok": 478,
+   "latency": 8.941584587097168,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 115,
@@ -456,9 +1884,43 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2241,
-   "out_tok": 171,
-   "latency": 0.9374115467071533,
+   "in_tok": 2843,
+   "out_tok": 366,
+   "latency": 5.612204074859619,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 116,
+   "id": 1893940,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2748,
+   "out_tok": 747,
+   "latency": 8.232734680175781,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 117,
+   "id": 1889851,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6479,
+   "out_tok": 579,
+   "latency": 7.8055219650268555,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -473,14 +1935,82 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2428,
-   "out_tok": 171,
-   "latency": 1.0625739097595215,
+   "in_tok": 3030,
+   "out_tok": 507,
+   "latency": 6.2483344078063965,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 119,
+   "id": 1873868,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2759,
+   "out_tok": 355,
+   "latency": 6.08510947227478,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 120,
+   "id": 1880862,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2985,
+   "out_tok": 444,
+   "latency": 7.162195444107056,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 121,
+   "id": 1879107,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2825,
+   "out_tok": 437,
+   "latency": 6.148923397064209,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 122,
    "id": 1879281,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6417,
+   "out_tok": 730,
+   "latency": 8.700236797332764,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 123,
+   "id": 1881802,
    "pred": 1,
    "met": {
     "env": false,
@@ -490,27 +2020,44 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2219,
-   "out_tok": 171,
-   "latency": 1.1251239776611328,
+   "in_tok": 2721,
+   "out_tok": 402,
+   "latency": 7.219982862472534,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 125,
-   "id": 1875952,
-   "pred": 0,
+   "idx": 124,
+   "id": 1892758,
+   "pred": 1,
    "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
+    "env": true,
+    "steps": true,
+    "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2158,
-   "out_tok": 171,
-   "latency": 1.1251239776611328,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2852,
+   "out_tok": 449,
+   "latency": 6.6657874584198,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 126,
+   "id": 1889866,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2824,
+   "out_tok": 377,
+   "latency": 7.305811643600464,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 127,
@@ -520,14 +2067,31 @@
     "env": false,
     "steps": false,
     "expected": false,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2737,
+   "out_tok": 483,
+   "latency": 7.512446403503418,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 128,
+   "id": 1889122,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2135,
-   "out_tok": 171,
-   "latency": 1.0953104496002197,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2771,
+   "out_tok": 341,
+   "latency": 7.4302520751953125,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 129,
@@ -536,15 +2100,32 @@
    "met": {
     "env": false,
     "steps": false,
-    "expected": false,
+    "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2033,
-   "out_tok": 171,
-   "latency": 1.0953104496002197,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2635,
+   "out_tok": 696,
+   "latency": 6.887953758239746,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 130,
+   "id": 1893180,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2795,
+   "out_tok": 720,
+   "latency": 8.17050051689148,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 131,
@@ -558,9 +2139,9 @@
     "error": true,
     "asset": false
    },
-   "in_tok": 2214,
-   "out_tok": 171,
-   "latency": 1.09452223777771,
+   "in_tok": 2816,
+   "out_tok": 379,
+   "latency": 7.434141635894775,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
   },
   {
@@ -575,9 +2156,9 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2074,
-   "out_tok": 171,
-   "latency": 1.0834908485412598,
+   "in_tok": 6272,
+   "out_tok": 407,
+   "latency": 7.799277067184448,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -586,16 +2167,135 @@
    "pred": 1,
    "met": {
     "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2728,
+   "out_tok": 700,
+   "latency": 7.828176736831665,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 134,
+   "id": 1900178,
+   "pred": 1,
+   "met": {
+    "env": true,
     "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2758,
+   "out_tok": 797,
+   "latency": 8.664486646652222,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 135,
+   "id": 1897924,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
     "expected": true,
     "timing": false,
     "error": true,
     "asset": false
    },
-   "in_tok": 2126,
-   "out_tok": 171,
-   "latency": 1.1440510749816895,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+   "in_tok": 2865,
+   "out_tok": 625,
+   "latency": 7.678475379943848,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 136,
+   "id": 1908299,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6249,
+   "out_tok": 892,
+   "latency": 9.821906805038452,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 137,
+   "id": 1884661,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2714,
+   "out_tok": 372,
+   "latency": 6.243911981582642,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 138,
+   "id": 1915211,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2717,
+   "out_tok": 617,
+   "latency": 7.13823938369751,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 139,
+   "id": 1908866,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2692,
+   "out_tok": 627,
+   "latency": 7.30307936668396,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 140,
+   "id": 1896899,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2686,
+   "out_tok": 348,
+   "latency": 6.9403369426727295,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 141,
@@ -609,9 +2309,9 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2167,
-   "out_tok": 171,
-   "latency": 1.0967044830322266,
+   "in_tok": 2769,
+   "out_tok": 470,
+   "latency": 7.669667959213257,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -626,10 +2326,27 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2178,
-   "out_tok": 171,
-   "latency": 1.027585744857788,
+   "in_tok": 2780,
+   "out_tok": 504,
+   "latency": 7.350691318511963,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 143,
+   "id": 1874646,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2710,
+   "out_tok": 352,
+   "latency": 6.912279367446899,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 144,
@@ -643,61 +2360,316 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2195,
-   "out_tok": 171,
-   "latency": 1.0810530185699463,
+   "in_tok": 6393,
+   "out_tok": 545,
+   "latency": 7.825928688049316,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 155,
-   "id": 1889901,
+   "idx": 145,
+   "id": 1905912,
    "pred": 1,
    "met": {
     "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2683,
+   "out_tok": 425,
+   "latency": 6.947577714920044,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 146,
+   "id": 1905613,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2896,
+   "out_tok": 368,
+   "latency": 5.92365574836731,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 147,
+   "id": 1913385,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2748,
+   "out_tok": 425,
+   "latency": 7.526002645492554,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 148,
+   "id": 1893249,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2733,
+   "out_tok": 476,
+   "latency": 7.320300817489624,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 149,
+   "id": 1877962,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2771,
+   "out_tok": 455,
+   "latency": 7.119204521179199,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 150,
+   "id": 1875325,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2794,
+   "out_tok": 454,
+   "latency": 6.821734189987183,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 151,
+   "id": 1917465,
+   "pred": 2,
+   "met": {
+    "env": true,
     "steps": true,
     "expected": true,
     "timing": true,
     "error": false,
     "asset": false
    },
-   "in_tok": 2176,
-   "out_tok": 171,
-   "latency": 1.1429252624511719,
-   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2770,
+   "out_tok": 964,
+   "latency": 10.962451934814453,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 152,
+   "id": 1906705,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 6309,
+   "out_tok": 470,
+   "latency": 9.683825016021729,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 153,
+   "id": 1901547,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6346,
+   "out_tok": 641,
+   "latency": 9.248168468475342,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 154,
+   "id": 1903135,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6319,
+   "out_tok": 954,
+   "latency": 10.072939395904541,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 155,
+   "id": 1889901,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6374,
+   "out_tok": 521,
+   "latency": 7.1298508644104,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 156,
+   "id": 1882032,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6296,
+   "out_tok": 553,
+   "latency": 8.5389564037323,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 157,
+   "id": 1897214,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 6328,
+   "out_tok": 772,
+   "latency": 8.795776128768921,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 158,
+   "id": 1873607,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2746,
+   "out_tok": 834,
+   "latency": 9.281593084335327,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 159,
+   "id": 1890375,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2626,
+   "out_tok": 701,
+   "latency": 8.63261365890503,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 160,
    "id": 1880690,
    "pred": 0,
    "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
-    "timing": true,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2111,
-   "out_tok": 171,
-   "latency": 1.0810530185699463,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
-  },
-  {
-   "idx": 161,
-   "id": 1917993,
-   "pred": 0,
-   "met": {
-    "env": false,
+    "env": true,
     "steps": false,
     "expected": false,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2052,
-   "out_tok": 171,
-   "latency": 1.1116716861724854,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2713,
+   "out_tok": 901,
+   "latency": 8.199561595916748,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 163,
+   "id": 1872632,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2901,
+   "out_tok": 190,
+   "latency": 6.0992748737335205,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 164,
+   "id": 1891713,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2693,
+   "out_tok": 404,
+   "latency": 5.745083332061768,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 165,
@@ -711,27 +2683,78 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2020,
-   "out_tok": 171,
-   "latency": 1.0810530185699463,
+   "in_tok": 2622,
+   "out_tok": 504,
+   "latency": 8.128159523010254,
    "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 171,
-   "id": 1911045,
-   "pred": 0,
+   "idx": 166,
+   "id": 1894375,
+   "pred": 1,
    "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
+    "env": true,
+    "steps": true,
+    "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2112,
-   "out_tok": 171,
-   "latency": 1.0512394905090332,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2694,
+   "out_tok": 490,
+   "latency": 6.281911849975586,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 168,
+   "id": 1913224,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2642,
+   "out_tok": 377,
+   "latency": 5.785267353057861,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 169,
+   "id": 1917461,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2834,
+   "out_tok": 557,
+   "latency": 6.793048620223999,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 170,
+   "id": 1890374,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2614,
+   "out_tok": 628,
+   "latency": 6.970499277114868,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 172,
@@ -739,16 +2762,33 @@
    "pred": 1,
    "met": {
     "env": true,
-    "steps": false,
+    "steps": true,
     "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2102,
-   "out_tok": 171,
-   "latency": 1.2286055088043213,
-   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2704,
+   "out_tok": 587,
+   "latency": 7.531646013259888,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 173,
+   "id": 1914887,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2714,
+   "out_tok": 438,
+   "latency": 7.030411243438721,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
   },
   {
    "idx": 174,
@@ -762,10 +2802,61 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2206,
-   "out_tok": 171,
-   "latency": 1.1127369403839111,
+   "in_tok": 2808,
+   "out_tok": 607,
+   "latency": 6.902628660202026,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 175,
+   "id": 1903215,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2667,
+   "out_tok": 446,
+   "latency": 7.111238718032837,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 176,
+   "id": 1894360,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2684,
+   "out_tok": 755,
+   "latency": 7.298309087753296,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 178,
+   "id": 1896934,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2691,
+   "out_tok": 931,
+   "latency": 7.96052098274231,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 179,
@@ -779,14 +2870,82 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2206,
-   "out_tok": 171,
-   "latency": 1.0960090160369873,
+   "in_tok": 2808,
+   "out_tok": 374,
+   "latency": 5.719522714614868,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 180,
    "id": 1875577,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6245,
+   "out_tok": 674,
+   "latency": 8.127469539642334,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 181,
+   "id": 1908113,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2752,
+   "out_tok": 640,
+   "latency": 7.449108362197876,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 182,
+   "id": 1880741,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6327,
+   "out_tok": 1007,
+   "latency": 10.076545715332031,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 183,
+   "id": 1876691,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2652,
+   "out_tok": 794,
+   "latency": 8.500616312026978,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 184,
+   "id": 1880211,
    "pred": 0,
    "met": {
     "env": false,
@@ -796,27 +2955,78 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2047,
-   "out_tok": 171,
-   "latency": 1.111630916595459,
+   "in_tok": 2768,
+   "out_tok": 704,
+   "latency": 8.962559700012207,
    "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 182,
-   "id": 1880741,
+   "idx": 185,
+   "id": 1903100,
    "pred": 1,
    "met": {
     "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6316,
+   "out_tok": 352,
+   "latency": 7.230916976928711,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 186,
+   "id": 1913889,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6310,
+   "out_tok": 1023,
+   "latency": 10.32866883277893,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 187,
+   "id": 1888116,
+   "pred": 0,
+   "met": {
+    "env": false,
     "steps": true,
     "expected": false,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2129,
-   "out_tok": 171,
-   "latency": 1.0950679779052734,
-   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2632,
+   "out_tok": 844,
+   "latency": 7.533548355102539,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 188,
+   "id": 1919469,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2867,
+   "out_tok": 656,
+   "latency": 8.18463397026062,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
   },
   {
    "idx": 189,
@@ -830,10 +3040,129 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2095,
-   "out_tok": 171,
-   "latency": 0.9659316539764404,
+   "in_tok": 2697,
+   "out_tok": 426,
+   "latency": 6.6877357959747314,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 190,
+   "id": 1876325,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2637,
+   "out_tok": 833,
+   "latency": 7.62101936340332,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 191,
+   "id": 1896009,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2803,
+   "out_tok": 533,
+   "latency": 7.017101764678955,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 192,
+   "id": 1888655,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2937,
+   "out_tok": 548,
+   "latency": 6.763872861862183,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 193,
+   "id": 1910603,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2678,
+   "out_tok": 190,
+   "latency": 4.945330858230591,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 194,
+   "id": 1910483,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 8496,
+   "out_tok": 3071,
+   "latency": 18.452328205108643,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 195,
+   "id": 1897412,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2862,
+   "out_tok": 610,
+   "latency": 6.749813795089722,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 196,
+   "id": 1892896,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2680,
+   "out_tok": 292,
+   "latency": 5.931673765182495,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 197,
@@ -847,27 +3176,180 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2014,
-   "out_tok": 171,
-   "latency": 0.9406304359436035,
+   "in_tok": 6212,
+   "out_tok": 439,
+   "latency": 6.9011290073394775,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 204,
-   "id": 1881100,
+   "idx": 198,
+   "id": 1906758,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2727,
+   "out_tok": 349,
+   "latency": 8.183599948883057,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 199,
+   "id": 1912393,
    "pred": 0,
    "met": {
     "env": false,
-    "steps": true,
+    "steps": false,
     "expected": false,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2263,
-   "out_tok": 171,
-   "latency": 0.9724442958831787,
-   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2643,
+   "out_tok": 476,
+   "latency": 7.309540271759033,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 200,
+   "id": 1881087,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 6273,
+   "out_tok": 554,
+   "latency": 7.952336072921753,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 201,
+   "id": 1898691,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2826,
+   "out_tok": 812,
+   "latency": 9.277843713760376,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 202,
+   "id": 1917278,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2707,
+   "out_tok": 550,
+   "latency": 8.073783159255981,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 203,
+   "id": 1911887,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2733,
+   "out_tok": 902,
+   "latency": 9.001003980636597,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 204,
+   "id": 1881100,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6461,
+   "out_tok": 851,
+   "latency": 9.893786907196045,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 205,
+   "id": 1919144,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2769,
+   "out_tok": 434,
+   "latency": 6.07648491859436,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 206,
+   "id": 1881788,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2668,
+   "out_tok": 376,
+   "latency": 7.147674322128296,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 207,
+   "id": 1893876,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2778,
+   "out_tok": 440,
+   "latency": 6.891771554946899,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 208,
@@ -877,31 +3359,31 @@
     "env": true,
     "steps": false,
     "expected": true,
-    "timing": true,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2083,
-   "out_tok": 171,
-   "latency": 0.9585163593292236,
-   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
-  },
-  {
-   "idx": 210,
-   "id": 1885667,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2192,
-   "out_tok": 171,
-   "latency": 0.9764449596405029,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 6281,
+   "out_tok": 656,
+   "latency": 8.057697772979736,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 209,
+   "id": 1918774,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2782,
+   "out_tok": 452,
+   "latency": 6.35634970664978,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 211,
@@ -915,9 +3397,9 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2020,
-   "out_tok": 171,
-   "latency": 0.9527912139892578,
+   "in_tok": 2622,
+   "out_tok": 729,
+   "latency": 8.42305040359497,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -932,9 +3414,60 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2182,
-   "out_tok": 171,
-   "latency": 0.9986488819122314,
+   "in_tok": 2784,
+   "out_tok": 608,
+   "latency": 8.547657489776611,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 213,
+   "id": 1881066,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2642,
+   "out_tok": 657,
+   "latency": 8.649730920791626,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 214,
+   "id": 1873528,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2795,
+   "out_tok": 362,
+   "latency": 7.752601861953735,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 215,
+   "id": 1883318,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2783,
+   "out_tok": 498,
+   "latency": 7.325457334518433,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -949,9 +3482,9 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2094,
-   "out_tok": 171,
-   "latency": 0.9527912139892578,
+   "in_tok": 2696,
+   "out_tok": 412,
+   "latency": 7.278922080993652,
    "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -966,27 +3499,316 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2166,
-   "out_tok": 171,
-   "latency": 0.9696240425109863,
+   "in_tok": 2768,
+   "out_tok": 408,
+   "latency": 7.264816761016846,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
-   "idx": 228,
-   "id": 1880912,
+   "idx": 218,
+   "id": 1886123,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2874,
+   "out_tok": 443,
+   "latency": 6.805514097213745,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 219,
+   "id": 1884459,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2652,
+   "out_tok": 433,
+   "latency": 8.057193517684937,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 220,
+   "id": 1877973,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2815,
+   "out_tok": 385,
+   "latency": 5.831160545349121,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 221,
+   "id": 1882029,
    "pred": 0,
    "met": {
     "env": false,
     "steps": false,
     "expected": false,
     "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2880,
+   "out_tok": 341,
+   "latency": 6.882706880569458,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 222,
+   "id": 1883065,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2118,
-   "out_tok": 171,
-   "latency": 1.0007927417755127,
-   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+   "in_tok": 2781,
+   "out_tok": 631,
+   "latency": 8.107149600982666,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 223,
+   "id": 1883834,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2868,
+   "out_tok": 650,
+   "latency": 7.464629888534546,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 225,
+   "id": 1885336,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2627,
+   "out_tok": 789,
+   "latency": 9.002051591873169,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 226,
+   "id": 1885125,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2854,
+   "out_tok": 533,
+   "latency": 7.196786165237427,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 227,
+   "id": 1875360,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2694,
+   "out_tok": 451,
+   "latency": 7.623834133148193,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 229,
+   "id": 1885167,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2902,
+   "out_tok": 420,
+   "latency": 7.193741321563721,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 230,
+   "id": 1885321,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6533,
+   "out_tok": 517,
+   "latency": 7.772309064865112,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 231,
+   "id": 1882961,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2810,
+   "out_tok": 456,
+   "latency": 5.887794733047485,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 232,
+   "id": 1885977,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2687,
+   "out_tok": 698,
+   "latency": 7.763733386993408,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 233,
+   "id": 1876742,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2820,
+   "out_tok": 619,
+   "latency": 6.812435865402222,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 234,
+   "id": 1876723,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6433,
+   "out_tok": 713,
+   "latency": 8.182762622833252,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 236,
+   "id": 1877881,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 6645,
+   "out_tok": 480,
+   "latency": 8.271191120147705,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 238,
+   "id": 1876928,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2852,
+   "out_tok": 443,
+   "latency": 7.048250675201416,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 239,
+   "id": 1886083,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2799,
+   "out_tok": 428,
+   "latency": 6.211016416549683,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
    "idx": 240,
@@ -1000,9 +3822,145 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2267,
-   "out_tok": 171,
-   "latency": 1.0000836849212646,
+   "in_tok": 2869,
+   "out_tok": 413,
+   "latency": 7.590140104293823,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 241,
+   "id": 1884359,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2750,
+   "out_tok": 468,
+   "latency": 6.220303773880005,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 242,
+   "id": 1873367,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6371,
+   "out_tok": 598,
+   "latency": 8.042309284210205,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 243,
+   "id": 1884666,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2771,
+   "out_tok": 496,
+   "latency": 6.444600820541382,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 244,
+   "id": 1875187,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6355,
+   "out_tok": 777,
+   "latency": 8.185401439666748,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 245,
+   "id": 1877583,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 5768,
+   "out_tok": 447,
+   "latency": 7.5513060092926025,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 246,
+   "id": 1875225,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2645,
+   "out_tok": 527,
+   "latency": 5.612993955612183,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 247,
+   "id": 1872600,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2772,
+   "out_tok": 746,
+   "latency": 8.5409677028656,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 248,
+   "id": 1880023,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2702,
+   "out_tok": 507,
+   "latency": 5.472937345504761,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   },
   {
@@ -1017,10 +3975,673 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2133,
-   "out_tok": 171,
-   "latency": 0.9855704307556152,
+   "in_tok": 2735,
+   "out_tok": 484,
+   "latency": 5.651668548583984,
    "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 250,
+   "id": 1911022,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2752,
+   "out_tok": 459,
+   "latency": 6.718983888626099,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 251,
+   "id": 1924193,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2808,
+   "out_tok": 439,
+   "latency": 5.26282525062561,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 252,
+   "id": 1927094,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6464,
+   "out_tok": 885,
+   "latency": 9.586095571517944,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 253,
+   "id": 1949451,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2709,
+   "out_tok": 842,
+   "latency": 8.228139162063599,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 254,
+   "id": 2027860,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2788,
+   "out_tok": 524,
+   "latency": 5.76456356048584,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 255,
+   "id": 2056929,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2846,
+   "out_tok": 412,
+   "latency": 4.241103172302246,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 256,
+   "id": 2059393,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2895,
+   "out_tok": 502,
+   "latency": 4.600238561630249,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 257,
+   "id": 2073539,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2785,
+   "out_tok": 475,
+   "latency": 4.702856779098511,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 258,
+   "id": 2086580,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2751,
+   "out_tok": 821,
+   "latency": 7.711355686187744,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 259,
+   "id": 1923585,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2679,
+   "out_tok": 465,
+   "latency": 4.5410215854644775,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 260,
+   "id": 1993760,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2789,
+   "out_tok": 517,
+   "latency": 4.757632732391357,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 261,
+   "id": 1924841,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2742,
+   "out_tok": 652,
+   "latency": 6.2130632400512695,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 262,
+   "id": 1904623,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2733,
+   "out_tok": 423,
+   "latency": 5.2792558670043945,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': True}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 263,
+   "id": 1986711,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 5762,
+   "out_tok": 1715,
+   "latency": 12.6700439453125,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 264,
+   "id": 2027571,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2747,
+   "out_tok": 372,
+   "latency": 5.161427021026611,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 265,
+   "id": 2052169,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2663,
+   "out_tok": 807,
+   "latency": 8.647686958312988,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 266,
+   "id": 2054085,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2894,
+   "out_tok": 513,
+   "latency": 7.47266697883606,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 267,
+   "id": 1893784,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6304,
+   "out_tok": 842,
+   "latency": 10.889988422393799,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 268,
+   "id": 2046301,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2834,
+   "out_tok": 809,
+   "latency": 8.001930475234985,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 269,
+   "id": 2049845,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2849,
+   "out_tok": 902,
+   "latency": 9.127630472183228,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 270,
+   "id": 1918208,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 3071,
+   "out_tok": 862,
+   "latency": 8.356462717056274,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 271,
+   "id": 1996984,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2768,
+   "out_tok": 659,
+   "latency": 7.7263758182525635,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 272,
+   "id": 2040055,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2849,
+   "out_tok": 474,
+   "latency": 6.6483564376831055,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 273,
+   "id": 1879310,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2671,
+   "out_tok": 613,
+   "latency": 6.176545858383179,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 274,
+   "id": 1915757,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2676,
+   "out_tok": 679,
+   "latency": 8.507150888442993,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 275,
+   "id": 1875634,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2719,
+   "out_tok": 601,
+   "latency": 5.941253662109375,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 276,
+   "id": 1931751,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2697,
+   "out_tok": 863,
+   "latency": 7.78114914894104,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 277,
+   "id": 1931780,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2756,
+   "out_tok": 698,
+   "latency": 7.193263053894043,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 278,
+   "id": 1922778,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2746,
+   "out_tok": 933,
+   "latency": 7.095968008041382,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 279,
+   "id": 1911875,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2647,
+   "out_tok": 543,
+   "latency": 5.12883996963501,
+   "raw": "{'env': {'met': False}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 280,
+   "id": 1925851,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2682,
+   "out_tok": 190,
+   "latency": 4.446547031402588,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 281,
+   "id": 1912408,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2714,
+   "out_tok": 879,
+   "latency": 7.295987129211426,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': True}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 282,
+   "id": 1938030,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2693,
+   "out_tok": 846,
+   "latency": 7.772551536560059,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 283,
+   "id": 1931810,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2555,
+   "out_tok": 479,
+   "latency": 7.764784574508667,
+   "raw": "{'env': {'met': False}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 284,
+   "id": 1887578,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2642,
+   "out_tok": 566,
+   "latency": 5.864206314086914,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 285,
+   "id": 1914708,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2640,
+   "out_tok": 489,
+   "latency": 6.063248157501221,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': True}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 286,
+   "id": 1894609,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2622,
+   "out_tok": 664,
+   "latency": 7.443352699279785,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 287,
+   "id": 1913355,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2711,
+   "out_tok": 393,
+   "latency": 5.088396787643433,
+   "raw": "{'env': {'met': True}, 'steps': {'met': True}, 'expected': {'met': True}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
+  },
+  {
+   "idx": 288,
+   "id": 1894493,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2590,
+   "out_tok": 364,
+   "latency": 5.17877459526062,
+   "raw": "{'env': {'met': True}, 'steps': {'met': False}, 'expected': {'met': False}, 'timing': {'met': False}, 'error': {'met': False}, 'asset': {'met': False}}"
   }
  ]
 }

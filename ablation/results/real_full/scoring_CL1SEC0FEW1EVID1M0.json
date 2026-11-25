@@ -3,8 +3,8 @@
  "config_id": "CL1SEC0FEW1EVID1M0",
  "rows": [
   {
-   "idx": 10,
-   "id": 1874599,
+   "idx": 3,
+   "id": 1883890,
    "pred": 1,
    "met": {
     "env": false,
@@ -14,31 +14,14 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2208,
-   "out_tok": 279,
-   "latency": 1.2800781726837158,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'I have a tab open to domain.tld in a named container, let\\'s say \"Work\".'}, 'expected': {'met': True, 'evidence': 'Firefox should respect my choice of not setting \"Always Open This Site In...\" and not open links in a container.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 6427,
+   "out_tok": 848,
+   "latency": 8.007832288742065,
+   "raw": "{'env': {'met': True, 'evidence': 'Fx 125.0a1 / Win 10x64, Ubuntu 22, MacOS 14'}, 'steps': {'met': True, 'evidence': '1. Open a few different websites in tabs and mute them'}, 'expected': {'met': True, 'evidence': 'No visual issues are displayed when using High Contrast Mode'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 12,
-   "id": 1894013,
-   "pred": 1,
-   "met": {
-    "env": true,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2367,
-   "out_tok": 344,
-   "latency": 1.4862534999847412,
-   "raw": "{'env': {'met': True, 'evidence': '**Found in**\\n* Beta 125.0b6'}, 'steps': {'met': True, 'evidence': '1. Open a new tab.\\n2. On topsite area, using drag and drop reorder the default topsites in a different order and make sure \"Add Shorcut\" is in the middle.\\n3. Close the browser \\n4. Start the browser and observe the top sites order'}, 'expected': {'met': True, 'evidence': '**Expected result**\\n* The top sites order should be the same as the one before restart.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 15,
-   "id": 1879108,
+   "idx": 18,
+   "id": 1874663,
    "pred": 0,
    "met": {
     "env": false,
@@ -48,31 +31,14 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2219,
-   "out_tok": 317,
-   "latency": 1.3786826133728027,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Steps to reproduce\\n1. Enable the Highlight tool.\\n2. Free Highlight over the PDF.\\n3. Rotate the PDF.\\n4. Select the added highlight and change its thickness.'}, 'expected': {'met': True, 'evidence': '**Expected result**\\n* Its thickness is correctly changed and the highlight element remains static.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 3013,
+   "out_tok": 744,
+   "latency": 6.640220642089844,
+   "raw": "{'env': {'met': True, 'evidence': '**Tested platforms** * Affected platforms: Windows 10 x64'}, 'steps': {'met': True, 'evidence': '1. Navigate to any website and enable Screenshots. 2. Hover your mouse over the \"Save visible\" and \"Save full page\" buttons.'}, 'expected': {'met': True, 'evidence': '\"Save visible\" and \"Save full page\" buttons should be visible and have a mouse hover effect while in High Contrast Mode.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 22,
-   "id": 1879404,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2151,
-   "out_tok": 270,
-   "latency": 1.2836251258850098,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': \"Use a search provider that we've enabled SPA-observation features.\"}, 'expected': {'met': True, 'evidence': 'Expected result:\\n- An engagement event should be registered, and the target should be a `non_ads_link`.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 25,
-   "id": 1873719,
+   "idx": 19,
+   "id": 1875831,
    "pred": 1,
    "met": {
     "env": true,
@@ -82,14 +48,65 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2197,
-   "out_tok": 334,
-   "latency": 1.4697270393371582,
-   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/20100101 Firefox/121.0'}, 'steps': {'met': True, 'evidence': 'I have blocked notifications for all sites in Firefox, but when i visit https://www.autodoc.se i get a question if i want to receive notifications.'}, 'expected': {'met': True, 'evidence': \"It shouldn't ask for notifications.\"}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2768,
+   "out_tok": 863,
+   "latency": 7.604912519454956,
+   "raw": "{'env': {'met': True, 'evidence': 'In Nightly on macOS set `browser.tabs.cardPreview.enabled` to `true`'}, 'steps': {'met': True, 'evidence': 'Open two windows and position them in a way that they overlap and the tab strip of the partially covered window is still visible'}, 'expected': {'met': True, 'evidence': 'Expected result:\\nThe tab preview appears, but the window is still covered by the other window.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 37,
-   "id": 1874215,
+   "idx": 21,
+   "id": 1894542,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 6598,
+   "out_tok": 929,
+   "latency": 8.407128810882568,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Navigate to any page and open Report Broken Site panel (i.e. via Menu > `Report broken site`)'}, 'expected': {'met': True, 'evidence': 'Color contrast of the `///` resizing control against the `<textarea>` background is at least 3:1'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 23,
+   "id": 1886964,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2849,
+   "out_tok": 964,
+   "latency": 8.146423101425171,
+   "raw": "{'env': {'met': True, 'evidence': '126.0a1 (2024-03-21)'}, 'steps': {'met': True, 'evidence': 'Have a PDF opened in Firefox. Select any text. Hover the mouse cursor over the Highlight Floating button.'}, 'expected': {'met': True, 'evidence': 'The FLoating button should be read out loud by NVDA'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 27,
+   "id": 1874013,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 5624,
+   "out_tok": 1981,
+   "latency": 10.512890338897705,
+   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0'}, 'steps': {'met': True, 'evidence': 'The attached pdf renders incorrectly in firefox.'}, 'expected': {'met': True, 'evidence': 'It renders correctly in most other viewers including acrobat reader, gimp, evince, chromium.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 34,
+   "id": 1884970,
    "pred": 0,
    "met": {
     "env": false,
@@ -99,10 +116,27 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2252,
-   "out_tok": 219,
-   "latency": 1.0587315559387207,
+   "in_tok": 26228,
+   "out_tok": 3894,
+   "latency": 24.116010904312134,
    "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 38,
+   "id": 1887739,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2962,
+   "out_tok": 879,
+   "latency": 6.1256537437438965,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'We fail to reconnect an account due to an external password change.'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': 'Failed to handle FxAccountsWebChannel message: Error: INVALID_STATE(resource://gre/modules/FxAccountsOAuth.sys.mjs:189:13) JS Stack trace'}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
    "idx": 39,
@@ -116,10 +150,10 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2127,
-   "out_tok": 319,
-   "latency": 1.424785852432251,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'STR\\n1. Enable `browser.tabs.cardPreview.enabled`\\n2. Open enough tabs that they start to scroll\\n3. Hover a tab and wait for card preview\\n4. Scroll the tabs (either mouse wheel or trackpad)'}, 'expected': {'met': True, 'evidence': 'Expected results: The tabs scroll'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2729,
+   "out_tok": 693,
+   "latency": 6.990196228027344,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Hover a tab and wait for card preview'}, 'expected': {'met': True, 'evidence': 'Expected results: The tabs scroll'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
    "idx": 40,
@@ -128,53 +162,36 @@
    "met": {
     "env": false,
     "steps": false,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2094,
-   "out_tok": 219,
-   "latency": 1.1228234767913818,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 44,
-   "id": 1885421,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2089,
-   "out_tok": 219,
-   "latency": 1.138462781906128,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 45,
-   "id": 1881692,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": true,
     "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2131,
-   "out_tok": 298,
-   "latency": 1.3628392219543457,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Steps to reproduce the problem:\\n1. Set caret browsing mode\\n2. Highlight some text.\\n3. Put the caret in the middle of a line just under the highlighted text\\n4. Move the caret up.'}, 'expected': {'met': True, 'evidence': 'The caret should be in the middle.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2696,
+   "out_tok": 742,
+   "latency": 6.870463609695435,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': \"The weather current conditions box isn't vertically centered anymore\"}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 52,
-   "id": 1873645,
+   "idx": 49,
+   "id": 1884232,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2702,
+   "out_tok": 973,
+   "latency": 5.925379991531372,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'When the result at the bottom of the urlbar view is dismissed and replaced with a dismissal acknowledgment tip'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 57,
+   "id": 1875486,
    "pred": 1,
    "met": {
     "env": true,
@@ -184,31 +201,144 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2504,
-   "out_tok": 393,
-   "latency": 1.6802449226379395,
-   "raw": "{'env': {'met': True, 'evidence': 'Firefox Release 118.0 - Build ID: 20230918143747, en-* locales'}, 'steps': {'met': True, 'evidence': '1. Navigate to the “about:support” page and paste the “user.js” file into the User Profile.\\n2. Restart the browser (Ctrl/Cmd + Shift + J and Ctrl/Cmd + Option + R).\\n3. Open a new tab and observe the elements displayed.'}, 'expected': {'met': True, 'evidence': 'Expected result]:**\\n - The “Recommended Add-ons - Staff Pick” feature callout is entirely displayed in the top right-part of the new tab.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2871,
+   "out_tok": 952,
+   "latency": 7.067198038101196,
+   "raw": "{'env': {'met': True, 'evidence': 'Affected platforms: macOS 13, Ubuntu 22.04 x64'}, 'steps': {'met': True, 'evidence': 'Go to about:crashes'}, 'expected': {'met': True, 'evidence': 'The Save buttons should be dismissed when the click selection is done.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 56,
-   "id": 1889233,
+   "idx": 58,
+   "id": 1880067,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 5624,
+   "out_tok": 2048,
+   "latency": 11.21976637840271,
+   "raw": "{'env': {'met': True, 'evidence': 'I just tried searching history on the latest nightly on a Mac M1 Pro.'}, 'steps': {'met': True, 'evidence': 'I started typing `mozsearch` as I got to about the fourth or fifth character, the screen flickered, updated, and lost characters in the search'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': 'It all depends on timing, but generally you have to be typing when the auto-refresh kicks in.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 63,
+   "id": 1877548,
    "pred": 0,
    "met": {
     "env": false,
     "steps": false,
     "expected": false,
-    "timing": false,
-    "error": true,
+    "timing": true,
+    "error": false,
     "asset": false
    },
-   "in_tok": 2577,
-   "out_tok": 230,
-   "latency": 1.0928411483764648,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': 'error: method `into_column` is never used'}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2956,
+   "out_tok": 714,
+   "latency": 5.2450644969940186,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': 'Beginning on 1/23/24 the sync success rates for the clients and tabs engines on Firefox Desktop beta began to decline'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 61,
-   "id": 1889195,
+   "idx": 73,
+   "id": 1873862,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2972,
+   "out_tok": 870,
+   "latency": 5.840329647064209,
+   "raw": "{'env': {'met': True, 'evidence': '* Affected platforms: macOS 13, Ubuntu 22.04 and Windows 10 x64'}, 'steps': {'met': True, 'evidence': '1. Navigate to https://en.wikipedia.org/wiki/Firefox\\n2. Enable Screenshots by hitting the Cmd/Ctrl+Shift+S keys.\\n3. Select a region by mouse dragging over the screenshots overlay.'}, 'expected': {'met': True, 'evidence': '* The screenshot size counter should be clearly visible.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 76,
+   "id": 1884479,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 5824,
+   "out_tok": 1821,
+   "latency": 9.609506607055664,
+   "raw": "{'env': {'met': True, 'evidence': 'Found in: Desktop Release: Firefox 123.0.1 (20240304104836)'}, 'steps': {'met': True, 'evidence': 'Steps to Reproduce: * Go to https://www.mozilla.org/fr/ * Select Translate Icon -> Translate to English * Wait for Translation to Complete * Select Translate Icon -> Translate to another language'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': 'Appears to occur intermittently.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 90,
+   "id": 1878781,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2715,
+   "out_tok": 699,
+   "latency": 5.274481296539307,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'If you add a search engine via policy with a URL like this?'}, 'expected': {'met': True, 'evidence': 'It should be'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 92,
+   "id": 1892053,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2902,
+   "out_tok": 573,
+   "latency": 4.900932312011719,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Create a new clean profile.'}, 'expected': {'met': True, 'evidence': 'All links should have been displayed in the appropriate link colours.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 100,
+   "id": 1882564,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2927,
+   "out_tok": 694,
+   "latency": 5.449888467788696,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Change a browser zoom level via `ctrl` and `+` or `-` combination or via the browser main menu'}, 'expected': {'met': True, 'evidence': 'From the label of this button it is clear that activating this control would set the browser zoom level to 100% / reset it.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 101,
+   "id": 1892541,
+   "pred": "ERR",
+   "met": null,
+   "in_tok": 0,
+   "out_tok": 0,
+   "latency": 0.0,
+   "raw": "",
+   "error": "RuntimeError: claude 헤드리스 오류: API Error: Claude's response exceeded the 1024 output token maximum. To configure this behavior, set the CLAUDE_CODE_MAX_OUTPUT_TOKENS environment variable."
+  },
+  {
+   "idx": 103,
+   "id": 1894484,
    "pred": 0,
    "met": {
     "env": false,
@@ -218,133 +348,48 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2278,
-   "out_tok": 219,
-   "latency": 1.0928411483764648,
+   "in_tok": 2724,
+   "out_tok": 595,
+   "latency": 5.80433464050293,
    "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 64,
-   "id": 1874944,
+   "idx": 106,
+   "id": 1873002,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2756,
+   "out_tok": 728,
+   "latency": 5.545706033706665,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Go to: `about:preferences#privacy -> View certificates...`'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 114,
+   "id": 1886766,
    "pred": 1,
    "met": {
     "env": false,
-    "steps": false,
+    "steps": true,
     "expected": true,
     "timing": true,
     "error": false,
     "asset": false
    },
-   "in_tok": 2280,
-   "out_tok": 297,
-   "latency": 2.1906652450561523,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': 'DecodeError is supposed to be used if invalid data (eg: an unsupported key) is found in the attribution data - not for absent attribution data.'}, 'timing': {'met': True, 'evidence': 'Anyone that installed between then and when we turned attribution back on last week will have this string more for the duration of their install.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2790,
+   "out_tok": 689,
+   "latency": 5.7432920932769775,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Type \"gm\" in the addess bar.'}, 'expected': {'met': True, 'evidence': 'ER: This should show \"gmail.com\" like Nightly has been doing for years'}, 'timing': {'met': True, 'evidence': 'Since the last week or so:'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 65,
-   "id": 1889586,
-   "pred": 0,
-   "met": {
-    "env": true,
-    "steps": false,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2392,
-   "out_tok": 304,
-   "latency": 1.377439022064209,
-   "raw": "{'env': {'met': True, 'evidence': 'Windows 10x64, macOS 12, Ubuntu 23.10'}, 'steps': {'met': True, 'evidence': '1. Open some random tabs. 2. Position the mouse on the right side of a tab that is located in the middle of other tabs and close it.'}, 'expected': {'met': True, 'evidence': 'Expected result * The tab preview is displayed in the correct position.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 66,
-   "id": 1881107,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2473,
-   "out_tok": 241,
-   "latency": 1.2021484375,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Be logged-in to Firefox Sync.'}, 'expected': {'met': True, 'evidence': 'The menu should open immediately.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 71,
-   "id": 1887647,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2167,
-   "out_tok": 242,
-   "latency": 1.2021484375,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Go to Firefox view and select tabs from other devices.'}, 'expected': {'met': True, 'evidence': 'It should render on first load.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 81,
-   "id": 1878784,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2188,
-   "out_tok": 219,
-   "latency": 1.1228828430175781,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 86,
-   "id": 1884170,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2263,
-   "out_tok": 390,
-   "latency": 1.6952307224273682,
-   "raw": "{'env': {'met': True, 'evidence': 'Firefox View > History tab, High Contrast Mode enabled/disabled, on macOS'}, 'steps': {'met': True, 'evidence': '1. Open Firefox View > History tab\\n1. Enter a search query to get taps filtered\\n1. Observe the far right side of each tab row - the Options button for a row\\n1. Hover over the Options button for a row\\n1. Repeat steps above with High Contrast Mode enabled/disabled'}, 'expected': {'met': True, 'evidence': 'Expected:\\n1.  the Options button for a row has a clearly visible icon, i.e. `...`, that communicates the purpose of this control.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 90,
-   "id": 1878781,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2113,
-   "out_tok": 266,
-   "latency": 1.2021484375,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'When you search on something like \"Wonder Woman\", the URL is:'}, 'expected': {'met': True, 'evidence': 'It should be https://mike.kaply.com/?foo=wonder%20woman'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 96,
-   "id": 1876972,
+   "idx": 120,
+   "id": 1880862,
    "pred": 1,
    "met": {
     "env": true,
@@ -354,14 +399,14 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2233,
-   "out_tok": 330,
-   "latency": 1.4092059135437012,
-   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:124.0) Gecko/20100101 Firefox/124.0'}, 'steps': {'met': True, 'evidence': 'I opened the preferences screen in Hebrew and looked at the list of Search Keywords in the \"Find\" section.'}, 'expected': {'met': True, 'evidence': 'It should appear as LTR instead of RTL.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 3047,
+   "out_tok": 703,
+   "latency": 5.529240131378174,
+   "raw": "{'env': {'met': True, 'evidence': 'Windows 10 x64'}, 'steps': {'met': True, 'evidence': 'Type the “burgers in” string in the Address Bar.'}, 'expected': {'met': True, 'evidence': '“burgers in (city, state)” suggestion is displayed.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 98,
-   "id": 1882248,
+   "idx": 123,
+   "id": 1881802,
    "pred": 1,
    "met": {
     "env": false,
@@ -371,231 +416,61 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2231,
-   "out_tok": 240,
-   "latency": 1.1850149631500244,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Open a PDF in Firefox.'}, 'expected': {'met': True, 'evidence': 'The Highlight should be deleted.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 101,
-   "id": 1892541,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2294,
-   "out_tok": 247,
-   "latency": 1.1850149631500244,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Fix the issue that cases the error message to not display.\\n* Add test coverage for this case.'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 103,
-   "id": 1894484,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2122,
-   "out_tok": 279,
-   "latency": 1.2444138526916504,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Ensure that `{ focusVisible: true }` is always passed when focusing the try-again button.'}, 'expected': {'met': True, 'evidence': 'We need to sure that the try-again button has visible focus when it becomes the active element during a panel error state'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 110,
-   "id": 1893053,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2340,
-   "out_tok": 219,
-   "latency": 1.068946361541748,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 113,
-   "id": 1883850,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2270,
-   "out_tok": 340,
-   "latency": 1.4861032962799072,
-   "raw": "{'env': {'met': True, 'evidence': 'Affected versions\\n* Firefox 125.0a1\\n\\nAffected platforms\\n* Windows 10 x64\\n* Ubuntu 22.04\\n* MacOS 14.3.1'}, 'steps': {'met': True, 'evidence': '1. Open Firefox View and select any other category than Recent Browsing\\n2. Refresh the page'}, 'expected': {'met': True, 'evidence': 'Expected result\\n* The focus is still over the selected category after refreshing the page'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 115,
-   "id": 1886362,
-   "pred": 0,
-   "met": {
-    "env": true,
-    "steps": false,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2303,
-   "out_tok": 374,
-   "latency": 1.703810691833496,
-   "raw": "{'env': {'met': True, 'evidence': 'Firefox 123.0.1 (64-bit)'}, 'steps': {'met': True, 'evidence': '1.Start Firefox.\\n2.Navigate to about:welcome\\n3.Choose \"Import from previous browser.\"\\n4.Click \\'save and continue\\'.\\n5.Click the browser button to display the list of browsers.\\n6.Click the button again.'}, 'expected': {'met': True, 'evidence': 'Expected Results:\\n- At step 6, the expected behavior is for the list to collapse. The browser button should toggle between expanding and collapsing the list, not just expanding.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 118,
-   "id": 1880078,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": false,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2490,
-   "out_tok": 342,
-   "latency": 1.4887895584106445,
-   "raw": "{'env': {'met': True, 'evidence': 'Windows 10; Ubuntu 22; macOS 12; Firefox Nightly 124.0a1'}, 'steps': {'met': True, 'evidence': '1. Launch Firefox with the profile from preconditions. 2. Open a website in different container tabs(Personal, Work, Banking, Shopping). 3. Restart the browser. 4. Close all the container tabs.'}, 'expected': {'met': True, 'evidence': 'There should not be any container tabs featured in the Address Bar.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 122,
-   "id": 1879281,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2281,
-   "out_tok": 298,
-   "latency": 1.3580172061920166,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Open any PDF.\\n2. Enable the Highlight tool.\\n3. Start to Free Highlight from a specific point and drag the mouse cursor in any direction.'}, 'expected': {'met': True, 'evidence': 'The Highlight Should start and Stop exactly where the Mouse cursor is.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 125,
-   "id": 1875952,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2220,
-   "out_tok": 219,
-   "latency": 1.1126716136932373,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 127,
-   "id": 1880416,
-   "pred": 0,
-   "met": {
-    "env": false,
-    "steps": false,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2197,
-   "out_tok": 219,
-   "latency": 1.2661828994750977,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2783,
+   "out_tok": 602,
+   "latency": 5.1545023918151855,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Enable caret browsing mode;'}, 'expected': {'met': True, 'evidence': 'The text must be highlighted.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
    "idx": 129,
    "id": 1881851,
-   "pred": 0,
+   "pred": 1,
    "met": {
-    "env": false,
+    "env": true,
     "steps": false,
     "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2095,
-   "out_tok": 271,
-   "latency": 1.3311707973480225,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': 'Our button specs for forced-colors mode depend on buttons having a border since in Windows default HCM themes the ButtonFace and Canvas colours are quite similar.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2697,
+   "out_tok": 965,
+   "latency": 6.466217041015625,
+   "raw": "{'env': {'met': True, 'evidence': 'in Windows default HCM themes'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': 'Toolbarbuttons should have a visible border in prefers-contrast/forced-colors'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 131,
-   "id": 1898193,
+   "idx": 136,
+   "id": 1908299,
    "pred": 1,
    "met": {
-    "env": false,
-    "steps": true,
+    "env": true,
+    "steps": false,
     "expected": false,
-    "timing": false,
-    "error": true,
+    "timing": true,
+    "error": false,
     "asset": false
    },
-   "in_tok": 2276,
-   "out_tok": 256,
-   "latency": 1.4355425834655762,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Open compose, right click to compose the toolbar.'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': '[fluent] Missing message in locale en-US: signing-toggle'}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2715,
+   "out_tok": 917,
+   "latency": 6.5496697425842285,
+   "raw": "{'env': {'met': True, 'evidence': 'got downgraded from esr128.0 to 115.13.0'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': 'Expected results: actually I think - no downgrade.'}, 'timing': {'met': True, 'evidence': 'today it was downgraded to 115.13.0'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 132,
-   "id": 1904300,
+   "idx": 139,
+   "id": 1908866,
    "pred": 1,
    "met": {
-    "env": false,
-    "steps": true,
+    "env": true,
+    "steps": false,
     "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2136,
-   "out_tok": 318,
-   "latency": 1.470824956893921,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'STR:\\n1. Open the account manager\\n2. Have a mail account\\n3. Go to the main page of the mail account\\n4. Depending on the SMTP identity name length, shrink the width of the window'}, 'expected': {'met': True, 'evidence': 'Expected result:\\nThe SMTP identity picker shrinks with the width of the overall container of the account settings page.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 133,
-   "id": 1874682,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": false,
-    "expected": true,
-    "timing": false,
-    "error": true,
-    "asset": false
-   },
-   "in_tok": 2188,
-   "out_tok": 280,
-   "latency": 1.5369174480438232,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': \"However, `mach tb-vendor` doesn't exist. The correct command is `mach tb-rust vendor`.\"}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': 'Rust dependencies are out of sync. Run `mach tb-vendor`.'}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 5586,
+   "out_tok": 1957,
+   "latency": 11.070061922073364,
+   "raw": "{'env': {'met': True, 'evidence': 'Install Thunderbird 128 release (Mac and Linux)'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': 'EWS permissions are not asked when doing authentication to your email account with Office365'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
    "idx": 141,
@@ -609,95 +484,112 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2229,
-   "out_tok": 315,
-   "latency": 1.4478328227996826,
+   "in_tok": 2831,
+   "out_tok": 735,
+   "latency": 5.876952648162842,
    "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0'}, 'steps': {'met': True, 'evidence': 'Go to folder with 20k+ email and use quick filter'}, 'expected': {'met': True, 'evidence': 'In all prior versions the quick filter was almost instant with no stalling.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 142,
-   "id": 1907191,
-   "pred": 1,
-   "met": {
-    "env": true,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2240,
-   "out_tok": 342,
-   "latency": 1.4852797985076904,
-   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:130.0) Gecko/20100101 Firefox/130.0'}, 'steps': {'met': True, 'evidence': 'On Debian sid/unstable, update *gsettings-desktop-schemas* to 47~alpha-1, which changes the default font to *Inter*.'}, 'expected': {'met': True, 'evidence': 'The alignment should be better. Sebastian Keller mentioned a solution:'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 144,
-   "id": 1911225,
-   "pred": 1,
-   "met": {
-    "env": true,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2257,
-   "out_tok": 374,
-   "latency": 1.6163630485534668,
-   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'}, 'steps': {'met': True, 'evidence': '1. Right-mouse button click on any folder.\\n2. Choose either \"New Subfolder...\" or \"Rename\".'}, 'expected': {'met': True, 'evidence': 'Expected results:\\n\\nEither a folder would have been created or the clicked folder name field would have been open to be renamed.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 155,
-   "id": 1889901,
-   "pred": 2,
-   "met": {
-    "env": true,
-    "steps": true,
-    "expected": true,
-    "timing": true,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2238,
-   "out_tok": 312,
-   "latency": 1.4194872379302979,
-   "raw": "{'env': {'met': True, 'evidence': 'Currently on 125 branch and still happening...'}, 'steps': {'met': True, 'evidence': 'Select a folded email conversation in the Inbox then drag and drop it into a subfolder.'}, 'expected': {'met': True, 'evidence': 'Expected result\\n\\nAll email from the conversation to be moved in sub-folder, every time.'}, 'timing': {'met': True, 'evidence': 'Sometime all emails from conversation are moved, ***sometime not***.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 160,
-   "id": 1880690,
+   "idx": 143,
+   "id": 1874646,
    "pred": 1,
    "met": {
     "env": false,
-    "steps": false,
+    "steps": true,
     "expected": true,
-    "timing": true,
+    "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2173,
-   "out_tok": 276,
-   "latency": 1.258876085281372,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': \"since createIncomingServer() doesn't support unicode parameters. They are only supported after this change\"}, 'timing': {'met': True, 'evidence': 'The test failure is visible as X1 on the ESR 115 tree since 115.7.0.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2772,
+   "out_tok": 579,
+   "latency": 5.409425497055054,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Steps to reproduce:'}, 'expected': {'met': True, 'evidence': 'Expected results:\\n\\nThe list should not be cleared.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 161,
-   "id": 1917993,
+   "idx": 149,
+   "id": 1877962,
    "pred": 0,
    "met": {
     "env": false,
     "steps": false,
     "expected": false,
     "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2833,
+   "out_tok": 704,
+   "latency": 6.695627212524414,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '1. Open a message in a new window. 2. Close all open 3pane windows. 3. Right-click the message and choose \"Open Message in Containing Folder\".'}, 'expected': {'met': True, 'evidence': 'Expected result: A new 3pane window opens and the message in its containing folder is selected.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': 'Uncaught (in promise) TypeError: tabmail.currentAbout3Pane.selectMessage is not a function'}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 150,
+   "id": 1875325,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2114,
-   "out_tok": 219,
-   "latency": 1.3105440139770508,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 5790,
+   "out_tok": 1852,
+   "latency": 10.849162817001343,
+   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:121.0) Gecko/20100101 Firefox/121.0'}, 'steps': {'met': True, 'evidence': '1. I sent an E-mail to myself containing three JPEGs of 4-5 MBs each, as attachments (not inline). 2. I opened the E-Mail with the option \"View\" --> \"Disable Attachments inline\" enabled.'}, 'expected': {'met': True, 'evidence': 'All three images should have been resized to the window width.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 156,
+   "id": 1882032,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2762,
+   "out_tok": 959,
+   "latency": 5.917193651199341,
+   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36'}, 'steps': {'met': True, 'evidence': 'Adding a customheaders to composeDetails, adding a customheader in the prefs exactly \"mail.compose.other.header\"'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 158,
+   "id": 1873607,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true,
+    "asset": false
+   },
+   "in_tok": 2806,
+   "out_tok": 955,
+   "latency": 5.734025955200195,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'if settings is opened in a tab (thus loading the im settings, and the chat sample in there)'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': 'JavaScript error: resource:///modules/imThemes.sys.mjs, line 484: TypeError: can\\'t access property \"getUserIcon\", aMsg.conversation.account.statusInfo is null'}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 159,
+   "id": 1890375,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2688,
+   "out_tok": 810,
+   "latency": 5.639605283737183,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'When right clicking in a message on a context like an image'}, 'expected': {'met': True, 'evidence': \"presents a couple of items that didn't used to be available, or that shouldn't be available in the new layout\"}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
    "idx": 165,
@@ -711,78 +603,61 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2082,
-   "out_tok": 219,
-   "latency": 1.0889079570770264,
+   "in_tok": 2684,
+   "out_tok": 689,
+   "latency": 5.3378777503967285,
    "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 171,
-   "id": 1911045,
+   "idx": 166,
+   "id": 1894375,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2756,
+   "out_tok": 761,
+   "latency": 5.487504005432129,
+   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/115.0'}, 'steps': {'met': True, 'evidence': 'Run TB 115 on a new profile. Install an add-on that is known not to work in Daily, for example QuickText. Run Daily on the same profile.'}, 'expected': {'met': True, 'evidence': 'Add-on should just be disabled.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 168,
+   "id": 1913224,
    "pred": 0,
    "met": {
     "env": false,
-    "steps": false,
+    "steps": true,
     "expected": false,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2174,
-   "out_tok": 219,
-   "latency": 1.1241133213043213,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2704,
+   "out_tok": 675,
+   "latency": 5.579554319381714,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '1. Open the properties of an IMAP folder that is not currently selected.'}, 'expected': {'met': True, 'evidence': 'Expected result: Message counts are reset to 0 and increase while the message headers are downloaded.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 172,
-   "id": 1902255,
-   "pred": 1,
+   "idx": 178,
+   "id": 1896934,
+   "pred": 0,
    "met": {
-    "env": true,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2164,
-   "out_tok": 372,
-   "latency": 1.8029346466064453,
-   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:127.0) Gecko/20100101 Firefox/127.0'}, 'steps': {'met': True, 'evidence': 'When I sort my INBOX by date and also enable \"Grouped by sort\" ...'}, 'expected': {'met': True, 'evidence': 'TB versions before the UI redesign showed the number of messages in the time period \"(#unread/#total)\" in the separator line. Unfortunately, this has been removed in the new UI and I\\'m still missing it.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 174,
-   "id": 1916066,
-   "pred": 1,
-   "met": {
-    "env": true,
+    "env": false,
     "steps": false,
     "expected": true,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2268,
-   "out_tok": 317,
-   "latency": 1.4445879459381104,
-   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': 'I suppose changing the font should have an effect throughout the entire interface.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 179,
-   "id": 1873487,
-   "pred": 1,
-   "met": {
-    "env": true,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2268,
-   "out_tok": 377,
-   "latency": 1.6382498741149902,
-   "raw": "{'env': {'met': True, 'evidence': 'Windows 10 OS'}, 'steps': {'met': True, 'evidence': \"- In 'Offline' mode\\n- Click on 'Write'\\n- compose email\\n- click on 'Send Later'\\n- Email goes to 'Outbox' in 'Local Folders'\\n- Right click on 'Outbox'\\n- 'Send unsent messages' is enabled - so click on it.\"}, 'expected': {'met': True, 'evidence': 'A pop up prompt which says : \" You are currently offline. Do you want to go online to send unsent messages?\" with options \\'OK\\' and \\'Cancel\\''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 11480,
+   "out_tok": 3979,
+   "latency": 22.758944511413574,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': \"we don't fail a rustfmt job when formatting errors are detected (or the tool fails to run)\"}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
    "idx": 180,
@@ -796,99 +671,14 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2109,
-   "out_tok": 276,
-   "latency": 1.322800636291504,
+   "in_tok": 2711,
+   "out_tok": 800,
+   "latency": 6.400069713592529,
    "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Opening a saved search that spans two folders and contains about 8000 messages grouped by sort with all groups expanded takes about 5 times as long as opening it with all groups collapsed.'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 182,
-   "id": 1880741,
-   "pred": 1,
-   "met": {
-    "env": true,
-    "steps": true,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2191,
-   "out_tok": 329,
-   "latency": 1.4226295948028564,
-   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:124.0) Gecko/20100101 Firefox/124.0'}, 'steps': {'met': True, 'evidence': 'Steps to reproduce:\\n\\nThe thunderbird metainfo file needs to be pass validation with `appstreamcli validate` being run under `flatpak-builder-lint`'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 189,
-   "id": 1882352,
-   "pred": 0,
-   "met": {
-    "env": true,
-    "steps": false,
-    "expected": false,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2157,
-   "out_tok": 363,
-   "latency": 1.496323823928833,
-   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0'}, 'steps': {'met': True, 'evidence': 'Start composing a message using the flatpak / Right click -> spelling suggestions -> see that only en-US dictionary is available'}, 'expected': {'met': True, 'evidence': 'Expected results: All languages listed in `flatpak run --command=ls org.mozilla.Thunderbird /usr/share/hunspell` should be available in the context menu'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 197,
-   "id": 1901739,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2076,
-   "out_tok": 278,
-   "latency": 1.331071376800537,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Fill out all the organization fields in a contact\\n- Save the contact\\n- Edit the contact again\\n- Remove the organization fields'}, 'expected': {'met': True, 'evidence': 'Expected result: title, role and organization entries are removed'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 204,
-   "id": 1881100,
-   "pred": 1,
-   "met": {
-    "env": false,
-    "steps": true,
-    "expected": true,
-    "timing": true,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2325,
-   "out_tok": 291,
-   "latency": 1.282606601715088,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'When selected a collapsed thread in the message list the threaded view takes up to 3 seconds to load'}, 'expected': {'met': True, 'evidence': 'Performance regression - Threaded view is slow to load'}, 'timing': {'met': True, 'evidence': 'Using MozRegression I identified this to be the commit range when this issue first appeared.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 208,
-   "id": 1877289,
-   "pred": 1,
-   "met": {
-    "env": true,
-    "steps": false,
-    "expected": true,
-    "timing": true,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2145,
-   "out_tok": 293,
-   "latency": 1.3026175498962402,
-   "raw": "{'env': {'met': True, 'evidence': 'MacOS 13.6.3'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': 'If any messages within a thread are new, the message list normally indicates that, for a collapsed thread, by underlining all the elements of the message list line shown'}, 'timing': {'met': True, 'evidence': 'Since Daily 0124, this underlining is no longer happening'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 210,
-   "id": 1885667,
+   "idx": 187,
+   "id": 1888116,
    "pred": 0,
    "met": {
     "env": false,
@@ -898,10 +688,78 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2254,
-   "out_tok": 219,
-   "latency": 1.068511962890625,
+   "in_tok": 11244,
+   "out_tok": 3818,
+   "latency": 21.833207845687866,
    "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 196,
+   "id": 1892896,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2742,
+   "out_tok": 579,
+   "latency": 5.057850360870361,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Type something in the global search bar at the top of the window'}, 'expected': {'met': True, 'evidence': 'Expected result: The focus is on the text field of the search field. / Actual result: The visible focus moves out of the search field.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 199,
+   "id": 1912393,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2705,
+   "out_tok": 730,
+   "latency": 6.5092387199401855,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 201,
+   "id": 1898691,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2888,
+   "out_tok": 904,
+   "latency": 7.182965278625488,
+   "raw": "{'env': {'met': True, 'evidence': 'This is for linux x86_64, but I think it is true for all the architecture and platform.'}, 'steps': {'met': True, 'evidence': 'when we right click on folder name'}, 'expected': {'met': True, 'evidence': \"shouldn't menu item be uniquely determined by a single key?\"}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 202,
+   "id": 1917278,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2769,
+   "out_tok": 794,
+   "latency": 7.05678129196167,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Click the button.'}, 'expected': {'met': True, 'evidence': 'Thunderbird enlarges the button image instead of following the link.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
    "idx": 211,
@@ -915,10 +773,10 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2082,
-   "out_tok": 260,
-   "latency": 1.294623613357544,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '1. open a poket web site with address bar at the top\\n2. scroll the page'}, 'expected': {'met': True, 'evidence': 'content of the page appears behind the address bar instead of being below'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2684,
+   "out_tok": 888,
+   "latency": 6.891700744628906,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'open a poket web site with address bar at the top'}, 'expected': {'met': True, 'evidence': 'content of the page appears behind the address bar instead of being below'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
    "idx": 212,
@@ -932,48 +790,31 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2244,
-   "out_tok": 278,
-   "latency": 1.3532729148864746,
-   "raw": "{'env': {'met': True, 'evidence': 'Firefox for Android, Firefox v122, Firefox Nightly v124, Samsung S devices'}, 'steps': {'met': True, 'evidence': 'I went to YouTube and started a video.'}, 'expected': {'met': True, 'evidence': \"The video should play smoothly as it's intended to do.\"}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2846,
+   "out_tok": 936,
+   "latency": 7.457540273666382,
+   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0 / Firefox for Android'}, 'steps': {'met': True, 'evidence': 'I went to YouTube and started a video.'}, 'expected': {'met': True, 'evidence': \"The video should play smoothly as it's intended to do.\"}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 216,
-   "id": 1876806,
-   "pred": 1,
+   "idx": 213,
+   "id": 1881066,
+   "pred": 0,
    "met": {
     "env": false,
-    "steps": true,
-    "expected": true,
-    "timing": false,
-    "error": false,
-    "asset": false
-   },
-   "in_tok": 2156,
-   "out_tok": 341,
-   "latency": 1.4543867111206055,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': '1. Open a private tab\\n2. Go to https://www.mozilla.org\\n3. Long tab on a picture and select \"Save image\"\\n4. Open the settings\\n5. Tab on \"Delete browsing data\"\\n6. Ensure all checkboxes are checked, then tab on \"Delete browsing data\"'}, 'expected': {'met': True, 'evidence': 'The picture from 3. should be in the downloads folder.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
-  },
-  {
-   "idx": 217,
-   "id": 1880284,
-   "pred": 1,
-   "met": {
-    "env": true,
-    "steps": true,
+    "steps": false,
     "expected": false,
-    "timing": false,
+    "timing": true,
     "error": false,
     "asset": false
    },
-   "in_tok": 2228,
-   "out_tok": 331,
-   "latency": 1.3933660984039307,
-   "raw": "{'env': {'met': True, 'evidence': 'Android device model: Samsung Galaxy A23, Pixel 7'}, 'steps': {'met': True, 'evidence': '1. Install and launch Firefox for Android.\\n2. Tap the search bar or the new tab icon.\\n3. Tap on the microphone icon and perform a voice search.'}, 'expected': {'met': True, 'evidence': 'The keyboard is displayed.\\nThe search term is properly loaded and appears in the search bar highlighted.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2704,
+   "out_tok": 907,
+   "latency": 7.471171140670776,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': True, 'evidence': \"Currently we have `ui-test-apk-screenshots-arm` scheduled every Monday's\"}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 228,
-   "id": 1880912,
+   "idx": 221,
+   "id": 1882029,
    "pred": 0,
    "met": {
     "env": false,
@@ -983,14 +824,48 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2180,
-   "out_tok": 219,
-   "latency": 1.1123642921447754,
-   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2942,
+   "out_tok": 696,
+   "latency": 6.729991436004639,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': True, 'evidence': 'java.lang.RuntimeException at android.app.LoadedApk$ReceiverDispatcher$Args.run(LoadedApk.java:1141)'}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 240,
-   "id": 1882308,
+   "idx": 222,
+   "id": 1883065,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2843,
+   "out_tok": 789,
+   "latency": 6.50784707069397,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Set fenix as default browser on a tablet.'}, 'expected': {'met': True, 'evidence': 'No extra padding on top of custom tab toolbar.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 233,
+   "id": 1876742,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2882,
+   "out_tok": 966,
+   "latency": 6.259139060974121,
+   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Android 10; Mobile; rv:122.0) Gecko/122.0 Firefox/122.0 / Firefox for Android'}, 'steps': {'met': True, 'evidence': 'Attempted to log into a Citrix webportal via Firefox on an Android.'}, 'expected': {'met': True, 'evidence': 'Expected results: Generally, the correct version of Android is reported and access is granted.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 239,
+   "id": 1886083,
    "pred": 1,
    "met": {
     "env": true,
@@ -1000,27 +875,140 @@
     "error": false,
     "asset": false
    },
-   "in_tok": 2329,
-   "out_tok": 366,
-   "latency": 1.6032648086547852,
-   "raw": "{'env': {'met': True, 'evidence': 'Samsung A32 (Android 13), Sony Xperia Z5 (Android 7.1.1)'}, 'steps': {'met': True, 'evidence': '1. Go to Settings > Private Browsing and enable the \"Open links in a private tab\" option. 2. Close or send Firefox for Android to background. 3. Go to a different app, like Gmail/Slack/other and tap on a link to open a custom tab.'}, 'expected': {'met': True, 'evidence': 'The custom tab is opened in private mode: the toolbar color shows the current mode (purple).'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2861,
+   "out_tok": 736,
+   "latency": 4.96264910697937,
+   "raw": "{'env': {'met': True, 'evidence': \"I've reproduced this on a fresh install of Firefox Nightly (125.0a1) on my Google Pixel Tablet running Android 14.\"}, 'steps': {'met': True, 'evidence': '1. Open Firefox and visit a page with a video, like https://videojs.github.io/autoplay-tests/plain/simple.html 2. Switch to any other app, like the Play Store 3. Switch back to Firefox. 4. Play the video. 5. Tap the fullscreen button.'}, 'expected': {'met': True, 'evidence': 'The video should just play in fullscreen.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   },
   {
-   "idx": 249,
-   "id": 1881993,
+   "idx": 240,
+   "id": 1882308,
    "pred": 1,
    "met": {
     "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2931,
+   "out_tok": 738,
+   "latency": 4.985659122467041,
+   "raw": "{'env': {'met': True, 'evidence': 'Samsung A32 (Android 13), Sony Xperia Z5 (Android 7.1.1)'}, 'steps': {'met': True, 'evidence': '1. Go to Settings > Private Browsing and enable the \"Open links in a private tab\" option.'}, 'expected': {'met': True, 'evidence': 'The custom tab is opened in private mode: the toolbar color shows the current mode (purple).'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 250,
+   "id": 1911022,
+   "pred": 0,
+   "met": {
+    "env": false,
     "steps": true,
     "expected": false,
     "timing": false,
     "error": false,
     "asset": false
    },
-   "in_tok": 2195,
-   "out_tok": 266,
-   "latency": 1.2044363021850586,
-   "raw": "{'env': {'met': True, 'evidence': 'Test device: Galaxy S series Android 14 OneUI 6.0'}, 'steps': {'met': True, 'evidence': '1. Access the about:about page.\\n2. Access a Korean webpage.'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+   "in_tok": 2814,
+   "out_tok": 927,
+   "latency": 6.509703159332275,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': 'Select all the text (Ctrl+A) and then drag-and-drop the selected text to the address bar'}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 258,
+   "id": 2086580,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 8673,
+   "out_tok": 3072,
+   "latency": 16.911513090133667,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': 'With acceleration enabled, the viewer should use the smaller of the two sizes'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 263,
+   "id": 1986711,
+   "pred": "ERR",
+   "met": null,
+   "in_tok": 0,
+   "out_tok": 0,
+   "latency": 0.0,
+   "raw": "",
+   "error": "RuntimeError: claude 헤드리스 오류: API Error: Claude's response exceeded the 1024 output token maximum. To configure this behavior, set the CLAUDE_CODE_MAX_OUTPUT_TOKENS environment variable."
+  },
+  {
+   "idx": 271,
+   "id": 1996984,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 5738,
+   "out_tok": 1983,
+   "latency": 12.066333055496216,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': True, 'evidence': \"when I try to drag a tab group in that window, the drag icon doesn't get more than a tab or two away before the (entire) browser hangs for 30 seconds\"}, 'expected': {'met': True, 'evidence': 'In the windows with dozens or hundreds of tabs, I can drag tab groups freely.'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 274,
+   "id": 1915757,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2738,
+   "out_tok": 985,
+   "latency": 6.549057483673096,
+   "raw": "{'env': {'met': True, 'evidence': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:130.0) Gecko/20100101 Firefox/130.0'}, 'steps': {'met': True, 'evidence': 'Run Thunderbird for a few days.'}, 'expected': {'met': True, 'evidence': 'Memory consumption should stay low.'}, 'timing': {'met': True, 'evidence': 'Run Thunderbird for a few days.'}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 283,
+   "id": 1931810,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 2617,
+   "out_tok": 800,
+   "latency": 6.211472034454346,
+   "raw": "{'env': {'met': False, 'evidence': ''}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': False, 'evidence': ''}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
+  },
+  {
+   "idx": 286,
+   "id": 1894609,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false,
+    "asset": false
+   },
+   "in_tok": 8286,
+   "out_tok": 2947,
+   "latency": 17.083496570587158,
+   "raw": "{'env': {'met': True, 'evidence': 'User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0'}, 'steps': {'met': False, 'evidence': ''}, 'expected': {'met': True, 'evidence': 'Expected results:'}, 'timing': {'met': False, 'evidence': ''}, 'error': {'met': False, 'evidence': ''}, 'asset': {'met': False, 'evidence': ''}}"
   }
  ]
 }
