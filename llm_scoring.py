@@ -1,10 +1,9 @@
 """AI 문의의 정보 완성도를 0~2점으로 판정하는 LLM 스코어링 태스크.
 
-실행: python llm_scoring.py  (.env의 ANTHROPIC_API_KEY 사용)
+실행: python llm_scoring.py  (Claude Code 로그인 사용)
 """
 import random
 
-import anthropic
 from llm_config import MODEL, get_client
 
 
@@ -23,7 +22,7 @@ SAMPLE_INQUIRIES = [
 ]
 
 
-def score(client: anthropic.Anthropic, inquiry: str) -> str:
+def score(client, inquiry: str) -> str:
     response = client.messages.create(
         model=MODEL,
         max_tokens=1024,

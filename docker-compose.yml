@@ -4,7 +4,7 @@ services:
     container_name: bug-report-eval
     ports:
       - "8001:8001"
-    # API 키는 이미지에 넣지 않고 실행 시 .env에서 주입한다.
+    # Claude Code 인증 토큰(CLAUDE_CODE_OAUTH_TOKEN)을 이미지에 넣지 않고 실행 시 .env에서 주입한다.
     env_file:
       - .env
     volumes:

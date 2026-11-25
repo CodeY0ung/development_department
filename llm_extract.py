@@ -1,10 +1,9 @@
 """버그 제보 문의에서 asset_id·OS·증상을 추출해 클래스로 라벨링하는 LLM 태스크.
 
-실행: python llm_extract.py  (.env의 ANTHROPIC_API_KEY 사용)
+실행: python llm_extract.py  (Claude Code 로그인 사용)
 """
 import random
 
-import anthropic
 from llm_config import MODEL, get_client
 
 
@@ -28,7 +27,7 @@ SAMPLE_INQUIRIES = [
 ]
 
 
-def extract(client: anthropic.Anthropic, inquiry: str) -> str:
+def extract(client, inquiry: str) -> str:
     response = client.messages.create(
         model=MODEL,
         max_tokens=1024,

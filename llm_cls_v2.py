@@ -1,10 +1,9 @@
 """버그 제보 문의 분류 v2: Rubric + Few-shot(라벨당 3개) + CoT(멀티 스텝) + 근거 없으면 빈값.
 
-실행: python llm_cls_v2.py  (.env의 ANTHROPIC_API_KEY 사용)
+실행: python llm_cls_v2.py  (Claude Code 로그인 사용)
 """
 import random
 
-import anthropic
 from llm_config import MODEL, get_client
 
 
@@ -125,7 +124,7 @@ SAMPLE_INQUIRIES = [
 ]
 
 
-def classify(client: anthropic.Anthropic, inquiry: str) -> str:
+def classify(client, inquiry: str) -> str:
     response = client.messages.create(
         model=MODEL,
         max_tokens=2048,

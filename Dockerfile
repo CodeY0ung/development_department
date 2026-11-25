@@ -1,8 +1,9 @@
 FROM python:3.12-slim
 
-ENV PYTHONUNBUFFERED=1 \
-    PYTHONDONTWRITEBYTECODE=1 \
-    PIP_NO_CACHE_DIR=1
+ENV PYTHONUNBUFFERED=1     PYTHONDONTWRITEBYTECODE=1     PIP_NO_CACHE_DIR=1
+
+# Claude Code 헤드리스 모드(claude -p)를 쓰므로 Node.js와 Claude Code CLI가 필요하다.
+RUN apt-get update && apt-get install -y --no-install-recommends nodejs npm ca-certificates     && npm install -g @anthropic-ai/claude-code     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
 

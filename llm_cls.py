@@ -1,10 +1,9 @@
 """버그 제보 문의를 4개 라벨 중 하나로 분류하는 LLM 태스크 테스트.
 
-실행: python llm_cls.py  (.env의 ANTHROPIC_API_KEY 사용)
+실행: python llm_cls.py  (Claude Code 로그인 사용)
 """
 import random
 
-import anthropic
 from llm_config import MODEL, get_client
 
 
@@ -31,7 +30,7 @@ SAMPLE_INQUIRIES = [
 ]
 
 
-def classify(client: anthropic.Anthropic, inquiry: str) -> str:
+def classify(client, inquiry: str) -> str:
     response = client.messages.create(
         model=MODEL,
         max_tokens=1024,

@@ -2,11 +2,10 @@
 
 점수(0~2)는 모델이 아니라 코드가 충족 항목 수로 계산한다.
 
-실행: python llm_scoring_v2.py  (.env의 ANTHROPIC_API_KEY 사용)
+실행: python llm_scoring_v2.py  (Claude Code 로그인 사용)
 """
 import random
 
-import anthropic
 from llm_config import MODEL, get_client
 
 
@@ -118,7 +117,7 @@ def _wrap(inquiry: str) -> str:
     return f"<inquiry>\n{safe}\n</inquiry>"
 
 
-def judge(client: anthropic.Anthropic, inquiry: str) -> dict:
+def judge(client, inquiry: str) -> dict:
     """체크리스트 판정 후 점수를 계산한다. 근거가 원문에 없으면 미충족으로 처리한다."""
     response = client.messages.create(
         model=MODEL,
@@ -144,7 +143,7 @@ def judge(client: anthropic.Anthropic, inquiry: str) -> dict:
     return {"score": to_score(met_count), "met_count": met_count, "items": items}
 
 
-def score(client: anthropic.Anthropic, inquiry: str) -> str:
+def score(client, inquiry: str) -> str:
     """서버/화면에 표시할 텍스트를 반환한다."""
     result = judge(client, inquiry)
     lines = [f"점수: {result['score']}점 (충족 {result['met_count']}/{len(ITEMS)})"]

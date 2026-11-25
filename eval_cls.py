@@ -1,6 +1,6 @@
 """llm_cls(v1) vs llm_cls_v2 비교 평가. 정답은 작성자가 직접 라벨링한 값 ('' = 빈값).
 
-실행: python eval_cls.py  (.env의 ANTHROPIC_API_KEY 사용)
+실행: python eval_cls.py  (Claude Code 로그인 사용)
 """
 import os
 import re
@@ -11,7 +11,6 @@ import time
 PROJECT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, PROJECT)
 
-import anthropic  # noqa: E402
 from llm_config import get_client  # noqa: E402
 
 import llm_cls  # noqa: E402
