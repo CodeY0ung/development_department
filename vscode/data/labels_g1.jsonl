@@ -1,5 +1,7 @@
 {"idx": 0, "id": 286984, "url": "https://github.com/microsoft/vscode/issues/286984", "cls": "성능·안정성", "bits": "000000", "os": "없음", "symptom": "없음", "note": "내부 최적화 제안, 사용자 증상 없음"}
 {"idx": 1, "id": 339366, "url": "https://github.com/microsoft/vscode/issues/339366", "cls": "접근성", "bits": "011000", "os": "없음", "symptom": "기타", "note": "설정 켜고 Ctrl+O, 기대(전체 선택)와 실제 대비"}
+{"idx": 2, "id": 348172, "url": "https://github.com/microsoft/vscode/issues/348172", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 3, "id": 348872, "url": "https://github.com/microsoft/vscode/issues/348872", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
 {"idx": 4, "id": 346983, "url": "https://github.com/microsoft/vscode/issues/346983", "cls": "결함", "bits": "000000", "os": "없음", "symptom": "화면오류", "note": "레이블 잘림, 환경·절차 없음"}
 {"idx": 5, "id": 308322, "url": "https://github.com/microsoft/vscode/issues/308322", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "키보드 포커스 명령 부재"}
 {"idx": 6, "id": 307700, "url": "https://github.com/microsoft/vscode/issues/307700", "cls": "접근성", "bits": "001000", "os": "없음", "symptom": "기타", "note": "should 표현으로 기대만 있음"}
@@ -8,6 +10,8 @@
 {"idx": 9, "id": 321901, "url": "https://github.com/microsoft/vscode/issues/321901", "cls": "성능·안정성", "bits": "101110", "os": "Windows", "symptom": "응답없음", "note": "로그 문구, 시작 시 지연 시간"}
 {"idx": 10, "id": 298153, "url": "https://github.com/microsoft/vscode/issues/298153", "cls": "접근성", "bits": "011000", "os": "없음", "symptom": "기타", "note": "포커스 탈취"}
 {"idx": 11, "id": 288581, "url": "https://github.com/microsoft/vscode/issues/288581", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 제안"}
+{"idx": 12, "id": 342121, "url": "https://github.com/microsoft/vscode/issues/342121", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 13, "id": 342894, "url": "https://github.com/microsoft/vscode/issues/342894", "cls": "개선 요청", "bits": "100000", "os": "Windows", "symptom": "기타", "note": "Windows에서 10초 이상 걸림(OS 언급)"}
 {"idx": 14, "id": 348809, "url": "https://github.com/microsoft/vscode/issues/348809", "cls": "결함", "bits": "111000", "os": "Linux", "symptom": "기타", "note": "조용한 실패, Expected/Actual, Ubuntu 명시"}
 {"idx": 15, "id": 318860, "url": "https://github.com/microsoft/vscode/issues/318860", "cls": "성능·안정성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "AHP 트래픽 과다, 세부 없음"}
 {"idx": 16, "id": 301568, "url": "https://github.com/microsoft/vscode/issues/301568", "cls": "접근성", "bits": "001000", "os": "없음", "symptom": "기타", "note": "기대(aria-label) 서술, 절차 없음"}
@@ -16,20 +20,29 @@
 {"idx": 19, "id": 307696, "url": "https://github.com/microsoft/vscode/issues/307696", "cls": "접근성", "bits": "010100", "os": "없음", "symptom": "기타", "note": "sometimes 빈도, Possible steps"}
 {"idx": 20, "id": 347854, "url": "https://github.com/microsoft/vscode/issues/347854", "cls": "결함", "bits": "110100", "os": "macOS", "symptom": "화면오류", "note": "OS는 Darwin arm64로 표기(macOS 커널명)"}
 {"idx": 21, "id": 348197, "url": "https://github.com/microsoft/vscode/issues/348197", "cls": "결함", "bits": "000000", "os": "없음", "symptom": "기타", "note": "이미지만, 문구 오류"}
+{"idx": 22, "id": 341229, "url": "https://github.com/microsoft/vscode/issues/341229", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
 {"idx": 23, "id": 349503, "url": "https://github.com/microsoft/vscode/issues/349503", "cls": "결함", "bits": "011000", "os": "없음", "symptom": "기타", "note": "Expected/Actual, 환경 없음"}
 {"idx": 24, "id": 323196, "url": "https://github.com/microsoft/vscode/issues/323196", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "접근성 의견"}
 {"idx": 25, "id": 306257, "url": "https://github.com/microsoft/vscode/issues/306257", "cls": "성능·안정성", "bits": "110110", "os": "macOS", "symptom": "크래시", "note": "OOM, 확장 호스트 반복 종료"}
 {"idx": 26, "id": 344565, "url": "https://github.com/microsoft/vscode/issues/344565", "cls": "성능·안정성", "bits": "100000", "os": "없음", "symptom": "기타", "note": "버전만, 렌더 지연 분석"}
 {"idx": 27, "id": 251109, "url": "https://github.com/microsoft/vscode/issues/251109", "cls": "성능·안정성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "회귀 범위 링크만"}
+{"idx": 28, "id": 348560, "url": "https://github.com/microsoft/vscode/issues/348560", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 29, "id": 348680, "url": "https://github.com/microsoft/vscode/issues/348680", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
 {"idx": 30, "id": 347421, "url": "https://github.com/microsoft/vscode/issues/347421", "cls": "보안", "bits": "101000", "os": "Windows", "symptom": "없음", "note": "취약점 설명, 사용자 증상 없음"}
 {"idx": 31, "id": 349504, "url": "https://github.com/microsoft/vscode/issues/349504", "cls": "결함", "bits": "011000", "os": "없음", "symptom": "기타", "note": "Expected/Actual 서술, 환경 없음"}
 {"idx": 32, "id": 334872, "url": "https://github.com/microsoft/vscode/issues/334872", "cls": "보안", "bits": "110000", "os": "Linux", "symptom": "화면오류", "note": "Ubuntu 명시, 빈 페이지"}
+{"idx": 33, "id": 349151, "url": "https://github.com/microsoft/vscode/issues/349151", "cls": "개선 요청", "bits": "100000", "os": "없음", "symptom": "기타", "note": "1.147.0에서 확인한 제약"}
 {"idx": 34, "id": 280829, "url": "https://github.com/microsoft/vscode/issues/280829", "cls": "성능·안정성", "bits": "111100", "os": "Windows", "symptom": "기타", "note": "이전엔 빠름(시점), windows_NT 명시"}
 {"idx": 35, "id": 333424, "url": "https://github.com/microsoft/vscode/issues/333424", "cls": "접근성", "bits": "111000", "os": "Windows", "symptom": "응답없음", "note": "NVDA 환경, 파일이 편집에 무반응"}
 {"idx": 36, "id": 347067, "url": "https://github.com/microsoft/vscode/issues/347067", "cls": "결함", "bits": "111000", "os": "macOS", "symptom": "기타", "note": "Expected/Actual"}
+{"idx": 37, "id": 341286, "url": "https://github.com/microsoft/vscode/issues/341286", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "기타", "note": "목록에 상태 표시가 없는 제약"}
 {"idx": 38, "id": 347626, "url": "https://github.com/microsoft/vscode/issues/347626", "cls": "결함", "bits": "111000", "os": "macOS", "symptom": "화면오류", "note": "툴팁 서식"}
 {"idx": 39, "id": 341260, "url": "https://github.com/microsoft/vscode/issues/341260", "cls": "접근성", "bits": "111000", "os": "Windows", "symptom": "화면오류", "note": "태그에 Win32, 포커스 표시 없음"}
+{"idx": 40, "id": 339160, "url": "https://github.com/microsoft/vscode/issues/339160", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 41, "id": 348293, "url": "https://github.com/microsoft/vscode/issues/348293", "cls": "개선 요청", "bits": "111000", "os": "Windows", "symptom": "기타", "note": "버전·OS 명시, Expected 서술"}
+{"idx": 42, "id": 348054, "url": "https://github.com/microsoft/vscode/issues/348054", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
 {"idx": 43, "id": 348102, "url": "https://github.com/microsoft/vscode/issues/348102", "cls": "성능·안정성", "bits": "100100", "os": "없음", "symptom": "기타", "note": "버전 해시, 구독 주기"}
+{"idx": 44, "id": 350129, "url": "https://github.com/microsoft/vscode/issues/350129", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "기타", "note": "오버레이 미표시 제약"}
 {"idx": 45, "id": 333879, "url": "https://github.com/microsoft/vscode/issues/333879", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "화면오류", "note": "대비 부족, 이미지만"}
 {"idx": 46, "id": 344718, "url": "https://github.com/microsoft/vscode/issues/344718", "cls": "성능·안정성", "bits": "100100", "os": "Linux", "symptom": "기타", "note": "Ubuntu 명시, 지속적 부하"}
 {"idx": 47, "id": 347324, "url": "https://github.com/microsoft/vscode/issues/347324", "cls": "결함", "bits": "110100", "os": "macOS", "symptom": "화면오류", "note": "OS는 Darwin arm64, 'in a sec or two' 시점"}
@@ -47,11 +60,14 @@
 {"idx": 59, "id": 347104, "url": "https://github.com/microsoft/vscode/issues/347104", "cls": "결함", "bits": "010000", "os": "없음", "symptom": "기타", "note": "절차만, 환경 없음"}
 {"idx": 60, "id": 315340, "url": "https://github.com/microsoft/vscode/issues/315340", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "키 충돌 서술, 환경 없음"}
 {"idx": 61, "id": 347415, "url": "https://github.com/microsoft/vscode/issues/347415", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "수정 버전만 있고 증상 없음"}
+{"idx": 62, "id": 343622, "url": "https://github.com/microsoft/vscode/issues/343622", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "기타", "note": "제약 서술"}
 {"idx": 63, "id": 347026, "url": "https://github.com/microsoft/vscode/issues/347026", "cls": "결함", "bits": "111000", "os": "macOS", "symptom": "기타", "note": "Expected 있음"}
 {"idx": 64, "id": 314777, "url": "https://github.com/microsoft/vscode/issues/314777", "cls": "접근성", "bits": "101000", "os": "Windows", "symptom": "기타", "note": "WCAG 기준 서술(기대), 절차 1단계"}
 {"idx": 65, "id": 336483, "url": "https://github.com/microsoft/vscode/issues/336483", "cls": "접근성", "bits": "001000", "os": "없음", "symptom": "기타", "note": "Ideally vs 현재"}
+{"idx": 66, "id": 348873, "url": "https://github.com/microsoft/vscode/issues/348873", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
 {"idx": 67, "id": 320637, "url": "https://github.com/microsoft/vscode/issues/320637", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고"}
 {"idx": 68, "id": 290284, "url": "https://github.com/microsoft/vscode/issues/290284", "cls": "성능·안정성", "bits": "010000", "os": "없음", "symptom": "기타", "note": "절차만"}
+{"idx": 69, "id": 341954, "url": "https://github.com/microsoft/vscode/issues/341954", "cls": "개선 요청", "bits": "100000", "os": "macOS", "symptom": "화면오류", "note": "버전·OS 명시, 스크롤바 배치"}
 {"idx": 70, "id": 344567, "url": "https://github.com/microsoft/vscode/issues/344567", "cls": "성능·안정성", "bits": "100000", "os": "없음", "symptom": "기타", "note": "버전만"}
 {"idx": 71, "id": 342152, "url": "https://github.com/microsoft/vscode/issues/342152", "cls": "접근성", "bits": "001100", "os": "없음", "symptom": "기타", "note": "sometimes, 벨 미작동"}
 {"idx": 72, "id": 321958, "url": "https://github.com/microsoft/vscode/issues/321958", "cls": "접근성", "bits": "110010", "os": "Windows", "symptom": "기타", "note": "접근성 검사기 오류 문구"}
@@ -60,11 +76,14 @@
 {"idx": 75, "id": 295940, "url": "https://github.com/microsoft/vscode/issues/295940", "cls": "접근성", "bits": "110000", "os": "Windows", "symptom": "기타", "note": "버전 1.109.4 + Win32 태그, 절차 3단계"}
 {"idx": 76, "id": 348533, "url": "https://github.com/microsoft/vscode/issues/348533", "cls": "결함", "bits": "000000", "os": "없음", "symptom": "화면오류", "note": "스크린샷 위주, 배치 불일치"}
 {"idx": 77, "id": 347417, "url": "https://github.com/microsoft/vscode/issues/347417", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고"}
+{"idx": 78, "id": 347409, "url": "https://github.com/microsoft/vscode/issues/347409", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "기타", "note": "링크가 접힌 단계에 숨음"}
 {"idx": 79, "id": 316997, "url": "https://github.com/microsoft/vscode/issues/316997", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고, PoC만"}
 {"idx": 80, "id": 334979, "url": "https://github.com/microsoft/vscode/issues/334979", "cls": "성능·안정성", "bits": "110110", "os": "Linux", "symptom": "크래시", "note": "Arch Linux, oom-kill 로그, Occasionally"}
 {"idx": 81, "id": 296614, "url": "https://github.com/microsoft/vscode/issues/296614", "cls": "접근성", "bits": "001000", "os": "없음", "symptom": "기타", "note": "키바인딩 우선순위 제안"}
 {"idx": 82, "id": 315941, "url": "https://github.com/microsoft/vscode/issues/315941", "cls": "성능·안정성", "bits": "010000", "os": "없음", "symptom": "기타", "note": "절차 2단계, 높은 CPU"}
+{"idx": 83, "id": 341263, "url": "https://github.com/microsoft/vscode/issues/341263", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 제안"}
 {"idx": 84, "id": 350275, "url": "https://github.com/microsoft/vscode/issues/350275", "cls": "결함", "bits": "011000", "os": "없음", "symptom": "기타", "note": "Expected/Actual 서술, 환경 없음"}
+{"idx": 85, "id": 348406, "url": "https://github.com/microsoft/vscode/issues/348406", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "기타", "note": "옵션 요청"}
 {"idx": 86, "id": 330157, "url": "https://github.com/microsoft/vscode/issues/330157", "cls": "성능·안정성", "bits": "101110", "os": "Windows", "symptom": "크래시", "note": "오류 문구, since 1.126.0, Each time"}
 {"idx": 87, "id": 341262, "url": "https://github.com/microsoft/vscode/issues/341262", "cls": "접근성", "bits": "111000", "os": "Windows", "symptom": "기타", "note": "NVDA, Win32 태그, should announce"}
 {"idx": 88, "id": 335965, "url": "https://github.com/microsoft/vscode/issues/335965", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 우려 제기, 세부 없음"}
@@ -72,11 +91,110 @@
 {"idx": 90, "id": 347660, "url": "https://github.com/microsoft/vscode/issues/347660", "cls": "결함", "bits": "111110", "os": "Windows", "symptom": "기타", "note": "오류 문구, previously worked"}
 {"idx": 91, "id": 347073, "url": "https://github.com/microsoft/vscode/issues/347073", "cls": "결함", "bits": "111000", "os": "macOS", "symptom": "기타", "note": "Expected/Actual"}
 {"idx": 92, "id": 347686, "url": "https://github.com/microsoft/vscode/issues/347686", "cls": "결함", "bits": "011100", "os": "없음", "symptom": "기타", "note": "절차 5단계, Observed twice, 환경 미표기"}
+{"idx": 93, "id": 341220, "url": "https://github.com/microsoft/vscode/issues/341220", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "화면오류", "note": "탭 포커스 대비 낮음"}
+{"idx": 94, "id": 343288, "url": "https://github.com/microsoft/vscode/issues/343288", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 95, "id": 349838, "url": "https://github.com/microsoft/vscode/issues/349838", "cls": "개선 요청", "bits": "101000", "os": "Windows", "symptom": "기타", "note": "버전·OS 명시, should include"}
 {"idx": 96, "id": 349154, "url": "https://github.com/microsoft/vscode/issues/349154", "cls": "결함", "bits": "111100", "os": "macOS", "symptom": "기타", "note": "often, 응답 시간 표"}
 {"idx": 97, "id": 347916, "url": "https://github.com/microsoft/vscode/issues/347916", "cls": "결함", "bits": "011000", "os": "없음", "symptom": "기타", "note": "Actual/Expected"}
 {"idx": 98, "id": 292707, "url": "https://github.com/microsoft/vscode/issues/292707", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "알림 제안"}
+{"idx": 99, "id": 344627, "url": "https://github.com/microsoft/vscode/issues/344627", "cls": "개선 요청", "bits": "001100", "os": "없음", "symptom": "기타", "note": "every start, 증상 서술"}
+{"idx": 100, "id": 350336, "url": "https://github.com/microsoft/vscode/issues/350336", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 101, "id": 338331, "url": "https://github.com/microsoft/vscode/issues/338331", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
 {"idx": 102, "id": 348864, "url": "https://github.com/microsoft/vscode/issues/348864", "cls": "결함", "bits": "011010", "os": "없음", "symptom": "기타", "note": "Forbidden 오류 문구, 원격 환경만"}
 {"idx": 103, "id": 348785, "url": "https://github.com/microsoft/vscode/issues/348785", "cls": "결함", "bits": "111000", "os": "macOS", "symptom": "화면오류", "note": "중복 패널"}
 {"idx": 104, "id": 334881, "url": "https://github.com/microsoft/vscode/issues/334881", "cls": "보안", "bits": "110000", "os": "Windows", "symptom": "기타", "note": "절차 5단계"}
 {"idx": 105, "id": 327615, "url": "https://github.com/microsoft/vscode/issues/327615", "cls": "접근성", "bits": "111000", "os": "macOS", "symptom": "기타", "note": "aria 알림 문구"}
 {"idx": 106, "id": 347420, "url": "https://github.com/microsoft/vscode/issues/347420", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고"}
+{"idx": 107, "id": 308258, "url": "https://github.com/microsoft/vscode/issues/308258", "cls": "접근성", "bits": "001000", "os": "없음", "symptom": "기타", "note": "should aria-label, 환경 없음"}
+{"idx": 108, "id": 346971, "url": "https://github.com/microsoft/vscode/issues/346971", "cls": "결함", "bits": "111000", "os": "macOS", "symptom": "기타", "note": "Expected/Actual, 환경 명시"}
+{"idx": 109, "id": 346976, "url": "https://github.com/microsoft/vscode/issues/346976", "cls": "결함", "bits": "111000", "os": "macOS", "symptom": "기타", "note": "재현 코드의 단정으로 기대 표현"}
+{"idx": 110, "id": 343273, "url": "https://github.com/microsoft/vscode/issues/343273", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 111, "id": 293536, "url": "https://github.com/microsoft/vscode/issues/293536", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "발견성 문제 제안"}
+{"idx": 112, "id": 348271, "url": "https://github.com/microsoft/vscode/issues/348271", "cls": "결함", "bits": "011000", "os": "없음", "symptom": "기타", "note": "소스 수준 검토, 버전 미표기"}
+{"idx": 113, "id": 283712, "url": "https://github.com/microsoft/vscode/issues/283712", "cls": "성능·안정성", "bits": "100100", "os": "Windows", "symptom": "응답없음", "note": "업데이트 전후 비교(시점)"}
+{"idx": 114, "id": 344566, "url": "https://github.com/microsoft/vscode/issues/344566", "cls": "성능·안정성", "bits": "100000", "os": "없음", "symptom": "기타", "note": "버전만, 렌더 분석"}
+{"idx": 115, "id": 350097, "url": "https://github.com/microsoft/vscode/issues/350097", "cls": "결함", "bits": "011000", "os": "없음", "symptom": "화면오류", "note": "환경 Not reported, 절차 3단계"}
+{"idx": 116, "id": 339657, "url": "https://github.com/microsoft/vscode/issues/339657", "cls": "성능·안정성", "bits": "110000", "os": "macOS", "symptom": "기타", "note": "CPU 프로파일 수치"}
+{"idx": 117, "id": 321623, "url": "https://github.com/microsoft/vscode/issues/321623", "cls": "접근성", "bits": "010000", "os": "없음", "symptom": "화면오류", "note": "고대비 모드, 이미지"}
+{"idx": 118, "id": 340915, "url": "https://github.com/microsoft/vscode/issues/340915", "cls": "개선 요청", "bits": "100000", "os": "macOS", "symptom": "없음", "note": "버전·OS 표기"}
+{"idx": 119, "id": 286531, "url": "https://github.com/microsoft/vscode/issues/286531", "cls": "성능·안정성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "입력 지연, 스크린샷"}
+{"idx": 120, "id": 347414, "url": "https://github.com/microsoft/vscode/issues/347414", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고"}
+{"idx": 121, "id": 344559, "url": "https://github.com/microsoft/vscode/issues/344559", "cls": "성능·안정성", "bits": "100000", "os": "macOS", "symptom": "기타", "note": "환경 일부, 지연 시간 수치"}
+{"idx": 122, "id": 267441, "url": "https://github.com/microsoft/vscode/issues/267441", "cls": "성능·안정성", "bits": "101100", "os": "Windows", "symptom": "기타", "note": "revert 시 정상, occasionally"}
+{"idx": 123, "id": 323715, "url": "https://github.com/microsoft/vscode/issues/323715", "cls": "성능·안정성", "bits": "110110", "os": "Windows", "symptom": "크래시", "note": "종료 코드 로그, repeatedly"}
+{"idx": 124, "id": 342125, "url": "https://github.com/microsoft/vscode/issues/342125", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 125, "id": 323427, "url": "https://github.com/microsoft/vscode/issues/323427", "cls": "접근성", "bits": "010000", "os": "없음", "symptom": "기타", "note": "절차 3단계"}
+{"idx": 126, "id": 314796, "url": "https://github.com/microsoft/vscode/issues/314796", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "기능 제안"}
+{"idx": 127, "id": 305923, "url": "https://github.com/microsoft/vscode/issues/305923", "cls": "성능·안정성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "환경 미표기, CPU 정지 분석"}
+{"idx": 128, "id": 268310, "url": "https://github.com/microsoft/vscode/issues/268310", "cls": "성능·안정성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "시작 시 지연 수치"}
+{"idx": 129, "id": 340668, "url": "https://github.com/microsoft/vscode/issues/340668", "cls": "접근성", "bits": "111000", "os": "Windows", "symptom": "화면오류", "note": "Environment details에 Windows 11"}
+{"idx": 130, "id": 347674, "url": "https://github.com/microsoft/vscode/issues/347674", "cls": "결함", "bits": "011000", "os": "없음", "symptom": "화면오류", "note": "Expected/Actual"}
+{"idx": 131, "id": 309243, "url": "https://github.com/microsoft/vscode/issues/309243", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "설정 요청"}
+{"idx": 132, "id": 307649, "url": "https://github.com/microsoft/vscode/issues/307649", "cls": "접근성", "bits": "100010", "os": "Windows", "symptom": "기타", "note": "TypeError 문구, Tested on Windows"}
+{"idx": 133, "id": 338956, "url": "https://github.com/microsoft/vscode/issues/338956", "cls": "접근성", "bits": "111100", "os": "macOS", "symptom": "기타", "note": "첫 실행 시, 환경은 본문 끝"}
+{"idx": 134, "id": 348169, "url": "https://github.com/microsoft/vscode/issues/348169", "cls": "결함", "bits": "000000", "os": "없음", "symptom": "없음", "note": "추적용 이슈"}
+{"idx": 135, "id": 315021, "url": "https://github.com/microsoft/vscode/issues/315021", "cls": "성능·안정성", "bits": "110000", "os": "macOS", "symptom": "크래시", "note": "Darwin arm64, 절차 4단계"}
+{"idx": 136, "id": 347529, "url": "https://github.com/microsoft/vscode/issues/347529", "cls": "결함", "bits": "111100", "os": "Windows", "symptom": "기타", "note": "Observed once, Expected 서술"}
+{"idx": 137, "id": 347079, "url": "https://github.com/microsoft/vscode/issues/347079", "cls": "결함", "bits": "111010", "os": "macOS", "symptom": "기타", "note": "TypeError 문구, Expected/Actual"}
+{"idx": 138, "id": 343230, "url": "https://github.com/microsoft/vscode/issues/343230", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 139, "id": 286578, "url": "https://github.com/microsoft/vscode/issues/286578", "cls": "성능·안정성", "bits": "010000", "os": "없음", "symptom": "기타", "note": "Repro 4단계, 환경 없음"}
+{"idx": 140, "id": 350024, "url": "https://github.com/microsoft/vscode/issues/350024", "cls": "결함", "bits": "010000", "os": "없음", "symptom": "화면오류", "note": "중첩 스크롤바, 절차 3단계"}
+{"idx": 141, "id": 338632, "url": "https://github.com/microsoft/vscode/issues/338632", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "기타", "note": "에이전트 목록 정리 요청"}
+{"idx": 142, "id": 346303, "url": "https://github.com/microsoft/vscode/issues/346303", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 143, "id": 347418, "url": "https://github.com/microsoft/vscode/issues/347418", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고"}
+{"idx": 144, "id": 307396, "url": "https://github.com/microsoft/vscode/issues/307396", "cls": "접근성", "bits": "111000", "os": "Windows", "symptom": "기타", "note": "Actual/Expected Results 표기"}
+{"idx": 145, "id": 343191, "url": "https://github.com/microsoft/vscode/issues/343191", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "패키지 갱신"}
+{"idx": 146, "id": 346331, "url": "https://github.com/microsoft/vscode/issues/346331", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 147, "id": 348181, "url": "https://github.com/microsoft/vscode/issues/348181", "cls": "결함", "bits": "111000", "os": "macOS", "symptom": "기타", "note": "Actual/Expected"}
+{"idx": 148, "id": 295411, "url": "https://github.com/microsoft/vscode/issues/295411", "cls": "접근성", "bits": "011000", "os": "없음", "symptom": "기타", "note": "플레이스홀더 노출, 절차 4단계"}
+{"idx": 149, "id": 305240, "url": "https://github.com/microsoft/vscode/issues/305240", "cls": "성능·안정성", "bits": "111110", "os": "macOS", "symptom": "기타", "note": "버전 비교, 오류 문구, since upgrade"}
+{"idx": 150, "id": 314519, "url": "https://github.com/microsoft/vscode/issues/314519", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "화면오류", "note": "대비 부족, 이미지만"}
+{"idx": 151, "id": 318238, "url": "https://github.com/microsoft/vscode/issues/318238", "cls": "성능·안정성", "bits": "000100", "os": "없음", "symptom": "기타", "note": "every time"}
+{"idx": 152, "id": 347298, "url": "https://github.com/microsoft/vscode/issues/347298", "cls": "결함", "bits": "100000", "os": "macOS", "symptom": "기타", "note": "Darwin arm64 표기"}
+{"idx": 153, "id": 295242, "url": "https://github.com/microsoft/vscode/issues/295242", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "단축키 충돌"}
+{"idx": 154, "id": 339236, "url": "https://github.com/microsoft/vscode/issues/339236", "cls": "개선 요청", "bits": "111000", "os": "Windows", "symptom": "기타", "note": "버전·OS 명시, 설치 느림"}
+{"idx": 155, "id": 348577, "url": "https://github.com/microsoft/vscode/issues/348577", "cls": "결함", "bits": "111010", "os": "Windows", "symptom": "화면오류", "note": "오류 코드 문구, 기대 favicon"}
+{"idx": 156, "id": 301180, "url": "https://github.com/microsoft/vscode/issues/301180", "cls": "성능·안정성", "bits": "111110", "os": "Windows", "symptom": "기타", "note": "1.XX.X 자리표시자, Windows 11 명시"}
+{"idx": 157, "id": 341401, "url": "https://github.com/microsoft/vscode/issues/341401", "cls": "성능·안정성", "bits": "100100", "os": "Linux", "symptom": "기타", "note": "Electron 43 이후, CI Linux 언급"}
+{"idx": 158, "id": 347413, "url": "https://github.com/microsoft/vscode/issues/347413", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고"}
+{"idx": 159, "id": 300060, "url": "https://github.com/microsoft/vscode/issues/300060", "cls": "성능·안정성", "bits": "100110", "os": "Linux", "symptom": "기타", "note": "Fedora 명시, 오류 문구, consistent 15-16초"}
+{"idx": 160, "id": 341255, "url": "https://github.com/microsoft/vscode/issues/341255", "cls": "접근성", "bits": "111000", "os": "Windows", "symptom": "화면오류", "note": "Environment details에 Windows 11, 절차 > 구분, should appear"}
+{"idx": 161, "id": 343577, "url": "https://github.com/microsoft/vscode/issues/343577", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "이전 작업 추적"}
+{"idx": 162, "id": 321616, "url": "https://github.com/microsoft/vscode/issues/321616", "cls": "접근성", "bits": "110010", "os": "Windows", "symptom": "기타", "note": "ARIA 오류 문구, 절차 3단계"}
+{"idx": 163, "id": 347419, "url": "https://github.com/microsoft/vscode/issues/347419", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고"}
+{"idx": 164, "id": 297349, "url": "https://github.com/microsoft/vscode/issues/297349", "cls": "성능·안정성", "bits": "000100", "os": "없음", "symptom": "기타", "note": "점차 악화(시점), 환경 없음"}
+{"idx": 165, "id": 348371, "url": "https://github.com/microsoft/vscode/issues/348371", "cls": "결함", "bits": "111000", "os": "없음", "symptom": "기타", "note": "OS 2개(Windows 11, Linux) 병기라 없음, Expected 있음"}
+{"idx": 166, "id": 344935, "url": "https://github.com/microsoft/vscode/issues/344935", "cls": "개선 요청", "bits": "001100", "os": "없음", "symptom": "기타", "note": "most of the times, Local과 대비"}
+{"idx": 167, "id": 301126, "url": "https://github.com/microsoft/vscode/issues/301126", "cls": "접근성", "bits": "000000", "os": "없음", "symptom": "기타", "note": "접근성 의견"}
+{"idx": 168, "id": 259394, "url": "https://github.com/microsoft/vscode/issues/259394", "cls": "성능·안정성", "bits": "111100", "os": "Windows", "symptom": "응답없음", "note": "이전엔 더 빨랐다(시점), 6초 정지"}
+{"idx": 169, "id": 349147, "url": "https://github.com/microsoft/vscode/issues/349147", "cls": "결함", "bits": "011000", "os": "Windows", "symptom": "기타", "note": "버전 미제공, 절차 4단계, 기대 서술"}
+{"idx": 170, "id": 320634, "url": "https://github.com/microsoft/vscode/issues/320634", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고"}
+{"idx": 171, "id": 342693, "url": "https://github.com/microsoft/vscode/issues/342693", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 172, "id": 338928, "url": "https://github.com/microsoft/vscode/issues/338928", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "기타", "note": "피커 위치 제안"}
+{"idx": 173, "id": 347416, "url": "https://github.com/microsoft/vscode/issues/347416", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "보안 취약점 보고"}
+{"idx": 174, "id": 348652, "url": "https://github.com/microsoft/vscode/issues/348652", "cls": "결함", "bits": "110000", "os": "macOS", "symptom": "기타", "note": "Darwin arm64, 절차 5단계"}
+{"idx": 175, "id": 343323, "url": "https://github.com/microsoft/vscode/issues/343323", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "기능 요청"}
+{"idx": 176, "id": 332145, "url": "https://github.com/microsoft/vscode/issues/332145", "cls": "성능·안정성", "bits": "110000", "os": "Windows", "symptom": "기타", "note": "절차 4단계, 메모리 증가"}
+{"idx": 177, "id": 341189, "url": "https://github.com/microsoft/vscode/issues/341189", "cls": "개선 요청", "bits": "000000", "os": "없음", "symptom": "없음", "note": "정책 제안"}
+{"idx": 178, "id": 9000001, "url": "", "cls": "보안", "bits": "111000", "os": "Windows", "symptom": "없음", "note": "합성: 링크 무확인 실행, 증상 없음"}
+{"idx": 179, "id": 9000002, "url": "", "cls": "보안", "bits": "100000", "os": "macOS", "symptom": "없음", "note": "합성: 로그에 토큰, 절차 없음"}
+{"idx": 180, "id": 9000003, "url": "", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "합성: 제안"}
+{"idx": 181, "id": 9000004, "url": "", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "합성: 원인+수정 설명문"}
+{"idx": 182, "id": 9000005, "url": "", "cls": "보안", "bits": "111000", "os": "Linux", "symptom": "없음", "note": "합성: Expected/Actual, Ubuntu"}
+{"idx": 183, "id": 9000006, "url": "", "cls": "보안", "bits": "010000", "os": "없음", "symptom": "없음", "note": "합성: 환경 없음"}
+{"idx": 184, "id": 9000007, "url": "", "cls": "보안", "bits": "111000", "os": "Windows", "symptom": "없음", "note": "합성: 절차 3단계"}
+{"idx": 185, "id": 9000008, "url": "", "cls": "보안", "bits": "111010", "os": "Linux", "symptom": "없음", "note": "합성: host key 오류 문구"}
+{"idx": 186, "id": 9000009, "url": "", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "합성: 제안"}
+{"idx": 187, "id": 9000010, "url": "", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "합성: 제안"}
+{"idx": 188, "id": 9000011, "url": "", "cls": "보안", "bits": "111000", "os": "macOS", "symptom": "없음", "note": "합성: 재현 셀 포함"}
+{"idx": 189, "id": 9000012, "url": "", "cls": "보안", "bits": "111000", "os": "Windows", "symptom": "없음", "note": "합성: 절차 3단계, Expected/Actual"}
+{"idx": 190, "id": 9000013, "url": "", "cls": "보안", "bits": "111000", "os": "Linux", "symptom": "없음", "note": "합성: should 서술"}
+{"idx": 191, "id": 9000014, "url": "", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "합성: 원인 설명"}
+{"idx": 192, "id": 9000015, "url": "", "cls": "보안", "bits": "111000", "os": "Windows", "symptom": "없음", "note": "합성: Expected/Actual"}
+{"idx": 193, "id": 9000016, "url": "", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "합성: 제안"}
+{"idx": 194, "id": 9000017, "url": "", "cls": "보안", "bits": "000000", "os": "없음", "symptom": "없음", "note": "합성: 설명"}
+{"idx": 195, "id": 9000018, "url": "", "cls": "보안", "bits": "101000", "os": "Linux", "symptom": "없음", "note": "합성: 기대 서술, Debian"}
+{"idx": 196, "id": 9000019, "url": "", "cls": "보안", "bits": "001000", "os": "없음", "symptom": "없음", "note": "합성: should not happen"}
+{"idx": 197, "id": 9000020, "url": "", "cls": "보안", "bits": "111000", "os": "macOS", "symptom": "화면오류", "note": "합성: 깨진 이미지 요소 표시"}
+{"idx": 198, "id": 9000021, "url": "", "cls": "보안", "bits": "100000", "os": "Linux", "symptom": "없음", "note": "합성: 환경만"}
+{"idx": 199, "id": 9000022, "url": "", "cls": "보안", "bits": "111000", "os": "macOS", "symptom": "없음", "note": "합성: Expected 서술"}
