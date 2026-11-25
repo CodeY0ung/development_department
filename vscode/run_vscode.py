@@ -5,7 +5,7 @@
 
 실행: python vscode/run_vscode.py <v0|screen|confirm|all>
   v0       기법 없는 날것의 프롬프트를 200건 전체에서 한 번 잰다(참고 수치, 기준 아님)
-  screen   조합 전체(분류 48, 점수 17, 추출 64)를 스크리닝 60건으로 평가하고 과제별 상위 5개를 뽑는다
+  screen   조합 전체(분류 32[CoT는 압축만], 점수 17, 추출 64)를 스크리닝 60건으로 평가하고 과제별 상위 5개를 뽑는다
   confirm  상위 5개를 나머지 140건(홀드아웃)에서 확인한다
   all      screen + confirm
 """
@@ -73,6 +73,12 @@ def activate():
         setattr(grid, name, obj)
 
 
+def limit_cot():
+    """분류 CoT는 압축 하나만 비교한다(전체 CoT 제외). Bugzilla 때와 같은 기법에서 CoT 변형만 줄인 것이다."""
+    orig = grid.CONFIGS["cls"]
+    grid.CONFIGS["cls"] = lambda: [c for c in orig() if c.factors["C"] != "full"]
+
+
 def v0_configs():
     cls = grid.Config(task="cls", cid="v0", factors={"R": 0, "E": 0, "F": 0, "M": 0, "C": "none"}, system=V.V0_PROMPT, meta={"E": 0, "C": "none"})
     ext = next(c for c in grid.configs("extract") if c.cid == "R0A0F0EV0C0M0")
@@ -97,6 +103,7 @@ def run_v0(items):
 
 def main(mode):
     activate()
+    limit_cot()
     items = load_items()
     frozen = os.path.join(FULL, "screen_idx.json")
     if os.path.exists(frozen):
