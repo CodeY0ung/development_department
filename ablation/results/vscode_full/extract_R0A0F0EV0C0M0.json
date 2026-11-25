@@ -1,0 +1,2606 @@
+{
+ "task": "extract",
+ "config_id": "R0A0F0EV0C0M0",
+ "rows": [
+  {
+   "idx": 0,
+   "id": 286984,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1528,
+   "out_tok": 296,
+   "latency": 5.0027642250061035,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 1,
+   "id": 339366,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5292,
+   "out_tok": 528,
+   "latency": 9.058617353439331,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 2,
+   "id": 348172,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 5808,
+   "out_tok": 351,
+   "latency": 7.196165561676025,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 3,
+   "id": 348872,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 5316,
+   "out_tok": 331,
+   "latency": 8.162387132644653,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 4,
+   "id": 346983,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5134,
+   "out_tok": 200,
+   "latency": 7.168378591537476,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 5,
+   "id": 308322,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1738,
+   "out_tok": 456,
+   "latency": 7.91213846206665,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 6,
+   "id": 307700,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5178,
+   "out_tok": 292,
+   "latency": 7.01412558555603,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 7,
+   "id": 263525,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1813,
+   "out_tok": 351,
+   "latency": 7.000056266784668,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 8,
+   "id": 347813,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2347,
+   "out_tok": 337,
+   "latency": 5.820631742477417,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 9,
+   "id": 321901,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1887,
+   "out_tok": 234,
+   "latency": 6.083616018295288,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 10,
+   "id": 298153,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1689,
+   "out_tok": 324,
+   "latency": 5.500996828079224,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 11,
+   "id": 288581,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 2039,
+   "out_tok": 311,
+   "latency": 7.531579494476318,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 12,
+   "id": 342121,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1925,
+   "out_tok": 237,
+   "latency": 6.487096309661865,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 13,
+   "id": 342894,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1863,
+   "out_tok": 576,
+   "latency": 6.544318914413452,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 14,
+   "id": 348809,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 2471,
+   "out_tok": 321,
+   "latency": 6.961365699768066,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 15,
+   "id": 318860,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1592,
+   "out_tok": 378,
+   "latency": 6.7454493045806885,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 16,
+   "id": 301568,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1896,
+   "out_tok": 289,
+   "latency": 6.0485451221466064,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 17,
+   "id": 318764,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "크래시"
+   },
+   "in_tok": 2843,
+   "out_tok": 103,
+   "latency": 6.00168251991272,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 18,
+   "id": 299859,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 5118,
+   "out_tok": 328,
+   "latency": 7.970656633377075,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 19,
+   "id": 307696,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1608,
+   "out_tok": 403,
+   "latency": 7.851471662521362,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 20,
+   "id": 347854,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1764,
+   "out_tok": 104,
+   "latency": 6.080911159515381,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 21,
+   "id": 348197,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "없음"
+   },
+   "in_tok": 1523,
+   "out_tok": 524,
+   "latency": 6.679311752319336,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '없음'}"
+  },
+  {
+   "idx": 22,
+   "id": 341229,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1682,
+   "out_tok": 384,
+   "latency": 6.905938625335693,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 23,
+   "id": 349503,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1655,
+   "out_tok": 471,
+   "latency": 7.388985633850098,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 24,
+   "id": 323196,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1681,
+   "out_tok": 507,
+   "latency": 7.748702049255371,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 25,
+   "id": 306257,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "크래시"
+   },
+   "in_tok": 2132,
+   "out_tok": 265,
+   "latency": 6.810011148452759,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 26,
+   "id": 344565,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2220,
+   "out_tok": 526,
+   "latency": 7.562958717346191,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 27,
+   "id": 251109,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1648,
+   "out_tok": 276,
+   "latency": 6.106651782989502,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 28,
+   "id": 348560,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1741,
+   "out_tok": 381,
+   "latency": 6.845923662185669,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 29,
+   "id": 348680,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1668,
+   "out_tok": 293,
+   "latency": 5.638690948486328,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 30,
+   "id": 347421,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1712,
+   "out_tok": 297,
+   "latency": 5.986058950424194,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 31,
+   "id": 349504,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1695,
+   "out_tok": 285,
+   "latency": 7.1805419921875,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 32,
+   "id": 334872,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1729,
+   "out_tok": 104,
+   "latency": 2.7459354400634766,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 33,
+   "id": 349151,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2337,
+   "out_tok": 521,
+   "latency": 5.086987018585205,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 34,
+   "id": 280829,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1771,
+   "out_tok": 471,
+   "latency": 5.59751033782959,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 35,
+   "id": 333424,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1734,
+   "out_tok": 214,
+   "latency": 5.636137247085571,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 36,
+   "id": 347067,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 2055,
+   "out_tok": 483,
+   "latency": 5.867955446243286,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 37,
+   "id": 341286,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1736,
+   "out_tok": 372,
+   "latency": 5.509401082992554,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 38,
+   "id": 347626,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2308,
+   "out_tok": 228,
+   "latency": 5.814545154571533,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 39,
+   "id": 341260,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2501,
+   "out_tok": 104,
+   "latency": 4.403426647186279,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 40,
+   "id": 339160,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1654,
+   "out_tok": 281,
+   "latency": 5.735084772109985,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 41,
+   "id": 348293,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2157,
+   "out_tok": 102,
+   "latency": 5.038119077682495,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 42,
+   "id": 348054,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2001,
+   "out_tok": 342,
+   "latency": 5.760770082473755,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 43,
+   "id": 348102,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2303,
+   "out_tok": 722,
+   "latency": 7.043898105621338,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 44,
+   "id": 350129,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1902,
+   "out_tok": 465,
+   "latency": 7.08376669883728,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 45,
+   "id": 333879,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5202,
+   "out_tok": 295,
+   "latency": 7.427859544754028,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 46,
+   "id": 344718,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 2647,
+   "out_tok": 331,
+   "latency": 6.958084583282471,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 47,
+   "id": 347324,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1752,
+   "out_tok": 322,
+   "latency": 6.92891001701355,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 48,
+   "id": 316996,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 2491,
+   "out_tok": 292,
+   "latency": 6.961435079574585,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 49,
+   "id": 325570,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1732,
+   "out_tok": 219,
+   "latency": 7.151978492736816,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 50,
+   "id": 347661,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5335,
+   "out_tok": 441,
+   "latency": 7.668813705444336,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 51,
+   "id": 306868,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "크래시"
+   },
+   "in_tok": 2319,
+   "out_tok": 227,
+   "latency": 5.7426605224609375,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 52,
+   "id": 347077,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 2018,
+   "out_tok": 486,
+   "latency": 7.0138490200042725,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 53,
+   "id": 347794,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1710,
+   "out_tok": 102,
+   "latency": 4.8743064403533936,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 54,
+   "id": 320220,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1702,
+   "out_tok": 237,
+   "latency": 5.295756816864014,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 55,
+   "id": 308327,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1720,
+   "out_tok": 205,
+   "latency": 5.09634256362915,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 56,
+   "id": 307222,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1805,
+   "out_tok": 280,
+   "latency": 5.747296094894409,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 57,
+   "id": 344564,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2323,
+   "out_tok": 571,
+   "latency": 7.224938869476318,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 58,
+   "id": 320638,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5342,
+   "out_tok": 629,
+   "latency": 8.254516124725342,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 59,
+   "id": 347104,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1545,
+   "out_tok": 466,
+   "latency": 7.2524802684783936,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 60,
+   "id": 315340,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1709,
+   "out_tok": 367,
+   "latency": 6.554103374481201,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 61,
+   "id": 347415,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1733,
+   "out_tok": 305,
+   "latency": 7.019776821136475,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 62,
+   "id": 343622,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1932,
+   "out_tok": 456,
+   "latency": 7.488861083984375,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 63,
+   "id": 347026,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 2020,
+   "out_tok": 368,
+   "latency": 6.949325084686279,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 64,
+   "id": 314777,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2306,
+   "out_tok": 362,
+   "latency": 5.796247959136963,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 65,
+   "id": 336483,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1734,
+   "out_tok": 379,
+   "latency": 5.240378141403198,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 66,
+   "id": 348873,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1689,
+   "out_tok": 228,
+   "latency": 4.458026170730591,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 67,
+   "id": 320637,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1790,
+   "out_tok": 483,
+   "latency": 6.038068771362305,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 68,
+   "id": 290284,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1557,
+   "out_tok": 332,
+   "latency": 4.788670778274536,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 69,
+   "id": 341954,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2382,
+   "out_tok": 306,
+   "latency": 4.692424774169922,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 70,
+   "id": 344567,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2186,
+   "out_tok": 485,
+   "latency": 5.7929699420928955,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 71,
+   "id": 342152,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1568,
+   "out_tok": 299,
+   "latency": 4.920720100402832,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 72,
+   "id": 321958,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2013,
+   "out_tok": 294,
+   "latency": 5.038348436355591,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 73,
+   "id": 346627,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2180,
+   "out_tok": 205,
+   "latency": 4.522603273391724,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 74,
+   "id": 298813,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1680,
+   "out_tok": 103,
+   "latency": 4.842546224594116,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 75,
+   "id": 295940,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2073,
+   "out_tok": 285,
+   "latency": 5.852616310119629,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 76,
+   "id": 348533,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1638,
+   "out_tok": 312,
+   "latency": 4.925474166870117,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 77,
+   "id": 347417,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1684,
+   "out_tok": 395,
+   "latency": 6.023791074752808,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 78,
+   "id": 347409,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1715,
+   "out_tok": 331,
+   "latency": 5.892471075057983,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 79,
+   "id": 316997,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2390,
+   "out_tok": 103,
+   "latency": 5.642198324203491,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 80,
+   "id": 334979,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "크래시"
+   },
+   "in_tok": 6230,
+   "out_tok": 287,
+   "latency": 6.706482172012329,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 81,
+   "id": 296614,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5235,
+   "out_tok": 367,
+   "latency": 6.253816366195679,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 82,
+   "id": 315941,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1625,
+   "out_tok": 372,
+   "latency": 6.7824695110321045,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 83,
+   "id": 341263,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 5428,
+   "out_tok": 314,
+   "latency": 8.28511643409729,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 84,
+   "id": 350275,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1754,
+   "out_tok": 332,
+   "latency": 7.12812614440918,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 85,
+   "id": 348406,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5534,
+   "out_tok": 467,
+   "latency": 7.616291761398315,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 86,
+   "id": 330157,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "크래시"
+   },
+   "in_tok": 1623,
+   "out_tok": 237,
+   "latency": 5.056884050369263,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 87,
+   "id": 341262,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2409,
+   "out_tok": 474,
+   "latency": 5.821521759033203,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 88,
+   "id": 335965,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1688,
+   "out_tok": 316,
+   "latency": 5.200846910476685,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 89,
+   "id": 301882,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "크래시"
+   },
+   "in_tok": 6525,
+   "out_tok": 402,
+   "latency": 7.48189115524292,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 90,
+   "id": 347660,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2393,
+   "out_tok": 274,
+   "latency": 5.609150409698486,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 91,
+   "id": 347073,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1946,
+   "out_tok": 324,
+   "latency": 7.1430463790893555,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 92,
+   "id": 347686,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1746,
+   "out_tok": 424,
+   "latency": 6.59631872177124,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 93,
+   "id": 341220,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1633,
+   "out_tok": 332,
+   "latency": 6.853104591369629,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 94,
+   "id": 343288,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1981,
+   "out_tok": 382,
+   "latency": 6.26345157623291,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 95,
+   "id": 349838,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1801,
+   "out_tok": 301,
+   "latency": 6.601341962814331,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 96,
+   "id": 349154,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2531,
+   "out_tok": 341,
+   "latency": 6.53532075881958,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 97,
+   "id": 347916,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1624,
+   "out_tok": 498,
+   "latency": 6.708202362060547,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 98,
+   "id": 292707,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1557,
+   "out_tok": 366,
+   "latency": 7.093499183654785,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 99,
+   "id": 344627,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1707,
+   "out_tok": 340,
+   "latency": 6.589204549789429,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 100,
+   "id": 350336,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1817,
+   "out_tok": 242,
+   "latency": 6.3583245277404785,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 101,
+   "id": 338331,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1565,
+   "out_tok": 276,
+   "latency": 6.2610955238342285,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 102,
+   "id": 348864,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1968,
+   "out_tok": 529,
+   "latency": 6.863104820251465,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 103,
+   "id": 348785,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 6218,
+   "out_tok": 220,
+   "latency": 6.1625847816467285,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 104,
+   "id": 334881,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1717,
+   "out_tok": 285,
+   "latency": 5.77658224105835,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 105,
+   "id": 327615,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 2335,
+   "out_tok": 427,
+   "latency": 6.055642604827881,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 106,
+   "id": 347420,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1744,
+   "out_tok": 299,
+   "latency": 6.599210262298584,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 107,
+   "id": 308258,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1639,
+   "out_tok": 103,
+   "latency": 4.976418733596802,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 108,
+   "id": 346971,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2045,
+   "out_tok": 251,
+   "latency": 5.821038722991943,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 109,
+   "id": 346976,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2421,
+   "out_tok": 400,
+   "latency": 7.194652318954468,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 110,
+   "id": 343273,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 2064,
+   "out_tok": 425,
+   "latency": 5.89950704574585,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 111,
+   "id": 293536,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1517,
+   "out_tok": 398,
+   "latency": 6.1842358112335205,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 112,
+   "id": 348271,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "연결문제"
+   },
+   "in_tok": 6059,
+   "out_tok": 469,
+   "latency": 7.09234094619751,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '연결문제'}"
+  },
+  {
+   "idx": 113,
+   "id": 283712,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2632,
+   "out_tok": 104,
+   "latency": 4.434760808944702,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 114,
+   "id": 344566,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2003,
+   "out_tok": 373,
+   "latency": 5.623162746429443,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 115,
+   "id": 350097,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5656,
+   "out_tok": 258,
+   "latency": 6.055896282196045,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 116,
+   "id": 339657,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 5947,
+   "out_tok": 246,
+   "latency": 6.0957934856414795,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 117,
+   "id": 321623,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1641,
+   "out_tok": 104,
+   "latency": 3.881082773208618,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 118,
+   "id": 340915,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "없음"
+   },
+   "in_tok": 1881,
+   "out_tok": 265,
+   "latency": 5.723416805267334,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '없음'}"
+  },
+  {
+   "idx": 119,
+   "id": 286531,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1834,
+   "out_tok": 421,
+   "latency": 6.2651686668396,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 120,
+   "id": 347414,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5276,
+   "out_tok": 378,
+   "latency": 6.703816890716553,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 121,
+   "id": 344559,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 2325,
+   "out_tok": 532,
+   "latency": 7.1486289501190186,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 122,
+   "id": 267441,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 5432,
+   "out_tok": 351,
+   "latency": 7.0585925579071045,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 123,
+   "id": 323715,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "크래시"
+   },
+   "in_tok": 1710,
+   "out_tok": 191,
+   "latency": 5.571483612060547,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 124,
+   "id": 342125,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 5527,
+   "out_tok": 268,
+   "latency": 6.876645565032959,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 125,
+   "id": 323427,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1545,
+   "out_tok": 348,
+   "latency": 6.95496940612793,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 126,
+   "id": 314796,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "응답없음"
+   },
+   "in_tok": 5588,
+   "out_tok": 414,
+   "latency": 7.420784950256348,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 127,
+   "id": 305923,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2461,
+   "out_tok": 396,
+   "latency": 6.054409980773926,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 128,
+   "id": 268310,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1642,
+   "out_tok": 322,
+   "latency": 6.2669384479522705,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 129,
+   "id": 340668,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 5898,
+   "out_tok": 374,
+   "latency": 6.7904417514801025,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 130,
+   "id": 347674,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1577,
+   "out_tok": 348,
+   "latency": 6.576250314712524,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 131,
+   "id": 309243,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1560,
+   "out_tok": 335,
+   "latency": 7.079368829727173,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 132,
+   "id": 307649,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1689,
+   "out_tok": 362,
+   "latency": 7.112154722213745,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 133,
+   "id": 338956,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 2177,
+   "out_tok": 470,
+   "latency": 7.049728155136108,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 134,
+   "id": 348169,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 5216,
+   "out_tok": 314,
+   "latency": 6.767263412475586,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 135,
+   "id": 315021,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "크래시"
+   },
+   "in_tok": 1844,
+   "out_tok": 103,
+   "latency": 4.668625593185425,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 136,
+   "id": 347529,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2373,
+   "out_tok": 504,
+   "latency": 6.882216691970825,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 137,
+   "id": 347079,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 5707,
+   "out_tok": 492,
+   "latency": 7.785505056381226,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 138,
+   "id": 343230,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1624,
+   "out_tok": 279,
+   "latency": 6.49953818321228,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 139,
+   "id": 286578,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1792,
+   "out_tok": 395,
+   "latency": 6.188929796218872,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 140,
+   "id": 350024,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1796,
+   "out_tok": 363,
+   "latency": 5.554439306259155,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 141,
+   "id": 338632,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 5261,
+   "out_tok": 368,
+   "latency": 7.082756280899048,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 142,
+   "id": 346303,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1611,
+   "out_tok": 251,
+   "latency": 7.0515453815460205,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 143,
+   "id": 347418,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5287,
+   "out_tok": 315,
+   "latency": 6.2912561893463135,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 144,
+   "id": 307396,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2266,
+   "out_tok": 393,
+   "latency": 6.019173622131348,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 145,
+   "id": 343191,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1561,
+   "out_tok": 434,
+   "latency": 5.800079822540283,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 146,
+   "id": 346331,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 5556,
+   "out_tok": 320,
+   "latency": 6.385646104812622,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 147,
+   "id": 348181,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1720,
+   "out_tok": 291,
+   "latency": 6.126770496368408,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 148,
+   "id": 295411,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2082,
+   "out_tok": 309,
+   "latency": 5.186713218688965,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 149,
+   "id": 305240,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1876,
+   "out_tok": 352,
+   "latency": 6.017604112625122,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 150,
+   "id": 314519,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1539,
+   "out_tok": 228,
+   "latency": 4.689229249954224,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 151,
+   "id": 318238,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1798,
+   "out_tok": 622,
+   "latency": 7.0026373863220215,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 152,
+   "id": 347298,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 5275,
+   "out_tok": 326,
+   "latency": 6.432216644287109,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 153,
+   "id": 295242,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1581,
+   "out_tok": 401,
+   "latency": 6.416495084762573,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 154,
+   "id": 339236,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 2028,
+   "out_tok": 289,
+   "latency": 5.077504634857178,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 155,
+   "id": 348577,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 2134,
+   "out_tok": 283,
+   "latency": 5.124966621398926,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 156,
+   "id": 301180,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 2013,
+   "out_tok": 273,
+   "latency": 4.972283601760864,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 157,
+   "id": 341401,
+   "pred": {
+    "asset_id": "없음",
+    "os": "기타",
+    "symptom": "기타"
+   },
+   "in_tok": 2577,
+   "out_tok": 775,
+   "latency": 7.94654107093811,
+   "raw": "{'asset_id': '없음', 'os': '기타', 'symptom': '기타'}"
+  },
+  {
+   "idx": 158,
+   "id": 347413,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1767,
+   "out_tok": 363,
+   "latency": 5.939589500427246,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 159,
+   "id": 300060,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "연결문제"
+   },
+   "in_tok": 2340,
+   "out_tok": 301,
+   "latency": 5.701070070266724,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '연결문제'}"
+  },
+  {
+   "idx": 160,
+   "id": 341255,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 6164,
+   "out_tok": 293,
+   "latency": 6.521878004074097,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 161,
+   "id": 343577,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1870,
+   "out_tok": 383,
+   "latency": 6.731698989868164,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 162,
+   "id": 321616,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 5951,
+   "out_tok": 322,
+   "latency": 6.379491329193115,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 163,
+   "id": 347419,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1732,
+   "out_tok": 295,
+   "latency": 6.3405375480651855,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 164,
+   "id": 297349,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 6003,
+   "out_tok": 394,
+   "latency": 6.744282960891724,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 165,
+   "id": 348371,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1888,
+   "out_tok": 475,
+   "latency": 6.5822529792785645,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 166,
+   "id": 344935,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1828,
+   "out_tok": 365,
+   "latency": 6.508939027786255,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 167,
+   "id": 301126,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5335,
+   "out_tok": 467,
+   "latency": 7.069898366928101,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 168,
+   "id": 259394,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "응답없음"
+   },
+   "in_tok": 1829,
+   "out_tok": 231,
+   "latency": 6.614226579666138,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '응답없음'}"
+  },
+  {
+   "idx": 169,
+   "id": 349147,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1984,
+   "out_tok": 636,
+   "latency": 7.644209623336792,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 170,
+   "id": 320634,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1744,
+   "out_tok": 347,
+   "latency": 6.442607879638672,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 171,
+   "id": 342693,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 5299,
+   "out_tok": 224,
+   "latency": 6.18270206451416,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 172,
+   "id": 338928,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1611,
+   "out_tok": 263,
+   "latency": 6.505850553512573,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 173,
+   "id": 347416,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1697,
+   "out_tok": 466,
+   "latency": 6.790944337844849,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 174,
+   "id": 348652,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 5411,
+   "out_tok": 356,
+   "latency": 6.68387508392334,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 175,
+   "id": 343323,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1951,
+   "out_tok": 348,
+   "latency": 6.5128068923950195,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 176,
+   "id": 332145,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "크래시"
+   },
+   "in_tok": 2412,
+   "out_tok": 285,
+   "latency": 5.763763189315796,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '크래시'}"
+  },
+  {
+   "idx": 177,
+   "id": 341189,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1598,
+   "out_tok": 204,
+   "latency": 5.0052618980407715,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 178,
+   "id": 9000001,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1649,
+   "out_tok": 238,
+   "latency": 5.0444512367248535,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 179,
+   "id": 9000002,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1623,
+   "out_tok": 335,
+   "latency": 5.791252136230469,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 180,
+   "id": 9000003,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "없음"
+   },
+   "in_tok": 1561,
+   "out_tok": 275,
+   "latency": 5.547811031341553,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '없음'}"
+  },
+  {
+   "idx": 181,
+   "id": 9000004,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 5213,
+   "out_tok": 314,
+   "latency": 5.749519109725952,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 182,
+   "id": 9000005,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1639,
+   "out_tok": 254,
+   "latency": 5.175928592681885,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 183,
+   "id": 9000006,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1578,
+   "out_tok": 293,
+   "latency": 4.942880868911743,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 184,
+   "id": 9000007,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1624,
+   "out_tok": 241,
+   "latency": 4.415974140167236,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 185,
+   "id": 9000008,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1610,
+   "out_tok": 428,
+   "latency": 5.167950391769409,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 186,
+   "id": 9000009,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1589,
+   "out_tok": 333,
+   "latency": 4.632294654846191,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 187,
+   "id": 9000010,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1581,
+   "out_tok": 319,
+   "latency": 4.840159177780151,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 188,
+   "id": 9000011,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1639,
+   "out_tok": 296,
+   "latency": 4.649967193603516,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  },
+  {
+   "idx": 189,
+   "id": 9000012,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1650,
+   "out_tok": 267,
+   "latency": 4.223202228546143,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 190,
+   "id": 9000013,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1594,
+   "out_tok": 291,
+   "latency": 4.642950534820557,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 191,
+   "id": 9000014,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1603,
+   "out_tok": 498,
+   "latency": 5.4100236892700195,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 192,
+   "id": 9000015,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Windows",
+    "symptom": "기타"
+   },
+   "in_tok": 1621,
+   "out_tok": 255,
+   "latency": 4.006496906280518,
+   "raw": "{'asset_id': '없음', 'os': 'Windows', 'symptom': '기타'}"
+  },
+  {
+   "idx": 193,
+   "id": 9000016,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "연결문제"
+   },
+   "in_tok": 1550,
+   "out_tok": 396,
+   "latency": 4.648945331573486,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '연결문제'}"
+  },
+  {
+   "idx": 194,
+   "id": 9000017,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1579,
+   "out_tok": 431,
+   "latency": 4.928725481033325,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 195,
+   "id": 9000018,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1578,
+   "out_tok": 286,
+   "latency": 4.075416564941406,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 196,
+   "id": 9000019,
+   "pred": {
+    "asset_id": "없음",
+    "os": "없음",
+    "symptom": "기타"
+   },
+   "in_tok": 1593,
+   "out_tok": 414,
+   "latency": 5.098356008529663,
+   "raw": "{'asset_id': '없음', 'os': '없음', 'symptom': '기타'}"
+  },
+  {
+   "idx": 197,
+   "id": 9000020,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "화면오류"
+   },
+   "in_tok": 1599,
+   "out_tok": 266,
+   "latency": 3.9650518894195557,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '화면오류'}"
+  },
+  {
+   "idx": 198,
+   "id": 9000021,
+   "pred": {
+    "asset_id": "없음",
+    "os": "Linux",
+    "symptom": "기타"
+   },
+   "in_tok": 1601,
+   "out_tok": 485,
+   "latency": 4.849065065383911,
+   "raw": "{'asset_id': '없음', 'os': 'Linux', 'symptom': '기타'}"
+  },
+  {
+   "idx": 199,
+   "id": 9000022,
+   "pred": {
+    "asset_id": "없음",
+    "os": "macOS",
+    "symptom": "기타"
+   },
+   "in_tok": 1605,
+   "out_tok": 238,
+   "latency": 3.6718289852142334,
+   "raw": "{'asset_id': '없음', 'os': 'macOS', 'symptom': '기타'}"
+  }
+ ]
+}
