@@ -54,36 +54,33 @@
 - 답변: 목록에 없는 원인·수정 버전·일정은 쓰지 않는다. 사과는 한 번.
 - 개인정보: 수집한 GitHub 이슈는 공개 데이터지만 작성자 ID 등은 저장하지 않는다.
 
-## 6. 폴더 구조(리팩토링 목표)
+## 6. 폴더 구조 (구현됨)
 ```
-development_department/            main 브랜치(VS Code 개발팀 컨셉)
-  PLAN.md  README.md  CLAUDE.md  NOTES.md  LEARNING_LOG.md  HANDOFF.md
-  llm_config.py                    모델·호출 설정 단일 지점
-  service/                         FastAPI 앱, 화면
-    app.py  static/
-    tasks/   classify.py  score.py  extract.py  answer.py
-    tools/   search_known_issues.py  get_issue.py  request_missing_info.py
-    store.py                       SQLite (known_issues, inquiries)
-  eval/                            평가 코드(조합 생성, 실행, 지표, 선정)와 결과 화면
-    combos/  runner.py  metrics.py  select.py  results_ui/
-  data/vscode/                     pool, golden_g1, labels_g1, (이후) golden_g2
-  results/vscode/                  조합 평가 결과, 버전 기록
-../development_department_bugzilla/  git worktree (branch: archive/bugzilla) = 지금 상태 그대로 보관
+development_department/            master 브랜치(VS Code 개발팀 컨셉; 작업은 refactor/vscode 브랜치에서 한 뒤 합친다)
+  PLAN.md  README.md  CLAUDE.md  NOTES.md  LEARNING_LOG.md
+  llm_config.py                    모델·호출 설정 단일 지점 (CallParams, TASK_PARAMS, client.call)
+  service/                         prompts  tasks  context  tools  agent  pipeline  store  config  app  static/
+  eval/                            data  metrics  runner
+  config/selected.json             과제별 선정 조합
+  data/vscode/                     pool, golden_g1, labels_g1, label_targets
+  results/vscode/                  v0 참고 수치, v1 조합 평가(아직 비어 있음), screen_idx.json
+  tools/data_build/                수집·골든셋 생성·라벨링 도구
+  docs/                            SPEC  STATE  HISTORY  GUIDE  LABELING_GUIDE
+  .claude/                         settings.json(hooks), hooks/, skills/, agents/
+../development_department_bugzilla/  git worktree (branch: archive/bugzilla) = Bugzilla 평가 상태 그대로 보관, 수정하지 않음
 ```
-- 보관: 리팩토링 전에 현재 커밋에서 `archive/bugzilla` 브랜치를 만들고 `git worktree add`로 별도 폴더에 체크아웃한다. 원격에도 push한다(폴더가 로컬에만 있어 유실될 수 있으므로).
-- main에서는 Bugzilla 전용 코드·데이터·결과를 지운다. 이어서 쓸 것(`ablation/common.py`, `real_eval.py` 지표 코드, `grid`의 Config)은 새 구조로 옮기면서 VS Code용으로 일반화한다.
-- 현재 작업 트리의 미커밋 변경(이전 V1 결과 삭제, `combo_v1.py`, `run_vscode.py` 수정)은 보관 브랜치에 넣을지 main에만 둘지 정한 뒤 커밋한다.
 
-## 7. 리팩토링 순서(확정 후)
-1. 현재 상태 커밋 → `archive/bugzilla` 브랜치 + worktree + push.
-2. main에서 새 폴더 구조로 이동(git mv), Bugzilla 전용 파일 삭제.
-3. `llm_config.py`는 유지. 서비스 과제 코드를 `service/tasks/`로 VS Code 기준 재작성(분류 structured output 포함).
-4. 평가 코드를 `eval/`로 정리, `combo_v1.py` 중심으로 일반화.
-5. 문서 갱신(README, CLAUDE.md 파일 구성, HANDOFF). 이전 Bugzilla 결과 설명은 "보관 worktree 참고"로 줄인다.
-6. 도구(function calling) 구현은 기획 확정과 `llm_config.py` 다중 턴 지원 검증 뒤에 별도 작업으로 한다.
+## 7. 리팩토링 순서와 진행
+1. (완료) `archive/bugzilla` 브랜치 + 워크트리. **원격 push는 아직 안 함**(확인 대기).
+2. (완료) 새 폴더 구조로 이동, Bugzilla 전용 코드·데이터·결과 삭제(보관 브랜치에 있음).
+3. (완료) 서비스 과제 코드를 `service/`로 재작성: 시스템/유저 분리, JSON Schema 구조화 출력(분류 포함), 과제별 호출 파라미터, 컨텍스트 선별·배치, prefix cache 배치, 과제 조합(separate/merged/gated).
+4. (완료) 평가 코드를 `eval/`로 정리: 7개 요인 전수 조합(과제당 128), 스크리닝→확인→선정, 호출 묶기 비교, 캐시 확인. 같은 `service.tasks.run_task`를 쓴다.
+5. (완료) function calling: 도구 3개와 도구 선택 루프. 헤드리스 `claude -p`는 모델이 도구를 골라 쓰는 다중 턴을 직접 지원하지 않아, 매 턴을 "다음 행동을 JSON Schema로 고르는 호출"로 만들고 코드가 도구를 실행해 결과를 덧붙이는 방식으로 구현했다(8장 1번 해결).
+6. (완료) 하네스: PostToolUse hook(LLM 호출 규칙 검사), skills(run-eval, triage-smoke), subagents(label-auditor, eval-analyst).
+7. (다음) 평가 실행 -> 선정 -> 개선 루프 -> 최종 평가. 평가는 맨 마지막(SPEC 10번).
 
 ## 8. 열린 질문
-1. `llm_config.py`(헤드리스 `claude -p`)가 모델이 도구를 고르고 결과를 받아 이어 답하는 다중 턴을 지원하는지 검증해야 한다. 안 되면 대안(코드가 도구를 호출하고 결과를 프롬프트에 넣는 2단계 방식, 곧 Prompt Chaining)을 쓸지 정한다.
+1. (해결) 헤드리스는 다중 턴 도구 사용을 직접 지원하지 않아 "행동 선택 JSON + 코드 실행 + 결과 덧붙이기" 루프로 구현했다. 남은 질문: 다른 환경에서 네이티브 tool use를 쓸지.
 2. 연결·답변 과제의 정답 데이터를 어떻게 만들지(duplicate 수집 여부).
 3. 답변 초안의 "좋음"을 무엇으로 볼지(번호 정확성, 정보 요청의 적절성 등 규칙 기반 지표 + 사람이 보는 소수 샘플).
 4. 결과 화면(`results.html`)을 Bugzilla 탭 없이 VS Code 전용으로 새로 만들지.

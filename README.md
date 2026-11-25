@@ -1,16 +1,26 @@
-# 버그 제보 분류·점수·추출 평가 서비스
+# VS Code 개발팀 이슈 트리아지 어시스턴트
 
-FastAPI 서비스 + 프롬프트 기법 조합 평가 결과 뷰어. Claude Haiku 5.5 전용이며 Claude Code 헤드리스 모드(`claude -p`)로 호출합니다(API 키 미사용).
+VS Code 저장소에 올라온 GitHub 이슈를 분류·점수·추출하고, 알려진(해결된) 이슈와 연결해 한국어 답변 초안을 만드는 FastAPI 서비스와, 과제마다 어떤 프롬프트 기법 조합이 가장 좋은지 찾는 평가 코드입니다. Claude Haiku 5.5 전용이며 Claude Code 헤드리스 모드(`claude -p`)로 호출합니다(API 키 미사용).
 
-## 다른 PC에서 시작하기 (Docker)
+- 기획: `PLAN.md`, 요구사항과 완료 기준: `docs/SPEC.md`, 현재 상태: `docs/STATE.md`, 작업 이력: `docs/HISTORY.md`
+- Bugzilla 데이터로 했던 이전 평가 기록은 `archive/bugzilla` 브랜치에 그대로 있습니다(수정하지 않음). 워크트리로 열려면 `git worktree add ../development_department_bugzilla archive/bugzilla`.
 
-1. Docker Desktop 설치
-2. `git clone <저장소 주소> && cd development_department`
-3. 호스트에서 `claude setup-token`을 실행해 장기 토큰을 만들고, 프로젝트 루트의 `.env`에 `CLAUDE_CODE_OAUTH_TOKEN=토큰` 한 줄을 넣는다 (.env는 git에 올라가지 않음)
-4. `docker compose up --build`
-5. 브라우저: http://localhost:8001 (서비스), http://localhost:8001/results (평가 결과)
+## 구조
+```
+llm_config.py      모델·호출 설정의 단일 출처 (CallParams, TASK_PARAMS, 헤드리스 클라이언트, 구조화 출력)
+service/           서비스: prompts(기법 조합 명세) tasks(과제 실행) context(컨텍스트 선별·배치) tools·agent(function calling)
+                   pipeline(과제 조합, 상태) store(SQLite 알려진 이슈) app(FastAPI) static/
+eval/              평가: data(골든셋) metrics(지표) runner(스크리닝·확인·선정·호출 묶기 비교·캐시 확인)
+config/selected.json   과제별 선정 조합(평가 후 갱신)
+data/vscode/       pool(수집 풀), golden_g1(평가 200건), labels_g1(점수·추출 정답)
+results/vscode/    평가 응답과 CSV (v0 참고 수치, v1 조합 평가)
+tools/data_build/  데이터 수집·골든셋 생성·라벨링 도구
+.claude/           하네스: hooks(규칙 검사), skills(run-eval, triage-smoke), agents(label-auditor, eval-analyst)
+```
 
-평가 스크립트 실행 예: `docker compose exec app python ablation/real_full.py`
+## 실행
+1. Claude Code 설치 후 로그인(`claude` 실행 → `/login`), `pip install -r requirements.txt`
+2. 서비스: `python -m uvicorn service.app:app --host 127.0.0.1 --port 8001` → http://127.0.0.1:8001
+3. 평가: `EVAL_WORKERS=32 python -m eval.runner <screen|confirm|select|all|compose|cache_probe|smoke>` (자세한 설명은 `eval/runner.py` 머리글)
 
-## Docker 없이
-Claude Code를 설치하고 로그인한 뒤(`claude` 실행 → `/login`) `pip install -r requirements.txt` → `uvicorn app:app --port 8001`
+Docker: `.env`에 `CLAUDE_CODE_OAUTH_TOKEN=토큰`(호스트에서 `claude setup-token`)을 넣고 `docker compose up --build`.

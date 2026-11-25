@@ -1,20 +1,23 @@
 # STATE (overwrite at the end of every step; max 30 lines)
 
 ## Now
-- Planning is complete as a draft (`PLAN.md`, `docs/SPEC.md`). No refactoring started yet.
-- Uncommitted work in the tree: `vscode/combo_v1.py` (2^7 combinations, 128 per task), `vscode/run_vscode.py` (uses it), `PLAN.md`, `docs/*`, `CLAUDE.md` edit, deleted old V1 result files.
+- Branch `refactor/vscode` holds the finished refactor (not yet merged into master): service/, eval/, config/, tools/, .claude/ harness, docs. Evaluation has NOT been run (it comes last).
+- Verified so far (small checks only): service pipeline end to end (separate and merged modes, tool loop, citation check), eval wiring smoke (2 combos x 4 items per task), prefix cache probe (cache_read > 0 from the 2nd call), server starts, hook blocks rule violations.
 
 ## Next
-1. User confirms `PLAN.md` (open questions in section 8).
-2. Verify whether `llm_config.py` supports multi-turn tool use (decides the function-calling design).
-3. Refactor step 1: commit current state, create branch `archive/bugzilla`, `git worktree add ../development_department_bugzilla`, push (ask before push).
-4. Refactor steps 2-5 from `PLAN.md` section 7 (new folder layout, structured output for classification, eval code cleanup, docs).
-5. Build features (tools, context layout, prefix-cache layout, task composition, harness hooks/skills/subagents), then run the full evaluation last.
+1. User decisions: merge `refactor/vscode` into master; push `archive/bugzilla` and master to origin (not done, needs approval).
+2. Calibrate linking: `service/store.py` search `min_score=8.0` is a guess. Linking and answer quality have no ground truth yet (PLAN.md open question 2: collect duplicate issues with "Duplicate of #N" as gold links).
+3. Run the evaluation when the user asks: `python -m eval.runner screen` (about 34,500 calls, 2+ hours), then `confirm`, `select`, `compose`. Use the run-eval skill.
+4. Improvement loop on the selected combinations (version up prompts, new golden set G2), then the final evaluation.
+5. Human re-labelling sample of labels_g1 via the label-auditor subagent (PLAN.md open question 6).
+6. Results viewer UI is not rebuilt yet (CSV files only).
 
 ## Blocked
-- Nothing is stuck. Waiting for the user's confirmation of `PLAN.md`.
+- Nothing is stuck. Waiting for the user on push/merge and on when to run the evaluation.
 
 ## How to run
-- Full V1 evaluation (stopped, results deleted): `EVAL_WORKERS=32 python vscode/run_vscode.py all` (about 34,500 calls, 2+ hours).
-- V0 reference results: `ablation/results/vscode_full/csv/v0_summary.csv`.
-- Service: `python -m uvicorn app:app --host 127.0.0.1 --port 8001`.
+- Service: `python -m uvicorn service.app:app --host 127.0.0.1 --port 8001`
+- Smoke: `EVAL_WORKERS=8 PYTHONIOENCODING=utf-8 python -m eval.runner smoke` (then delete results/vscode/_smoke)
+- Cache check: `python -m eval.runner cache_probe`
+- Evaluation: `EVAL_WORKERS=32 python -m eval.runner screen` -> `confirm` -> `select [--apply]` -> `compose`
+- Bugzilla records: `git worktree add ../development_department_bugzilla archive/bugzilla` (already present)
