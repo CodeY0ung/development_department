@@ -7,7 +7,7 @@
   body { font-family: system-ui, "Malgun Gothic", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #222; background: #fafafa; }
   h1 { font-size: 22px; }
   textarea { width: 100%; box-sizing: border-box; height: 80px; padding: 10px; font: inherit; border: 1px solid #ccc; border-radius: 6px; }
-  .buttons { margin: 12px 0 24px; display: flex; gap: 8px; }
+  .buttons { margin: 12px 0 24px; display: flex; gap: 8px; flex-wrap: wrap; }
   button { padding: 8px 16px; font: inherit; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; }
   button:disabled { background: #94a3b8; cursor: default; }
   .card { background: #fff; border: 1px solid #e5e5e5; border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; }
@@ -24,6 +24,7 @@
   <button data-task="cls">분류 (llm_cls)</button>
   <button data-task="scoring">완성도 점수 (llm_scoring)</button>
   <button data-task="extract">정보 추출 (llm_extract)</button>
+  <button data-task="answer">답변 생성 (llm_answer)</button>
 </div>
 <div id="results"></div>
 

@@ -5,12 +5,13 @@
 import random
 from pathlib import Path
 
-import anthropic
 from llm_config import get_client
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel
 
+import issue_store
+import llm_answer
 import llm_cls
 import llm_extract
 import llm_scoring
@@ -21,11 +22,13 @@ from eval_api import router as eval_router  # 평가 결과 화면과 API
 app = FastAPI()
 app.include_router(eval_router)
 client = get_client()
+issue_store.init_db()  # 알려진 이슈(더미 데이터)와 문의 이력 DB 준비
 
 TASKS = {
     "cls": (llm_cls.classify, llm_cls.SAMPLE_INQUIRIES),
     "scoring": (llm_scoring.score, llm_scoring.SAMPLE_INQUIRIES),
     "extract": (llm_extract.extract, llm_extract.SAMPLE_INQUIRIES),
+    "answer": (llm_answer.answer, llm_answer.SAMPLE_INQUIRIES),  # 알려진 이슈 검색 + 답변 생성
 }
 
 
@@ -36,6 +39,18 @@ class TaskRequest(BaseModel):
 @app.get("/")
 def index() -> FileResponse:
     return FileResponse(Path(__file__).parent / "index.html")
+
+
+@app.get("/api/issues")
+def issues() -> dict:
+    """알려진 이슈 목록(더미 데이터)."""
+    return {"issues": issue_store.list_issues()}
+
+
+@app.get("/api/history")
+def history() -> dict:
+    """받은 문의와 생성한 답변 이력."""
+    return {"history": issue_store.list_history()}
 
 
 @app.post("/api/{task}")
