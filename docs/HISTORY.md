@@ -1,5 +1,16 @@
 # HISTORY (newest first, append at the top, never import with @)
 
+## 2026-11-26 (per-document recipe comparison)
+- Done: replaced the mixed literature candidates with one case per document (`eval/candidates.py`, mode `python -m eval.runner sources`): 13 cases from 9 documents (classify 7, score 3, extract 3), all evaluated on all 200 golden items; table in `results/vscode/lit/csv/sources_comparison.csv`. Added XML-tag prompt style (M=2) for the Anthropic recipe; effort support remains in code but the effort variants were not run.
+- Results (200 items, 0 errors in every case): classify 0.865-0.895 accuracy, all cases indistinguishable from the shortest prompt (0.890); score checklist (2606.08625) QWK 0.849 and Anthropic recipe 0.807 vs shortest 0.463 (paired diff +0.35 to +0.40, CI excludes 0); extract Anthropic 0.755 and 2510.19334 0.760 vs shortest 0.605 (+0.15, CI excludes 0).
+- Next: see docs/STATE.md.
+
+## 2026-11-26 (literature-candidate evaluation)
+- Done: instead of the full 2^7 grid, evaluated 17 literature-based candidates (classify 6, score 5, extract 6; `eval/candidates.py`, `--set lit`) on the 60-item screening set, top 3 per task on the 140-item holdout, results in `results/vscode/lit/`. Then added 7 candidates (effort low/high variants, classify with P=1) from Anthropic Haiku 5.5 docs and NLBSE papers; code supports `effort` in specs and config; those 7 are NOT run yet.
+- Results (screening 60 / holdout 140, 0 errors everywhere, so no reasoning_extraction refusals seen): classify best holdout accuracy 0.886 (R1 F1), all three finalists indistinguishable (CI about 0.81-0.94), cheapest R0 F1 selected; score checklist (D=1) clearly beats holistic (QWK 0.88 vs 0.83 on screening), selected R1 D1 without few-shot; extract rubric + few-shot + abstain rule lifts accuracy from 0.62 (no-technique control) to about 0.80, C=1 led the screening (0.85) but fell to 0.78 on holdout, P=1 (two calls) was worse and about 2x cost; selected R1 F1 A1.
+- Decisions: `select` was run without `--apply`, so config/selected.json is still provisional.
+- Next: run the 7 added candidates, then decide how to apply selection; see docs/STATE.md.
+
 ## 2026-11-26 (refactor to the VS Code project)
 - Done: created `archive/bugzilla` + worktree; on `refactor/vscode` moved data/results/tools into the new layout and deleted Bugzilla-only code. Wrote llm_config call params + `client.call`, service/ (prompts for all 7 techniques, tasks, context, tools, agent loop, pipeline with separate/merged/gated, store, FastAPI app), eval/ (data, metrics, runner), config/selected.json, harness (.claude hook, 2 skills, 2 subagents), README/GUIDE/PLAN/CLAUDE.md updates.
 - Decisions: headless `claude -p` has no temperature and no native multi-turn tool use, so function calling is a JSON-schema action loop run by code; classification now uses structured output; evaluation is still last and was not run.
