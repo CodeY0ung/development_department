@@ -13,5 +13,10 @@ def load() -> dict:
 
 def spec_for(task: str, cfg: dict | None = None) -> TaskSpec:
     cfg = cfg or load()
-    f = cfg["tasks"][task]
-    return make_merged_spec(f) if task == "merged" else make_spec(task, f)
+    f = dict(cfg["tasks"][task])
+    effort = f.pop("effort", None)
+    if task == "merged":
+        spec = make_merged_spec(f)
+        spec.effort = effort
+        return spec
+    return make_spec(task, f, effort)

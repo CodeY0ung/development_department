@@ -32,9 +32,27 @@ def plain(md: str) -> str:
     return "\n".join(out)
 
 
+def to_xml(md: str) -> str:
+    """마크다운 제목(#, ##)을 XML 태그 구역으로 바꾼다(Anthropic 문서 권장: 일관된 설명형 태그). ### 이하는 그대로 둔다."""
+    out, open_tag = [], None
+    for line in md.splitlines():
+        m = re.match(r"^(#{1,2})\s+(.*\S)\s*$", line)
+        if m:
+            if open_tag:
+                out.append(f"</{open_tag}>\n")
+            open_tag = re.sub(r"[^0-9A-Za-z가-힣]+", "_", m.group(2)).strip("_")
+            out.append(f"<{open_tag}>")
+        else:
+            out.append(line)
+    if open_tag:
+        out.append(f"</{open_tag}>")
+    return "\n".join(out)
+
+
 def build(parts, md):
+    """md: 0 = 마크다운 기호 없는 평문, 1 = 마크다운, 2 = XML 태그 구역."""
     text = "\n\n".join(p for p in parts if p)
-    return text if md else plain(text)
+    return to_xml(text) if md == 2 else (text if md else plain(text))
 
 
 @dataclass
@@ -46,10 +64,12 @@ class TaskSpec:
     stage1_system: str | None = None  # P=1일 때 1단계(분석) 시스템 프롬프트
     stage1_schema: dict | None = None
     meta: dict = field(default_factory=dict)
+    effort: str | None = None        # 추론 강도(low|medium|high). None이면 모델 기본값. Haiku 5.5는 thinking이 기본 켜져 있고 effort가 주 조절 수단이다.
 
     @property
     def cid(self) -> str:
-        return "".join(f"{k}{self.factors[k]}" for k in FACTORS)
+        base = "".join(f"{k}{self.factors[k]}" for k in FACTORS)
+        return base + (f"E{self.effort}" if self.effort else "")
 
 
 def _obj(props, required=None):
@@ -364,7 +384,7 @@ def _stage1_system(task, f):
     return build([role, body, "## 출력 형식\n\n- submit 도구를 정확히 한 번 호출한다."], f["M"])
 
 
-def make_spec(task: str, f: dict) -> TaskSpec:
+def make_spec(task: str, f: dict, effort: str | None = None) -> TaskSpec:
     d_main = bool(f["D"] and not f["P"])
     if task == "classify":
         parts = [CLS_ROLE, CLS_RUBRIC if f["R"] else CLS_LABEL_SIMPLE]
@@ -413,7 +433,7 @@ def make_spec(task: str, f: dict) -> TaskSpec:
             parts.append(CHAIN_NOTE)
         parts.append(EX_OUT)
         schema = extract_schema(f, d_main)
-    spec = TaskSpec(task=task, factors=dict(f), system=build(parts, f["M"]), schema=schema)
+    spec = TaskSpec(task=task, factors=dict(f), system=build(parts, f["M"]), schema=schema, effort=effort)
     if f["P"]:
         spec.stage1_system = _stage1_system(task, f)
         spec.stage1_schema = stage1_schema(task, f)

@@ -5,6 +5,8 @@ P=1이면 호출이 2번이다: 1단계 분석(stage1) -> 그 결과를 유저 �
 """
 from dataclasses import dataclass, field
 
+from dataclasses import replace
+
 from llm_config import LLMResult, get_client, params_for
 from service import context
 from service.prompts import ITEMS, TaskSpec, render_analysis
@@ -39,10 +41,11 @@ def _call_main(client, spec: TaskSpec, issue_text: str, task_key: str):
     results, analysis = [], None
     if spec.factors["P"] and spec.stage1_system:
         r1 = client.call(spec.stage1_system, context.render_user(issue_text, reminder="위 이슈를 분석해 submit 도구로 제출하라."),
-                         schema=spec.stage1_schema, task="analyze")
+                         schema=spec.stage1_schema, task="analyze", params=replace(params_for("analyze"), effort=spec.effort))
         results.append(r1)
         analysis = render_analysis(r1.data)
-    r = client.call(spec.system, context.render_user(issue_text, analysis=analysis), schema=spec.schema, task=task_key)
+    r = client.call(spec.system, context.render_user(issue_text, analysis=analysis), schema=spec.schema, task=task_key,
+                    params=replace(params_for(task_key), effort=spec.effort))
     results.append(r)
     return results, r.data
 

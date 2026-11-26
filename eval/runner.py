@@ -1,6 +1,7 @@
 """기법 조합 평가 실행기 (스크리닝 60건 -> 상위 5개 -> 홀드아웃 140건 -> 선정).
 
-실행: EVAL_WORKERS=32 python -m eval.runner <screen|confirm|select|all|compose|cache_probe|smoke>
+실행: EVAL_WORKERS=32 python -m eval.runner <screen|confirm|select|all|compose|cache_probe|smoke|sources>
+  sources    문서별 추천 케이스(eval/candidates.py)를 골든셋 200건 전체에서 평가해 문서별 비교표(sources_comparison.csv)를 만든다. 응답은 results/vscode/lit/에 저장.
   screen       과제별 128개 조합(총 384개)을 스크리닝 60건으로 평가하고 상위 5개를 finalists.json에 저장
   confirm      상위 5개를 나머지 140건(홀드아웃)에서 확인(신뢰구간 포함)
   select       홀드아웃에서 가장 좋은 조합과 짝지은 비교로 구분이 안 되는 것 중 가장 싼 조합을 과제별로 선정(--apply면 config/selected.json 갱신)
@@ -32,6 +33,12 @@ from service.tasks import run_task  # noqa: E402
 
 TOP_N = 5
 TASKS = P.TASKS
+
+
+def specs_for(task):
+    return P.all_specs(task)
+
+
 OUT = Path(os.environ.get("EVAL_OUT") or D.RESULTS / "v1")
 CSV = OUT / "csv"
 WORKERS = int(os.environ.get("EVAL_WORKERS", "32"))
@@ -130,7 +137,7 @@ def factor_effects(sums, primary):
 
 def screen(items, S, client, task_filter=None, spec_filter=None):
     for task in task_filter or TASKS:
-        specs = spec_filter(P.all_specs(task)) if spec_filter else P.all_specs(task)
+        specs = spec_filter(specs_for(task)) if spec_filter else specs_for(task)
         print(f"[{task}] 조합 {len(specs)}개 스크리닝({len(S)}건)", flush=True)
         for n, spec in enumerate(specs, 1):
             ensure(spec, S, items, client)
@@ -143,7 +150,7 @@ def analyze_screen(items, S, task_filter=None):
     for task in task_filter or TASKS:
         primary = M.PRIMARY[task]
         sums = []
-        for spec in P.all_specs(task):
+        for spec in specs_for(task):
             st = load_store(task, spec.cid)
             rows = [st[i] for i in S if i in st]
             if len(rows) == len(S):
@@ -164,8 +171,9 @@ def analyze_screen(items, S, task_filter=None):
 
 
 def _spec_from_cid(task, cid):
-    f = {k: int(v) for k, v in re.findall(r"([A-Z])(\d)", cid)}
-    return P.make_spec(task, f)
+    m = re.search(r"E(low|medium|high)$", cid)
+    f = {k: int(v) for k, v in re.findall(r"([A-Z])(\d)", cid[:m.start()] if m else cid)}
+    return P.make_spec(task, f, m.group(1) if m else None)
 
 
 def boot_ci(vals, n=1000, seed=7):
@@ -232,7 +240,10 @@ def select(items, S, apply=False):
         cfg_path = ROOT / "config" / "selected.json"
         cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
         for task, c in chosen.items():
-            cfg["tasks"][task] = {k: int(v) for k, v in re.findall(r"([A-Z])(\d)", c["config_id"])}
+            m = re.search(r"E(low|medium|high)$", c["config_id"])
+            cfg["tasks"][task] = {k: int(v) for k, v in re.findall(r"([A-Z])(\d)", c["config_id"][:m.start()] if m else c["config_id"])}
+            if m:
+                cfg["tasks"][task]["effort"] = m.group(1)
         cfg["version"] = "selected-from-eval"
         cfg["note"] = "평가로 선정한 조합(results/vscode/v1/selected.json). merged는 평가 대상이 아니라 기본값 그대로다."
         cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -286,6 +297,45 @@ def cache_probe(items, client):
     return rows
 
 
+def sources(items, client):
+    """문서별 추천 케이스(eval/candidates.py)를 골든셋 200건 전체에서 평가해 문서별 비교표를 만든다.
+
+    선정이 아니라 비교이므로 스크리닝/홀드아웃을 나누지 않는다. 같은 조합이 여러 문서에 나오면 한 번만 돌리고 결과를 공유한다.
+    각 케이스는 같은 과제의 가장 짧은 프롬프트(2609.22249 케이스)와 짝지어 비교한 차이 구간도 낸다.
+    """
+    from eval.candidates import RECIPES, SOURCES, recipe_cases
+    idx = list(range(len(items)))
+    cache, table = {}, []
+    for task in TASKS:
+        primary = M.PRIMARY[task]
+        cases = recipe_cases(task)
+        for src, case in cases:
+            spec = P.make_spec(task, case["factors"])
+            key = (task, spec.cid)
+            if key not in cache:
+                print(f"[{task}] {spec.cid} ({src}) {len(idx)}건", flush=True)
+                cache[key] = (spec, ensure(spec, idx, items, client))
+        lean_spec, lean_rows = cache[(task, P.make_spec(task, RECIPES["2609.22249"][task]["factors"]).cid)]
+        lean_vec = [M.item_correct(task, r, items[r["idx"]][1]) for r in lean_rows]
+        for src, case in cases:
+            spec, rows = cache[(task, P.make_spec(task, case["factors"]).cid)]
+            vec = [M.item_correct(task, r, items[r["idx"]][1]) for r in rows]
+            real = [r for r in rows if not items[r["idx"]][1]["synthetic"]]
+            full, real_s = summarize(spec, rows, items), summarize(spec, real, items)
+            lo, hi = boot_ci(vec)
+            dlo, dhi = paired_diff_ci(vec, lean_vec) if vec is not lean_vec else (0.0, 0.0)
+            table.append({
+                "task": task, "source": src, "config_id": spec.cid, "note": case["note"],
+                "n": len(rows), "primary_metric": primary, "primary_all": full[primary], "primary_real_only": real_s[primary],
+                "item_acc": statistics.mean(vec), "item_acc_ci_lo": lo, "item_acc_ci_hi": hi,
+                "diff_vs_lean": statistics.mean(vec) - statistics.mean(lean_vec), "diff_vs_lean_ci_lo": dlo, "diff_vs_lean_ci_hi": dhi,
+                "cost_idx": full["cost_idx"], "calls": full["calls"], "errors": full["errors"],
+                "macro_f1": full.get("macro_f1", ""), "acc_symptom": full.get("acc_symptom", ""), "exact": full.get("exact", ""), "mae": full.get("mae", "")})
+    write_csv(CSV / "sources_comparison.csv", table)
+    print("저장: sources_comparison.csv", flush=True)
+    return table
+
+
 def smoke(items, client):
     """배선 확인: 과제별 조합 2개(가장 단순 / 모든 기법 켬) x 4건."""
     S = list(range(4))
@@ -299,6 +349,9 @@ def smoke(items, client):
 
 def main(mode, apply=False):
     global OUT, CSV
+    if mode == "sources":
+        OUT = D.RESULTS / "lit"  # 문서별 케이스는 이미 저장된 응답(results/vscode/lit)을 이어서 쓴다
+        CSV = OUT / "csv"
     if mode == "smoke":
         OUT = D.RESULTS / "_smoke"
         CSV = OUT / "csv"
@@ -319,8 +372,11 @@ def main(mode, apply=False):
         cache_probe(items, client)
     if mode == "smoke":
         smoke(items, client)
+    if mode == "sources":
+        sources(items, client)
 
 
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    main(args[0] if args else "all", apply="--apply" in sys.argv)
+    MODES = ("screen", "confirm", "select", "all", "compose", "cache_probe", "smoke", "sources")
+    mode = next((a for a in sys.argv[1:] if a in MODES), "all")
+    main(mode, apply="--apply" in sys.argv)
