@@ -150,6 +150,9 @@
 - 미정: 항목 세부 정의, 기능 요청 점수 구간, 애매할 때의 방향.
 - 구현 필요: `context.clean`이 이미지를 지우므로 첨부 표시를 남겨야 한다.
 
+## 데이터 만들기와 규칙 확정 (2026-11-27)
+임시 규칙 3개를 확정했다(보안은 조건 포함, 기능 요청은 원하는 동작 필수). 검증셋 100건(합성)과 평가셋 초안 100건(실제)을 만들었다. 방법, 분포, 한계는 `data/vscode/v2/README.md`. 과제별 기준 문서: 분류 https://claude.ai/artifact/KLhYHnBnUfK9EoQN3hdj7e , 추출 https://claude.ai/artifact/8hUCvPhmtUKgk5ERbrcULX , 점수 https://claude.ai/artifact/RNaSi9yMZxb2rVJqiGoYCH
+
 ## 통합 확인 (분류·증상·점수, 10건, 2026-11-27)
 자료와 비교 코드: `results/vscode/design/combined_v1/`. GitHub 라벨 묶음으로 뽑은 새 10건(전체 비율 아님). 사람은 번역(원문 펼침 0건), Haiku 2는 영어 원문. 임시 규칙 3개 적용.
 

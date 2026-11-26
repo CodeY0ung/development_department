@@ -15,6 +15,10 @@
 - 원본 정답 파일(`golden_g1.jsonl`, `labels_g1.jsonl`)은 고치지 않는다. 정답 수정은 새 수정 파일 층으로 쌓고, 정답 버전이 다른 결과는 비교하지 않는다.
 - 지금의 골든셋 200건은 검증셋이다. 이 수치를 처음 보는 데이터의 성능이라고 말하지 않는다(`docs/GUIDE.md` "데이터셋의 구분"). 골든셋 문장은 프롬프트에 복사하지 않는다.
 
+- **새 판정 기준(v2)의 정본**은 `results/vscode/design/`의 `classification_v2/`, `symptom_v4/`, `score_v2/` 지침이다. 라벨링에 쓴 지침 버전은 고치지 않고 새 버전을 만든다. 점수는 항목에서 코드로 계산한다. 위의 골든셋 200건 규칙은 예전 기준의 기록에 적용한다.
+- 새 기준의 데이터는 `data/vscode/v2/`(`README.md` 먼저 읽기). **프롬프트 개선은 검증셋(`validation.jsonl`)의 오답만 보고** 한다. 평가셋(`test_*`) 문장은 프롬프트에 쓰지 않고, 프롬프트를 고치는 동안 열어 보지 않는다. 평가셋 초안은 소유자 검수 전에는 정답이 아니다.
+- 글 작성과 정답 라벨에는 평가 대상 모델(Haiku)을 쓰지 않는다. 사람이 직접 라벨링하거나 검수하는 작업은 한글로 번역한 퀴즈(한 화면 한 문제, 보기는 모두 표시)로 만들고, 에이전트의 답은 사람이 답하기 전에 만들거나 보여 주지 않는다.
+
 ## 파일 구성
 
 - `llm_config.py`: 모델·호출 설정의 단일 출처. `CallParams`와 `TASK_PARAMS`(과제별 max_tokens, effort, timeout, 재시도), 헤드리스 클라이언트, `client.call(system, user, schema, task)`(시스템/유저 분리, JSON Schema 구조화 출력, 캐시 토큰 기록)
@@ -30,6 +34,7 @@
 - `eval/ladder.py`(버전별 평가, 주 평가 경로), `eval/report.py`(평가 보고서 HTML), `eval/data.py`(골든셋과 정답 버전), `eval/metrics.py`(지표); `eval/runner.py`·`eval/candidates.py`·`config/selected.json`은 이전의 조합 평가
 - `results/vscode/ladder/`(응답, 요약, `experiments.csv`, `reports/`), `results/vscode/audit/`(정답 검증 근거)
 - `data/vscode/`: pool(수집 풀), golden_g1(200건 원본), labels_g1(점수·추출 원본 정답), corrections_g2·g3(정답 수정). `tools/data_build/`: 수집·라벨링 도구. `tests/`: pytest
+- `tools/data_build/v2/`: 검증셋 설계·검사·보정과 평가셋 후보 수집·선별. 판정 기준 설계 자료와 퀴즈·비교 코드는 `results/vscode/design/`, 근거는 `docs/LABEL_REDESIGN.md`
 - 문서: `docs/GUIDE.md`(평가 규칙, 데이터셋 구분, 함정), `docs/PRACTICE_GUIDE.md`(실습 기법과 버전), `NOTES.md`(보류 실험·결정), `LEARNING_LOG.md`(몰랐던 점 기록). Bugzilla 이전 평가 기록은 `archive/bugzilla` 브랜치(수정하지 않음)
 
 ## Work state management

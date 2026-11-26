@@ -1,5 +1,15 @@
 # HISTORY (newest first, append at the top, never import with @)
 
+## 2026-11-27 (final rules, rules docs, validation and test data)
+- Done: owner approved the 3 rules; finalized guides; created three per-task rules artifacts. Validation 100: design sheet, 4 Sonnet writers, 2 blind Sonnet verifiers (type 99, tags 99, symptom 100; 기대 대 실제 47/64), adjudicated. Test: 387 real candidates (curl list + search API), 6 Sonnet labelers (all quotes verbatim), selected 100 (short 기타 6, 판단 불가 1). About 1.25M subagent tokens in 12 agents. Updated CLAUDE.md, GUIDE, SPEC, run-eval skill.
+- Decisions: Haiku is not used to write or label data. The main session did not read the test items.
+- Next: Korean review quiz; new eval code and v0 on validation.
+
+## 2026-11-27 (commit, hook fix, dataset plan)
+- Done: hook path uses $CLAUDE_PROJECT_DIR (tested from a subfolder); committed and pushed 6cd88f7.
+- Decisions: validation 100 (written by Claude) and test 100 (real, Claude drafts labels, owner reviews all, first 20 blind); proposed distribution accepted; owner asked for an explanation before confirming the 3 temporary rules.
+- Next: confirm rules, then build both sets; update eval code for the new criteria.
+
 ## 2026-11-27 (guides after the combined check)
 - Decisions: uncertain-blame data loss and observed-bug-with-questions are 결함; 화면이상 renamed 표시·안내이상; implied expected-vs-actual counts.
 - Done: classification_v2, symptom_v4, score_v2 guides; narrative doc updated.

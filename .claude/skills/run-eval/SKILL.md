@@ -5,6 +5,8 @@ description: Run a VS Code prompt version evaluation on the version ladder (eval
 
 # Run a ladder evaluation
 
+> **2026-11-27: the labelling criteria changed.** `eval/ladder.py`, the schemas, metrics and the `prompts/v0..v6` files are for the OLD criteria (200-item golden set). Before evaluating on `data/vscode/v2/`, new output schemas, per-label precision/recall metrics and a new v0 prompt are needed. Read `data/vscode/v2/README.md`. Improve prompts from validation errors only and never open the test set while editing prompts.
+
 The ladder replaced the full technique grid (docs/SPEC.md "Definition of done"). Rules and traps: `docs/GUIDE.md`.
 
 ## New version

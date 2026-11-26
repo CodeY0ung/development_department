@@ -1,0 +1,100 @@
+{"id": "V034", "type": "결함", "tags": [], "symptom": "비정상종료", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["기대 대 실제"], "why": "기대를 따로 적지 않았지만 작업 중 저절로 꺼진다는 문장으로 암묵적 충족"}
+{"id": "V100", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": true}, "unsure": [], "why": ""}
+{"id": "V079", "type": "결함", "tags": ["접근성"], "symptom": "작업실패", "items": {"환경": false, "재현 절차": false, "기대 대 실제": false, "근거 자료": false}, "unsure": ["기대 대 실제"], "why": "'복원할 수 없다'뿐이라 '안 된다만'으로 봄. 암묵적 충족으로 볼 여지 있음"}
+{"id": "V022", "type": "결함", "tags": [], "symptom": "멈춤", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["기대 대 실제"], "why": "로딩이 끝나야 한다는 암묵적 기대"}
+{"id": "V083", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V023", "type": "결함", "tags": [], "symptom": "성능저하", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["기대 대 실제"], "why": "입력을 따라와야 한다는 암묵적 기대"}
+{"id": "V062", "type": "결함", "tags": ["접근성"], "symptom": "표시·안내이상", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": ["유형"], "why": "새 안내 추가 요청으로 볼 여지가 있으나 감사 형식의 오동작 보고"}
+{"id": "V025", "type": "결함", "tags": ["접근성"], "symptom": "작업실패", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["태그", "기대 대 실제"], "why": "키보드 전용 사용자라고 밝혔으나 오류 자체는 입력 방식과 무관할 수 있음. 기대는 암묵적"}
+{"id": "V027", "type": "결함", "tags": ["보안"], "symptom": "다르게동작", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": ["증상"], "why": "허용 없는 스크립트 실행. 다르게동작과 기타 사이"}
+{"id": "V077", "type": "결함", "tags": [], "symptom": "표시·안내이상", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["기대 대 실제", "재현 절차"], "why": "'이상해 보인다'뿐이나 애매하면 충족. 확대 배율과 호버는 순서 절차로 보지 않음"}
+{"id": "V048", "type": "결함", "tags": ["보안"], "symptom": "표시·안내이상", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["증상", "재현 절차"], "why": "미리보기 문구 오류. 단계는 순서대로 적히지 않음"}
+{"id": "V052", "type": "결함", "tags": ["접근성"], "symptom": "표시·안내이상", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V015", "type": "결함", "tags": [], "symptom": "기타", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["유형"], "why": "사용자 영향 없는 중복 계산 지적. 개선 요청으로 볼 여지"}
+{"id": "V011", "type": "결함", "tags": ["보안"], "symptom": "데이터손실", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["기대 대 실제"], "why": "기대는 암묵적"}
+{"id": "V017", "type": "결함", "tags": [], "symptom": "다르게동작", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["재현 절차"], "why": "옵션 켜고 바꾸기가 한 문장 서술이라 절차로 보지 않음"}
+{"id": "V066", "type": "결함", "tags": [], "symptom": "비정상종료", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["재현 절차"], "why": "출력이 흐를 때라는 상황 설명만 있음"}
+{"id": "V043", "type": "결함", "tags": [], "symptom": "데이터손실", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V089", "type": "결함", "tags": [], "symptom": "기타", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["유형", "재현 절차", "근거 자료"], "why": "영향 없는 중복 실행. Process Explorer 관찰은 서술뿐"}
+{"id": "V067", "type": "결함", "tags": [], "symptom": "성능저하", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["기대 대 실제"], "why": "기대는 암묵적"}
+{"id": "V058", "type": "판단 불가", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V021", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V035", "type": "기능 요청", "tags": ["접근성"], "symptom": "없음", "items": {"원하는 동작": false, "이유·사용 상황": true, "예시·방식": false}, "unsure": ["이유·사용 상황", "원하는 동작"], "why": "원하는 동작은 막연함. 이유는 화면 낭독기 사용자라는 말뿐이라 애매하면 충족"}
+{"id": "V032", "type": "결함", "tags": ["접근성"], "symptom": "작업실패", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V064", "type": "결함", "tags": [], "symptom": "멈춤", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V057", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": true}, "unsure": ["예시·방식"], "why": "화면이나 설정 제안은 없고 사용 흐름만 있어 애매하면 충족"}
+{"id": "V046", "type": "결함", "tags": [], "symptom": "작업실패", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": ["증상"], "why": "제안이 안 나타남: 작업실패와 표시·안내이상 사이. 규칙 4 적용"}
+{"id": "V059", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V093", "type": "기능 요청", "tags": ["보안"], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": true}, "unsure": [], "why": ""}
+{"id": "V037", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": false}, "unsure": ["예시·방식"], "why": "원하는 동작 외에 별도 방식 제안은 없음"}
+{"id": "V072", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V044", "type": "판단 불가", "tags": [], "symptom": "없음", "items": {}, "unsure": ["유형"], "why": "터미널이라는 대상만 있고 증상이나 요청이 없음"}
+{"id": "V036", "type": "결함", "tags": [], "symptom": "성능저하", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["근거 자료"], "why": "git status 시간 비교는 서술로 봄"}
+{"id": "V076", "type": "결함", "tags": [], "symptom": "멈춤", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["재현 절차"], "why": "저장소를 열면이라는 흐름이 암시될 뿐 순서 절차 없음"}
+{"id": "V097", "type": "결함", "tags": ["접근성"], "symptom": "표시·안내이상", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["재현 절차"], "why": "호버에 포커스한 상황 설명만 있음"}
+{"id": "V018", "type": "기능 요청", "tags": ["접근성"], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": true}, "unsure": [], "why": ""}
+{"id": "V091", "type": "결함", "tags": [], "symptom": "데이터손실", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V098", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V029", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": ["유형"], "why": "오류 문구는 있으나 VS Code 탓이라는 말 없음"}
+{"id": "V073", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": false, "예시·방식": false}, "unsure": [], "why": ""}
+{"id": "V055", "type": "결함", "tags": [], "symptom": "비정상종료", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": ["근거 자료"], "why": "알림 문구를 풀어 쓴 것뿐이라 애매하면 충족"}
+{"id": "V086", "type": "판단 불가", "tags": [], "symptom": "없음", "items": {}, "unsure": ["유형"], "why": "테스트 영역만 언급, 무엇이 문제인지 없음"}
+{"id": "V009", "type": "판단 불가", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V056", "type": "결함", "tags": [], "symptom": "작업실패", "items": {"환경": true, "재현 절차": false, "기대 대 실제": false, "근거 자료": false}, "unsure": ["기대 대 실제"], "why": "'시작이 실패한다'뿐이라 '안 된다만'으로 봄"}
+{"id": "V005", "type": "결함", "tags": [], "symptom": "멈춤", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["재현 절차"], "why": "사이드바 드래그 한 동작만 있음"}
+{"id": "V065", "type": "결함", "tags": [], "symptom": "표시·안내이상", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V075", "type": "결함", "tags": [], "symptom": "멈춤", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["증상", "재현 절차"], "why": "탭 유실 여부는 언급 없음. 한 문장이라 절차로 보지 않음"}
+{"id": "V013", "type": "결함", "tags": ["접근성"], "symptom": "성능저하", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["태그", "유형"], "why": "접근성 보기의 지연. 사용자 제약은 직접 말하지 않음. 요청 말투지만 전에는 빨랐다는 보고"}
+{"id": "V010", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": false, "예시·방식": true}, "unsure": [], "why": ""}
+{"id": "V084", "type": "결함", "tags": ["보안"], "symptom": "데이터손실", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["재현 절차"], "why": "상태와 결과 서술뿐 순서 절차 아님"}
+{"id": "V020", "type": "결함", "tags": ["보안"], "symptom": "다르게동작", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": ["증상"], "why": "저장소 아이콘 적용과 코드 실행은 설정·기대와 다른 처리로 봄"}
+{"id": "V026", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": true}, "unsure": ["이유·사용 상황"], "why": "멀티 루트 상황과 원하는 결과만 있고 불편한 이유는 약함. 애매하면 충족 적용."}
+{"id": "V085", "type": "결함", "tags": ["보안"], "symptom": "다르게동작", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V082", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V094", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": true}, "unsure": [], "why": ""}
+{"id": "V002", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": false, "이유·사용 상황": true, "예시·방식": false}, "unsure": ["유형", "원하는 동작"], "why": "불편한 상황은 구체적이나 원하는 변경은 '더 낫게'뿐."}
+{"id": "V001", "type": "결함", "tags": [], "symptom": "기타", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V074", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V050", "type": "질문·도움", "tags": ["보안"], "symptom": "없음", "items": {}, "unsure": ["태그"], "why": "본인 실수로 비밀번호가 공개 저장소에 노출된 도움 요청. 비밀 정보 노출이라 보안을 붙임."}
+{"id": "V045", "type": "결함", "tags": ["접근성"], "symptom": "작업실패", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V080", "type": "결함", "tags": [], "symptom": "성능저하", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V003", "type": "결함", "tags": [], "symptom": "멈춤", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V039", "type": "판단 불가", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V049", "type": "결함", "tags": ["접근성"], "symptom": "작업실패", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V033", "type": "결함", "tags": [], "symptom": "성능저하", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V095", "type": "결함", "tags": [], "symptom": "다르게동작", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": ["재현 절차"], "why": "키 지정 후 누르는 흐름이 순서 목록 없이 서술됨. 애매하면 충족."}
+{"id": "V070", "type": "결함", "tags": [], "symptom": "기타", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": ["기대 대 실제"], "why": "기대 동작을 따로 적지 않았고 중복 조회라는 점에서 암묵적으로 판단."}
+{"id": "V060", "type": "결함", "tags": [], "symptom": "표시·안내이상", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V099", "type": "결함", "tags": [], "symptom": "성능저하", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V092", "type": "기능 요청", "tags": ["보안"], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": false, "예시·방식": true}, "unsure": ["이유·사용 상황", "태그"], "why": "필요한 이유를 직접 적지 않음. 보안은 현재 허용 동작에서 허용 없는 접근·실행이 가능하다는 취지로 붙임."}
+{"id": "V030", "type": "결함", "tags": [], "symptom": "데이터손실", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V088", "type": "결함", "tags": [], "symptom": "멈춤", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["재현 절차"], "why": "마이크 버튼을 누르는 행동 하나만 암시됨. 음성 입력은 글이 접근성 문제로 말하지 않아 태그 없음."}
+{"id": "V061", "type": "결함", "tags": [], "symptom": "기타", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V014", "type": "결함", "tags": [], "symptom": "비정상종료", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V004", "type": "질문·도움", "tags": ["접근성"], "symptom": "없음", "items": {}, "unsure": ["태그"], "why": "문제 보고가 아닌 키보드 전용 사용법 질문이나 보조 제약이 명시됨."}
+{"id": "V087", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": true}, "unsure": [], "why": ""}
+{"id": "V063", "type": "기능 요청", "tags": ["접근성"], "symptom": "없음", "items": {"원하는 동작": false, "이유·사용 상황": true, "예시·방식": true}, "unsure": ["원하는 동작", "예시·방식"], "why": "원하는 동작은 '더 낫게' 수준이고 예시는 다른 도구 사례."}
+{"id": "V024", "type": "결함", "tags": ["접근성"], "symptom": "표시·안내이상", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V041", "type": "결함", "tags": [], "symptom": "데이터손실", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["재현 절차"], "why": "확장 하나 설치라는 행동 하나로 보아 미충족."}
+{"id": "V068", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": true}, "unsure": ["예시·방식"], "why": "활성 편집기 기준 순위 방식 서술을 제안 방식으로 인정."}
+{"id": "V081", "type": "결함", "tags": [], "symptom": "다르게동작", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V053", "type": "결함", "tags": [], "symptom": "비정상종료", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V040", "type": "판단 불가", "tags": ["접근성"], "symptom": "없음", "items": {}, "unsure": ["유형"], "why": "무엇이 안 되는지도 원하는 것도 없음. 대상 패널은 있어 기능 요청으로 볼 여지."}
+{"id": "V019", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": true, "예시·방식": true}, "unsure": [], "why": ""}
+{"id": "V038", "type": "결함", "tags": [], "symptom": "기타", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["재현 절차"], "why": "타이핑 중 CPU 프로파일을 봤다는 서술뿐이라 두 단계로 보지 않음."}
+{"id": "V006", "type": "결함", "tags": [], "symptom": "기타", "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V096", "type": "결함", "tags": [], "symptom": "데이터손실", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V078", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V016", "type": "결함", "tags": [], "symptom": "성능저하", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["기대 대 실제"], "why": "'lately'로 전에는 빨랐다는 암시만 있음."}
+{"id": "V090", "type": "질문·도움", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V071", "type": "결함", "tags": [], "symptom": "다르게동작", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": ["기대 대 실제"], "why": "기대 폴더를 따로 적지 않았으나 선택 항목과 cwd로 분명함."}
+{"id": "V031", "type": "결함", "tags": ["보안"], "symptom": "데이터손실", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V054", "type": "결함", "tags": [], "symptom": "작업실패", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V012", "type": "결함", "tags": [], "symptom": "다르게동작", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": ["재현 절차", "근거 자료"], "why": "설정값과 받아쓰기 행동이 서술형. 설정값 언급만 있고 코드·로그·첨부는 없음."}
+{"id": "V028", "type": "결함", "tags": [], "symptom": "비정상종료", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V008", "type": "판단 불가", "tags": [], "symptom": "없음", "items": {}, "unsure": [], "why": ""}
+{"id": "V047", "type": "결함", "tags": [], "symptom": "비정상종료", "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["재현 절차"], "why": "'로그인 중'이라는 행동만 있음."}
+{"id": "V069", "type": "결함", "tags": [], "symptom": "기타", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
+{"id": "V007", "type": "기능 요청", "tags": [], "symptom": "없음", "items": {"원하는 동작": true, "이유·사용 상황": false, "예시·방식": false}, "unsure": [], "why": ""}
+{"id": "V051", "type": "결함", "tags": [], "symptom": "멈춤", "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "why": ""}
+{"id": "V042", "type": "결함", "tags": [], "symptom": "비정상종료", "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "why": ""}
