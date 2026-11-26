@@ -1,0 +1,3406 @@
+{
+ "task": "score",
+ "config_id": "R1F0D1P0C0A0M1Vev",
+ "rows": [
+  {
+   "idx": 0,
+   "id": 286984,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2496,
+   "out_tok": 364,
+   "cache_read_tok": 1716,
+   "latency": 10.909458875656128,
+   "calls": 1
+  },
+  {
+   "idx": 1,
+   "id": 339366,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2664,
+   "out_tok": 588,
+   "cache_read_tok": 1716,
+   "latency": 10.74928092956543,
+   "calls": 1
+  },
+  {
+   "idx": 2,
+   "id": 348172,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3180,
+   "out_tok": 961,
+   "cache_read_tok": 1716,
+   "latency": 13.520736694335938,
+   "calls": 1
+  },
+  {
+   "idx": 3,
+   "id": 348872,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2688,
+   "out_tok": 366,
+   "cache_read_tok": 1716,
+   "latency": 12.102279901504517,
+   "calls": 1
+  },
+  {
+   "idx": 4,
+   "id": 346983,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2506,
+   "out_tok": 340,
+   "cache_read_tok": 1716,
+   "latency": 8.492235660552979,
+   "calls": 1
+  },
+  {
+   "idx": 5,
+   "id": 308322,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2706,
+   "out_tok": 477,
+   "cache_read_tok": 1716,
+   "latency": 11.247187376022339,
+   "calls": 1
+  },
+  {
+   "idx": 6,
+   "id": 307700,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5507,
+   "out_tok": 700,
+   "cache_read_tok": 4232,
+   "latency": 14.044233083724976,
+   "calls": 1
+  },
+  {
+   "idx": 7,
+   "id": 263525,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2781,
+   "out_tok": 838,
+   "cache_read_tok": 1716,
+   "latency": 10.05808424949646,
+   "calls": 1
+  },
+  {
+   "idx": 8,
+   "id": 347813,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 6272,
+   "out_tok": 941,
+   "cache_read_tok": 0,
+   "latency": 13.990412473678589,
+   "calls": 1
+  },
+  {
+   "idx": 9,
+   "id": 321901,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 2855,
+   "out_tok": 857,
+   "cache_read_tok": 1716,
+   "latency": 12.079176902770996,
+   "calls": 1
+  },
+  {
+   "idx": 10,
+   "id": 298153,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3098,
+   "out_tok": 918,
+   "cache_read_tok": 2244,
+   "latency": 14.489455461502075,
+   "calls": 1
+  },
+  {
+   "idx": 11,
+   "id": 288581,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2566,
+   "out_tok": 371,
+   "cache_read_tok": 1716,
+   "latency": 11.112316370010376,
+   "calls": 1
+  },
+  {
+   "idx": 12,
+   "id": 342121,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2893,
+   "out_tok": 1060,
+   "cache_read_tok": 1716,
+   "latency": 14.510847806930542,
+   "calls": 1
+  },
+  {
+   "idx": 13,
+   "id": 342894,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2831,
+   "out_tok": 1465,
+   "cache_read_tok": 1716,
+   "latency": 16.08958148956299,
+   "calls": 1
+  },
+  {
+   "idx": 14,
+   "id": 348809,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3880,
+   "out_tok": 1059,
+   "cache_read_tok": 1716,
+   "latency": 15.434913158416748,
+   "calls": 1
+  },
+  {
+   "idx": 15,
+   "id": 318860,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5076,
+   "out_tok": 464,
+   "cache_read_tok": 4232,
+   "latency": 12.179432392120361,
+   "calls": 1
+  },
+  {
+   "idx": 16,
+   "id": 301568,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2864,
+   "out_tok": 620,
+   "cache_read_tok": 1716,
+   "latency": 10.711044788360596,
+   "calls": 1
+  },
+  {
+   "idx": 17,
+   "id": 318764,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 3808,
+   "out_tok": 1182,
+   "cache_read_tok": 1716,
+   "latency": 11.412532567977905,
+   "calls": 1
+  },
+  {
+   "idx": 18,
+   "id": 299859,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2490,
+   "out_tok": 623,
+   "cache_read_tok": 1716,
+   "latency": 8.384727239608765,
+   "calls": 1
+  },
+  {
+   "idx": 19,
+   "id": 307696,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 5092,
+   "out_tok": 957,
+   "cache_read_tok": 4232,
+   "latency": 10.6212899684906,
+   "calls": 1
+  },
+  {
+   "idx": 20,
+   "id": 347854,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2731,
+   "out_tok": 685,
+   "cache_read_tok": 1716,
+   "latency": 9.812727212905884,
+   "calls": 1
+  },
+  {
+   "idx": 21,
+   "id": 348197,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2491,
+   "out_tok": 340,
+   "cache_read_tok": 1716,
+   "latency": 8.098623991012573,
+   "calls": 1
+  },
+  {
+   "idx": 22,
+   "id": 341229,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2650,
+   "out_tok": 612,
+   "cache_read_tok": 1716,
+   "latency": 11.50130033493042,
+   "calls": 1
+  },
+  {
+   "idx": 23,
+   "id": 349503,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2623,
+   "out_tok": 598,
+   "cache_read_tok": 1716,
+   "latency": 10.036056756973267,
+   "calls": 1
+  },
+  {
+   "idx": 24,
+   "id": 323196,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2649,
+   "out_tok": 916,
+   "cache_read_tok": 1716,
+   "latency": 11.665186882019043,
+   "calls": 1
+  },
+  {
+   "idx": 25,
+   "id": 306257,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 3099,
+   "out_tok": 969,
+   "cache_read_tok": 1716,
+   "latency": 10.08443832397461,
+   "calls": 1
+  },
+  {
+   "idx": 26,
+   "id": 344565,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3188,
+   "out_tok": 1278,
+   "cache_read_tok": 1716,
+   "latency": 13.017184495925903,
+   "calls": 1
+  },
+  {
+   "idx": 27,
+   "id": 251109,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2570,
+   "out_tok": 837,
+   "cache_read_tok": 1716,
+   "latency": 11.925487518310547,
+   "calls": 1
+  },
+  {
+   "idx": 28,
+   "id": 348560,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2709,
+   "out_tok": 1234,
+   "cache_read_tok": 1716,
+   "latency": 12.041531801223755,
+   "calls": 1
+  },
+  {
+   "idx": 29,
+   "id": 348680,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2636,
+   "out_tok": 598,
+   "cache_read_tok": 1716,
+   "latency": 9.576552867889404,
+   "calls": 1
+  },
+  {
+   "idx": 30,
+   "id": 347421,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2680,
+   "out_tok": 707,
+   "cache_read_tok": 1716,
+   "latency": 9.90928602218628,
+   "calls": 1
+  },
+  {
+   "idx": 31,
+   "id": 349504,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2663,
+   "out_tok": 847,
+   "cache_read_tok": 1716,
+   "latency": 9.407511711120605,
+   "calls": 1
+  },
+  {
+   "idx": 32,
+   "id": 334872,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2697,
+   "out_tok": 1319,
+   "cache_read_tok": 1716,
+   "latency": 10.862437725067139,
+   "calls": 1
+  },
+  {
+   "idx": 33,
+   "id": 349151,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3305,
+   "out_tok": 1471,
+   "cache_read_tok": 1716,
+   "latency": 11.319413661956787,
+   "calls": 1
+  },
+  {
+   "idx": 34,
+   "id": 280829,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2739,
+   "out_tok": 829,
+   "cache_read_tok": 1716,
+   "latency": 8.475486993789673,
+   "calls": 1
+  },
+  {
+   "idx": 35,
+   "id": 333424,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2702,
+   "out_tok": 587,
+   "cache_read_tok": 1716,
+   "latency": 14.394832611083984,
+   "calls": 1
+  },
+  {
+   "idx": 36,
+   "id": 347067,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3023,
+   "out_tok": 773,
+   "cache_read_tok": 1716,
+   "latency": 8.272984504699707,
+   "calls": 1
+  },
+  {
+   "idx": 37,
+   "id": 341286,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5220,
+   "out_tok": 1035,
+   "cache_read_tok": 4232,
+   "latency": 12.490470170974731,
+   "calls": 1
+  },
+  {
+   "idx": 38,
+   "id": 347626,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3276,
+   "out_tok": 616,
+   "cache_read_tok": 1716,
+   "latency": 8.270251989364624,
+   "calls": 1
+  },
+  {
+   "idx": 39,
+   "id": 341260,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3468,
+   "out_tok": 704,
+   "cache_read_tok": 1716,
+   "latency": 8.9582200050354,
+   "calls": 1
+  },
+  {
+   "idx": 40,
+   "id": 339160,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2622,
+   "out_tok": 639,
+   "cache_read_tok": 1716,
+   "latency": 9.390963315963745,
+   "calls": 1
+  },
+  {
+   "idx": 41,
+   "id": 348293,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3125,
+   "out_tok": 681,
+   "cache_read_tok": 1716,
+   "latency": 9.269440412521362,
+   "calls": 1
+  },
+  {
+   "idx": 42,
+   "id": 348054,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2969,
+   "out_tok": 1071,
+   "cache_read_tok": 1716,
+   "latency": 12.029402017593384,
+   "calls": 1
+  },
+  {
+   "idx": 43,
+   "id": 348102,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 3271,
+   "out_tok": 2404,
+   "cache_read_tok": 1716,
+   "latency": 16.443902015686035,
+   "calls": 1
+  },
+  {
+   "idx": 44,
+   "id": 350129,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2870,
+   "out_tok": 1403,
+   "cache_read_tok": 1716,
+   "latency": 11.961083173751831,
+   "calls": 1
+  },
+  {
+   "idx": 45,
+   "id": 333879,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2574,
+   "out_tok": 365,
+   "cache_read_tok": 1716,
+   "latency": 11.377386808395386,
+   "calls": 1
+  },
+  {
+   "idx": 46,
+   "id": 344718,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 3615,
+   "out_tok": 1159,
+   "cache_read_tok": 1716,
+   "latency": 11.784946918487549,
+   "calls": 1
+  },
+  {
+   "idx": 47,
+   "id": 347324,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5233,
+   "out_tok": 1107,
+   "cache_read_tok": 4232,
+   "latency": 14.421535968780518,
+   "calls": 1
+  },
+  {
+   "idx": 48,
+   "id": 316996,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3459,
+   "out_tok": 665,
+   "cache_read_tok": 1716,
+   "latency": 10.80746865272522,
+   "calls": 1
+  },
+  {
+   "idx": 49,
+   "id": 325570,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2700,
+   "out_tok": 654,
+   "cache_read_tok": 1716,
+   "latency": 10.70592713356018,
+   "calls": 1
+  },
+  {
+   "idx": 50,
+   "id": 347661,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2707,
+   "out_tok": 729,
+   "cache_read_tok": 1716,
+   "latency": 16.91835594177246,
+   "calls": 1
+  },
+  {
+   "idx": 51,
+   "id": 306868,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 6882,
+   "out_tok": 807,
+   "cache_read_tok": 4232,
+   "latency": 12.186747550964355,
+   "calls": 1
+  },
+  {
+   "idx": 52,
+   "id": 347077,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2986,
+   "out_tok": 868,
+   "cache_read_tok": 1716,
+   "latency": 12.052676916122437,
+   "calls": 1
+  },
+  {
+   "idx": 53,
+   "id": 347794,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 6274,
+   "out_tok": 840,
+   "cache_read_tok": 4232,
+   "latency": 12.680115222930908,
+   "calls": 1
+  },
+  {
+   "idx": 54,
+   "id": 320220,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2670,
+   "out_tok": 1878,
+   "cache_read_tok": 1716,
+   "latency": 14.746703386306763,
+   "calls": 1
+  },
+  {
+   "idx": 55,
+   "id": 308327,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2688,
+   "out_tok": 696,
+   "cache_read_tok": 1716,
+   "latency": 9.73787260055542,
+   "calls": 1
+  },
+  {
+   "idx": 56,
+   "id": 307222,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2773,
+   "out_tok": 1310,
+   "cache_read_tok": 1716,
+   "latency": 11.994782209396362,
+   "calls": 1
+  },
+  {
+   "idx": 57,
+   "id": 344564,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3291,
+   "out_tok": 1106,
+   "cache_read_tok": 1716,
+   "latency": 11.629950284957886,
+   "calls": 1
+  },
+  {
+   "idx": 58,
+   "id": 320638,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2714,
+   "out_tok": 532,
+   "cache_read_tok": 1716,
+   "latency": 7.917094945907593,
+   "calls": 1
+  },
+  {
+   "idx": 59,
+   "id": 347104,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2513,
+   "out_tok": 514,
+   "cache_read_tok": 1716,
+   "latency": 8.755208253860474,
+   "calls": 1
+  },
+  {
+   "idx": 60,
+   "id": 315340,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2677,
+   "out_tok": 495,
+   "cache_read_tok": 1716,
+   "latency": 8.98023009300232,
+   "calls": 1
+  },
+  {
+   "idx": 61,
+   "id": 347415,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2701,
+   "out_tok": 625,
+   "cache_read_tok": 1716,
+   "latency": 8.77140736579895,
+   "calls": 1
+  },
+  {
+   "idx": 62,
+   "id": 343622,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2900,
+   "out_tok": 940,
+   "cache_read_tok": 1716,
+   "latency": 13.235114812850952,
+   "calls": 1
+  },
+  {
+   "idx": 63,
+   "id": 347026,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2988,
+   "out_tok": 609,
+   "cache_read_tok": 1716,
+   "latency": 8.793770790100098,
+   "calls": 1
+  },
+  {
+   "idx": 64,
+   "id": 314777,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 3273,
+   "out_tok": 1715,
+   "cache_read_tok": 1716,
+   "latency": 17.095847368240356,
+   "calls": 1
+  },
+  {
+   "idx": 65,
+   "id": 336483,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2702,
+   "out_tok": 764,
+   "cache_read_tok": 1716,
+   "latency": 9.66208791732788,
+   "calls": 1
+  },
+  {
+   "idx": 66,
+   "id": 348873,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2657,
+   "out_tok": 443,
+   "cache_read_tok": 1716,
+   "latency": 9.77632451057434,
+   "calls": 1
+  },
+  {
+   "idx": 67,
+   "id": 320637,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2758,
+   "out_tok": 845,
+   "cache_read_tok": 1716,
+   "latency": 10.650538206100464,
+   "calls": 1
+  },
+  {
+   "idx": 68,
+   "id": 290284,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2525,
+   "out_tok": 543,
+   "cache_read_tok": 1716,
+   "latency": 10.356638431549072,
+   "calls": 1
+  },
+  {
+   "idx": 69,
+   "id": 341954,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3350,
+   "out_tok": 561,
+   "cache_read_tok": 1716,
+   "latency": 10.509105682373047,
+   "calls": 1
+  },
+  {
+   "idx": 70,
+   "id": 344567,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3154,
+   "out_tok": 1550,
+   "cache_read_tok": 1716,
+   "latency": 13.873061418533325,
+   "calls": 1
+  },
+  {
+   "idx": 71,
+   "id": 342152,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2536,
+   "out_tok": 868,
+   "cache_read_tok": 1716,
+   "latency": 10.976101875305176,
+   "calls": 1
+  },
+  {
+   "idx": 72,
+   "id": 321958,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 2981,
+   "out_tok": 601,
+   "cache_read_tok": 1716,
+   "latency": 10.146185159683228,
+   "calls": 1
+  },
+  {
+   "idx": 73,
+   "id": 346627,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3148,
+   "out_tok": 1108,
+   "cache_read_tok": 1716,
+   "latency": 11.527225255966187,
+   "calls": 1
+  },
+  {
+   "idx": 74,
+   "id": 298813,
+   "pred": 2,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2648,
+   "out_tok": 1173,
+   "cache_read_tok": 1716,
+   "latency": 12.232753992080688,
+   "calls": 1
+  },
+  {
+   "idx": 75,
+   "id": 295940,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3041,
+   "out_tok": 724,
+   "cache_read_tok": 1716,
+   "latency": 11.339017152786255,
+   "calls": 1
+  },
+  {
+   "idx": 76,
+   "id": 348533,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2606,
+   "out_tok": 414,
+   "cache_read_tok": 1716,
+   "latency": 10.184328079223633,
+   "calls": 1
+  },
+  {
+   "idx": 77,
+   "id": 347417,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2652,
+   "out_tok": 1186,
+   "cache_read_tok": 1716,
+   "latency": 12.913170576095581,
+   "calls": 1
+  },
+  {
+   "idx": 78,
+   "id": 347409,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2683,
+   "out_tok": 742,
+   "cache_read_tok": 1716,
+   "latency": 8.829638481140137,
+   "calls": 1
+  },
+  {
+   "idx": 79,
+   "id": 316997,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3358,
+   "out_tok": 1001,
+   "cache_read_tok": 1716,
+   "latency": 9.108947515487671,
+   "calls": 1
+  },
+  {
+   "idx": 80,
+   "id": 334979,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 3602,
+   "out_tok": 1440,
+   "cache_read_tok": 1716,
+   "latency": 10.96449089050293,
+   "calls": 1
+  },
+  {
+   "idx": 81,
+   "id": 296614,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2607,
+   "out_tok": 524,
+   "cache_read_tok": 1716,
+   "latency": 7.928165674209595,
+   "calls": 1
+  },
+  {
+   "idx": 82,
+   "id": 315941,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2593,
+   "out_tok": 478,
+   "cache_read_tok": 1716,
+   "latency": 9.451482772827148,
+   "calls": 1
+  },
+  {
+   "idx": 83,
+   "id": 341263,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2800,
+   "out_tok": 718,
+   "cache_read_tok": 1716,
+   "latency": 8.474868774414062,
+   "calls": 1
+  },
+  {
+   "idx": 84,
+   "id": 350275,
+   "pred": 2,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2722,
+   "out_tok": 976,
+   "cache_read_tok": 1716,
+   "latency": 9.792316198348999,
+   "calls": 1
+  },
+  {
+   "idx": 85,
+   "id": 348406,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2906,
+   "out_tok": 989,
+   "cache_read_tok": 1716,
+   "latency": 8.963399648666382,
+   "calls": 1
+  },
+  {
+   "idx": 86,
+   "id": 330157,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 2591,
+   "out_tok": 943,
+   "cache_read_tok": 1716,
+   "latency": 9.165566682815552,
+   "calls": 1
+  },
+  {
+   "idx": 87,
+   "id": 341262,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3376,
+   "out_tok": 835,
+   "cache_read_tok": 1716,
+   "latency": 9.537495613098145,
+   "calls": 1
+  },
+  {
+   "idx": 88,
+   "id": 335965,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2654,
+   "out_tok": 339,
+   "cache_read_tok": 1716,
+   "latency": 8.637259483337402,
+   "calls": 1
+  },
+  {
+   "idx": 89,
+   "id": 301882,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 3897,
+   "out_tok": 607,
+   "cache_read_tok": 1716,
+   "latency": 9.658130168914795,
+   "calls": 1
+  },
+  {
+   "idx": 90,
+   "id": 347660,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 3301,
+   "out_tok": 810,
+   "cache_read_tok": 1716,
+   "latency": 10.667105913162231,
+   "calls": 1
+  },
+  {
+   "idx": 91,
+   "id": 347073,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2914,
+   "out_tok": 775,
+   "cache_read_tok": 1716,
+   "latency": 11.821465492248535,
+   "calls": 1
+  },
+  {
+   "idx": 92,
+   "id": 347686,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2714,
+   "out_tok": 879,
+   "cache_read_tok": 1716,
+   "latency": 11.35107707977295,
+   "calls": 1
+  },
+  {
+   "idx": 93,
+   "id": 341220,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2600,
+   "out_tok": 371,
+   "cache_read_tok": 1716,
+   "latency": 10.821581363677979,
+   "calls": 1
+  },
+  {
+   "idx": 94,
+   "id": 343288,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2949,
+   "out_tok": 540,
+   "cache_read_tok": 1716,
+   "latency": 11.955253601074219,
+   "calls": 1
+  },
+  {
+   "idx": 95,
+   "id": 349838,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2671,
+   "out_tok": 549,
+   "cache_read_tok": 1716,
+   "latency": 11.548039197921753,
+   "calls": 1
+  },
+  {
+   "idx": 96,
+   "id": 349154,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 6015,
+   "out_tok": 819,
+   "cache_read_tok": 4232,
+   "latency": 15.694947242736816,
+   "calls": 1
+  },
+  {
+   "idx": 97,
+   "id": 347916,
+   "pred": 2,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2591,
+   "out_tok": 770,
+   "cache_read_tok": 1716,
+   "latency": 11.477153301239014,
+   "calls": 1
+  },
+  {
+   "idx": 98,
+   "id": 292707,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2966,
+   "out_tok": 655,
+   "cache_read_tok": 1716,
+   "latency": 13.033430576324463,
+   "calls": 1
+  },
+  {
+   "idx": 99,
+   "id": 344627,
+   "pred": 2,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2675,
+   "out_tok": 946,
+   "cache_read_tok": 1716,
+   "latency": 13.512035131454468,
+   "calls": 1
+  },
+  {
+   "idx": 100,
+   "id": 350336,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2785,
+   "out_tok": 394,
+   "cache_read_tok": 1716,
+   "latency": 10.826653003692627,
+   "calls": 1
+  },
+  {
+   "idx": 101,
+   "id": 338331,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2532,
+   "out_tok": 884,
+   "cache_read_tok": 1716,
+   "latency": 12.332425832748413,
+   "calls": 1
+  },
+  {
+   "idx": 102,
+   "id": 348864,
+   "pred": 2,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 2936,
+   "out_tok": 1150,
+   "cache_read_tok": 1716,
+   "latency": 12.764752626419067,
+   "calls": 1
+  },
+  {
+   "idx": 103,
+   "id": 348785,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3528,
+   "out_tok": 691,
+   "cache_read_tok": 1716,
+   "latency": 11.559290409088135,
+   "calls": 1
+  },
+  {
+   "idx": 104,
+   "id": 334881,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2684,
+   "out_tok": 754,
+   "cache_read_tok": 1716,
+   "latency": 12.209699392318726,
+   "calls": 1
+  },
+  {
+   "idx": 105,
+   "id": 327615,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3303,
+   "out_tok": 713,
+   "cache_read_tok": 1716,
+   "latency": 10.970464706420898,
+   "calls": 1
+  },
+  {
+   "idx": 106,
+   "id": 347420,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2712,
+   "out_tok": 641,
+   "cache_read_tok": 1716,
+   "latency": 10.90691351890564,
+   "calls": 1
+  },
+  {
+   "idx": 107,
+   "id": 308258,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2606,
+   "out_tok": 586,
+   "cache_read_tok": 1716,
+   "latency": 9.863511085510254,
+   "calls": 1
+  },
+  {
+   "idx": 108,
+   "id": 346971,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3454,
+   "out_tok": 1055,
+   "cache_read_tok": 1716,
+   "latency": 12.66557502746582,
+   "calls": 1
+  },
+  {
+   "idx": 109,
+   "id": 346976,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3830,
+   "out_tok": 1177,
+   "cache_read_tok": 1716,
+   "latency": 14.3713960647583,
+   "calls": 1
+  },
+  {
+   "idx": 110,
+   "id": 343273,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3032,
+   "out_tok": 400,
+   "cache_read_tok": 1716,
+   "latency": 9.60583209991455,
+   "calls": 1
+  },
+  {
+   "idx": 111,
+   "id": 293536,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2485,
+   "out_tok": 485,
+   "cache_read_tok": 1716,
+   "latency": 9.09054446220398,
+   "calls": 1
+  },
+  {
+   "idx": 112,
+   "id": 348271,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3431,
+   "out_tok": 798,
+   "cache_read_tok": 1716,
+   "latency": 9.497137784957886,
+   "calls": 1
+  },
+  {
+   "idx": 113,
+   "id": 283712,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 3600,
+   "out_tok": 986,
+   "cache_read_tok": 1716,
+   "latency": 9.550457954406738,
+   "calls": 1
+  },
+  {
+   "idx": 114,
+   "id": 344566,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2971,
+   "out_tok": 1085,
+   "cache_read_tok": 1716,
+   "latency": 10.097631216049194,
+   "calls": 1
+  },
+  {
+   "idx": 115,
+   "id": 350097,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5544,
+   "out_tok": 647,
+   "cache_read_tok": 4232,
+   "latency": 12.04428219795227,
+   "calls": 1
+  },
+  {
+   "idx": 116,
+   "id": 339657,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 3319,
+   "out_tok": 1697,
+   "cache_read_tok": 1716,
+   "latency": 12.50473928451538,
+   "calls": 1
+  },
+  {
+   "idx": 117,
+   "id": 321623,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2608,
+   "out_tok": 472,
+   "cache_read_tok": 1716,
+   "latency": 11.703063726425171,
+   "calls": 1
+  },
+  {
+   "idx": 118,
+   "id": 340915,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2849,
+   "out_tok": 748,
+   "cache_read_tok": 1716,
+   "latency": 10.37858271598816,
+   "calls": 1
+  },
+  {
+   "idx": 119,
+   "id": 286531,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5318,
+   "out_tok": 823,
+   "cache_read_tok": 4232,
+   "latency": 12.554559230804443,
+   "calls": 1
+  },
+  {
+   "idx": 120,
+   "id": 347414,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2648,
+   "out_tok": 1116,
+   "cache_read_tok": 1716,
+   "latency": 11.520520687103271,
+   "calls": 1
+  },
+  {
+   "idx": 121,
+   "id": 344559,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 3293,
+   "out_tok": 1575,
+   "cache_read_tok": 1716,
+   "latency": 14.698764085769653,
+   "calls": 1
+  },
+  {
+   "idx": 122,
+   "id": 267441,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2712,
+   "out_tok": 607,
+   "cache_read_tok": 1716,
+   "latency": 9.440856456756592,
+   "calls": 1
+  },
+  {
+   "idx": 123,
+   "id": 323715,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 2678,
+   "out_tok": 1309,
+   "cache_read_tok": 1716,
+   "latency": 12.047406673431396,
+   "calls": 1
+  },
+  {
+   "idx": 124,
+   "id": 342125,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2899,
+   "out_tok": 1048,
+   "cache_read_tok": 1716,
+   "latency": 12.038427114486694,
+   "calls": 1
+  },
+  {
+   "idx": 125,
+   "id": 323427,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2512,
+   "out_tok": 470,
+   "cache_read_tok": 1716,
+   "latency": 10.084102153778076,
+   "calls": 1
+  },
+  {
+   "idx": 126,
+   "id": 314796,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2960,
+   "out_tok": 896,
+   "cache_read_tok": 1716,
+   "latency": 10.873369693756104,
+   "calls": 1
+  },
+  {
+   "idx": 127,
+   "id": 305923,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3429,
+   "out_tok": 1338,
+   "cache_read_tok": 1716,
+   "latency": 12.875917196273804,
+   "calls": 1
+  },
+  {
+   "idx": 128,
+   "id": 268310,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2610,
+   "out_tok": 705,
+   "cache_read_tok": 1716,
+   "latency": 8.651938676834106,
+   "calls": 1
+  },
+  {
+   "idx": 129,
+   "id": 340668,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3270,
+   "out_tok": 1209,
+   "cache_read_tok": 1716,
+   "latency": 12.949672937393188,
+   "calls": 1
+  },
+  {
+   "idx": 130,
+   "id": 347674,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2545,
+   "out_tok": 531,
+   "cache_read_tok": 1716,
+   "latency": 8.545374393463135,
+   "calls": 1
+  },
+  {
+   "idx": 131,
+   "id": 309243,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2528,
+   "out_tok": 811,
+   "cache_read_tok": 1716,
+   "latency": 10.243555068969727,
+   "calls": 1
+  },
+  {
+   "idx": 132,
+   "id": 307649,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 2657,
+   "out_tok": 1083,
+   "cache_read_tok": 1716,
+   "latency": 13.293916463851929,
+   "calls": 1
+  },
+  {
+   "idx": 133,
+   "id": 338956,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 3145,
+   "out_tok": 1609,
+   "cache_read_tok": 1716,
+   "latency": 13.100857973098755,
+   "calls": 1
+  },
+  {
+   "idx": 134,
+   "id": 348169,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2588,
+   "out_tok": 424,
+   "cache_read_tok": 1716,
+   "latency": 9.676329612731934,
+   "calls": 1
+  },
+  {
+   "idx": 135,
+   "id": 315021,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2811,
+   "out_tok": 518,
+   "cache_read_tok": 1716,
+   "latency": 9.730661869049072,
+   "calls": 1
+  },
+  {
+   "idx": 136,
+   "id": 347529,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 3341,
+   "out_tok": 1080,
+   "cache_read_tok": 1716,
+   "latency": 12.05614972114563,
+   "calls": 1
+  },
+  {
+   "idx": 137,
+   "id": 347079,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 3079,
+   "out_tok": 743,
+   "cache_read_tok": 1716,
+   "latency": 9.949432849884033,
+   "calls": 1
+  },
+  {
+   "idx": 138,
+   "id": 343230,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5108,
+   "out_tok": 402,
+   "cache_read_tok": 4232,
+   "latency": 10.583878755569458,
+   "calls": 1
+  },
+  {
+   "idx": 139,
+   "id": 286578,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2760,
+   "out_tok": 967,
+   "cache_read_tok": 1716,
+   "latency": 10.660062551498413,
+   "calls": 1
+  },
+  {
+   "idx": 140,
+   "id": 350024,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 6360,
+   "out_tok": 802,
+   "cache_read_tok": 4232,
+   "latency": 12.052996158599854,
+   "calls": 1
+  },
+  {
+   "idx": 141,
+   "id": 338632,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2633,
+   "out_tok": 396,
+   "cache_read_tok": 1716,
+   "latency": 10.276472568511963,
+   "calls": 1
+  },
+  {
+   "idx": 142,
+   "id": 346303,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2579,
+   "out_tok": 670,
+   "cache_read_tok": 1716,
+   "latency": 9.767929792404175,
+   "calls": 1
+  },
+  {
+   "idx": 143,
+   "id": 347418,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2659,
+   "out_tok": 712,
+   "cache_read_tok": 1716,
+   "latency": 12.026748418807983,
+   "calls": 1
+  },
+  {
+   "idx": 144,
+   "id": 307396,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3233,
+   "out_tok": 568,
+   "cache_read_tok": 1716,
+   "latency": 9.360926866531372,
+   "calls": 1
+  },
+  {
+   "idx": 145,
+   "id": 343191,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5045,
+   "out_tok": 388,
+   "cache_read_tok": 4232,
+   "latency": 9.714893341064453,
+   "calls": 1
+  },
+  {
+   "idx": 146,
+   "id": 346331,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2928,
+   "out_tok": 678,
+   "cache_read_tok": 1716,
+   "latency": 9.14259934425354,
+   "calls": 1
+  },
+  {
+   "idx": 147,
+   "id": 348181,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2688,
+   "out_tok": 668,
+   "cache_read_tok": 1716,
+   "latency": 8.71727728843689,
+   "calls": 1
+  },
+  {
+   "idx": 148,
+   "id": 295411,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3050,
+   "out_tok": 658,
+   "cache_read_tok": 1716,
+   "latency": 9.964066743850708,
+   "calls": 1
+  },
+  {
+   "idx": 149,
+   "id": 305240,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 2844,
+   "out_tok": 957,
+   "cache_read_tok": 1716,
+   "latency": 10.072517395019531,
+   "calls": 1
+  },
+  {
+   "idx": 150,
+   "id": 314519,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2507,
+   "out_tok": 352,
+   "cache_read_tok": 1716,
+   "latency": 8.761482954025269,
+   "calls": 1
+  },
+  {
+   "idx": 151,
+   "id": 318238,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2764,
+   "out_tok": 785,
+   "cache_read_tok": 1716,
+   "latency": 10.695330381393433,
+   "calls": 1
+  },
+  {
+   "idx": 152,
+   "id": 347298,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5163,
+   "out_tok": 618,
+   "cache_read_tok": 4232,
+   "latency": 13.56850814819336,
+   "calls": 1
+  },
+  {
+   "idx": 153,
+   "id": 295242,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2549,
+   "out_tok": 876,
+   "cache_read_tok": 1716,
+   "latency": 14.805814981460571,
+   "calls": 1
+  },
+  {
+   "idx": 154,
+   "id": 339236,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2995,
+   "out_tok": 861,
+   "cache_read_tok": 1716,
+   "latency": 10.924037218093872,
+   "calls": 1
+  },
+  {
+   "idx": 155,
+   "id": 348577,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 3102,
+   "out_tok": 1142,
+   "cache_read_tok": 1716,
+   "latency": 11.265565633773804,
+   "calls": 1
+  },
+  {
+   "idx": 156,
+   "id": 301180,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2981,
+   "out_tok": 968,
+   "cache_read_tok": 1716,
+   "latency": 11.024890184402466,
+   "calls": 1
+  },
+  {
+   "idx": 157,
+   "id": 341401,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 3545,
+   "out_tok": 1208,
+   "cache_read_tok": 1716,
+   "latency": 11.54436731338501,
+   "calls": 1
+  },
+  {
+   "idx": 158,
+   "id": 347413,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2735,
+   "out_tok": 1021,
+   "cache_read_tok": 1716,
+   "latency": 12.070117235183716,
+   "calls": 1
+  },
+  {
+   "idx": 159,
+   "id": 300060,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": true,
+    "error": true
+   },
+   "in_tok": 3307,
+   "out_tok": 1384,
+   "cache_read_tok": 1716,
+   "latency": 12.255979061126709,
+   "calls": 1
+  },
+  {
+   "idx": 160,
+   "id": 341255,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3534,
+   "out_tok": 781,
+   "cache_read_tok": 1716,
+   "latency": 10.586460590362549,
+   "calls": 1
+  },
+  {
+   "idx": 161,
+   "id": 343577,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2838,
+   "out_tok": 868,
+   "cache_read_tok": 1716,
+   "latency": 11.00061845779419,
+   "calls": 1
+  },
+  {
+   "idx": 162,
+   "id": 321616,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 3322,
+   "out_tok": 735,
+   "cache_read_tok": 1716,
+   "latency": 13.79555344581604,
+   "calls": 1
+  },
+  {
+   "idx": 163,
+   "id": 347419,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2700,
+   "out_tok": 872,
+   "cache_read_tok": 1716,
+   "latency": 11.86869740486145,
+   "calls": 1
+  },
+  {
+   "idx": 164,
+   "id": 297349,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 3375,
+   "out_tok": 1060,
+   "cache_read_tok": 1716,
+   "latency": 11.353471994400024,
+   "calls": 1
+  },
+  {
+   "idx": 165,
+   "id": 348371,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2856,
+   "out_tok": 739,
+   "cache_read_tok": 1716,
+   "latency": 9.337889671325684,
+   "calls": 1
+  },
+  {
+   "idx": 166,
+   "id": 344935,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2794,
+   "out_tok": 747,
+   "cache_read_tok": 1716,
+   "latency": 8.931975841522217,
+   "calls": 1
+  },
+  {
+   "idx": 167,
+   "id": 301126,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2703,
+   "out_tok": 727,
+   "cache_read_tok": 1716,
+   "latency": 7.910733222961426,
+   "calls": 1
+  },
+  {
+   "idx": 168,
+   "id": 259394,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2796,
+   "out_tok": 966,
+   "cache_read_tok": 1716,
+   "latency": 8.890780448913574,
+   "calls": 1
+  },
+  {
+   "idx": 169,
+   "id": 349147,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2852,
+   "out_tok": 618,
+   "cache_read_tok": 1716,
+   "latency": 7.406676769256592,
+   "calls": 1
+  },
+  {
+   "idx": 170,
+   "id": 320634,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2712,
+   "out_tok": 605,
+   "cache_read_tok": 1716,
+   "latency": 9.599819660186768,
+   "calls": 1
+  },
+  {
+   "idx": 171,
+   "id": 342693,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2671,
+   "out_tok": 423,
+   "cache_read_tok": 1716,
+   "latency": 10.258964538574219,
+   "calls": 1
+  },
+  {
+   "idx": 172,
+   "id": 338928,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2579,
+   "out_tok": 575,
+   "cache_read_tok": 1716,
+   "latency": 9.282384634017944,
+   "calls": 1
+  },
+  {
+   "idx": 173,
+   "id": 347416,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2665,
+   "out_tok": 875,
+   "cache_read_tok": 1716,
+   "latency": 11.426478862762451,
+   "calls": 1
+  },
+  {
+   "idx": 174,
+   "id": 348652,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 5299,
+   "out_tok": 624,
+   "cache_read_tok": 4232,
+   "latency": 12.338847160339355,
+   "calls": 1
+  },
+  {
+   "idx": 175,
+   "id": 343323,
+   "pred": 1,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": true,
+    "error": false
+   },
+   "in_tok": 2919,
+   "out_tok": 1161,
+   "cache_read_tok": 1716,
+   "latency": 12.131372213363647,
+   "calls": 1
+  },
+  {
+   "idx": 176,
+   "id": 332145,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3821,
+   "out_tok": 670,
+   "cache_read_tok": 1716,
+   "latency": 12.057771444320679,
+   "calls": 1
+  },
+  {
+   "idx": 177,
+   "id": 341189,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2566,
+   "out_tok": 555,
+   "cache_read_tok": 1716,
+   "latency": 10.481871128082275,
+   "calls": 1
+  },
+  {
+   "idx": 178,
+   "id": 9000001,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2617,
+   "out_tok": 667,
+   "cache_read_tok": 1716,
+   "latency": 11.292876720428467,
+   "calls": 1
+  },
+  {
+   "idx": 179,
+   "id": 9000002,
+   "pred": 1,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2591,
+   "out_tok": 1459,
+   "cache_read_tok": 1716,
+   "latency": 13.632316827774048,
+   "calls": 1
+  },
+  {
+   "idx": 180,
+   "id": 9000003,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2529,
+   "out_tok": 654,
+   "cache_read_tok": 1716,
+   "latency": 13.604449033737183,
+   "calls": 1
+  },
+  {
+   "idx": 181,
+   "id": 9000004,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2585,
+   "out_tok": 433,
+   "cache_read_tok": 1716,
+   "latency": 11.54863166809082,
+   "calls": 1
+  },
+  {
+   "idx": 182,
+   "id": 9000005,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2607,
+   "out_tok": 942,
+   "cache_read_tok": 1716,
+   "latency": 13.138179540634155,
+   "calls": 1
+  },
+  {
+   "idx": 183,
+   "id": 9000006,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2546,
+   "out_tok": 755,
+   "cache_read_tok": 1716,
+   "latency": 11.518563032150269,
+   "calls": 1
+  },
+  {
+   "idx": 184,
+   "id": 9000007,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 3033,
+   "out_tok": 717,
+   "cache_read_tok": 1716,
+   "latency": 12.295257806777954,
+   "calls": 1
+  },
+  {
+   "idx": 185,
+   "id": 9000008,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": true
+   },
+   "in_tok": 2578,
+   "out_tok": 1016,
+   "cache_read_tok": 1716,
+   "latency": 10.62318205833435,
+   "calls": 1
+  },
+  {
+   "idx": 186,
+   "id": 9000009,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2557,
+   "out_tok": 683,
+   "cache_read_tok": 1716,
+   "latency": 9.694193363189697,
+   "calls": 1
+  },
+  {
+   "idx": 187,
+   "id": 9000010,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": true,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2549,
+   "out_tok": 897,
+   "cache_read_tok": 1716,
+   "latency": 11.11936640739441,
+   "calls": 1
+  },
+  {
+   "idx": 188,
+   "id": 9000011,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2607,
+   "out_tok": 643,
+   "cache_read_tok": 1716,
+   "latency": 9.62470030784607,
+   "calls": 1
+  },
+  {
+   "idx": 189,
+   "id": 9000012,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2618,
+   "out_tok": 742,
+   "cache_read_tok": 1716,
+   "latency": 9.52496862411499,
+   "calls": 1
+  },
+  {
+   "idx": 190,
+   "id": 9000013,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2562,
+   "out_tok": 802,
+   "cache_read_tok": 1716,
+   "latency": 11.705321788787842,
+   "calls": 1
+  },
+  {
+   "idx": 191,
+   "id": 9000014,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2571,
+   "out_tok": 647,
+   "cache_read_tok": 1716,
+   "latency": 8.672054767608643,
+   "calls": 1
+  },
+  {
+   "idx": 192,
+   "id": 9000015,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2589,
+   "out_tok": 725,
+   "cache_read_tok": 1716,
+   "latency": 8.556596040725708,
+   "calls": 1
+  },
+  {
+   "idx": 193,
+   "id": 9000016,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2518,
+   "out_tok": 657,
+   "cache_read_tok": 1716,
+   "latency": 8.959805011749268,
+   "calls": 1
+  },
+  {
+   "idx": 194,
+   "id": 9000017,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2547,
+   "out_tok": 576,
+   "cache_read_tok": 1716,
+   "latency": 8.257580518722534,
+   "calls": 1
+  },
+  {
+   "idx": 195,
+   "id": 9000018,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2546,
+   "out_tok": 632,
+   "cache_read_tok": 1716,
+   "latency": 7.891359567642212,
+   "calls": 1
+  },
+  {
+   "idx": 196,
+   "id": 9000019,
+   "pred": 0,
+   "met": {
+    "env": false,
+    "steps": false,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2561,
+   "out_tok": 895,
+   "cache_read_tok": 1716,
+   "latency": 8.775021076202393,
+   "calls": 1
+  },
+  {
+   "idx": 197,
+   "id": 9000020,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2567,
+   "out_tok": 536,
+   "cache_read_tok": 1716,
+   "latency": 7.151603698730469,
+   "calls": 1
+  },
+  {
+   "idx": 198,
+   "id": 9000021,
+   "pred": 0,
+   "met": {
+    "env": true,
+    "steps": false,
+    "expected": false,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2569,
+   "out_tok": 535,
+   "cache_read_tok": 1716,
+   "latency": 6.916560649871826,
+   "calls": 1
+  },
+  {
+   "idx": 199,
+   "id": 9000022,
+   "pred": 2,
+   "met": {
+    "env": true,
+    "steps": true,
+    "expected": true,
+    "timing": false,
+    "error": false
+   },
+   "in_tok": 2573,
+   "out_tok": 848,
+   "cache_read_tok": 1716,
+   "latency": 7.943485498428345,
+   "calls": 1
+  }
+ ]
+}
