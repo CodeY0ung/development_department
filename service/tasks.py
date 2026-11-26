@@ -8,8 +8,13 @@ from dataclasses import dataclass, field
 from dataclasses import replace
 
 from llm_config import LLMResult, get_client, params_for
-from service import context
+from service import context, retrieval
 from service.prompts import ITEMS, TaskSpec, render_analysis
+
+
+def _met(v) -> bool:
+    """항목 판정 값: boolean 또는 {met, evidence}(증거 인용 변형)."""
+    return bool(v.get("met")) if isinstance(v, dict) else bool(v)
 
 
 def to_score(met_count: int) -> int:
@@ -44,7 +49,8 @@ def _call_main(client, spec: TaskSpec, issue_text: str, task_key: str):
                          schema=spec.stage1_schema, task="analyze", params=replace(params_for("analyze"), effort=spec.effort))
         results.append(r1)
         analysis = render_analysis(r1.data)
-    r = client.call(spec.system, context.render_user(issue_text, analysis=analysis), schema=spec.schema, task=task_key,
+    pre = [("examples", retrieval.render_examples(issue_text, 3))] if spec.has("retr3") else None  # 유사 예시는 이슈마다 달라 유저 프롬프트에 둔다
+    r = client.call(spec.system, context.render_user(issue_text, analysis=analysis, pre=pre), schema=spec.schema, task=task_key,
                     params=replace(params_for(task_key), effort=spec.effort))
     results.append(r)
     return results, r.data
@@ -61,7 +67,7 @@ def run_task(spec: TaskSpec, issue_text: str, client=None) -> TaskResult:
         return TaskResult("classify", "" if label == "빈값" else label, **base)
     if spec.task == "score":
         if spec.factors["D"]:
-            met = {k: bool(data.get(k)) for k in ITEMS}
+            met = {k: _met(data.get(k)) for k in ITEMS}
             return TaskResult("score", to_score(sum(met.values())), met=met, **base)
         return TaskResult("score", int(data.get("score", -1)), **base)
     if spec.task == "extract":

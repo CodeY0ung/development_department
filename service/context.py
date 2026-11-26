@@ -45,9 +45,10 @@ def _safe(text: str, *tags: str) -> str:
 
 
 def render_user(issue_text: str, analysis: str | None = None, extras: list[tuple[str, str]] | None = None,
-                reminder: str = "위 이슈에 대해 submit 도구로 결과를 제출하라.") -> str:
-    """유저 프롬프트: 긴 자료(이슈) -> 보조 내용 -> 짧은 지시(맨 끝). 이슈 속 태그는 걷어 인젝션을 막는다."""
-    parts = [f"<issue>\n{_safe(clean(issue_text), 'issue', 'analysis')}\n</issue>"]
+                reminder: str = "위 이슈에 대해 submit 도구로 결과를 제출하라.", pre: list[tuple[str, str]] | None = None) -> str:
+    """유저 프롬프트: (pre: 이슈 앞에 둘 블록, 예: 유사 예시) -> 긴 자료(이슈) -> 보조 내용 -> 짧은 지시(맨 끝). 이슈 속 태그는 걷어 인젝션을 막는다."""
+    parts = [f"<{tag}>\n{body}\n</{tag}>" for tag, body in pre or []]
+    parts.append(f"<issue>\n{_safe(clean(issue_text), 'issue', 'analysis')}\n</issue>")
     if analysis:
         parts.append(f"<analysis>\n{_safe(analysis, 'analysis')}\n</analysis>")
     for tag, body in extras or []:

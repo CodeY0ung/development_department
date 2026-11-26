@@ -7,7 +7,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel
 
 from llm_config import get_client
-from service import config, pipeline, store
+from service import config, pipeline, results, store
 from service.tasks import run_task
 
 app = FastAPI(title="VS Code 이슈 트리아지")
@@ -25,6 +25,16 @@ class IssueRequest(BaseModel):
 @app.get("/")
 def index() -> FileResponse:
     return FileResponse(STATIC / "index.html")
+
+
+@app.get("/results")
+def results_page() -> FileResponse:
+    return FileResponse(STATIC / "results.html")
+
+
+@app.get("/api/results")
+def results_data() -> dict:
+    return results.build()
 
 
 @app.get("/api/config")

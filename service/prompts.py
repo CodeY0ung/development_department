@@ -65,11 +65,15 @@ class TaskSpec:
     stage1_schema: dict | None = None
     meta: dict = field(default_factory=dict)
     effort: str | None = None        # 추론 강도(low|medium|high). None이면 모델 기본값. Haiku 5.5는 thinking이 기본 켜져 있고 effort가 주 조절 수단이다.
+    variant: str | None = None       # 문서별 케이스를 위한 세부 변형(예시 개수, 유사 예시 검색, 증거 인용 등). "+"로 여러 개를 합친다.
 
     @property
     def cid(self) -> str:
         base = "".join(f"{k}{self.factors[k]}" for k in FACTORS)
-        return base + (f"E{self.effort}" if self.effort else "")
+        return base + (f"E{self.effort}" if self.effort else "") + (f"V{self.variant}" if self.variant else "")
+
+    def has(self, name: str) -> bool:
+        return name in (self.variant or "").split("+")
 
 
 def _obj(props, required=None):
@@ -138,6 +142,49 @@ CLS_FEWSHOT = """## 예시 (Few-shot)
 - "신뢰하지 않는 폴더에서 설정 파일만으로 명령이 실행됩니다." → 보안
 - "디버그 로그에 인증 토큰이 그대로 기록됩니다." → 보안
 - "확장 이름에 넣은 마크다운 링크로 명령을 실행할 수 있습니다." → 보안"""
+
+CLS_BANK = {
+    "결함": ["설정을 저장하고 다시 열면 값이 이전으로 돌아가 있어요.", "탭을 닫으면 다른 파일의 변경 내용이 사라집니다.", "1.90부터 검색 결과 개수가 실제 결과와 다르게 표시돼요."],
+    "개선 요청": ["터미널 탭 색을 사용자가 정할 수 있으면 좋겠어요.", "탐색기에서 최근에 연 파일만 보는 필터를 추가해 주세요.", "확장 API에 선택 영역 변경 이벤트를 추가해 주세요."],
+    "성능·안정성": ["아주 큰 로그 파일을 열면 편집기가 몇 초씩 멈춰요.", "확장 호스트가 시작하자마자 계속 종료됩니다.", "채팅을 오래 쓰면 메모리 사용량이 계속 늘어납니다."],
+    "접근성": ["스크린 리더가 사이드바 항목이 접혔는지 펼쳐졌는지 읽어 주지 않아요.", "Tab 키로 이동할 때 현재 포커스가 어디인지 보이지 않습니다.", "고대비 테마에서 버튼 글자가 배경에 묻혀 보입니다."],
+    "보안": ["신뢰하지 않는 폴더에서 설정 파일만으로 명령이 실행됩니다.", "디버그 로그에 인증 토큰이 그대로 기록됩니다.", "확장 이름에 넣은 마크다운 링크로 명령을 실행할 수 있습니다."],
+}
+
+
+def cls_examples(kind: str) -> list[tuple[str, str]]:
+    """분류 예시 세트. shots5 = 라벨당 1개(5개), shots7 = shots5 + 결함·개선 요청 1개씩, shots10 = 라벨당 2개를 섞은 10개."""
+    five = [(CLS_BANK[l][0], l) for l in LABELS]
+    if kind == "shots5":
+        return five
+    if kind == "shots7":
+        return five + [(CLS_BANK["결함"][1], "결함"), (CLS_BANK["개선 요청"][1], "개선 요청")]
+    if kind == "shots10":
+        import random
+        ten = [(CLS_BANK[l][i], l) for l in LABELS for i in (0, 1)]
+        random.Random(7).shuffle(ten)
+        return ten
+    raise ValueError(kind)
+
+
+def render_examples(pairs: list[tuple[str, str]], xml: bool, tag: str = "label") -> str:
+    """예시 블록. xml=True면 Anthropic 문서 권장대로 <examples><example> 태그에 넣는다."""
+    if xml:
+        body = "\n".join(f"<example>\n<input>{t}</input>\n<{tag}>{r}</{tag}>\n</example>" for t, r in pairs)
+        return f"## 예시 (Few-shot)\n\n<examples>\n{body}\n</examples>"
+    return "## 예시 (Few-shot)\n\n" + "\n".join(f'- "{t}" → {r}' for t, r in pairs)
+
+
+CLS_RETR_NOTE = """## 비슷한 과거 이슈 예시
+
+유저 메시지의 <examples>는 이 이슈와 내용이 비슷한 과거 이슈와 그 라벨이다. 라벨을 고를 때 참고하되, 이슈 본문의 내용을 우선한다."""
+
+SC_EV = """## 근거 인용
+
+- 각 항목은 이슈에 명시적으로 적힌 내용만 근거로 판단한다.
+- met이 true이면 evidence에 이슈 원문에서 그대로 복사한 문장 일부를 적는다. false이면 evidence는 빈 문자열이다."""
+
+SC_OUT_ITEMS_EV = "## 출력 형식\n\n- submit 도구를 정확히 한 번 호출한다.\n- 5개 항목(env, steps, expected, timing, error) 각각에 met(true/false)과 evidence를 채운다."
 
 CLS_D = """## 하위 질문 (Decomposition)
 
@@ -218,6 +265,22 @@ SC_FEWSHOT = """## 예시 (Few-shot)
 - 이슈: "macOS 14에서 터미널을 두 번 열면 입력이 안 됩니다. 1.93 업데이트 후부터 생겼어요." → env, timing 충족, 충족 2개, 1점
 - 이슈: "Ubuntu 22.04, 1.96. 1) 폴더를 연다 2) 검색창에 정규식을 입력한다. Expected: 결과 표시, Actual: 아무것도 안 나옴. 오류: `Maximum call stack size exceeded`" → env, steps, expected, error 충족, 충족 4개, 2점
 - 이슈: "탐색기 아이콘 크기를 설정에서 바꿀 수 있으면 좋겠습니다." → 충족 0개, 0점"""
+
+SC_EXAMPLES = [
+    ("탭이 이상해요.", "충족 0개, 0점"),
+    ("Windows 11, VS Code 1.95에서 파일을 저장하면 창이 꺼집니다.", "env만 충족, 충족 1개, 0점"),
+    ("macOS 14에서 터미널을 두 번 열면 입력이 안 됩니다. 1.93 업데이트 후부터 생겼어요.", "env, timing 충족, 충족 2개, 1점"),
+    ("Ubuntu 22.04, 1.96. 1) 폴더를 연다 2) 검색창에 정규식을 입력한다. Expected: 결과 표시, Actual: 아무것도 안 나옴. 오류: `Maximum call stack size exceeded`", "env, steps, expected, error 충족, 충족 4개, 2점"),
+    ("탐색기 아이콘 크기를 설정에서 바꿀 수 있으면 좋겠습니다.", "충족 0개, 0점"),
+]
+EX_EXAMPLES = [
+    ("Windows 11, VS Code 1.95. 파일을 저장하면 창이 갑자기 꺼집니다.", "os Windows, symptom 크래시"),
+    ("Ubuntu 22.04에서 원격 SSH 연결이 계속 타임아웃으로 실패해요.", "os Linux, symptom 연결문제"),
+    ("macOS Sonoma 14.5에서 사이드바 아이콘이 깨져 보입니다.", "os macOS, symptom 화면오류"),
+    ("Ctrl+P를 누르면 검색창이 뜨지 않고 에디터가 먹통이 됩니다. (OS는 적혀 있지 않음)", "os 없음, symptom 응답없음"),
+    ("Windows와 macOS 둘 다에서 같은 설정이 저장되지 않아요.", "os 없음(둘 이상 병기), symptom 기타"),
+    ("Linux에서 터미널 글꼴 크기를 따로 지정하는 옵션이 있으면 좋겠어요.", "os Linux, symptom 없음"),
+]
 
 SC_D = """## 하위 질문 (Decomposition)
 
@@ -329,13 +392,13 @@ def cls_schema(f, with_sub):
     return _obj(props)
 
 
-def score_schema(f):
+def score_schema(f, evidence=False):
     props = {}
     if f["C"]:
         props["reasoning"] = REASONING
     if f["D"]:
         for k in ITEMS:
-            props[k] = {"type": "boolean"}
+            props[k] = _obj({"met": {"type": "boolean"}, "evidence": {"type": "string"}}) if evidence else {"type": "boolean"}
     else:
         props["score"] = {"type": "integer", "enum": [0, 1, 2]}
     return _obj(props)
@@ -384,12 +447,21 @@ def _stage1_system(task, f):
     return build([role, body, "## 출력 형식\n\n- submit 도구를 정확히 한 번 호출한다."], f["M"])
 
 
-def make_spec(task: str, f: dict, effort: str | None = None) -> TaskSpec:
+def make_spec(task: str, f: dict, effort: str | None = None, variant: str | None = None) -> TaskSpec:
     d_main = bool(f["D"] and not f["P"])
+    vs = set((variant or "").split("+"))
+    xml_ex = f["M"] == 2
     if task == "classify":
-        parts = [CLS_ROLE, CLS_RUBRIC if f["R"] else CLS_LABEL_SIMPLE]
+        rubric = CLS_RUBRIC.replace("여러 라벨에 걸치면 보안 > 성능·안정성 > 접근성 > 결함 > 개선 요청 순서로 앞의 라벨을 고른다.\n\n", "") if "norule" in vs else CLS_RUBRIC
+        parts = [CLS_ROLE, rubric if f["R"] else CLS_LABEL_SIMPLE]
         if f["F"]:
-            parts.append(CLS_FEWSHOT)
+            shots = next((v for v in ("shots5", "shots7", "shots10") if v in vs), None)
+            if "retr3" in vs:
+                parts.append(CLS_RETR_NOTE)
+            elif shots:
+                parts.append(render_examples(cls_examples(shots), xml_ex))
+            else:
+                parts.append(CLS_FEWSHOT)
         if d_main:
             parts.append(CLS_D)
         if f["C"]:
@@ -410,19 +482,21 @@ def make_spec(task: str, f: dict, effort: str | None = None) -> TaskSpec:
         if d_main:
             parts.append(SC_D)
         if f["F"]:
-            parts.append(SC_FEWSHOT)
+            parts.append(render_examples(SC_EXAMPLES, xml_ex, "result") if "shots5" in vs else SC_FEWSHOT)
+        if "ev" in vs:
+            parts.append(SC_EV)
         if f["C"]:
             parts.append(SC_COT)
         if f["A"]:
             parts.append(SC_A)
         if f["P"]:
             parts.append(CHAIN_NOTE)
-        parts.append(SC_OUT_ITEMS if f["D"] else SC_OUT_HOLISTIC)
-        schema = score_schema(f)
+        parts.append((SC_OUT_ITEMS_EV if "ev" in vs else SC_OUT_ITEMS) if f["D"] else SC_OUT_HOLISTIC)
+        schema = score_schema(f, evidence="ev" in vs)
     else:
         parts = [EX_ROLE, EX_RUBRIC if f["R"] else EX_FIELDS_SIMPLE]
         if f["F"]:
-            parts.append(EX_FEWSHOT)
+            parts.append(render_examples(EX_EXAMPLES[:5], xml_ex, "result") if "shots5" in vs else EX_FEWSHOT)
         if d_main:
             parts.append(EX_D)
         if f["C"]:
@@ -433,7 +507,7 @@ def make_spec(task: str, f: dict, effort: str | None = None) -> TaskSpec:
             parts.append(CHAIN_NOTE)
         parts.append(EX_OUT)
         schema = extract_schema(f, d_main)
-    spec = TaskSpec(task=task, factors=dict(f), system=build(parts, f["M"]), schema=schema, effort=effort)
+    spec = TaskSpec(task=task, factors=dict(f), system=build(parts, f["M"]), schema=schema, effort=effort, variant=variant)
     if f["P"]:
         spec.stage1_system = _stage1_system(task, f)
         spec.stage1_schema = stage1_schema(task, f)

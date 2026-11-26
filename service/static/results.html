@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>프롬프트 기법 평가</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* 레이아웃: 위에 탭(분류, 점수, 추출, 참고 문서). 과제 탭은 위에서부터 요약, 점 차트, 문서별 지표 비교 표, 문서별 혼동 행렬. 참고 문서 탭은 출처와 링크와 신뢰 수준.
+   색: 차이가 입증된 점과 혼동 행렬은 한 가지 파란 계열, 기준선은 회색. 중립색은 파란 기운이 도는 회색. */
+:root{
+  --bg:#f5f7f9; --surface:#ffffff; --fg:#141a20; --muted:#58636e; --line:#dde2e7; --soft:#eef1f4;
+  --accent:#2a78d6; --on-accent:#ffffff; --ref:#7d8893; --warn-bg:#fff6e0; --warn-fg:#6b4a00;
+  --font-body:"Inter",system-ui,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --font-head:"Space Grotesk","Inter",system-ui,"Malgun Gothic",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1317; --surface:#161b20; --fg:#eceff2; --muted:#a3adb7; --line:#2a3139; --soft:#1e252b;
+    --accent:#3987e5; --on-accent:#0b0f13; --ref:#8b96a1; --warn-bg:#2b2410; --warn-fg:#e8c872; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1317; --surface:#161b20; --fg:#eceff2; --muted:#a3adb7; --line:#2a3139; --soft:#1e252b;
+  --accent:#3987e5; --on-accent:#0b0f13; --ref:#8b96a1; --warn-bg:#2b2410; --warn-fg:#e8c872; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 var(--font-body);
+  padding-block:2rem 4rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:var(--font-head);font-weight:600;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:1.75rem;line-height:1.2}
+h2{font-size:1.2rem;margin-bottom:.15rem}
+h3{font-size:1rem;margin-bottom:.3rem}
+.sub{color:var(--muted);margin:.4rem 0 0;max-width:70ch}
+.meta{display:flex;flex-wrap:wrap;gap:.35rem 1.2rem;color:var(--muted);font-size:.85rem;margin-top:.8rem}
+.meta b{color:var(--fg);font-weight:500}
+.tabs{display:flex;gap:.25rem;overflow-x:auto;margin:1.6rem 0 0;border-bottom:1px solid var(--line)}
+.tab{flex:none;font:inherit;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:.5rem 1rem;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--fg)}
+.tab[aria-selected="true"]{color:var(--fg);font-weight:600;border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.panel{margin-top:1.4rem}
+.findings{margin:0;padding:0;list-style:none;display:grid;gap:.4rem;max-width:90ch}
+.findings li{padding:.55rem .8rem;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+.findings li li{padding:.1rem 0;border:0;background:none;border-radius:0}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:1.2rem 0 .2rem;color:var(--muted);font-size:.85rem;align-items:center}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{display:inline-block;width:11px;height:11px;flex:none}
+.sw.fill{background:var(--accent);border-radius:50%}
+.sw.hollow{border:2px solid var(--accent);border-radius:50%;background:var(--surface)}
+.sw.ref{background:var(--ref);transform:rotate(45deg) scale(.85)}
+.sw.ci{width:18px;height:2px;background:var(--accent)}
+section.card{margin-top:1.4rem;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.2rem 1.2rem .8rem}
+.help{color:var(--muted);margin:0 0 1rem;max-width:74ch}
+.row{display:grid;grid-template-columns:minmax(170px,1.1fr) minmax(130px,.8fr) minmax(190px,1.3fr) 4.2rem 4.8rem 6rem 5rem;gap:.2rem 1rem;align-items:center;padding:.6rem 0;border-top:1px solid var(--line)}
+.row.head{border-top:0;padding:.2rem 0 .1rem;color:var(--muted);font-size:.75rem}
+.row.head .axis{position:relative;height:1.1rem}
+.row.head .axis span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.name{min-width:0}
+.doc{font-weight:500;overflow-wrap:anywhere}
+.doc a,.link{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;cursor:pointer}
+.doc a:hover,.link:hover{text-decoration-color:var(--accent)}
+.kind{display:inline-block;font-size:.7rem;font-weight:500;color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:0 .35rem;line-height:1.4;margin-right:.25rem;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:.25rem;min-width:0}
+.chip{font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 .5rem;line-height:1.5;white-space:nowrap}
+.chip.base{color:var(--fg);background:var(--soft)}
+.plot{position:relative;height:30px;min-width:0}
+.plot .grid{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+.plot .refline{position:absolute;top:-6px;bottom:-6px;width:0;border-left:1px dashed var(--ref)}
+.plot .ci{position:absolute;top:14px;height:2px;background:var(--accent);border-radius:1px}
+.plot .dot{position:absolute;top:9.5px;width:12px;height:12px;margin-left:-6px;border-radius:50%;box-shadow:0 0 0 2px var(--surface)}
+.plot .dot.fill{background:var(--accent)}
+.plot .dot.hollow{background:var(--surface);border:2px solid var(--accent)}
+.plot .dot.base{background:var(--ref);border-radius:2px;transform:rotate(45deg) scale(.85)}
+.plot .ci.base{background:var(--ref)}
+.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.num small{display:block;color:var(--muted);font-size:.72rem}
+.num.main{font-weight:600}
+.costbar{display:block;height:3px;background:var(--soft);border-radius:2px;margin-top:3px}
+.costbar i{display:block;height:100%;background:var(--ref);border-radius:2px}
+.diff.up{color:var(--accent);font-weight:600}
+.diff.none{color:var(--muted)}
+.tablewrap{overflow-x:auto;margin-top:.4rem}
+table{border-collapse:collapse;width:100%;font-size:.82rem}
+th,td{text-align:left;padding:.45rem .6rem;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;white-space:nowrap}
+th.n{text-align:right}
+td.n{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+td.best{font-weight:700;color:var(--accent)}
+table.cmp{min-width:1100px}
+td.docc{min-width:240px}
+td.notec{min-width:200px}
+tr.lean td{background:var(--soft)}
+.hint{color:var(--muted);font-size:.8rem;margin:.4rem 0 .2rem}
+.links{margin:0;padding:0;list-style:none;display:grid;gap:.5rem}
+.seen{font-size:.74rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 .5rem;margin-left:.3rem;white-space:nowrap}
+.sm{color:var(--muted);font-size:.74rem;overflow-wrap:anywhere}
+.src{margin-top:1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem}
+.src dl{display:grid;grid-template-columns:max-content 1fr;gap:.2rem 1rem;margin:.6rem 0 0}
+.src dt{color:var(--muted)}
+.src dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.warn{background:var(--warn-bg);color:var(--warn-fg);padding:.7rem .9rem;border-radius:6px;max-width:90ch}
+.warn ul{margin:.3rem 0 0;padding-left:1.1rem}
+.found{margin:0;padding-left:1.1rem}
+.found li{margin:.15rem 0}
+.seen.bad{color:var(--warn-fg);background:var(--warn-bg);border-color:transparent}
+/* 혼동 행렬 */
+.cmgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(470px,1fr));gap:1rem;margin-top:.6rem}
+.cmcard{border:1px solid var(--line);border-radius:8px;padding:.8rem .9rem;min-width:0}
+.cmcard .doc{font-size:.85rem;margin-bottom:.4rem}
+.cm{width:auto;min-width:0;font-variant-numeric:tabular-nums}
+.cm th,.cm td{text-align:center;padding:.3rem .5rem;border:1px solid var(--surface);white-space:nowrap}
+.cm th{color:var(--muted);font-weight:500}
+.cm th.rowh{text-align:right;color:var(--fg)}
+.cm td.cell{min-width:2.8rem;border-radius:3px}
+.cm td.diag{font-weight:600;box-shadow:inset 0 0 0 2px var(--accent)}
+.cm td.zero{color:var(--muted)}
+.cm td.rec{color:var(--muted);text-align:right;border-left:1px solid var(--line)}
+.cm-cols{color:var(--muted);font-size:.78rem}
+#tip{position:fixed;z-index:20;pointer-events:none;max-width:340px;background:var(--fg);color:var(--bg);padding:.55rem .7rem;border-radius:6px;font-size:.8rem;line-height:1.45;opacity:0;transition:opacity .08s}
+#tip b{font-weight:600}
+#tip .k{opacity:.7}
+.notes{margin-top:2rem;max-width:90ch}
+.notes h2{font-size:1rem;margin-bottom:.4rem}
+.notes ul{margin:.3rem 0 0;padding-left:1.1rem;color:var(--muted)}
+.notes li{margin:.25rem 0}
+.err{padding:1rem;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+@media (max-width:860px){
+  .row{grid-template-columns:1fr 1fr 1fr;gap:.35rem .8rem}
+  .row.head{display:none}
+  .row .name,.row .plot,.row .chips{grid-column:1 / -1}
+  .num{text-align:left}
+  .cmgrid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>프롬프트 기법 평가</h1>
+    <p class="sub">VS Code 이슈 트리아지의 분류·점수·추출에서, 논문과 공식 문서가 추천하는 조합을 문서마다 하나의 케이스로 만들어 같은 이슈 200건에서 비교한 결과입니다.</p>
+    <div class="meta" id="meta"></div>
+  </header>
+  <div class="tabs" id="tabs" role="tablist" aria-label="과제별 결과"></div>
+  <div class="panel" id="panel" role="tabpanel"></div>
+</main>
+<div id="tip" role="tooltip"></div>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const f3 = (v) => (v == null ? "-" : Number(v).toFixed(3));
+const fmt = (v, kind) => (v == null ? "-" : kind === "i" ? String(v) : Number(v).toFixed(3));
+const sgn = (v) => (v == null ? "-" : (v >= 0 ? "+" : "") + Number(v).toFixed(3));
+const verdict = (c) => (c.is_lean ? "base" : c.diff_lo > 0 ? "up" : c.diff_hi < 0 ? "down" : "none");
+const verdictText = { base: "기준선", up: "높음", down: "낮음", none: "차이 없음" };
+const LOWER_BETTER = new Set(["mae", "parse_fail"]);
+const NO_BEST = new Set(["abstain_rate", "parse_fail"]);
+let DATA = null;
+
+function docLabel(c) {
+  return `<span class="kind">${esc(c.source_kind)}</span> <a href="${esc(c.source_url)}" target="_blank" rel="noopener">${esc(c.source_title)}</a>`;
+}
+function chips(c) {
+  return (c.is_lean ? ['<span class="chip base">기준선</span>'] : [])
+    .concat(c.techniques.map((x) => `<span class="chip">${esc(x)}</span>`))
+    .concat(c.calls > 1 ? [`<span class="chip">호출 ${c.calls}번</span>`] : []).join("");
+}
+const byAcc = (t) => [...t.cases].sort((x, y) => y.acc - x.acc);
+
+/* ---------- 과제 탭 ---------- */
+function domain(cases) {
+  const lo = Math.min(...cases.map((c) => c.acc_lo)), hi = Math.max(...cases.map((c) => c.acc_hi));
+  return [Math.max(0, Math.floor((lo - 0.03) * 10) / 10), Math.min(1, Math.ceil((hi + 0.02) * 10) / 10)];
+}
+function finding(t) {
+  const non = t.cases.filter((c) => !c.is_lean);
+  const up = non.filter((c) => c.diff_lo > 0).length;
+  const accs = t.cases.map((c) => c.acc);
+  const lean = t.cases.find((c) => c.is_lean);
+  const best = byAcc(t)[0];
+  const v = up === 0 ? "기법을 더해도 이득이 입증되지 않았습니다." : "기준선보다 높다고 입증됐습니다.";
+  return `<li><b>${esc(t.title)}</b> 정확도 ${f3(Math.min(...accs))}~${f3(Math.max(...accs))}, 짧은 프롬프트 ${f3(lean.acc)}. 비교한 ${non.length}개 중 ${up}개가 ${v} 가장 높은 값은 ${esc(best.source_short)}(${f3(best.acc)}).</li>`;
+}
+function chart(t, maxCost) {
+  const cases = byAcc(t);
+  const [d0, d1] = domain(cases);
+  const pos = (v) => ((v - d0) / (d1 - d0)) * 100;
+  const ticks = [];
+  for (let v = d0; v <= d1 + 1e-9; v += 0.1) ticks.push(+v.toFixed(2));
+  const lean = cases.find((c) => c.is_lean);
+  const grid = ticks.map((v) => `<i class="grid" style="left:${pos(v)}%"></i>`).join("");
+  const ref = lean ? `<i class="refline" style="left:${pos(lean.acc)}%"></i>` : "";
+  const sec = t.metric_cols[1];
+  let html = `<section class="card"><h2>정확도 비교</h2><p class="help">${esc(t.help)}</p>
+    <div class="row head"><div>참고 문서</div><div>사용한 기법</div><div class="axis">${ticks.map((v) => `<span style="left:${pos(v)}%">${v.toFixed(1)}</span>`).join("")}</div>
+    <div class="num">정확도</div><div class="num">${esc(sec.name)}</div><div class="num">비용 지수</div><div class="num">기준선 대비</div></div>`;
+  cases.forEach((c, i) => {
+    const v = verdict(c);
+    const dotCls = v === "base" ? "base" : v === "up" ? "fill" : "hollow";
+    html += `<div class="row" data-t="${t.id}" data-i="${i}">
+      <div class="name"><div class="doc">${docLabel(c)}</div></div>
+      <div class="chips">${chips(c)}</div>
+      <div class="plot" tabindex="0" aria-label="${esc(c.source_short)} 정확도 ${f3(c.acc)}, 구간 ${f3(c.acc_lo)}에서 ${f3(c.acc_hi)}">${grid}${ref}
+        <i class="ci ${v === "base" ? "base" : ""}" style="left:${pos(c.acc_lo)}%;width:${pos(c.acc_hi) - pos(c.acc_lo)}%"></i>
+        <i class="dot ${dotCls}" style="left:${pos(c.acc)}%"></i></div>
+      <div class="num main">${f3(c.acc)}</div>
+      <div class="num">${fmt(c.metrics[sec.key], sec.fmt)}</div>
+      <div class="num">${Math.round(c.cost).toLocaleString("ko-KR")}<span class="costbar"><i style="width:${(c.cost / maxCost) * 100}%"></i></span></div>
+      <div class="num diff ${v === "up" ? "up" : "none"}">${v === "base" ? "—" : sgn(c.diff)}<small>${verdictText[v]}</small></div>
+    </div>`;
+  });
+  return html + "</section>";
+}
+function compareTable(t) {
+  /* 한 과제의 문서별 지표 비교 표. 행은 문서(케이스), 열은 참고 문서, 사용한 기법, 참고한 내용, 과제 지표들, 구간, 기준선 대비, 비용. 지표마다 가장 좋은 값을 굵게 표시 */
+  const cases = byAcc(t);
+  const best = {};
+  t.metric_cols.forEach((k) => {
+    if (NO_BEST.has(k.key)) return;
+    const vals = cases.map((c) => c.metrics[k.key]).filter((v) => v != null);
+    best[k.key] = LOWER_BETTER.has(k.key) ? Math.min(...vals) : Math.max(...vals);
+  });
+  let h = `<section class="card"><h2>문서별 평가 지표 비교</h2><p class="help">행이 문서(케이스)이고 열이 지표입니다. 지표마다 가장 좋은 값은 파란 굵은 글씨입니다. 정확도 구간이 겹치면 값이 달라도 우열을 말할 수 없습니다.</p>
+    <div class="tablewrap"><table class="cmp"><thead><tr><th>참고 문서</th><th>사용한 기법</th><th>참고한 내용</th>${t.metric_cols.map((k) => `<th class="n">${esc(k.name)}</th>`).join("")}<th class="n">정확도 95% 구간</th><th class="n">합성 제외 ${esc(cases[0].primary_name)}</th><th class="n">기준선과의 차이 [95% 구간]</th><th class="n">비용 지수</th><th class="n">호출</th></tr></thead><tbody>`;
+  cases.forEach((c) => {
+    h += `<tr class="${c.is_lean ? "lean" : ""}"><td class="docc">${docLabel(c)}<div class="sm">조합 ${esc(c.config_id)}</div></td><td><div class="chips">${chips(c)}</div></td><td class="notec">${esc(c.note)}</td>`;
+    t.metric_cols.forEach((k) => {
+      const v = c.metrics[k.key];
+      h += `<td class="n ${best[k.key] !== undefined && v === best[k.key] ? "best" : ""}">${fmt(v, k.fmt)}</td>`;
+    });
+    h += `<td class="n">[${f3(c.acc_lo)}, ${f3(c.acc_hi)}]</td><td class="n">${f3(c.primary_real)}</td>
+      <td class="n">${c.is_lean ? "—" : `${sgn(c.diff)} [${sgn(c.diff_lo)}, ${sgn(c.diff_hi)}]`}</td><td class="n">${Math.round(c.cost).toLocaleString("ko-KR")}</td><td class="n">${c.calls}</td></tr>`;
+  });
+  return h + "</tbody></table></div></section>";
+}
+function matrix(m) {
+  const tot = m.counts.map((r) => r.reduce((a, b) => a + b, 0));
+  let worst = null;
+  m.counts.forEach((row, i) => row.forEach((n, j) => { if (m.rows[i] !== m.cols[j] && n > 0 && (!worst || n > worst.n)) worst = { n, g: m.rows[i], p: m.cols[j] }; }));
+  let h = `<div style="margin-top:.5rem"><div class="hint"><b>${esc(m.name)}</b> ${worst ? `· 가장 많이 틀린 쌍: ${esc(worst.g)} → ${esc(worst.p)} ${worst.n}건` : "· 틀린 건 없음"}</div>
+    <div class="tablewrap"><table class="cm"><thead><tr><th></th><th class="cm-cols" colspan="${m.cols.length}">예측</th><th></th></tr><tr><th class="rowh">정답</th>${m.cols.map((c) => `<th>${esc(c)}</th>`).join("")}<th>재현율</th></tr></thead><tbody>`;
+  m.counts.forEach((row, i) => {
+    const t = tot[i];
+    h += `<tr><th class="rowh">${esc(m.rows[i])} <span style="color:var(--muted)">(${t})</span></th>`;
+    row.forEach((n, j) => {
+      const frac = t ? n / t : 0, diag = m.rows[i] === m.cols[j];
+      const bg = n ? `background:color-mix(in srgb, var(--accent) ${Math.round(8 + frac * 80)}%, var(--surface));color:${frac > 0.5 ? "var(--on-accent)" : "var(--fg)"}` : "";
+      h += `<td class="cell ${diag ? "diag" : ""} ${n ? "" : "zero"}" style="${bg}">${n || "·"}</td>`;
+    });
+    const k = m.cols.indexOf(m.rows[i]);
+    h += `<td class="rec">${t && k >= 0 ? (row[k] / t).toFixed(2) : "-"}</td></tr>`;
+  });
+  return h + "</tbody></table></div></div>";
+}
+function confusionGrid(t) {
+  return `<section class="card"><h2>문서별 혼동 행렬</h2><p class="help">행은 정답, 열은 예측입니다. 칸의 색은 그 정답 행 안에서 차지하는 비율이고, 테두리 칸이 맞은 경우입니다. 정확도 순서대로 나열했습니다.</p>
+    <div class="cmgrid">${byAcc(t).map((c) => `<div class="cmcard"><div class="doc">${docLabel(c)}</div><div class="chips">${chips(c)}</div>${c.confusions.map(matrix).join("")}</div>`).join("")}</div></section>`;
+}
+function classifyAnalysis(d) {
+  const a = d.classify_analysis;
+  if (!a) return "";
+  const t = d.tasks.find((x) => x.id === "classify");
+  const lean = t.cases.find((c) => c.is_lean), best = byAcc(t)[0];
+  const gap = Math.round(Math.abs(best.acc - lean.acc) * a.n);
+  const pct = Math.round((a.disagree / a.n) * 100);
+  const vs = a.versus_lean.map((v) => `<li>${esc(d.sources.find((s) => s.id === v.source).short)}: 이 케이스만 맞힌 ${v.case_only}건, 짧은 프롬프트만 맞힌 ${v.lean_only}건</li>`).join("");
+  const items = a.all_wrong_items.map((x) => `<tr><td>${esc(x.gold)}</td><td>${esc(x.lean_pred)}</td><td>${x.url ? `<a class="link" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>` : esc(x.title)}</td></tr>`).join("");
+  return `<section class="card"><h2>분류에서 기법이 이득을 못 보인 이유</h2>
+    <p class="help">"기법 없는 프롬프트가 가장 좋다"가 아니라 "기법이 이득을 보이지 못했다"가 데이터에 맞는 표현입니다. 가장 높은 값(${esc(best.source_short)} ${f3(best.acc)})과 짧은 프롬프트(${f3(lean.acc)})의 차이는 ${gap}건이고, 구간이 겹칩니다.</p>
+    <ul class="findings" style="max-width:none">
+      <li><b>대부분의 이슈는 케이스와 무관하게 같은 답이 나옵니다.</b> ${a.n_cases}개 케이스가 같은 ${a.n}건을 판정했을 때 ${a.all_right}건은 모두 맞혔고 ${a.all_wrong}건은 모두 틀렸습니다. 케이스마다 갈린 이슈는 ${a.disagree}건(${pct}%)뿐이라, 기법이 결과를 바꿀 수 있는 범위가 이만큼입니다.</li>
+      <li><b>갈린 이슈 안에서도 좋아진 쪽과 나빠진 쪽이 비슷합니다.</b><ul style="margin:.3rem 0 0;padding-left:1.1rem">${vs}</ul>몇 건 단위 차이는 우연으로 설명됩니다.</li>
+      <li><b>모든 케이스가 틀린 ${a.all_wrong}건은 프롬프트로 고쳐지지 않았습니다.</b> 아래 목록을 보면 정답 라벨이 글 내용과 어긋나 보이는 건이 많습니다(예: 키보드 포커스를 다루는 기능 요청의 정답이 '접근성'). 정답이 메인테이너가 붙인 GitHub 라벨이라 우리 라벨 정의와 경계가 다른 것일 수 있습니다. 이건 목록을 읽고 한 추정이고, 라벨을 사람이 검증한 것은 아닙니다.</li>
+      <li><b>아직 확인하지 않은 가설.</b> 모델이 이미 이 도메인을 잘 알고(thinking이 기본으로 켜져 있음) 라벨 이름이 자명해서 기준표와 예시가 더할 정보가 적다는 설명이 가능하지만, 이 평가만으로는 검증되지 않습니다.</li>
+    </ul>
+    <h3 style="margin-top:1.2rem">모든 케이스가 틀린 ${a.all_wrong}건</h3>
+    <div class="tablewrap"><table><thead><tr><th>정답 라벨</th><th>짧은 프롬프트의 예측</th><th>이슈 제목(원문 링크)</th></tr></thead><tbody>${items}</tbody></table></div></section>`;
+}
+function taskPanel(d, id) {
+  const t = d.tasks.find((x) => x.id === id);
+  const maxCost = Math.max(...d.tasks.flatMap((x) => x.cases.map((c) => c.cost)));
+  return `<ul class="findings">${finding(t)}</ul>
+    <div class="legend" aria-label="범례">
+      <span><i class="sw fill"></i>가장 짧은 프롬프트보다 높음(차이 구간이 0 위)</span>
+      <span><i class="sw hollow"></i>차이가 입증되지 않음</span>
+      <span><i class="sw ref"></i>기준선(가장 짧은 프롬프트)</span>
+      <span><i class="sw ci"></i>정확도 95% 구간</span>
+    </div>
+    ${chart(t, maxCost)}${compareTable(t)}${id === "classify" ? classifyAnalysis(d) : ""}${confusionGrid(t)}${notes()}`;
+}
+
+/* ---------- 참고 문서 탭 ---------- */
+function sourcesPanel(d) {
+  const list = (xs) => (xs && xs.length ? `<ul class="found">${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "없음");
+  const cards = d.sources.map((s) => `<div class="src" id="src-${esc(s.id.replace(/\./g, "-"))}"><h3><span class="kind">${esc(s.kind)}</span> ${esc(s.title)}</h3>
+    <dl>${s.links.length ? `<dt>링크와 내가 본 범위</dt><dd><ul class="links">${s.links.map((l) => `<li><a class="link" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a> <span class="seen ${/열지 못함/.test(l.seen) ? "bad" : ""}">${esc(l.seen)}</span><br><span class="sm">${esc(l.url)}</span></li>`).join("")}</ul></dd>` : ""}
+    <dt>읽은 범위</dt><dd>${esc(s.read)}</dd>
+    <dt>문서가 실제로 말한 것</dt><dd>${list(s.found)}</dd>
+    <dt>우리 케이스로 옮긴 방식</dt><dd>${esc(s.mapped)}</dd>
+    <dt>옮기지 못한 것</dt><dd>${list(s.not_replicated)}</dd>
+    <dt>신뢰 수준</dt><dd>${esc(s.trust)}</dd>
+    <dt>평가한 과제</dt><dd>${s.tasks.length ? s.tasks.map((x) => esc(d.tasks.find((t) => t.id === x).title)).join(", ") : "없음(케이스를 만들지 않음)"}${s.lean ? " (다른 문서 케이스와 짝지어 비교하는 기준선)" : ""}</dd></dl></div>`).join("");
+  return `<div class="warn"><b>이번에는 문서마다 전문을 읽고 케이스를 다시 만들었습니다.</b> 아래 각 문서에 링크, 읽은 범위, 못 읽은 부분, 문서가 실제로 말한 내용을 적었습니다. 이전에 검색 요약만 보고 만든 케이스는 폐기했습니다(NLBSE 케이스 삭제, 서베이에 없는 인용 정정).
+      심사를 거쳤다고 확인한 것은 MSR 2024 논문 한 편입니다(저자 공개 프리프린트로 읽음). 나머지 논문은 문서에 venue나 심사 여부가 적혀 있지 않습니다. 케이스로 쓰지 못한 출처는 다음과 같습니다.
+      <ul>${d.not_used.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>${cards}`;
+}
+function notes() {
+  return `<div class="notes"><h2>읽을 때 주의할 점</h2><ul>${[
+    "정확도의 95% 구간은 골든셋 200건에서의 흔들림입니다. 구간이 겹치거나 차이가 3%p 안쪽이면 케이스끼리 우열을 말할 수 없습니다.",
+    "점수와 추출의 정답은 모델 한 명이 라벨링한 것이고 사람 확인이 없습니다. 절대 수치보다 케이스 사이의 비교로 읽어야 합니다.",
+    "각 케이스는 문서를 전문으로 읽고 옮긴 것이지만, 문서가 프롬프트 원문을 공개하지 않았거나 그림에만 있는 경우에는 서술한 설계를 우리 과제로 옮긴 해석입니다. 문서마다 해석한 부분과 옮기지 못한 부분은 참고 문서 탭에 적었습니다. 대부분의 논문은 과제(코드 diff, 논문 초록, 계약서 등)와 모델이 우리와 다릅니다.",
+    "합성 보안 22건이 전체 200건에 섞여 있습니다. 합성 제외 값은 실제 이슈 178건만의 값입니다.",
+    "비용 지수는 입력 토큰 + 5 × 출력 토큰의 평균입니다. 2호출 케이스는 두 호출을 합친 값입니다.",
+  ].map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+}
+
+/* ---------- 탭, 툴팁 ---------- */
+function showTip(ev, c) {
+  const tip = $("#tip"), v = verdict(c);
+  tip.innerHTML = `<b>${esc(c.source_short)}</b><br><span class="k">조합</span> ${esc(c.config_id)}<br>
+    <span class="k">정확도</span> ${f3(c.acc)} [${f3(c.acc_lo)}, ${f3(c.acc_hi)}]<br>
+    <span class="k">${esc(c.primary_name)}</span> ${f3(c.primary_all)} · 합성 제외 ${f3(c.primary_real)}<br>
+    ${v === "base" ? "기준선" : `<span class="k">기준선 대비</span> ${sgn(c.diff)} [${sgn(c.diff_lo)}, ${sgn(c.diff_hi)}]`}<br>
+    <span class="k">참고한 내용</span> ${esc(c.note)}`;
+  const r = ev.currentTarget.getBoundingClientRect();
+  tip.style.left = Math.min(window.innerWidth - 360, Math.max(8, (ev.clientX || r.left) + 14)) + "px";
+  tip.style.top = Math.min(window.innerHeight - 190, (ev.clientY || r.bottom) + 14) + "px";
+  tip.style.opacity = 1;
+}
+function bindTips() {
+  document.querySelectorAll(".row[data-t]").forEach((row) => {
+    const t = DATA.tasks.find((x) => x.id === row.dataset.t);
+    const c = byAcc(t)[+row.dataset.i];
+    const plot = row.querySelector(".plot");
+    plot.addEventListener("mousemove", (e) => showTip(e, c));
+    plot.addEventListener("focus", (e) => showTip(e, c));
+    plot.addEventListener("mouseleave", () => ($("#tip").style.opacity = 0));
+    plot.addEventListener("blur", () => ($("#tip").style.opacity = 0));
+  });
+}
+function currentTab() {
+  const h = location.hash.replace("#", "");
+  return ["classify", "score", "extract", "sources"].includes(h) ? h : "classify";
+}
+function render() {
+  const cur = currentTab();
+  document.querySelectorAll(".tab").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === cur)));
+  $("#panel").innerHTML = cur === "sources" ? sourcesPanel(DATA) : taskPanel(DATA, cur);
+  bindTips();
+}
+async function main() {
+  try {
+    DATA = await (await fetch("/api/results")).json();
+  } catch (e) {
+    $("#panel").innerHTML = `<div class="err">결과를 불러오지 못했습니다. 서버가 켜져 있는지 확인하세요.</div>`;
+    return;
+  }
+  if (!DATA.tasks.length) {
+    $("#panel").innerHTML = `<div class="err">${esc(DATA.error || "결과가 없습니다.")}</div>`;
+    return;
+  }
+  $("#meta").innerHTML = `<span>모델 <b>${esc(DATA.model)}</b></span><span>평가 이슈 <b>${DATA.n_items}건</b></span><span>케이스 <b>${DATA.n_cases}개</b> (문서 ${DATA.n_sources}개)</span><span>오류 <b>${DATA.tasks.flatMap((t) => t.cases).reduce((s, c) => s + c.errors, 0)}건</b></span>`;
+  const tabs = DATA.tasks.map((t) => ({ key: t.id, label: `${t.title} (${t.cases.length})` })).concat([{ key: "sources", label: "참고 문서" }]);
+  $("#tabs").innerHTML = tabs.map((t) => `<button class="tab" role="tab" data-tab="${t.key}">${esc(t.label)}</button>`).join("");
+  document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => { location.hash = b.dataset.tab; }));
+  window.addEventListener("hashchange", render);
+  render();
+}
+main();
+</script>
+</body>
+</html>

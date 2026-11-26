@@ -301,7 +301,7 @@ def sources(items, client):
     """문서별 추천 케이스(eval/candidates.py)를 골든셋 200건 전체에서 평가해 문서별 비교표를 만든다.
 
     선정이 아니라 비교이므로 스크리닝/홀드아웃을 나누지 않는다. 같은 조합이 여러 문서에 나오면 한 번만 돌리고 결과를 공유한다.
-    각 케이스는 같은 과제의 가장 짧은 프롬프트(2609.22249 케이스)와 짝지어 비교한 차이 구간도 낸다.
+    각 케이스는 같은 과제의 기법 없음 대조군(control)과 짝지어 비교한 차이 구간도 낸다.
     """
     from eval.candidates import RECIPES, SOURCES, recipe_cases
     idx = list(range(len(items)))
@@ -310,20 +310,21 @@ def sources(items, client):
         primary = M.PRIMARY[task]
         cases = recipe_cases(task)
         for src, case in cases:
-            spec = P.make_spec(task, case["factors"])
+            spec = P.make_spec(task, case["factors"], variant=case.get("variant"))
             key = (task, spec.cid)
             if key not in cache:
                 print(f"[{task}] {spec.cid} ({src}) {len(idx)}건", flush=True)
                 cache[key] = (spec, ensure(spec, idx, items, client))
-        lean_spec, lean_rows = cache[(task, P.make_spec(task, RECIPES["2609.22249"][task]["factors"]).cid)]
+        lean_case = RECIPES["control"][task]
+        lean_spec, lean_rows = cache[(task, P.make_spec(task, lean_case["factors"], variant=lean_case.get("variant")).cid)]
         lean_vec = [M.item_correct(task, r, items[r["idx"]][1]) for r in lean_rows]
         for src, case in cases:
-            spec, rows = cache[(task, P.make_spec(task, case["factors"]).cid)]
+            spec, rows = cache[(task, P.make_spec(task, case["factors"], variant=case.get("variant")).cid)]
             vec = [M.item_correct(task, r, items[r["idx"]][1]) for r in rows]
             real = [r for r in rows if not items[r["idx"]][1]["synthetic"]]
             full, real_s = summarize(spec, rows, items), summarize(spec, real, items)
             lo, hi = boot_ci(vec)
-            dlo, dhi = paired_diff_ci(vec, lean_vec) if vec is not lean_vec else (0.0, 0.0)
+            dlo, dhi = paired_diff_ci(vec, lean_vec) if src != "control" else (0.0, 0.0)
             table.append({
                 "task": task, "source": src, "config_id": spec.cid, "note": case["note"],
                 "n": len(rows), "primary_metric": primary, "primary_all": full[primary], "primary_real_only": real_s[primary],

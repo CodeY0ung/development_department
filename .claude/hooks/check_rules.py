@@ -33,6 +33,8 @@ def main() -> int:
         text = open(path, encoding="utf-8").read()
     except OSError:
         return 0
+    # 문서 링크(URL) 안의 문자열(예: .../prompting-claude-haiku-5-5)은 모델 지정이 아니므로 검사에서 뺀다. 글자 수는 유지해 줄 번호가 맞게 한다.
+    text = re.sub(r"https?://[^\s\"')]+", lambda m: " " * len(m.group(0)), text)
     problems = []
     for rx, msg in RULES:
         for m in rx.finditer(text):
