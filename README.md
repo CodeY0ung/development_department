@@ -17,6 +17,7 @@ VS Code 저장소에 올라온 GitHub 이슈를 분류·점수·추출하고, �
    - 화면: `cd frontend && npm install`. Node 22.11에서는 Vite 8이 뜨지 않아 `npm install --no-save --force @rolldown/binding-win32-x64-msvc@1.2.19`가 필요했다(Node 22.12 이상 권장)
    - 브라우저 조작이 필요하면 Playwright MCP 등록
 5. **평가셋 검수를 이어서 하려면** `data/vscode/v2/review/quiz.html`을 열고 "저장한 파일 불러오기"에서 `data/vscode/v2/test_review.jsonl`을 고른다. 브라우저의 진행 기록은 PC를 옮겨 가지 않는다. 저장한 새 파일은 같은 위치에 덮어쓰고 커밋한다. 고르다 만(확인을 누르지 않은) 답은 저장되지 않는다.
+   - 전체 검사(`python -m pytest tests -q`)는 `.env`와 실행 중인 DB가 필요하다. 그 전에는 `python -m pytest tests/test_rules_eval.py tests/test_triage_rules.py -q --noconftest`로 평가 코드만 확인할 수 있다
 6. 평가 결과 화면: 서버와 React 클라이언트를 켜고, FDE 이상 계정으로 로그인해 "평가 결과"를 연다(`/results/rules`). 아티팩트 주소는 `docs/ARTIFACTS.md`.
 7. Claude의 로컬 메모리(`~/.claude/projects/...`)는 git에 없다. 유지할 내용은 `CLAUDE.md`에 옮겨 두었다.
 

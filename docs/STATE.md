@@ -17,5 +17,5 @@
 
 ## How to run
 - New PC: follow README "다른 PC에서 이어서 하기"; artifact links in docs/ARTIFACTS.md.
-- Eval: `python -m eval.rules_eval run r3 --use score_defect=v1 --use symptom=v1 --note "..."`, then `boundary r3`. Tests: `python -m pytest tests -q`.
+- Eval: `python -m eval.rules_eval run r3 --use score_defect=v1 --use symptom=v1 --note "..."`, then `boundary r3`. Tests: `python -m pytest tests -q` (needs .env and the db container; without them: `python -m pytest tests/test_rules_eval.py tests/test_triage_rules.py -q --noconftest`).
 - Server: `DEV_LOGIN=1 python -m uvicorn service.app:app --host 127.0.0.1 --port 8001`; client: `cd frontend && npx vite --host 127.0.0.1 --port 5173`; results at /results/rules.
