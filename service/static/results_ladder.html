@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>버전 비교: v0 대 v1</title>
+<style>
+:root{--bg:#f5f7f9;--surface:#fff;--fg:#141a20;--muted:#58636e;--line:#dde2e7;--soft:#eef1f4;--accent:#2a78d6;--ok:42,120,214;--bad:214,96,60;--warn-bg:#fff6e0;--warn-fg:#6b4a00;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1317;--surface:#161b20;--fg:#eceff2;--muted:#a3adb7;--line:#2a3139;--soft:#1e252b;--accent:#4f9bf0;--ok:79,155,240;--bad:240,130,90;--warn-bg:#2b2410;--warn-fg:#e8c872;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 system-ui,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;padding:2rem 16px 4rem}
+main{max-width:1100px;margin:0 auto}
+h1{font-size:1.6rem;margin:0}h2{font-size:1.1rem;margin:0 0 .6rem}h3{font-size:.95rem;margin:1rem 0 .4rem}
+.sub{color:var(--muted);margin:.3rem 0 0}
+.tabs{display:flex;gap:.25rem;margin:1.4rem 0 0;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{font:inherit;color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;padding:.5rem 1.4rem;cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{color:var(--fg);font-weight:600;border-bottom-color:var(--accent)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.1rem 1.2rem;margin-top:1.1rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem}
+.tile{background:var(--soft);border-radius:6px;padding:.65rem .8rem}
+.tile .k{color:var(--muted);font-size:.78rem}.tile .v{font-size:1.5rem;font-weight:600;font-variant-numeric:tabular-nums}.tile .s{color:var(--muted);font-size:.76rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{border:1px solid var(--line);padding:.35rem .6rem;text-align:right;white-space:nowrap}
+th{background:var(--soft);font-weight:600;font-size:.8rem}
+td.l,th.l{text-align:left}td.wrap{white-space:normal;min-width:240px}
+.cm{width:auto}.cm td{min-width:62px;text-align:center}
+.note{background:var(--warn-bg);color:var(--warn-fg);border-radius:6px;padding:.6rem .8rem;margin:.7rem 0 0}
+.adv{border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;margin-top:.8rem}
+.adv .t{font-weight:600}.adv .tech{color:var(--accent);font-weight:600}
+.chain{margin:.6rem 0 0;padding-left:1.3rem}.chain li{margin:.4rem 0;line-height:1.6}.chain li b{color:var(--muted);margin-right:.4rem}
+details{margin-top:.5rem}summary{cursor:pointer;color:var(--muted)}
+pre{white-space:pre-wrap;background:var(--soft);border-radius:6px;padding:.8rem;font-size:.82rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(430px,1fr));gap:1rem}.two .card{min-width:0}.verdict{font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>버전 비교: v0 (기법 없음) 대 v1 (과제 간 체이닝)</h1>
+<p class="sub" id="meta">불러오는 중…</p>
+<section class="card"><h2>성능 요약: 정확도 · 비용 · 속도</h2><div class="scroll"><table id="summary"></table></div>
+<p class="note" id="flownote"></p></section>
+<section class="card" id="noise"></section>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div id="panel"></div>
+</main>
+<script>
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct = v => v == null ? "–" : (v * 100).toFixed(1) + "%";
+const num = (v, d = 3) => v == null ? "–" : v.toFixed(d);
+const usd = v => "$" + v.toFixed(3);
+const sec = v => v.toFixed(1) + "초";
+const NAMES = {acc: "정확도", qwk: "QWK", acc_os_and_symptom: "OS+증상 동시", macro_f1: "macro-F1", exact: "완전일치", mae: "MAE (낮을수록 좋음)", acc_os: "OS 정확도", acc_symptom: "증상 정확도", macro_f1_symptom: "증상 macro-F1", parse_fail: "파싱 실패"};
+const COLS = {classify: ["acc", "macro_f1", "parse_fail"], score: ["qwk", "exact", "mae", "parse_fail"], extract: ["acc_os_and_symptom", "acc_os", "acc_symptom", "macro_f1_symptom", "parse_fail"]};
+const PLAIN = ["qwk", "mae", "macro_f1", "macro_f1_symptom"];
+const val = (k, v) => v == null ? "–" : k === "parse_fail" ? String(v) : PLAIN.includes(k) ? v.toFixed(3) : pct(v);
+const delta = (k, v) => (v > 0 ? "+" : "") + (PLAIN.includes(k) ? v.toFixed(3) : k === "parse_fail" ? String(v) : (v * 100).toFixed(1) + "%p");
+const verdict = t => t.reused_v0 ? "v0와 동일(재사용)" : t.diff_ci[0] > 0 ? "향상" : t.diff_ci[1] < 0 ? "악화" : "구분 안 됨";
+function matrix(m) {
+  const head = `<tr><th class="l">정답 ＼ 예측</th>${m.cols.map(c => `<th>${esc(c)}</th>`).join("")}<th>합계</th></tr>`;
+  const body = m.rows.map((r, i) => {
+    const total = m.cells[i].reduce((a, b) => a + b, 0);
+    return `<tr><th class="l">${esc(r)}</th>${m.cells[i].map((v, j) => {
+      const same = m.cols[j] === r, a = total ? v / total : 0;
+      const bg = v ? `background:rgba(var(--${same ? "ok" : "bad"}),${(0.12 + a * 0.6).toFixed(2)})` : "";
+      return `<td style="${bg}">${v}</td>`;
+    }).join("")}<td>${total}</td></tr>`;
+  }).join("");
+  const per = m.per_class.map(c => `<tr><td class="l">${esc(c.label)}</td><td>${c.gold}</td><td>${c.pred}</td><td>${pct(c.precision)}</td><td>${pct(c.recall)}</td><td>${num(c.f1)}</td></tr>`).join("");
+  return `<section class="card"><h2>혼동 행렬: ${esc(m.name)}</h2>
+    <p class="sub">행은 정답, 열은 모델 예측. 대각선(파랑)이 맞힌 것, 주황이 틀린 것.</p>
+    <div class="scroll"><table class="cm">${head}${body}</table></div>
+    <h3>클래스별 지표</h3><div class="scroll"><table><tr><th class="l">클래스</th><th>정답 수</th><th>예측 수</th><th>정밀도</th><th>재현율</th><th>F1</th></tr>${per}</table></div></section>`;
+}
+
+
+function exampleTable(t, list) {
+  if (!list.length) return `<p class="sub">없음</p>`;
+  const up = t.id === "classify" ? "" : `<th class="l">앞 단계에서 받은 값</th>`;
+  return `<div class="scroll"><table><tr><th class="l">이슈</th><th class="l">정답</th><th class="l">v0</th><th class="l">v1</th>${up}</tr>${list.map(x =>
+    `<tr><td class="l wrap">#${x.idx} ${esc(x.title)}${x.synthetic ? " (합성)" : ""}</td><td class="l">${esc(x.gold)}</td><td class="l">${esc(x.v0)}</td><td class="l">${esc(x.new)}</td>${t.id === "classify" ? "" : `<td class="l">${esc(x.upstream)}</td>`}</tr>`).join("")}</table></div>`;
+}
+function render(t) {
+  const acc = COLS[t.id].map(k => `<tr><td class="l">${NAMES[k]}</td><td>${val(k, t.v0[k])}</td><td>${val(k, t.new[k])}</td><td>${t.v0[k] == null ? "–" : delta(k, t.new[k] - t.v0[k])}</td><td>${val(k, t.v0_real[k])} → ${val(k, t.new_real[k])}</td></tr>`).join("");
+  const a = t.cost_v0, b = t.cost_new;
+  const perf = [["1,000건 비용 (정가 환산)", usd(a.usd_per_1k), usd(b.usd_per_1k)], ["비용지수", Math.round(a.cost_idx).toLocaleString(), Math.round(b.cost_idx).toLocaleString()],
+    ["입력 / 출력 토큰", `${Math.round(a.in_tok)} / ${Math.round(a.out_tok)}`, `${Math.round(b.in_tok)} / ${Math.round(b.out_tok)}`],
+    ["응답 시간 p50", sec(a.latency_p50), sec(b.latency_p50)], ["응답 시간 p95", sec(a.latency_p95), sec(b.latency_p95)], ["응답 시간 평균", sec(a.latency), sec(b.latency)]]
+    .map(r => `<tr><td class="l">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+  const ci = t.reused_v0 ? `<p class="note">분류는 앞 단계가 없어 v0와 같다. v0 응답을 그대로 사용했다.</p>`
+    : `<p class="note">대표 지표 ${NAMES[t.primary]}의 차이 ${delta(t.primary, t.diff)}, 짝지은 95% 구간 ${delta(t.primary, t.diff_ci[0])} ~ ${delta(t.primary, t.diff_ci[1])} → <span class="verdict">${verdict(t)}</span>. 답이 바뀐 문항 ${t.changed_pred}건, 고친 문항 ${t.fixed.length}건, 새 오답 ${t.broken.length}건, 오류 ${t.errors}건.</p>`;
+  const pairs = t.matrices_v0.map((m, i) => `<div class="two">${matrix({...m, name: "v0 " + m.name})}${matrix({...t.matrices_new[i], name: "v1 " + t.matrices_new[i].name})}</div>`).join("");
+  return `<section class="card"><h2>${esc(t.title)}: 정확도</h2><div class="scroll"><table><tr><th class="l">지표</th><th>v0</th><th>v1</th><th>차이</th><th>합성 제외 178건 (v0 → v1)</th></tr>${acc}</table></div>${ci}
+      <h3>비용과 속도 (이 단계만)</h3><div class="scroll"><table><tr><th class="l">지표</th><th>v0</th><th>v1</th></tr>${perf}</table></div></section>
+    ${pairs}
+    ${t.reused_v0 ? "" : `<section class="card"><h2>v1에서 고친 문항 (${t.fixed.length})</h2>${exampleTable(t, t.fixed)}<h3>v1에서 새로 틀린 문항 (${t.broken.length})</h3>${exampleTable(t, t.broken)}</section>`}
+    <section class="card"><h2>시스템 프롬프트</h2><details><summary>v0</summary><pre>${esc(t.system_v0)}</pre></details><details open><summary>v1</summary><pre>${esc(t.system_new)}</pre></details></section>`;
+}
+fetch("/api/results/ladder").then(r => r.json()).then(d => {
+  if (d.error) { document.getElementById("meta").textContent = d.error; return; }
+  document.getElementById("meta").textContent = `모델 ${d.model} · 골든셋 ${d.n}건(합성 보안 22건 포함) · v1 변경: ${d.change} · 각 1회 실행, 동시 8건`;
+  const flow = (name, c) => `<tr><td class="l">전체 흐름</td><td class="l" colspan="6">${name}</td><td>${usd(c.usd_per_1k)}</td><td>${sec(c.latency_p50)}</td><td>${sec(c.latency_p95)}</td></tr>`;
+  document.getElementById("summary").innerHTML = `<tr><th class="l">과제</th><th class="l">대표 정확도 지표</th><th>v0 1차</th><th>v0 2차 (변경 없음)</th><th>v1</th><th>v1 - v0 1차 [95% 구간]</th><th class="l">판정</th><th>1,000건 비용</th><th>p50</th><th>p95</th></tr>`
+    + d.tasks.map(t => `<tr><td class="l">${esc(t.title)}</td><td class="l">${NAMES[t.primary]}</td><td>${val(t.primary, t.v0[t.primary])}</td><td>${t.repeat ? val(t.primary, t.repeat.value) : "–"}</td><td>${val(t.primary, t.new[t.primary])}</td><td>${t.reused_v0 ? "–" : `${delta(t.primary, t.diff)} [${delta(t.primary, t.diff_ci[0])}, ${delta(t.primary, t.diff_ci[1])}]`}</td><td class="l verdict">${verdict(t)}</td><td>${usd(t.cost_new.usd_per_1k)}</td><td>${sec(t.cost_new.latency_p50)}</td><td>${sec(t.cost_new.latency_p95)}</td></tr>`).join("")
+    + flow("v1 순차 체이닝 (세 단계 합)", d.flow_new) + flow("v0를 병렬로 실행했다고 가정한 추정", d.flow_v0);
+  document.getElementById("flownote").textContent = `과제 행의 비용과 속도는 v1의 그 단계만의 값이다. 속도 상한은 전체 흐름 p95 ${d.speed_cap_p95_sec}초이고 v1은 ${sec(d.flow_new.latency_p95)}로 ${d.speed_cap_met ? "충족" : "초과"}. 전체 흐름 시간은 문항마다 세 단계의 시간을 더한 값이며 분류 시간은 v0 실행의 측정값이다. v0 병렬 값은 따로 실행한 세 호출 중 가장 긴 시간을 쓴 추정이고 실제 병렬 실행 측정이 아니다. 비용은 정가 환산이며 실제 청구액이 아니다.`;
+  const noise = document.getElementById("noise");
+  if (d.tasks.some(t => t.repeat)) noise.innerHTML = `<h2>반복 실행 변동: 프롬프트를 바꾸지 않고 v0를 두 번 실행</h2><div class="scroll"><table><tr><th class="l">과제</th><th>답이 바뀐 문항 (v0 1차 → 2차)</th><th>대표 지표 차이 [95% 구간]</th><th>답이 바뀐 문항 (v0 1차 → v1)</th></tr>${d.tasks.map(t => `<tr><td class="l">${esc(t.title)}</td><td>${t.repeat.changed_pred}</td><td>${delta(t.primary, t.repeat.diff)} [${delta(t.primary, t.repeat.diff_ci[0])}, ${delta(t.primary, t.repeat.diff_ci[1])}]</td><td>${t.reused_v0 ? "– (재사용)" : t.changed_pred}</td></tr>`).join("")}</table></div><p class="note">95% 구간은 문항을 바꿔 뽑을 때의 흔들림만 반영하고, 다시 실행할 때의 변동은 반영하지 않는다. 구간이 0을 벗어나도 그것만으로 프롬프트 변경의 효과라고 할 수 없다. 요약 표의 판정도 이 한계를 가진다.</p>`;
+  else noise.remove();
+  const tabs = document.getElementById("tabs"), panel = document.getElementById("panel");
+  const show = id => {
+    const t = d.tasks.find(x => x.id === id) || d.tasks[1];
+    tabs.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.id === t.id));
+    panel.innerHTML = render(t);
+    history.replaceState(null, "", "#" + t.id);
+  };
+  tabs.innerHTML = d.tasks.map(t => `<button class="tab" role="tab" data-id="${t.id}">${esc(t.title)}</button>`).join("");
+  tabs.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => show(b.dataset.id)));
+  show(location.hash.slice(1));
+}).catch(e => { document.getElementById("meta").textContent = "데이터를 불러오지 못했습니다: " + e; });
+</script>
+</body>
+</html>

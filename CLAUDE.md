@@ -2,15 +2,18 @@
 
 ## 개발 규칙
 
-- 개발 중 호출하는 LLM API는 **모두 `claude-haiku-5-5` 모델만** 사용한다. Opus, Sonnet, Fable 등 다른 Claude 모델이나 타 프로바이더 모델은 사용하지 않는다.
+- Claude LLM API는 **`claude-haiku-5-5`를 기본 모델**로 사용한다. 다른 모델이 필요하면 `llm_config.py`에서 정하고 `client.call(..., model=...)`로 넘긴다. 평가 결과에는 사용한 모델을 남기고, 모델이 다른 결과끼리는 구분해서 비교한다.
 - 모델 ID와 API 키 설정은 `llm_config.py` 한 곳에만 둔다. 다른 파일에 모델명을 하드코딩하지 않는다.
 - 모든 LLM 호출은 `llm_config.get_client()`가 돌려준 클라이언트를 사용한다. `anthropic.Anthropic()`이나 `claude` 명령을 다른 곳에서 직접 호출하지 않는다.
 - 호출은 **Claude Code 헤드리스 모드(`claude -p`)**로 한다. API 키(`ANTHROPIC_API_KEY`)는 쓰지 않으며, `llm_config.py`는 키 환경변수를 자식 프로세스에 넘기지 않는다. 인증은 로그인된 Claude Code 계정(Docker에서는 `CLAUDE_CODE_OAUTH_TOKEN`)으로 한다.
-- `get_client()`는 `claude-haiku-5-5` 외의 모델을 요청하면 오류를 낸다.
+- `get_client()`의 호출은 모델을 지정하지 않으면 기본 모델을 쓴다. Claude가 아닌 모델을 요청하면 오류를 낸다(헤드리스 `claude -p`는 Claude 모델만 호출한다).
 - 모든 LLM 호출은 시스템 프롬프트와 유저 프롬프트를 분리하고 JSON Schema 구조화 출력을 쓴다. `max_tokens` 같은 호출 파라미터는 `llm_config.TASK_PARAMS`에서만 정한다(`.claude/hooks/check_rules.py`가 편집 때마다 검사한다).
 - 논문·공식 문서를 근거로 케이스를 만들 때는 문서 전문을 읽는다(검색 요약만으로 만들지 않는다). 읽은 범위, 못 읽은 부분, 해석한 부분을 문서마다 `eval/candidates.py`에 적고, 읽지 못한 문서는 케이스를 만들지 않는다. 심사 여부를 확인하지 못했으면 "미확인"이라고 쓴다.
 - 프로세스를 멈출 때는 이름 패턴이 아니라 포트나 PID로 한다(패턴이 셸 자신과 겹쳐 세션이 종료된 적이 있다). 임시 스크립트는 저장소 밖(스크래치패드)에 둔다.
 - 시스템 프롬프트에는 바뀌지 않는 내용만 두고, 이슈 본문과 도구 결과 같은 가변 내용은 유저 프롬프트 뒤쪽에 둔다(prefix cache).
+- 시스템 프롬프트의 정본은 `prompts/{버전}/{과제}.py`의 `SYSTEM`이다. 평가한 버전의 파일은 고치지 않고 새 버전을 만들며, 버전마다 한 가지만 바꾼다. 평가하면 보고서를 만들고(`eval.report`) 아티팩트로 게시하며 `experiments.csv`에 누적한다.
+- 원본 정답 파일(`golden_g1.jsonl`, `labels_g1.jsonl`)은 고치지 않는다. 정답 수정은 새 수정 파일 층으로 쌓고, 정답 버전이 다른 결과는 비교하지 않는다.
+- 지금의 골든셋 200건은 검증셋이다. 이 수치를 처음 보는 데이터의 성능이라고 말하지 않는다(`docs/GUIDE.md` "데이터셋의 구분"). 골든셋 문장은 프롬프트에 복사하지 않는다.
 
 ## 파일 구성
 
@@ -20,11 +23,14 @@
 - `service/context.py`: 컨텍스트 선별(양식 잔재 제거, 길이 예산), 배치(긴 자료 → 보조 내용 → 짧은 지시, 시스템 프롬프트는 고정해 prefix cache 유지)
 - `service/tools.py`, `service/agent.py`: function calling 도구 3개(읽기 전용)와 도구 선택 루프(최대 3회, 인용 번호는 코드가 검증)
 - `service/retrieval.py`: 유사 예시 검색(TF-IDF, 골든셋 제외 풀); `service/results.py`, `service/static/results.html`: 평가 결과 화면(`/results`)과 API
-- `service/pipeline.py`: 과제 조합(separate / merged / gated)과 `TriageState`; `service/store.py`: 알려진 이슈(SQLite)와 문의 이력; `service/app.py`: FastAPI
-- `eval/`: `data.py`(골든셋), `metrics.py`(지표), `candidates.py`(문서별 케이스와 읽은 범위), `runner.py`(스크리닝·확인·선정·문서별 비교 `sources`·호출 묶기 비교·캐시 확인)
-- `config/selected.json`: 과제별 선정 조합. 평가 후 `python -m eval.runner select --apply`로 갱신
-- `data/vscode/`: pool(수집 풀), golden_g1(평가 200건), labels_g1(점수·추출 정답). `tools/data_build/`: 수집·라벨링 도구
-- 평가 규칙과 알려진 함정은 `docs/GUIDE.md`. Bugzilla 이전 평가 기록은 `archive/bugzilla` 브랜치(수정하지 않음)
+- `service/pipeline.py`: 과제 조합(separate / merged / gated)과 `TriageState`; `service/store.py`: 알려진 이슈와 문의 이력; `service/app.py`: FastAPI
+- `service/chain.py`: 버전별 명세와 과제 간 체이닝(분류 → 추출 → 점수); `prompts/{버전}/`: 시스템 프롬프트 정본
+- `service/api/`(인증·문의·게시판 API), `service/auth.py`(역할 user < team < fde < admin), `service/db/`+`migrations/`(PostgreSQL), `service/inquiry_service.py`(문의 처리), `service/notify.py`(Slack), `service/board_sync.py`(골든 문항 게시), `service/users_cli.py`(계정)
+- `service/results_ladder.py`: 버전 비교·변경 내역 API. `frontend/`: React 화면(평가 결과는 FDE 이상)
+- `eval/ladder.py`(버전별 평가, 주 평가 경로), `eval/report.py`(평가 보고서 HTML), `eval/data.py`(골든셋과 정답 버전), `eval/metrics.py`(지표); `eval/runner.py`·`eval/candidates.py`·`config/selected.json`은 이전의 조합 평가
+- `results/vscode/ladder/`(응답, 요약, `experiments.csv`, `reports/`), `results/vscode/audit/`(정답 검증 근거)
+- `data/vscode/`: pool(수집 풀), golden_g1(200건 원본), labels_g1(점수·추출 원본 정답), corrections_g2·g3(정답 수정). `tools/data_build/`: 수집·라벨링 도구. `tests/`: pytest
+- 문서: `docs/GUIDE.md`(평가 규칙, 데이터셋 구분, 함정), `docs/PRACTICE_GUIDE.md`(실습 기법과 버전), `NOTES.md`(보류 실험·결정), `LEARNING_LOG.md`(몰랐던 점 기록). Bugzilla 이전 평가 기록은 `archive/bugzilla` 브랜치(수정하지 않음)
 
 ## Work state management
 

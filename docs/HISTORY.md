@@ -1,5 +1,120 @@
 # HISTORY (newest first, append at the top, never import with @)
 
+## 2026-11-26 (harness update: dataset roles and this session's rules)
+- Done: owner asked to organize everything so far into the harness. Recorded the dataset roles (GUIDE, SPEC, CLAUDE.md, memory), noise and gold traps, ladder workflow (run-eval skill, eval-analyst), PRACTICE_GUIDE rewrite (.py prompts, v0-v6), label-auditor now keeps corrections and results out of its blind phase, README, NOTES 6, LEARNING_LOG 11-12.
+- Decisions: no training set (no fine-tuning). The 200 golden items are treated as validation. A test set is recommended but not decided by the owner.
+- Correction: error analysis on the golden set started with v3's classification rule, not v4 as said earlier.
+- Next: see STATE (v7, score gold review, test set decision).
+
+## 2026-11-26 (v4, v5, v6 toward the 90% target)
+- Done: v4 adds item definitions to extraction only: OS+symptom .665/.700 (two v3 runs) -> .855 on G3, .575/.610 -> .745 on original g1, so the gain does not come from the gold edits. v5 makes score item-wise (D): no gain (QWK .906 -> .884). Items are now stored: mostly `expected` (model-only met 46) and `steps` (16). v6 adds the two-step condition to `steps`: no change (steps model-only met 18), QWK .874.
+- Decisions: v4 stays the best base. Each version changed one thing; unchanged stages reused saved responses.
+- Next: extract boundary sentence (v7), owner check of score gold for expected/steps, fresh holdout before claiming 90%.
+
+## 2026-11-26 (gold G3 and unchanged v3 rerun)
+- Done: owner decided that synthetic security reports describing first-hand observed behaviour have symptom "other": 11 corrections in corrections_g3.jsonl (G3 = G2 + these). Reran v3 unchanged (about 600 calls, 0 errors) and recomputed all versions under G3.
+- Results (G3, first/second run): v3 classify .910/.905, extract .665/.700, score .892/.889; v0 classify .895/.895, extract .610/.650, score .556/.458. Score gain reproduced; flow p95 21-23 s, over the 10 s cap.
+- Correction: the earlier statement that extraction got worse in v3 was wrong. v2 and v3 use identical extract and score prompts, so that gap was run noise.
+- Next: one change from v3 aimed at speed.
+
+## 2026-11-26 (golden set G2: gold corrections)
+- Done: blind model relabel of all 200 items (agreement cls 176, symptom 119, os 195, score 165). Read the full text of 111 disputed or previously doubted items and corrected only clearly wrong labels: 40 corrections on 36 items (symptom 20, cls 8, os 3, score bits 9; 2 synthetic). Every correction has a reason and a quote that code checks against the issue text. All saved responses recomputed under g2 without model calls; board labels and eval rows resynced; report published.
+- Decisions: owner asked to fix gold that is clearly wrong. Original g1 files are not edited; g2 = g1 + data/vscode/corrections_g2.jsonl. Ambiguous cases keep g1.
+- Caveats: adjudicated by a model, with the relabel visible, after having seen v2 predictions for some items earlier. Symptom corrections favour prompts that state the definition (guide/v2/v3), so the extract ranking change is not evidence of improvement. Class corrections raise every version equally.
+- Owner review: the owner looked at the 40 corrections and said the work was done well.
+- Next: owner decision on the synthetic-security symptom policy.
+
+## 2026-11-26 (summary of the same day's earlier work, logged late)
+- Login/roles incl. fde, public board, React result pages, frontend redesign, prompt versions guide/v2/v3 as Python files, per-version change history on /results/ladder, per-evaluation report script. v2 and v3 raised score QWK on g1 (0.495 -> 0.833 / 0.848); flow latency is over the 10 s cap.
+
+## 2026-11-26 (console, client wiring, end-to-end check)
+- Done: console API (list, detail with stage inputs/outputs, tokens, tool calls; resolve). Console pages in the client (notifications, filterable list, detail with the chain shown per stage, resolve button). Live GitHub autofill verified (issues #350357, #350490, #350428 fetched). Browser run with the real model: autofill, submit, answer (no known issue cited, asks 4 follow-up questions), helpful, escalate, console, resolve. The webhook URL was empty during the check, so nothing was sent to Slack.
+- Decision: the two test messages in #새-채널 stay in place (owner: not necessary to delete).
+
+## 2026-11-26 (Slack Incoming Webhook)
+- Done: owner asked for webhook and integration. Created Slack app "Demo App" in vscode_dev_dep via api.slack.com (manifest, no scopes), enabled Incoming Webhooks, authorized #새-채널. URL stored only in .env (SLACK_WEBHOOK_URL), not printed or logged. service/notify.py sends a summary card when a team escalation is made (non-blocking, skipped when no URL). Tests run with SLACK_WEBHOOK_URL empty.
+- Mistake: the first test run sent a card to #새-채널 before the block was added. Also one connection-test message was sent on purpose. Both need owner confirmation before deletion.
+- Next: confirm cleanup; console screens; client wiring.
+
+## 2026-11-26 (M2 backend)
+- Done: PostgreSQL tables (inquiries, runs, stage_results, tool_calls, inquiry_feedback, escalations, known_issues) with Alembic migration b864aa35df86 (creates vector extension first). Known issues load from the pool (closed, minus golden) on startup. Search excludes the sample's own number. Inquiry processing runs in a worker pool: classify -> extract -> score (D factor, unevaluated with the chain) -> link_answer (agent, <=3 tool calls). Failed stage skips the later ones. Restart marks interrupted work as failed. Escalate and feedback follow the UX decision; notifications are the in-app list.
+- Checks: 6 pytest tests with a fake LLM (flow, escalate, feedback, 404/409/422, failure path). One real run with the real model: 4 stages done, 3 tool calls, answer cites a known issue. GitHub autofill fell back to the saved sample because GitHub returned 403 (rate limit) in this session.
+- Decisions: public API does not show labels, OS, symptom, scores or tokens. Legacy /api/triage now writes its record to PostgreSQL.
+- Next: console screens and client wiring (see STATE).
+
+## 2026-11-26 (inquiry UX decisions)## 2026-11-26 (inquiry UX decisions)
+- Done: owner decided the UX: auto answer is shown immediately; inquirer can escalate to the team and leave helpful / not helpful feedback; console notifications first (in-app), Slack later. PLAN 2-1 added; schema adds escalations and inquiry_feedback; API adds escalate, feedback and notifications. Client result page shows the actions; build passes. Industry context (Zendesk, Intercom, Jira Service Management, GitHub issue forms) was from general knowledge, not checked online.
+- Next: M2 backend with these endpoints.
+
+## 2026-11-26 (DB up, React client v0)
+- Done: after reboot, PostgreSQL (pgvector/pgvector:pg16) started with docker compose; pgvector 0.8.7 verified with a distance query. React client v0 in frontend/ (Vite 8, React 19, react-router 7; pins checked against the registry): inquiry page with auto-fill button and submit, result page with stage list and 2-second polling, styles with light/dark tokens and reduced-motion support. Build and typecheck pass; browser check of the inquiry page passed.
+- Note: the request mentioned frontend skills; the loaded artifact-design skill targets single Artifact pages, so only its principles (tokens, contrast, responsive, real data) were applied to the repo app. Design is a first pass and not yet the requested 'grand' level.
+- Not done: backend endpoints, auto-fill from GitHub (needs the API), console screens, Vite preview of the built app.
+- Next: M2 backend.
+
+## 2026-11-26 (model rule change, Docker install)
+## 2026-11-26 (plan rewritten for the service)
+- Done: owner paused evaluation and set the stack and UI (SPEC 13). Rewrote PLAN.md with screens, auto-fill via the GitHub REST API (60 requests/hour without a token, checked), backend layout and API, PostgreSQL schema, RAG preparation, milestones; unapproved items are marked as assumptions. Checked tools: Node 26 and npm 11 present, Docker and PostgreSQL absent. No code changes.
+- Open: PostgreSQL setup (Docker Desktop recommended), approval of assumptions, deadline, embedding model exception for RAG.
+- Next: owner review, then M0-M1.
+
+## 2026-11-26 (v0 repeat run: run-to-run noise)
+- Done: reran v0 unchanged (600 calls, 0 errors, 8 workers; `eval.ladder run v0repeat`); /results/ladder shows both v0 runs and a variation table.
+- Result: classify 0.865 -> 0.865 (5 answers differ), extract 0.605 -> 0.620 (23), score QWK 0.495 -> 0.398, exact 0.445 -> 0.385 (29), paired CI [-0.159, -0.040] excludes 0 although nothing changed.
+- Retracted: the v1 reading that score got worse or that over-scoring grew because of chaining. Extract shifts also appear between identical runs (none->other 39 / 35 / v1 34; other->none 2 / 5 / v1 6; none among predicted feature requests 21 / 25 / v1 30). Over-scoring of 0-point issues is present in all three runs (80 / 88 / 93 of 107). Cause of the noise unverified.
+- Next: decide the repeated-run adoption rule, then approve v2 prompts.
+
+## 2026-11-26 (v1: cross-task chaining only)
+- Done: owner chose to follow the class practice with chaining only as v1. Added service/chain.py (v0 prompts + a short previous-stage note; upstream output after the issue in the user prompt), `extras` in run_task, eval/ladder.py (experiments.csv with date and change note, error stop), /results/ladder, speed cap 10 s in metrics and runner.select (select not run end to end). 400 new calls, 0 errors; classify reuses v0.
+- Result: extract 0.605 -> 0.610 (+0.005 [-0.035, +0.045]; fixed 9, broke 8). Score QWK 0.495 -> 0.441 (-0.054 [-0.117, +0.005]; fixed 12, broke 23). Flow p50 9.7 s, p95 11.7 s, $1.002/1k vs parallel estimate 3.8 s / 4.7 s, $0.955 (estimate, not a parallel run). Not adopted by the rule.
+- Observed: extract none->other 39 -> 34 but other->none 2 -> 6; items classified as feature request answered symptom none 21 -> 30 times; items classified security 1 -> 2. Score answers rose on 31 items and fell on 7, also where extracted os was none, so the predicted lowering risk did not show. One run each; run-to-run noise unknown.
+- Dropped: a draft of the class technique bundle was shown in chat and not used. Earlier ladder draft file was rejected and never saved.
+- Next: owner picks v2 and its base.
+
+## 2026-11-26 (performance metrics are accuracy, cost and speed)
+- Done: owner required all three axes. metrics.cost_of now skips error rows and adds usd_per_1k and latency p50/p95; runner outputs carry them, Pareto is 3-axis, new rows record `workers`; /results/v0 (summary table, per-task tiles) and /results show them. SPEC requirement 12, GUIDE rule, eval-analyst updated. v0_summary.csv rebuilt from stored responses, no LLM calls.
+- Decisions: price in llm_config.PRICE_USD_PER_MTOK ($0.10 in, $0.50 out, official pricing page, prompts up to 100K). USD is list price without cache discount or write premium (rows do not store cache-write tokens). Selection priority unchanged (accuracy tie, then cheapest); speed only breaks cost ties until the owner decides.
+- Caveats: latency includes the claude -p process, excludes failed retry attempts, depends on concurrency. select/confirm paths were not run end to end after this change.
+- Next: owner decides the speed rule in selection and the v1 grid plan.
+
+## 2026-11-26 (technique recommendations redone from v0 results only)
+- Done: owner asked for recommendations reasoned from the v0 results, not from stored past records. /results/v0 now shows, per task, observation -> cause hypothesis -> alternatives -> recommendation -> risk -> how to verify; the lit-response tables were removed. No LLM calls. Read: all 27 classify errors (first 420 chars), samples of score and symptom errors, OS-error clue search.
+- Recommendations (untested): classify R (accessibility definition, security include/exclude), D second; score D+R; extract R after gold-label review.
+- Found: 18 of the 39 symptom none->other errors are synthetic items (18 of all 22 synthetic). #33 and #164 have "Windows 11" in the body but gold os is none. Synthetic #189 and #190 describe observed behavior but gold symptom is none.
+- Next: owner reviews those gold labels and chooses the v1 grid plan.
+
+## 2026-11-26 (v0 baseline on the golden 200 and v0 results page)
+- Done: ran v0 = R0F0D0P0C0A0M0 (role, label/item names, structured output only) on 200 items per task, 0 errors: classify acc 0.865 (macro-F1 0.865), score exact 0.445 / QWK 0.495, extract OS+symptom 0.605 (OS 0.955, symptom 0.635). Added /results/v0 (service/results_v0.py, static/results_v0.html): task tabs, metrics, confusion matrices, error types, technique hypotheses with counts from stored lit responses (markdown on, one run).
+- Earlier incident: `eval.runner v0` fell through to the full grid before `v0` was in the mode list; it was stopped, all-error files deleted, and unknown arguments are now rejected. Mass failures had exit code 3221225794 (cause not confirmed).
+- Findings: score errors are mostly over-scoring of 0-point issues (v0 prompt has no count-to-score rule). Extract mostly 'none' answered as 'other'. Classify accessibility errors did not shrink with any tested technique.
+- Next: owner chooses the v1 grid plan (A: 6-factor full grid then chaining on top 5, B, C); add an error-rate stop to the runner before running it.
+
+## 2026-11-26 (class recipe checked: few-shot + CoT + empty rule + markdown)
+- Done: (a) Bugzilla-era ladder (archive/bugzilla, ablation/results/archive_v1; 100 synthetic items x 2 runs, 20 gold empty): v1 79%, rubric 80, +few-shot 79.5, +CoT 80, +empty rule 100; rubric + empty rule only 99% (out tokens 87 vs 539). v1 already had 98.75% on non-empty items, so the gain came from the empty rule. (b) On VS Code golden 200 (no empty gold): R1F1D0P0C1A1M1 0.880 and R0F1D0P0C1A1M1 0.870 vs control 0.890, not distinguishable, 0 empty answers on the 200, cost 2.1-2.4x. (c) The 20 old vague inquiries (Korean synthetic, probe only): both class recipes answer empty 20/20, control 0/20 (its schema has no empty label).
+- Decisions: the earlier A=0 classify choice was made on a set that cannot measure abstention. Config not changed yet.
+- Next: test the empty rule without CoT/few-shot (R0A1) and build real vague-issue items for the golden set; then revisit classify in config/selected.json.
+
+## 2026-11-26 (similar GitHub repositories read; TF-IDF baseline)
+- Done: read triage-bench (llm.py, systems/labels.py, systems/duplicates.py, README, results) and issue-triage-bench llm.py. Recomputed triage-bench duplicate metrics from its saved predictions (vscode and uv): they match its table. Its code was not run. Trust: one author, 0 stars, 15 commits in 5 days (all co-authored by Claude), not peer reviewed; use as a design reference only.
+- TF-IDF + logistic regression on our golden 200 (scratch script, scikit-learn in a temp folder): same-filter pool (467, no security examples) 0.655; unfiltered pool (966, may include AI-written and advisory texts) 0.705; Haiku control 0.890. On the four non-security classes: 131/160 and 140/160 vs Haiku 140/160. Selection unchanged.
+- Ideas to test (not done): 5 nearest-issue examples for classify; for known-issue linking, compare embeddings with the current IDF overlap and present links as suggestions only.
+
+## 2026-11-26 (provisional per-task combos selected)
+- Done: recomputed paired comparisons from stored responses (results/vscode/lit) on all 200, holdout 140 and real-only 178; applied the cheapest-indistinguishable-from-best rule; updated config/selected.json; one live call per task, spec ids match evaluated files.
+- Decisions: classify control (R0F0D0P0C0A0M1), score rubric+decomposition (R1F0D1P0C0A0M1), extract rubric only (R1F0D0P0C0A0M1). Provisional: one run, one wording, single-model labels, markdown not compared.
+- Correction: arXiv 2611.13470 already had a case (shots7+norule) before today's re-read.
+- Next: see docs/STATE.md.
+
+## 2026-11-26 (full read of two arXiv papers)
+- Done: read arXiv 2602.04297 and 2611.13470 (body; figures and references not read) and recorded read range, results and our interpretation in eval/candidates.py. Neither gives a Haiku recipe, so no cases.
+- Findings: 2602.04297 supports an instruction-level control and shows wording variance matters. 2611.13470's +1.2 pp compares different models, decomposition alone did not reliably help, and rules came from errors on the evaluation set.
+- Next: see docs/STATE.md.
+
+## 2026-11-26 (literature source search in Chrome)
+- Done: checked sources for this project. Useful: arXiv advanced search (abstract has prompt + "issue reports" + LLM: 11 results), OpenAlex API (finds peer-reviewed venues, broad ranking), GitHub repository search. Poor: GitHub monthly trending (agent tools only), Hugging Face Papers search (mostly unrelated). DBLP showed a bot check and was not used.
+- Candidates found (abstract or README only): arXiv 2611.13470, 2602.04297, issue-triage-bench, triage-bench. No cases written.
+- Next: read the candidates in full; see docs/STATE.md.
+
 ## 2026-11-26 (wrap-up on this PC)
 - Done: installed the Playwright MCP (`@playwright/mcp@0.0.84`, Edge, local scope; connected, but tools only load after a session restart). Updated STATE/SPEC/README/CLAUDE.md/GUIDE and the run-eval skill; committed and pushed everything to `refactor/vscode`.
 - Decisions: master was not merged (owner decision pending), so the new work lives only on `refactor/vscode`; documents say so. Per-PC things not in git: the Playwright MCP registration (`~/.claude.json`), Claude Code memory notes, `data/service.db` (rebuilt on first run), logs.

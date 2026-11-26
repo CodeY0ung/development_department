@@ -1,15 +1,19 @@
-"""평가 지표. 과제별 주 지표(PRIMARY)로 조합을 비교하고, 비용 지수(cost_idx)와 함께 파레토를 본다.
+"""평가 지표. 성능은 정확도, 비용, 속도 세 가지로 본다(docs/SPEC.md).
+과제별 주 지표(PRIMARY), 비용(cost_idx, usd_per_1k), 속도(latency_p50)의 3축으로 파레토를 본다.
 
 분류: 정확도, 라벨별 F1과 macro-F1, 기권(빈값) 비율, 파싱 실패. 정답은 라벨 하나다.
 점수: 완전일치, MAE, QWK(순서 반영 일치도), 항목 정확도(D=1일 때만), 정답 점수는 직접 라벨링한 bits(앞 5자리)의 충족 개수로 계산.
 추출: os 정확도, symptom 정확도, 둘 다 맞는 비율, symptom macro-F1.
 """
+import math
 import statistics
 
 from eval.data import LABELS
+from llm_config import PRICE_USD_PER_MTOK
 from service.tasks import to_score
 
 PRIMARY = {"classify": "acc", "score": "qwk", "extract": "acc_os_and_symptom"}
+SPEED_CAP_P95_SEC = 10.0  # 채택·선정에서 허용하는 문항당 응답 시간 p95 상한(초). 체이닝은 전체 흐름에 적용한다.
 ITEMS = ["env", "steps", "expected", "timing", "error"]
 SYMPTOMS = ["크래시", "응답없음", "화면오류", "연결문제", "기타", "없음"]
 
@@ -101,12 +105,27 @@ def metrics_extract(rows, metas):
 METRICS = {"classify": metrics_classify, "score": metrics_score, "extract": metrics_extract}
 
 
+def _percentile(vals, q):
+    s = sorted(vals)
+    return s[max(0, math.ceil(q * len(s)) - 1)]
+
+
 def cost_of(rows):
-    i = statistics.mean(r["in_tok"] for r in rows)
-    o = statistics.mean(r["out_tok"] for r in rows)
-    return {"in_tok": i, "out_tok": o, "cache_read_tok": statistics.mean(r.get("cache_read_tok", 0) for r in rows),
-            "cost_idx": i + 5 * o, "calls": statistics.mean(r.get("calls", 1) for r in rows),
-            "latency": statistics.mean(r["latency"] for r in rows)}
+    """비용과 속도. 오류 행(토큰 0, 시간 0)은 빼고 계산한다. 전부 오류면 가장 나쁜 값(inf)을 돌려준다.
+
+    usd_per_1k는 캐시 할인·쓰기 할증 없이 정가로 환산한 1,000건 비용이다. latency는 문항당 초(연쇄는 두 호출의 합).
+    """
+    ok = [r for r in rows if r["pred"] != "ERR"]
+    if not ok:
+        return {k: float("inf") for k in ("in_tok", "out_tok", "cache_read_tok", "cost_idx", "usd_per_1k", "calls", "latency", "latency_p50", "latency_p95")}
+    i = statistics.mean(r["in_tok"] for r in ok)
+    o = statistics.mean(r["out_tok"] for r in ok)
+    lat = [r["latency"] for r in ok]
+    return {"in_tok": i, "out_tok": o, "cache_read_tok": statistics.mean(r.get("cache_read_tok", 0) for r in ok),
+            "cost_idx": i + 5 * o,
+            "usd_per_1k": (i * PRICE_USD_PER_MTOK["input"] + o * PRICE_USD_PER_MTOK["output"]) / 1000,
+            "calls": statistics.mean(r.get("calls", 1) for r in ok),
+            "latency": statistics.mean(lat), "latency_p50": statistics.median(lat), "latency_p95": _percentile(lat, 0.95)}
 
 
 def confusion(task, rows, metas):

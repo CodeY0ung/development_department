@@ -312,6 +312,18 @@ RECOMMENDED_NOT_USED = [
     "읽은 범위=전문(HTML, 1~5절, 결과 표 1). 내용은 OpenAI 미세조정(fine-tuning) 기반 분류이고, CoT·루브릭 등 프롬프트 기법 실험은 없음. "
     "심사 여부: arXiv 프리프린트. 케이스 미작성.",
     "NLBSE 논문(Colavito 등 few-shot 연구, 어댑터 few-shot, CEUR LLM 이슈 분류): ACM·Semantic Scholar는 403으로 접근 거부, arXiv 검색에는 없음. 읽지 못함. 케이스 미작성.",
+    "Pecher 등 \"Revisiting Prompt Sensitivity in LLMs for Text Classification: The Role of Prompt Underspecification\"(arXiv 2602.04297, HTML): "
+    "읽은 범위=초록, 1~6절, 한계, 표 1~3(텍스트 추출), 부록 A. 못 읽음=그림 1·2, 부록 B 일부, 참고문헌. 심사 여부 미확인. "
+    "결과: 지시 없는 최소 프롬프트는 성능이 낮고 흔들림이 큼. 과제·라벨을 적은 지시형은 대체로 낫지만 그것만으로는 부족하고 일부(AG News 로짓 평가 등)에서는 더 나쁨. "
+    "가장 일관된 개선은 예시(클래스당 2개)와 instruction-tuned 모델의 결합. 대상은 LLaMA 3B~13B, 일반 분류 3종(SST2, AG News, MMLU), 조건당 프롬프트 10개. "
+    "해석(이 프로젝트 판단): 대조군에는 과제와 라벨 지시가 필요하고, 조건당 문구 1개로는 기법 효과와 문구 편차를 구분하기 어렵다. 레시피 케이스 아님.",
+    "Gupta 등 \"An Empirical Study on Improving LLM-Based Issue Classification through Domain-Informed Analysis\"(arXiv 2611.13470, HTML): "
+    "읽은 범위=초록, I~VIII절, 표 I~V(텍스트 추출). 못 읽음=그림 1·2, 참고문헌, 프롬프트 전문(본문에 없음). 심사 여부 미확인. "
+    "대상: npm 이슈 428건 3분류(내재 버그, 외재 버그, 버그 아님), 모델 6개(Haiku 없음), 입력에 댓글 포함, 설정당 3회 실행 다수결, McNemar+BH 보정. "
+    "결과: 프롬프트 최고 정확도 0.815, 도메인 규칙 하나를 뺀 변형이 6개 중 5개 모델에서 최고. 파이프라인 최고 0.827. "
+    "주의(이 프로젝트 판단): +1.2%p는 서로 다른 모델끼리의 비교(Gemini-3-Flash 파이프라인 대 Gemini-2.5-Pro 기준선, 같은 2.5-Pro는 0.815로 동일). "
+    "분해만 한 구성 A는 macro F1이 3개 모델에서 하락, 1개 거의 동일, 2개 상승. 최종 구성은 다른 judge 모델의 재검사를 포함. "
+    "추가 규칙은 같은 428건의 오답 분석에서 나왔고, 독립 검증 30건에는 기준선 수치가 없음. 파이프라인 대 기준선의 유의성 검정은 본문에서 확인하지 못함. 정정: 이 문서의 분류 케이스(shots7+norule)는 이미 RECIPES에 있다. 이번 재열람으로 새 케이스는 추가하지 않음.",
     "ICSE, FSE에서 성능·접근성·보안 라벨을 LLM 프롬프트로 분류한 논문: 찾지 못함.",
     "DAIR.AI Prompt Engineering Guide, DSPy 문서, HELM, lm-evaluation-harness, 실무 블로그: 아직 읽지 않음.",
 ]

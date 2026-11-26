@@ -225,7 +225,7 @@ function compareTable(t) {
     best[k.key] = LOWER_BETTER.has(k.key) ? Math.min(...vals) : Math.max(...vals);
   });
   let h = `<section class="card"><h2>문서별 평가 지표 비교</h2><p class="help">행이 문서(케이스)이고 열이 지표입니다. 지표마다 가장 좋은 값은 파란 굵은 글씨입니다. 정확도 구간이 겹치면 값이 달라도 우열을 말할 수 없습니다.</p>
-    <div class="tablewrap"><table class="cmp"><thead><tr><th>참고 문서</th><th>사용한 기법</th><th>참고한 내용</th>${t.metric_cols.map((k) => `<th class="n">${esc(k.name)}</th>`).join("")}<th class="n">정확도 95% 구간</th><th class="n">합성 제외 ${esc(cases[0].primary_name)}</th><th class="n">기준선과의 차이 [95% 구간]</th><th class="n">비용 지수</th><th class="n">호출</th></tr></thead><tbody>`;
+    <div class="tablewrap"><table class="cmp"><thead><tr><th>참고 문서</th><th>사용한 기법</th><th>참고한 내용</th>${t.metric_cols.map((k) => `<th class="n">${esc(k.name)}</th>`).join("")}<th class="n">정확도 95% 구간</th><th class="n">합성 제외 ${esc(cases[0].primary_name)}</th><th class="n">기준선과의 차이 [95% 구간]</th><th class="n">비용 지수</th><th class="n">1,000건 비용($)</th><th class="n">속도 p50(초)</th><th class="n">속도 p95(초)</th><th class="n">호출</th></tr></thead><tbody>`;
   cases.forEach((c) => {
     h += `<tr class="${c.is_lean ? "lean" : ""}"><td class="docc">${docLabel(c)}<div class="sm">조합 ${esc(c.config_id)}</div></td><td><div class="chips">${chips(c)}</div></td><td class="notec">${esc(c.note)}</td>`;
     t.metric_cols.forEach((k) => {
@@ -233,7 +233,7 @@ function compareTable(t) {
       h += `<td class="n ${best[k.key] !== undefined && v === best[k.key] ? "best" : ""}">${fmt(v, k.fmt)}</td>`;
     });
     h += `<td class="n">[${f3(c.acc_lo)}, ${f3(c.acc_hi)}]</td><td class="n">${f3(c.primary_real)}</td>
-      <td class="n">${c.is_lean ? "—" : `${sgn(c.diff)} [${sgn(c.diff_lo)}, ${sgn(c.diff_hi)}]`}</td><td class="n">${Math.round(c.cost).toLocaleString("ko-KR")}</td><td class="n">${c.calls}</td></tr>`;
+      <td class="n">${c.is_lean ? "—" : `${sgn(c.diff)} [${sgn(c.diff_lo)}, ${sgn(c.diff_hi)}]`}</td><td class="n">${Math.round(c.cost).toLocaleString("ko-KR")}</td><td class="n">${c.perf.usd_per_1k.toFixed(3)}</td><td class="n">${c.perf.latency_p50.toFixed(1)}</td><td class="n">${c.perf.latency_p95.toFixed(1)}</td><td class="n">${c.calls}</td></tr>`;
   });
   return h + "</tbody></table></div></section>";
 }
@@ -315,6 +315,8 @@ function notes() {
     "각 케이스는 문서를 전문으로 읽고 옮긴 것이지만, 문서가 프롬프트 원문을 공개하지 않았거나 그림에만 있는 경우에는 서술한 설계를 우리 과제로 옮긴 해석입니다. 문서마다 해석한 부분과 옮기지 못한 부분은 참고 문서 탭에 적었습니다. 대부분의 논문은 과제(코드 diff, 논문 초록, 계약서 등)와 모델이 우리와 다릅니다.",
     "합성 보안 22건이 전체 200건에 섞여 있습니다. 합성 제외 값은 실제 이슈 178건만의 값입니다.",
     "비용 지수는 입력 토큰 + 5 × 출력 토큰의 평균입니다. 2호출 케이스는 두 호출을 합친 값입니다.",
+    "1,000건 비용은 캐시 할인과 캐시 쓰기 할증을 빼고 정가(입력 $0.10, 출력 $0.50 / 100만 토큰)로 환산한 값이며 실제 청구액이 아닙니다.",
+    "속도는 문항당 응답 시간이며 claude -p 실행 시간을 포함하고 재시도로 버린 시간은 뺍니다. 동시 실행 수와 실행 시점이 응답에 기록되지 않은 결과라서 케이스 사이의 속도 차이는 참고만 하세요.",
   ].map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
 }
 
@@ -325,6 +327,7 @@ function showTip(ev, c) {
     <span class="k">정확도</span> ${f3(c.acc)} [${f3(c.acc_lo)}, ${f3(c.acc_hi)}]<br>
     <span class="k">${esc(c.primary_name)}</span> ${f3(c.primary_all)} · 합성 제외 ${f3(c.primary_real)}<br>
     ${v === "base" ? "기준선" : `<span class="k">기준선 대비</span> ${sgn(c.diff)} [${sgn(c.diff_lo)}, ${sgn(c.diff_hi)}]`}<br>
+    <span class="k">1,000건 비용</span> $${c.perf.usd_per_1k.toFixed(3)} · <span class="k">속도</span> p50 ${c.perf.latency_p50.toFixed(1)}초, p95 ${c.perf.latency_p95.toFixed(1)}초<br>
     <span class="k">참고한 내용</span> ${esc(c.note)}`;
   const r = ev.currentTarget.getBoundingClientRect();
   tip.style.left = Math.min(window.innerWidth - 360, Math.max(8, (ev.clientX || r.left) + 14)) + "px";

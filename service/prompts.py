@@ -155,6 +155,8 @@ CLS_BANK = {
 def cls_examples(kind: str) -> list[tuple[str, str]]:
     """분류 예시 세트. shots5 = 라벨당 1개(5개), shots7 = shots5 + 결함·개선 요청 1개씩, shots10 = 라벨당 2개를 섞은 10개."""
     five = [(CLS_BANK[l][0], l) for l in LABELS]
+    if kind == "shots3":
+        return [(CLS_BANK["결함"][0], "결함"), (CLS_BANK["성능·안정성"][0], "성능·안정성"), (CLS_BANK["접근성"][0], "접근성")]
     if kind == "shots5":
         return five
     if kind == "shots7":
@@ -357,6 +359,23 @@ EX_FEWSHOT = """## 예시 (Few-shot)
 - "Windows와 macOS 둘 다에서 같은 설정이 저장되지 않아요." → os 없음(둘 이상 병기), symptom 기타
 - "Linux에서 터미널 글꼴 크기를 따로 지정하는 옵션이 있으면 좋겠어요." → os Linux, symptom 없음"""
 
+EX_FEWSHOT_REASON = """## 예시 (Few-shot, 추론 과정 포함)
+
+예시 1
+- 문장: "Windows 11, VS Code 1.95. 파일을 저장하면 창이 갑자기 꺼집니다."
+- 추론: 기기 단서는 "Windows 11"이므로 os는 Windows다. "창이 갑자기 꺼집니다"는 프로그램이 스스로 종료된다는 뜻이므로 symptom은 크래시다.
+- 답: os Windows, symptom 크래시
+
+예시 2
+- 문장: "Ctrl+P를 누르면 검색창이 뜨지 않고 에디터가 먹통이 됩니다. (OS는 적혀 있지 않음)"
+- 추론: 문장에 OS가 없으므로 os는 없음이다. "먹통이 됩니다"는 응답이 멈췄다는 뜻이므로 symptom은 응답없음이다.
+- 답: os 없음, symptom 응답없음
+
+예시 3
+- 문장: "Linux에서 터미널 글꼴 크기를 따로 지정하는 옵션이 있으면 좋겠어요."
+- 추론: 기기 단서는 "Linux"이므로 os는 Linux다. 문제가 아니라 기능을 원하는 글이므로 증상은 없음이다.
+- 답: os Linux, symptom 없음"""
+
 EX_D = """## 하위 질문 (Decomposition)
 
 값을 정하기 전에 두 가지 하위 질문에 답한다.
@@ -455,7 +474,7 @@ def make_spec(task: str, f: dict, effort: str | None = None, variant: str | None
         rubric = CLS_RUBRIC.replace("여러 라벨에 걸치면 보안 > 성능·안정성 > 접근성 > 결함 > 개선 요청 순서로 앞의 라벨을 고른다.\n\n", "") if "norule" in vs else CLS_RUBRIC
         parts = [CLS_ROLE, rubric if f["R"] else CLS_LABEL_SIMPLE]
         if f["F"]:
-            shots = next((v for v in ("shots5", "shots7", "shots10") if v in vs), None)
+            shots = next((v for v in ("shots3", "shots5", "shots7", "shots10") if v in vs), None)
             if "retr3" in vs:
                 parts.append(CLS_RETR_NOTE)
             elif shots:
@@ -496,7 +515,10 @@ def make_spec(task: str, f: dict, effort: str | None = None, variant: str | None
     else:
         parts = [EX_ROLE, EX_RUBRIC if f["R"] else EX_FIELDS_SIMPLE]
         if f["F"]:
-            parts.append(render_examples(EX_EXAMPLES[:5], xml_ex, "result") if "shots5" in vs else EX_FEWSHOT)
+            if "reason" in vs:
+                parts.append(EX_FEWSHOT_REASON)
+            else:
+                parts.append(render_examples(EX_EXAMPLES[:5], xml_ex, "result") if "shots5" in vs else EX_FEWSHOT)
         if d_main:
             parts.append(EX_D)
         if f["C"]:

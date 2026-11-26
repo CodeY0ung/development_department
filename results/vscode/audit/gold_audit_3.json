@@ -1,0 +1,804 @@
+[
+ {
+  "idx": 150,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성"
+  ],
+  "os": "없음",
+  "symptom": "화면오류",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Contrast complaint on slash-command suggestion text; screenshot only, no environment or steps."
+ },
+ {
+  "idx": 151,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 1,
+  "error": 0,
+  "score": 0,
+  "reason": "Slow startup without a hang; no OS or version named, only an every-time frequency note."
+ },
+ {
+  "idx": 152,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "macOS",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Shift+Enter does not insert a newline in Agents comment widget; OS and build named, no steps."
+ },
+ {
+  "idx": 153,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Keybinding overridden by another command; only videos given, no environment or steps."
+ },
+ {
+  "idx": 154,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Installer slow on Windows arm64 from x86 emulation; version, OS and numbered steps given."
+ },
+ {
+  "idx": 155,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "Windows",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 1,
+  "score": 2,
+  "reason": "Favicon lost after failed navigation; version, OS, steps, expected result and quoted error code given."
+ },
+ {
+  "idx": 156,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "Windows",
+  "symptom": "응답없음",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Editor lag with Copilot Chat; Windows 11, numbered steps and expected responsiveness given, no error text quoted."
+ },
+ {
+  "idx": 157,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "기타",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 1,
+  "timing": 1,
+  "error": 0,
+  "score": 2,
+  "reason": "Electron 43 change doubled workbench load time; macOS and Linux both named, so 기타; timing and before/after figures given."
+ },
+ {
+  "idx": 158,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Prototype pollution enabling workspace trust bypass; only a fixed release version named, no reproduction."
+ },
+ {
+  "idx": 159,
+  "cls": "결함",
+  "cls_all": [
+   "결함",
+   "성능·안정성"
+  ],
+  "os": "Linux",
+  "symptom": "연결문제",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 1,
+  "error": 1,
+  "score": 2,
+  "reason": "Startup profiler fails on Fedora due to IPC failure; quoted profiler errors, command steps, consistent timing and expected 1-2 s given."
+ },
+ {
+  "idx": 160,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성"
+  ],
+  "os": "Windows",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Restart Extensions button lacks visible focus indicator; Windows build, repro steps and expected indicator given."
+ },
+ {
+  "idx": 161,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "기타",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Refactor request to migrate launch skill; several OSes named only as verification targets, so 기타."
+ },
+ {
+  "idx": 162,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 0,
+  "error": 1,
+  "score": 2,
+  "reason": "WCAG 4.1.2 checker failure on webview; Windows 11, version, steps and quoted ARIA error given."
+ },
+ {
+  "idx": 163,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Flat dotted keys bypass restricted settings in untrusted workspaces; only a fix release named."
+ },
+ {
+  "idx": 164,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "Windows",
+  "symptom": "응답없음",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 1,
+  "error": 0,
+  "score": 2,
+  "reason": "Chat panel lag grows with session length; Windows 11, numbered steps and timing given, no expected-vs-actual statement."
+ },
+ {
+  "idx": 165,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "기타",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Terminal fails to maximise with two webview options; Windows and Linux both named, steps and expected behavior given."
+ },
+ {
+  "idx": 166,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "UX gap in in-Chat terminals versus Local; no versions, OS or steps, only a comparison."
+ },
+ {
+  "idx": 167,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Follow-up suggestions on screen-reader announcement for Find; no problem reported."
+ },
+ {
+  "idx": 168,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "Windows",
+  "symptom": "응답없음",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 1,
+  "error": 0,
+  "score": 2,
+  "reason": "Paste freezes editor for 6+ seconds; version, Windows build, steps and past-faster regression timing given."
+ },
+ {
+  "idx": 169,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Copilot publisher links open vendor site; Windows named without version, steps and expected destination given."
+ },
+ {
+  "idx": 170,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Unanchored regex sends Basic-auth tokens to attacker hosts; only a fix version named, no reproduction steps."
+ },
+ {
+  "idx": 171,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Feature request to allow repeated Bakeoff runs with the same model."
+ },
+ {
+  "idx": 172,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Improvement request to anchor Add Context picker to its chat button; no fault described."
+ },
+ {
+  "idx": 173,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Gallery text rendered as Markdown enables injection; only fix release named, no steps."
+ },
+ {
+  "idx": 174,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "macOS",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Device toolbar never renders with undocked devtools; macOS, version and numbered steps given, no expected statement."
+ },
+ {
+  "idx": 175,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Requested Voice Mode visual and notification changes; a change list, no fault reported."
+ },
+ {
+  "idx": 176,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성",
+   "결함"
+  ],
+  "os": "Windows",
+  "symptom": "크래시",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Terminal image extraction causes renderer OOM crash; Windows, version, steps and expected text output given."
+ },
+ {
+  "idx": 177,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Custom terminal tool lacks sandbox restriction under enterprise settings; no environment or steps."
+ },
+ {
+  "idx": 178,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "file:// terminal links open without prompt in Restricted Mode; Windows, version, steps and expected prompt given."
+ },
+ {
+  "idx": 179,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "macOS",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 1,
+  "score": 1,
+  "reason": "Bearer token written to Copilot Chat trace log; macOS and version named, quoted log header, no steps."
+ },
+ {
+  "idx": 180,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Request for a permission summary before extension install; no fault reported."
+ },
+ {
+  "idx": 181,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "localResourceRoots bypass via percent-encoded dot segments; no environment or reproduction given."
+ },
+ {
+  "idx": 182,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Linux",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Settings Sync uploads token-like settings; Ubuntu and version named, expected vs actual stated, no steps."
+ },
+ {
+  "idx": 183,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Dev container feature scripts run before trust prompt answered; no version, environment or steps."
+ },
+ {
+  "idx": 184,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Command links in Markdown preview run in Restricted Mode; Windows, version, steps and expected disabling given."
+ },
+ {
+  "idx": 185,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Linux",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 1,
+  "timing": 0,
+  "error": 1,
+  "score": 2,
+  "reason": "Remote-SSH silently accepts changed host key; Fedora and versions named, quoted prompt, contrast with plain ssh."
+ },
+ {
+  "idx": 186,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Shell integration trusts OSC 633 from any output; design-level report with no environment or steps."
+ },
+ {
+  "idx": 187,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Extension host inherits secret environment variables; question-style report with no version or steps."
+ },
+ {
+  "idx": 188,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "macOS",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Notebook HTML sanitizer keeps forms submitting externally; macOS, version and repro cell given."
+ },
+ {
+  "idx": 189,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Agent runs git push after hidden web text; Windows, version, numbered steps and expected confirmation given."
+ },
+ {
+  "idx": 190,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Linux",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "serve-web token stays in URL and history; Ubuntu and version named, narrative only, no steps."
+ },
+ {
+  "idx": 191,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Workspace terminal env can override PATH in Restricted Mode; no environment or reproduction steps."
+ },
+ {
+  "idx": 192,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "MCP servers start without trust prompt; Windows 10, version, numbered steps and expected prompt given."
+ },
+ {
+  "idx": 193,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Update check falls back to HTTP after timeout; no environment, steps or observed symptom detail."
+ },
+ {
+  "idx": 194,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Task input defaults shown in untrusted workspace; mismatch described, no environment or steps."
+ },
+ {
+  "idx": 195,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Linux",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Git credentials stored in plaintext on Debian without keyring; version and expected store prompt stated."
+ },
+ {
+  "idx": 196,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "preLaunchTask runs on folder open in Restricted Mode; expected non-execution stated, no version or environment."
+ },
+ {
+  "idx": 197,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "macOS",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Commit message HTML rendered in Timeline hover; macOS, version, numbered steps and expected plain text given."
+ },
+ {
+  "idx": 198,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Linux",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Local CLI TCP port reachable by other users; Ubuntu and version named, no steps or expected behavior."
+ },
+ {
+  "idx": 199,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "macOS",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Drag-and-drop VSIX install skips signature check; macOS and version named, expected warning stated, no steps."
+ }
+]

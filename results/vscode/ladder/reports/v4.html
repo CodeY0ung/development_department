@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>평가 보고서 · v4</title>
+<style>
+body { margin: 0; padding: 32px 16px 56px; background: #f6f5f1; color: #1b1d21; font: 15px/1.6 Pretendard, "Malgun Gothic", system-ui, sans-serif; }
+main { max-width: 980px; margin: 0 auto; }
+h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; }
+h2 { font-size: 17px; margin: 28px 0 10px; }
+.meta { color: #5b6068; font-size: 14px; }
+.box { background: #fff; border: 1px solid #e3e0d8; border-radius: 10px; padding: 16px 18px; margin-top: 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 8px 10px; border-top: 1px solid #ebe8e0; text-align: left; }
+th { color: #5b6068; font-weight: 600; font-size: 13px; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.note { color: #5b6068; font-size: 13px; }
+</style></head>
+<body><main>
+<p class="meta">평가 보고서 · 2026-11-26T17:48:53</p>
+<h1>버전 v4 평가 결과</h1>
+<p class="meta">v3에서 추출에만 항목 정의(OS·증상 루브릭)를 더함. 분류는 프롬프트가 같아 v3 응답 재사용</p>
+<p class="meta">모델 claude-haiku-5-5 · 골든셋 200건(합성 22건 포함) · 정답 버전 g3 · 기준 v0(기법 없음)과 같은 200건에서 짝지어 비교</p>
+
+<div class="box">
+<h2>과제별 결과</h2>
+<table>
+<thead><tr><th>과제</th><th>대표 지표</th><th class="n">v0</th><th class="n">v4</th><th class="n">차이</th><th class="n">95% 구간</th>
+<th class="n">고침</th><th class="n">새 오답</th><th class="n">오류</th><th class="n">1,000건 비용</th><th class="n">p50 (초)</th><th class="n">p95 (초)</th></tr></thead>
+<tbody><tr><td>분류</td><td>정확도</td><td class='n'>0.895</td><td class='n'>0.910</td><td class='n'>+0.015</td><td class='n'>[-0.010, +0.040]</td><td class='n'>5</td><td class='n'>2</td><td class='n'>0</td><td class='n'>$0.590</td><td class='n'>5.4</td><td class='n'>9.6</td></tr><tr><td>추출</td><td>OS+증상 동시</td><td class='n'>0.610</td><td class='n'>0.855</td><td class='n'>+0.245</td><td class='n'>[+0.175, +0.315]</td><td class='n'>55</td><td class='n'>6</td><td class='n'>0</td><td class='n'>$0.668</td><td class='n'>4.7</td><td class='n'>6.4</td></tr><tr><td>점수</td><td>QWK</td><td class='n'>0.556</td><td class='n'>0.906</td><td class='n'>+0.350</td><td class='n'>[+0.277, +0.428]</td><td class='n'>84</td><td class='n'>9</td><td class='n'>0</td><td class='n'>$0.815</td><td class='n'>6.0</td><td class='n'>8.8</td></tr></tbody>
+</table>
+<p class="note">구간은 문항을 바꿔 뽑을 때의 흔들림만 반영한다. 다시 실행했을 때의 변동은 반영하지 않으므로, 구간이 0을 벗어나도 효과로 단정하지 않는다.</p>
+</div>
+
+<div class="box">
+<h2>전체 흐름 (세 단계 합)</h2>
+<table>
+<thead><tr><th class="n">1,000건 비용 (정가 환산)</th><th class="n">p50 (초)</th><th class="n">p95 (초)</th><th>속도 상한 10.0초</th></tr></thead>
+<tbody><tr><td class="n">$2.072</td><td class="n">16.7</td><td class="n">22.3</td><td>초과</td></tr></tbody>
+</table>
+</div>
+
+<div class="box">
+<h2>실험 기록 (experiments.csv)</h2>
+<p class="note">같은 버전을 다시 실행하면 줄이 추가된다. 아래는 이 버전의 기록 3줄이다.</p>
+<table>
+<thead><tr><th>날짜</th><th>정답</th><th>과제</th><th>변경 내용</th><th class="n">대표 값</th><th class="n">차이</th><th class="n">오류</th></tr></thead>
+<tbody><tr><td>2026-11-26T17:48:53</td><td>g3</td><td>분류</td><td>v3에서 추출에만 항목 정의(OS·증상 루브릭)를 더함. 분류는 프롬프트가 같아 v3 응답 재사용</td><td class='n'>0.910</td><td class='n'>0.015</td><td class='n'>0</td></tr><tr><td>2026-11-26T17:48:53</td><td>g3</td><td>추출</td><td>v3에서 추출에만 항목 정의(OS·증상 루브릭)를 더함. 분류는 프롬프트가 같아 v3 응답 재사용</td><td class='n'>0.855</td><td class='n'>0.245</td><td class='n'>0</td></tr><tr><td>2026-11-26T17:48:53</td><td>g3</td><td>점수</td><td>v3에서 추출에만 항목 정의(OS·증상 루브릭)를 더함. 분류는 프롬프트가 같아 v3 응답 재사용</td><td class='n'>0.906</td><td class='n'>0.350</td><td class='n'>0</td></tr></tbody>
+</table>
+</div>
+</main></body></html>

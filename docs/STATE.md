@@ -1,24 +1,24 @@
 # STATE (overwrite at the end of every step; max 30 lines)
 
 ## Now
-- Branch `refactor/vscode` is the working branch. Bugzilla is frozen in `archive/bugzilla`; no merge into master (owner decision 2026-11-26).
-- Chrome (Playwright MCP, `--browser chrome`) works after restart. Papers read in full via the browser on 2026-11-26: Koyuncu TOSEM 2026 (full text OK, prompt-type study on open models), ICPC 2025 Heo-Lee (conclusion says prompt optimization is future work, so no prompt evidence), Aracena arXiv 2401.04637 (fine-tuning, no prompt technique). Details in `eval/candidates.py` RECOMMENDED_NOT_USED.
-- Findings so far: classification saturated (0.860-0.895, no case beats the no-technique control); score rubric +0.34..+0.40; extract rubric +0.16. No paper so far gives a per-task prompt combination for Haiku.
+- Branch `refactor/vscode`, nothing from this session is committed. Dev servers stay running (owner): API 8001 (DEV_LOGIN=1), Vite 5173. Roles user < team < fde < admin; evaluation pages FDE+. Tests: 25 pass (before the docs-only harness update).
+- Harness docs updated 2026-11-26 (CLAUDE.md, SPEC, GUIDE, PRACTICE_GUIDE, README, NOTES 6, LEARNING_LOG 11-12, run-eval skill, both agents).
+- The 200-item golden set is now a VALIDATION set (error analysis since v3; gold edited after seeing model answers). No test set exists. No training set is needed. Rules: docs/GUIDE.md.
+- Gold G3 default = g1 + corrections_g2 (40, owner reviewed) + corrections_g3 (11, owner policy). Other labels have no human check.
+- Best v4 (G3): classify .910 (real-only .899), extract .855 (g1 .745), score exact .850 / QWK .906. v5, v6 did not improve score (QWK .884, .874).
+- Same-prompt rerun noise: extract about .04; v0 score QWK .556/.458.
+- No version adopted: flow p95 about 22-24 s (cap 10 s).
 
-## Next
-1. Decide whether Koyuncu's prompt-type results (CoT, ITER, etc.) become a case in `eval/candidates.py` (owner decision; full text was read, but results are for open models).
-2. Read DAIR.AI Prompt Engineering Guide and DSPy docs in full via Chrome; record read range per document.
-3. Colavito NLBSE few-shot paper: not on arXiv; try the DOI page via Chrome, or ask the owner for the PDF.
-4. Choose final per-task combos (cheapest indistinguishable) into config/selected.json; improvement loop with golden set G2.
-5. Human re-label 40-50 items of labels_g1 (label-auditor subagent); linking/answer eval data and function-calling eval.
-6. Optional: full 2^7 grid (about 34,500 calls), effort variants, `compose`.
+## Next (asked the owner; not yet approved)
+- v7 = v4 + one extract sentence on the none vs other boundary (rule was used in gold adjudication: check g1 too).
+- Review list for score gold disagreements on `expected` and `steps`, judged by the owner.
+- Decide whether to build a human-checked test set before claiming 90% (check pool.jsonl overlap first).
+- Target (owner): every task 90%+ (metric choice unconfirmed, see SPEC).
+- Open: speed cap; multi-label cls; fde separate from team; golden labels on board. Stale: /results/v0 reasoning text is g1; board sync covers v0, v0repeat, v1 only.
 
 ## Blocked
-- ACM/IEEE pages need the browser to wait for the page to load; no login was required for the papers above. Colavito NLBSE paper is not reachable (403 on ACM and Semantic Scholar, not on arXiv).
+- Colavito NLBSE paper is not reachable (403 on ACM and Semantic Scholar, not on arXiv).
 
-## How to run (new PC)
-- `git clone`, `git checkout refactor/vscode`, `pip install -r requirements.txt`, Claude Code logged in (`claude`, `/login`).
-- Service and results page: `python -m uvicorn service.app:app --host 127.0.0.1 --port 8001`, then http://127.0.0.1:8001/results
-- Eval: `EVAL_WORKERS=16 python -m eval.runner <sources|screen|confirm|select|compose|cache_probe|smoke>` (16 workers; 32 caused memory pressure)
-- Playwright MCP is per PC, not in git: `npx -y @playwright/mcp@0.0.84 --help` once (slow first download), then `claude mcp add playwright -- npx -y @playwright/mcp@0.0.84 --browser chrome`, then restart the session.
-- Bugzilla records: `git worktree add ../development_department_bugzilla archive/bugzilla`
+## How to run
+- Server: `DEV_LOGIN=1 python -m uvicorn service.app:app --host 127.0.0.1 --port 8001`; client: `cd frontend && npx vite --host 127.0.0.1 --port 5173`.
+- Ladder: `python -m eval.ladder run <ver> --note "..."`; `report <ver>` recomputes without calls; HTML: `python -m eval.report <ver>`. Tests: `python -m pytest tests -q`.

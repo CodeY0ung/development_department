@@ -1,6 +1,7 @@
 """기법 조합 평가 실행기 (스크리닝 60건 -> 상위 5개 -> 홀드아웃 140건 -> 선정).
 
-실행: EVAL_WORKERS=32 python -m eval.runner <screen|confirm|select|all|compose|cache_probe|smoke|sources>
+실행: EVAL_WORKERS=32 python -m eval.runner <v0|screen|confirm|select|all|compose|cache_probe|smoke|sources>
+  v0           기법 없는 프롬프트를 200건 전체에서 잰다(참고 수치)
   sources    문서별 추천 케이스(eval/candidates.py)를 골든셋 200건 전체에서 평가해 문서별 비교표(sources_comparison.csv)를 만든다. 응답은 results/vscode/lit/에 저장.
   screen       과제별 128개 조합(총 384개)을 스크리닝 60건으로 평가하고 상위 5개를 finalists.json에 저장
   confirm      상위 5개를 나머지 140건(홀드아웃)에서 확인(신뢰구간 포함)
@@ -32,6 +33,7 @@ from service import prompts as P  # noqa: E402
 from service.tasks import run_task  # noqa: E402
 
 TOP_N = 5
+PERF_KEYS = ("in_tok", "out_tok", "cost_idx", "usd_per_1k", "calls", "latency", "latency_p50", "latency_p95")
 TASKS = P.TASKS
 
 
@@ -67,7 +69,7 @@ def _one(spec, items, i, client):
     try:
         r = run_task(spec, items[i][0], client)
         return {"idx": i, "id": items[i][1]["id"], "pred": r.pred, "met": r.met, "in_tok": r.in_tok, "out_tok": r.out_tok,
-                "cache_read_tok": r.cache_read_tok, "latency": r.latency, "calls": r.calls}
+                "cache_read_tok": r.cache_read_tok, "latency": r.latency, "calls": r.calls, "workers": WORKERS}
     except Exception as e:  # noqa: BLE001
         return {"idx": i, "id": items[i][1]["id"], "pred": "ERR", "met": None, "in_tok": 0, "out_tok": 0,
                 "cache_read_tok": 0, "latency": 0.0, "calls": 0, "error": f"{type(e).__name__}: {e}"}
@@ -116,8 +118,9 @@ def write_csv(path, rows):
 def pareto(sums, primary):
     out = set()
     for s in sums:
-        dominated = any(o[primary] >= s[primary] and o["cost_idx"] <= s["cost_idx"] and
-                        (o[primary] > s[primary] or o["cost_idx"] < s["cost_idx"]) for o in sums if o is not s)
+        dominated = any(o[primary] >= s[primary] and o["cost_idx"] <= s["cost_idx"] and o["latency_p50"] <= s["latency_p50"] and
+                        (o[primary] > s[primary] or o["cost_idx"] < s["cost_idx"] or o["latency_p50"] < s["latency_p50"])
+                        for o in sums if o is not s)
         if not dominated:
             out.add(s["config_id"])
     return out
@@ -131,7 +134,8 @@ def factor_effects(sums, primary):
             if sub:
                 rows.append({"factor": name, "level": lv, "n_configs": len(sub),
                              f"mean_{primary}": statistics.mean(s[primary] for s in sub),
-                             "mean_cost_idx": statistics.mean(s["cost_idx"] for s in sub)})
+                             "mean_cost_idx": statistics.mean(s["cost_idx"] for s in sub),
+                             "mean_latency_p50": statistics.mean(s["latency_p50"] for s in sub)})
     return rows
 
 
@@ -160,7 +164,7 @@ def analyze_screen(items, S, task_filter=None):
         front = pareto(sums, primary)
         for s in sums:
             s["pareto"] = int(s["config_id"] in front)
-        ordered = sorted(sums, key=lambda s: (-s[primary], s["cost_idx"]))
+        ordered = sorted(sums, key=lambda s: (-s[primary], s["cost_idx"], s["latency_p50"]))
         write_csv(CSV / f"{task}_screen_summary.csv", ordered)
         write_csv(CSV / f"{task}_screen_factor_effects.csv", factor_effects(sums, primary))
         top[task] = [s["config_id"] for s in ordered[:TOP_N]]
@@ -198,7 +202,8 @@ def confirm(items, S, client):
             out.append({"task": task, "config_id": cid, "n_screen": len(rows_s), "n_holdout": len(rows_h),
                         "primary_metric": primary, "screen_primary": ss[primary], "holdout_primary": sh[primary],
                         "holdout_item_acc": statistics.mean(vals), "holdout_ci_lo": lo, "holdout_ci_hi": hi,
-                        "holdout_cost_idx": sh["cost_idx"], "holdout_calls": sh["calls"], "holdout_errors": sh["errors"]})
+                        "holdout_cost_idx": sh["cost_idx"], "holdout_usd_per_1k": sh["usd_per_1k"],
+                        "holdout_latency_p50": sh["latency_p50"], "holdout_latency_p95": sh["latency_p95"], "holdout_calls": sh["calls"], "holdout_errors": sh["errors"]})
             print(f"[{task}] {cid} 홀드아웃 완료", flush=True)
     write_csv(CSV / "finalists_screen_vs_holdout.csv", out)
     return out
@@ -222,7 +227,7 @@ def select(items, S, apply=False):
             st = load_store(task, cid)
             rows = [st[i] for i in H]
             cands.append({"cid": cid, "vec": [M.item_correct(task, r, items[r["idx"]][1]) for r in rows],
-                          "cost": M.cost_of(rows)["cost_idx"], "acc": statistics.mean(M.item_correct(task, r, items[r["idx"]][1]) for r in rows)})
+                          "perf": M.cost_of(rows), "cost": M.cost_of(rows)["cost_idx"], "acc": statistics.mean(M.item_correct(task, r, items[r["idx"]][1]) for r in rows)})
         if not cands:
             continue
         best = max(cands, key=lambda c: c["acc"])
@@ -231,10 +236,13 @@ def select(items, S, apply=False):
             lo, hi = paired_diff_ci(best["vec"], c["vec"]) if c is not best else (0, 0)
             if lo <= 0 <= hi:
                 tied.append(c)
-        pick = min(tied, key=lambda c: c["cost"])
+        within = [c for c in tied if c["perf"]["latency_p95"] <= M.SPEED_CAP_P95_SEC]  # 속도 상한을 지킨 것 중 가장 싼 것. 없으면 가장 빠른 것
+        pick = min(within, key=lambda c: (c["cost"], c["perf"]["latency_p50"])) if within else min(tied, key=lambda c: c["perf"]["latency_p95"])
         chosen[task] = {"config_id": pick["cid"], "holdout_item_acc": pick["acc"], "cost_idx": pick["cost"],
+                        "speed_cap_p95_sec": M.SPEED_CAP_P95_SEC, "speed_cap_met": bool(within),
+                        "usd_per_1k": pick["perf"]["usd_per_1k"], "latency_p50": pick["perf"]["latency_p50"], "latency_p95": pick["perf"]["latency_p95"],
                         "best_config_id": best["cid"], "indistinguishable_from_best": [c["cid"] for c in tied]}
-        print(f"[{task}] 선정 {pick['cid']} (최고 {best['cid']}와 구분 안 되는 후보 {len(tied)}개 중 가장 쌈)", flush=True)
+        print(f"[{task}] 선정 {pick['cid']} (최고 {best['cid']}와 구분 안 되는 후보 {len(tied)}개, 속도 상한 {'충족' if within else '충족 후보 없음'})", flush=True)
     (OUT / "selected.json").write_text(json.dumps(chosen, ensure_ascii=False, indent=1), encoding="utf-8")
     if apply:
         cfg_path = ROOT / "config" / "selected.json"
@@ -261,7 +269,7 @@ def compose(items, S, client):
     seps = {t: config.spec_for(t, cfg) for t in TASKS}
     for t, spec in seps.items():
         rows = ensure(spec, S, items, client)
-        rows_out.append({"mode": "separate", "task": t, "config_id": spec.cid, **{k: v for k, v in summarize(spec, rows, items).items() if k in ("acc", "qwk", "acc_os_and_symptom", "cost_idx", "in_tok", "out_tok", "calls", "latency")}})
+        rows_out.append({"mode": "separate", "task": t, "config_id": spec.cid, **{k: v for k, v in summarize(spec, rows, items).items() if k in ("acc", "qwk", "acc_os_and_symptom", *PERF_KEYS)}})
     mspec = config.spec_for("merged", cfg)
     store = load_store("merged", mspec.cid)
     missing = [i for i in S if i not in store or store[i]["pred"] == "ERR"]
@@ -278,7 +286,7 @@ def compose(items, S, client):
     cost = M.cost_of(mrows)
     for t in TASKS:
         mt = M.METRICS[t](view(t), metas)
-        rows_out.append({"mode": "merged", "task": t, "config_id": mspec.cid, **{k: v for k, v in mt.items() if k in ("acc", "qwk", "acc_os_and_symptom")}, **{k: cost[k] for k in ("cost_idx", "in_tok", "out_tok", "calls", "latency")}})
+        rows_out.append({"mode": "merged", "task": t, "config_id": mspec.cid, **{k: v for k, v in mt.items() if k in ("acc", "qwk", "acc_os_and_symptom")}, **{k: cost[k] for k in PERF_KEYS}})
     write_csv(CSV / "compose_separate_vs_merged.csv", rows_out)
     print(f"merged 유효 응답 {len(ok)}/{len(mrows)}", flush=True)
     return rows_out
@@ -330,7 +338,7 @@ def sources(items, client):
                 "n": len(rows), "primary_metric": primary, "primary_all": full[primary], "primary_real_only": real_s[primary],
                 "item_acc": statistics.mean(vec), "item_acc_ci_lo": lo, "item_acc_ci_hi": hi,
                 "diff_vs_lean": statistics.mean(vec) - statistics.mean(lean_vec), "diff_vs_lean_ci_lo": dlo, "diff_vs_lean_ci_hi": dhi,
-                "cost_idx": full["cost_idx"], "calls": full["calls"], "errors": full["errors"],
+                **{k: full[k] for k in PERF_KEYS}, "errors": full["errors"],
                 "macro_f1": full.get("macro_f1", ""), "acc_symptom": full.get("acc_symptom", ""), "exact": full.get("exact", ""), "mae": full.get("mae", "")})
     write_csv(CSV / "sources_comparison.csv", table)
     print("저장: sources_comparison.csv", flush=True)
@@ -345,7 +353,20 @@ def smoke(items, client):
             spec = P.make_spec(task, f)
             rows = ensure(spec, S, items, client)
             s = summarize(spec, rows, items)
-            print(task, spec.cid, {k: _round(v) for k, v in s.items() if k in ("acc", "qwk", "acc_os_and_symptom", "calls", "errors", "cost_idx")}, flush=True)
+            print(task, spec.cid, {k: _round(v) for k, v in s.items() if k in ("acc", "qwk", "acc_os_and_symptom", "errors", "calls", "cost_idx", "usd_per_1k", "latency_p50", "latency_p95")}, flush=True)
+
+
+def v0(items, client):
+    """기법을 하나도 쓰지 않은 프롬프트(마크다운도 끔)를 200건 전체에서 잰다. 전수 평가의 참고 수치이며 구조화 출력은 유지한다."""
+    out = []
+    for task in TASKS:
+        spec = P.make_spec(task, P.factor_dict())
+        rows = ensure(spec, list(range(len(items))), items, client)
+        s = summarize(spec, rows, items)
+        out.append(s)
+        print(f"[v0:{task}] {spec.cid} {M.PRIMARY[task]}={s[M.PRIMARY[task]]:.4f} 오류 {s['errors']}", flush=True)
+    keys = list(dict.fromkeys(k for r in out for k in r))
+    write_csv(CSV / "v0_summary.csv", [{k: r.get(k, "") for k in keys} for r in out])
 
 
 def main(mode, apply=False):
@@ -367,6 +388,8 @@ def main(mode, apply=False):
         confirm(items, S, client)
     if mode in ("select", "all"):
         select(items, S, apply)
+    if mode == "v0":
+        v0(items, client)
     if mode == "compose":
         compose(items, S, client)
     if mode == "cache_probe":
@@ -378,6 +401,9 @@ def main(mode, apply=False):
 
 
 if __name__ == "__main__":
-    MODES = ("screen", "confirm", "select", "all", "compose", "cache_probe", "smoke", "sources")
-    mode = next((a for a in sys.argv[1:] if a in MODES), "all")
-    main(mode, apply="--apply" in sys.argv)
+    MODES = ("v0", "screen", "confirm", "select", "all", "compose", "cache_probe", "smoke", "sources")
+    args = [a for a in sys.argv[1:] if a != "--apply"]
+    if len(args) > 1 or (args and args[0] not in MODES):
+        # 모르는 모드를 전체 평가(all)로 처리하면 대량 호출이 시작되므로 멈춘다.
+        sys.exit(f"알 수 없는 인자: {args}. 사용 가능: {', '.join(MODES)}")
+    main(args[0] if args else "all", apply="--apply" in sys.argv)

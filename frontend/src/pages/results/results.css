@@ -1,0 +1,147 @@
+/* 평가 결과 화면. 공통 토큰(styles.css)을 쓰고, 여기서는 표와 그래프 모양만 정한다. */
+
+.res-head { display: grid; gap: 6px; }
+.res-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--fg-muted); font-size: 14px; }
+.res-meta b { color: var(--fg); font-weight: 600; }
+
+.res-block { margin-top: 18px; min-width: 0; }
+.res-h3 { margin: 18px 0 8px; font-size: 15px; font-weight: 600; letter-spacing: -0.015em; }
+.res-h3:first-child { margin-top: 0; }
+.res-list { margin: 0; padding-left: 20px; display: grid; gap: 8px; font-size: 15px; }
+.res-list li { overflow-wrap: anywhere; }
+
+.res-note {
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--warn) 9%, transparent);
+  color: var(--fg);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.res-tabs { margin-top: 20px; }
+
+/* 표 공통: 숫자는 오른쪽, 글자는 왼쪽 */
+.table td.l,
+.table th.l { text-align: left; }
+.table td.wrap { white-space: normal; min-width: 220px; }
+.res-table td.n,
+.res-table th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.res-table td.best { color: var(--accent); font-weight: 700; }
+.res-table tr.lean td { background: var(--surface-2); }
+.res-table td.notec { white-space: normal; min-width: 200px; font-size: 13px; color: var(--fg-muted); }
+.res-table td.docc { white-space: normal; min-width: 200px; }
+
+.res-verdict { font-weight: 600; }
+.res-verdict.up { color: var(--good-fg); }
+.res-verdict.down { color: var(--bad); }
+
+/* 혼동 행렬 */
+.res-cm { border-collapse: separate; border-spacing: 3px; font-variant-numeric: tabular-nums; font-size: 14px; }
+.res-cm th,
+.res-cm td { padding: 6px 9px; text-align: center; white-space: nowrap; border-radius: 6px; }
+.res-cm th { font-weight: 500; color: var(--fg-muted); font-size: 13px; }
+.res-cm th.l { text-align: left; color: var(--fg); }
+.res-cm td { background: var(--surface-2); min-width: 44px; }
+.res-cm td.zero { color: var(--fg-muted); background: transparent; }
+.res-cm td.diag { font-weight: 700; box-shadow: inset 0 0 0 1.5px var(--accent); }
+.res-cm td.rec { color: var(--fg-muted); }
+.res-grid-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 12px; margin-top: 8px; }
+.res-card { background: var(--surface-2); border-radius: var(--radius-sm); padding: 14px; min-width: 0; }
+.res-card .res-doc { margin-bottom: 6px; font-size: 14px; }
+
+/* 정확도 점 그래프 */
+.res-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 1.2fr) minmax(90px, 0.7fr) minmax(120px, 1.6fr) 56px 56px 72px 84px;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-top: 0.5px solid var(--line);
+  min-width: 0;
+}
+.res-row:first-of-type { border-top: 0; }
+.res-row .res-doc { font-size: 14px; overflow-wrap: anywhere; }
+.res-row .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.res-row .num { text-align: right; font-variant-numeric: tabular-nums; font-size: 14px; }
+.res-row .num.main { font-weight: 700; }
+.res-row .num small { display: block; font-size: 12px; color: var(--fg-muted); }
+.res-axis { position: relative; height: 18px; font-size: 12px; color: var(--fg-muted); }
+.res-axis span { position: absolute; transform: translateX(-50%); }
+.plot {
+  position: relative;
+  height: 28px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  outline: none;
+}
+.plot:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.plot .grid { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--line); }
+.plot .refline { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--fg-muted); border-radius: 1px; }
+.plot .ci { position: absolute; top: 50%; height: 6px; transform: translateY(-50%); background: color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 3px; }
+.plot .ci.base { background: color-mix(in srgb, var(--fg-muted) 40%, transparent); }
+.plot .dot { position: absolute; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; }
+.plot .dot.fill { background: var(--accent); }
+.plot .dot.hollow { background: var(--surface); box-shadow: inset 0 0 0 2px var(--accent); }
+.plot .dot.base { background: var(--fg-muted); }
+.res-diff.up { color: var(--good-fg); font-weight: 700; }
+.res-diff small { display: block; font-size: 12px; font-weight: 500; color: var(--fg-muted); }
+.res-costbar { display: block; height: 4px; margin-top: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.res-costbar i { display: block; height: 100%; background: var(--fg-muted); }
+
+.res-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; font-size: 13px; color: var(--fg-muted); }
+.res-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.res-sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+.res-sw.fill { background: var(--accent); }
+.res-sw.hollow { background: var(--surface); box-shadow: inset 0 0 0 2px var(--accent); }
+.res-sw.ref { background: var(--fg-muted); border-radius: 2px; width: 3px; height: 14px; }
+.res-sw.ci { background: color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 3px; height: 6px; width: 18px; }
+
+.res-src { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px; margin-top: 12px; min-width: 0; }
+.res-src dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 16px; margin: 12px 0 0; font-size: 14px; }
+.res-src dt { color: var(--fg-muted); }
+.res-src dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.res-src ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.res-kind { display: inline-block; font-size: 12px; font-weight: 600; color: var(--fg-muted); background: var(--surface-2); border-radius: 999px; padding: 2px 9px; margin-right: 6px; white-space: nowrap; }
+.res-seen { font-size: 13px; color: var(--fg-muted); }
+.res-seen.bad { color: var(--bad); }
+.res-small { font-size: 12px; color: var(--fg-muted); overflow-wrap: anywhere; }
+
+.res-adv { background: var(--surface-2); border-radius: var(--radius-sm); padding: 14px 16px; margin-top: 10px; }
+.res-adv .t { font-weight: 600; }
+.res-adv .tech { color: var(--accent); font-weight: 600; font-size: 13px; }
+.res-chain { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; font-size: 14px; line-height: 1.6; }
+.res-chain b { color: var(--fg-muted); font-weight: 600; margin-right: 6px; }
+
+details.res-details { margin-top: 10px; }
+details.res-details summary { cursor: pointer; color: var(--accent); font-size: 14px; }
+pre.res-pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--surface-2); border-radius: var(--radius-sm); padding: 12px; font-size: 12px; line-height: 1.55; margin: 10px 0 0; }
+
+.res-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 12px; }
+.res-two > * { min-width: 0; }
+
+@media (max-width: 860px) {
+  .res-row { grid-template-columns: 1fr 1fr 1fr; gap: 6px 12px; }
+  .res-row .res-doc,
+  .res-row .chips,
+  .res-row .plot { grid-column: 1 / -1; }
+  .res-row .num { text-align: left; }
+}
+
+.res-line { display: block; }
+.res-foot { margin: 12px 0 0; line-height: 1.6; }
+.res-head-row { border-top: 0 !important; padding-bottom: 4px; }
+
+/* 버전별 변경 내역 */
+.res-history { list-style: none; margin: 10px 0 0; padding: 0; display: grid; }
+.res-history li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; padding: 9px 0; border-top: 1px solid var(--line-soft); }
+.res-history li:first-child { border-top: 0; }
+.res-history li.is-current { background: var(--accent-soft); margin: 0 -10px; padding-left: 10px; padding-right: 10px; }
+.res-history-text { font-size: 14px; overflow-wrap: anywhere; }
+.res-ver { font: 600 13px/1.4 var(--mono); color: var(--accent); }
+.res-diff-pre { font-size: 12px; line-height: 1.55; max-height: 420px; overflow: auto; }
+.res-diff-pre .dl-add { display: block; background: var(--good-soft); color: var(--good-fg); }
+.res-diff-pre .dl-del { display: block; background: var(--bad-soft); color: var(--bad); }
+.res-diff-pre .dl-hunk { display: block; color: var(--fg-muted); }
+.res-diff-pre .dl-head { display: block; color: var(--fg-muted); }

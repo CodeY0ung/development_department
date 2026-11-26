@@ -77,7 +77,7 @@ def _triage_block(triage: dict | None) -> str:
     return "\n".join(lines)
 
 
-def run_agent(issue_text: str, triage: dict | None = None, client=None) -> AgentResult:
+def run_agent(issue_text: str, triage: dict | None = None, client=None, exclude: int | None = None) -> AgentResult:
     client = client or get_client()
     system = build([AGENT_SYSTEM], md=True)
     log: list[str] = []            # 누적 도구 결과(앞에서부터 순서대로, append-only)
@@ -106,7 +106,7 @@ def run_agent(issue_text: str, triage: dict | None = None, client=None) -> Agent
             res.trace.append({"action": "final"})
             break
         args = {k: d[k] for k in ("query", "limit", "number", "fields") if k in d}
-        result = tools.execute(action, args)
+        result = tools.execute(action, args, exclude=exclude)
         res.tool_calls += 1
         for it in result.get("issues", []) if isinstance(result, dict) else []:
             seen.add(it["number"])

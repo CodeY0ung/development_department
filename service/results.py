@@ -111,7 +111,7 @@ def _case(task: str, r: dict) -> dict:
         "primary_name": r["primary_metric"], "primary_all": _num(r["primary_all"]), "primary_real": _num(r["primary_real_only"]),
         "metrics": {k: full.get(k) for k in keys}, "metrics_real": {k: real.get(k) for k in keys},
         "diff": _num(r["diff_vs_lean"]), "diff_lo": _num(r["diff_vs_lean_ci_lo"]), "diff_hi": _num(r["diff_vs_lean_ci_hi"]),
-        "cost": _num(r["cost_idx"]), "calls": _num(r["calls"]), "errors": int(float(r["errors"])),
+        "cost": _num(r["cost_idx"]), "perf": M.cost_of(rows), "calls": _num(r["calls"]), "errors": int(float(r["errors"])),
         "is_lean": src == "control", "confusions": _confusions(task, rows, metas),
     }
 

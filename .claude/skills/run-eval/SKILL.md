@@ -1,26 +1,41 @@
 ---
 name: run-eval
-description: Run the VS Code prompt-combination evaluation (screen, confirm, select, compose) and report results. Use when the user asks to run, resume or check the evaluation.
+description: Run a VS Code prompt version evaluation on the version ladder (eval/ladder.py), build its report and record it. Use when the user asks to run, resume or check an evaluation or to make a new prompt version.
 ---
 
-# Run the evaluation
+# Run a ladder evaluation
 
-Evaluation runs last in this project (see docs/SPEC.md requirement 10). Run it only when the user asks or when all features are done.
+The ladder replaced the full technique grid (docs/SPEC.md "Definition of done"). Rules and traps: `docs/GUIDE.md`.
 
-## Steps
-1. Read `docs/STATE.md` to see whether features are finished. If not, say so and ask before running.
-2. Cost warning: the full grid is 384 combinations (128 per task). Screening is about 34,500 calls (2+ hours). Tell the user the expected size before starting.
-3. Run in the background and keep the log out of the repo root:
-   `EVAL_WORKERS=16 PYTHONIOENCODING=utf-8 python -m eval.runner screen` (then `confirm`, then `select`).
-   Saved responses in `results/vscode/v1/` are reused, so an interrupted run resumes where it stopped.
-4. Never re-draw the screening sample: `results/vscode/screen_idx.json` is frozen.
-5. Golden-set rules (NOTES.md 3-4): do not tune prompts on the holdout. If a result is used to change a prompt, that data becomes development data and a new golden set is needed.
-6. After `screen`, read `results/vscode/v1/csv/*_screen_summary.csv` and `finalists.json`. After `confirm`, read `finalists_screen_vs_holdout.csv`. `select` writes `selected.json`; use `--apply` only after the user agrees, because it overwrites `config/selected.json`.
-7. Update `docs/STATE.md` and add a `docs/HISTORY.md` entry when a stage finishes.
-8. For a metrics summary, delegate to the `eval-analyst` subagent.
+## New version
+1. Read `docs/STATE.md`. Start from the best version listed there, not from the highest number.
+2. Change ONE thing. Look at the confusion matrix or item errors first and say which errors the change targets.
+3. Create `prompts/{ver}/{classify,extract,score}.py` (`SYSTEM` string). Never edit an evaluated version's files.
+4. Register the version: `service/chain.py` (spec function and `SPECS`), `eval/ladder.py` (`VERSIONS` and the spec map in `run_stage`), `service/results_ladder.py` (`VERSIONS` with change and parent).
+5. Do not copy golden-set sentences into a prompt.
 
-## Per-document comparison (`sources` mode)
-`EVAL_WORKERS=16 PYTHONIOENCODING=utf-8 python -m eval.runner sources` evaluates the document-based cases in `eval/candidates.py` on all 200 items (comparison, not selection) and writes `results/vscode/lit/csv/sources_comparison.csv`. View it at `/results`. Rebuild cases only from full-text reads (SPEC requirement 11). Use 16 workers.
+## Run
+1. A stage whose system prompt and upstream inputs are unchanged can be reused: copy `results/vscode/ladder/{task}_{parent}.json` to `{task}_{ver}.json`, set `version` and `reused_from`. `system_sha` must match.
+2. Tell the user the number of new calls (200 per rerun stage), then run in the background:
+   `PYTHONIOENCODING=utf-8 python -m eval.ladder run <ver> --note "what changed"`
+   Saved rows are not called again, so an interrupted run resumes. `report <ver>` recomputes without calls.
+3. Test data is always the 200-item golden set with the default gold version. `GOLD_VERSION=g1` recomputes on the original gold; never compare across gold versions.
 
-## Only LLM model allowed
-`claude-haiku-5-5` through `llm_config.get_client()`. Never call other models.
+## Check before claiming an effect
+- Compare with the parent version item by item (paired interval, fixed and newly wrong counts), not only with v0.
+- Same-prompt reruns differ (extraction by about .04). Two versions with identical prompts differ only by noise.
+- If the change repeats a rule used to correct gold, check g1 as well.
+- Report accuracy, cost and speed. Adoption: 95% interval above 0 and flow p95 at most 10 s.
+- The 200 items are now a validation set. Call the numbers validation results; they are not performance on unseen data.
+
+## Record
+1. `python -m eval.report <ver>` writes `results/vscode/ladder/reports/<ver>.html`. Publish it as an artifact (every evaluation).
+2. `experiments.csv` is appended by `run`; do not rewrite earlier rows.
+3. Overwrite `docs/STATE.md`, add a `docs/HISTORY.md` entry, run `python -m pytest tests -q`.
+4. Keep the dev servers running and restart the API (port 8001, by PID) if service code changed.
+
+## Model
+Use the default model in `llm_config.MODEL` through `llm_config.get_client()`. Run another Claude model only when the user asks, record it, and do not compare it as the same condition.
+
+## Earlier grid evaluation
+`python -m eval.runner screen|confirm|select|sources` is the earlier full-grid and per-document path (results in `results/vscode/v1/`, `lit/`). Run it only when the user asks for it; it takes tens of thousands of calls.

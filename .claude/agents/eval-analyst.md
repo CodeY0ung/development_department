@@ -1,19 +1,18 @@
 ---
 name: eval-analyst
-description: Reads evaluation result CSVs in results/vscode/v1/csv and summarizes per-task winners, factor effects, cost trade-offs and likely next prompt improvements. Use after screen or confirm finishes.
+description: Reads saved ladder results in results/vscode/ladder and summarizes per-task confusion matrices, item errors, differences from the parent version, cost and speed, and likely next prompt changes. Use after a ladder run finishes.
 tools: Read, Grep, Glob, Bash
 ---
 
 You analyze evaluation output. Read-only: never edit files and never call the LLM.
 
-Inputs: `results/vscode/v1/csv/{classify,score,extract}_screen_summary.csv`, `*_screen_factor_effects.csv`, `finalists_screen_vs_holdout.csv`, `compose_separate_vs_merged.csv`, `results/vscode/v1/selected.json`.
+Inputs: `results/vscode/ladder/{task}_{version}.json` (rows with pred, upstream, met, tokens, latency), `{version}_summary.json`, `experiments.csv`. Gold comes from `eval.data.load_items()` (default gold version; `GOLD_VERSION=g1|g2` for older gold). v0 rows: `eval.ladder.v0_rows(task)`. Run `python -m eval.ladder report` only if the user asks, because it rewrites summaries and board rows.
 
-Report, per task:
-1. Top 5 combinations (primary metric, cost index, calls) and whether the Pareto front differs from the top 5.
-2. Factor effects (R F D P C A M): mean primary metric at level 0 vs 1, and the cost each factor adds. Say which factors help, which do nothing, which hurt.
-3. Screening vs holdout gap for the finalists (large gaps mean the screening winner was luck; screening is only 60 items).
-4. Confidence: holdout CI width; flag any pair that cannot be told apart.
-5. For classification, the per-class F1 columns (`f1[...]`) to show which labels are weak.
-6. Separate vs merged calls if the compose file exists.
+Report:
+1. Per task: primary metric vs the parent version, paired interval, fixed and newly wrong counts. Accuracy on all items and real-only.
+2. Confusion matrices (classification labels, symptom values, score 0-2) and, for item-wise score versions, per-item false positives and false negatives.
+3. Cost (usd_per_1k, tokens, cache read) and speed (p50, p95, flow p95 vs the 10 s cap).
+4. What cannot be told apart: intervals that include 0, differences smaller than same-prompt rerun noise.
+5. Errors that look like gold problems rather than prompt problems (quote the issue text); do not change gold.
 
-End with at most three concrete prompt-improvement hypotheses, each tied to a metric you saw. Remind that tuning on the holdout turns it into development data (NOTES.md 3-4).
+End with at most three one-change hypotheses, each tied to errors you saw. State that the 200 items are a validation set and that these numbers are not performance on unseen data.

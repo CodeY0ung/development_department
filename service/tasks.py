@@ -41,25 +41,26 @@ def _sum(results: list[LLMResult]):
             sum(r.cache_read_tok for r in results), sum(r.latency for r in results))
 
 
-def _call_main(client, spec: TaskSpec, issue_text: str, task_key: str):
+def _call_main(client, spec: TaskSpec, issue_text: str, task_key: str, extras=None):
     """(P=1이면 1단계 포함) 호출을 수행하고 LLMResult 목록과 최종 data를 돌려준다."""
     results, analysis = [], None
     if spec.factors["P"] and spec.stage1_system:
-        r1 = client.call(spec.stage1_system, context.render_user(issue_text, reminder="위 이슈를 분석해 submit 도구로 제출하라."),
+        r1 = client.call(spec.stage1_system, context.render_user(issue_text, extras=extras, reminder="위 이슈를 분석해 submit 도구로 제출하라."),
                          schema=spec.stage1_schema, task="analyze", params=replace(params_for("analyze"), effort=spec.effort))
         results.append(r1)
         analysis = render_analysis(r1.data)
     pre = [("examples", retrieval.render_examples(issue_text, 3))] if spec.has("retr3") else None  # 유사 예시는 이슈마다 달라 유저 프롬프트에 둔다
-    r = client.call(spec.system, context.render_user(issue_text, analysis=analysis, pre=pre), schema=spec.schema, task=task_key,
+    r = client.call(spec.system, context.render_user(issue_text, analysis=analysis, pre=pre, extras=extras), schema=spec.schema, task=task_key,
                     params=replace(params_for(task_key), effort=spec.effort))
     results.append(r)
     return results, r.data
 
 
-def run_task(spec: TaskSpec, issue_text: str, client=None) -> TaskResult:
+def run_task(spec: TaskSpec, issue_text: str, client=None, extras: list[tuple[str, str]] | None = None) -> TaskResult:
+    """extras: 이슈 뒤에 붙이는 (태그, 내용). 과제 간 체이닝에서 앞 단계 결과를 넘길 때 쓴다."""
     client = client or get_client()
     key = {"classify": "classify", "score": "score", "extract": "extract", "merged": "triage"}[spec.task]
-    results, data = _call_main(client, spec, issue_text, key)
+    results, data = _call_main(client, spec, issue_text, key, extras)
     i, o, c, lat = _sum(results)
     base = dict(data=data, in_tok=i, out_tok=o, cache_read_tok=c, latency=lat, calls=len(results))
     if spec.task == "classify":

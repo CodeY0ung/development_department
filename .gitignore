@@ -2,6 +2,7 @@
 .env
 .env.*
 *.env
+!.env.example
 *.key
 *.pem
 *.p12
@@ -54,3 +55,9 @@ results/vscode/_smoke/
 # ── VS Code 수집 원본 응답 캐시(vscode_pool.jsonl로 재생성 가능) ──
 data/vscode/data_raw/raw/
 vscode/data_raw/raw/
+
+# 테스트 계정 비밀번호 (커밋 금지)
+data/accounts.local.txt
+
+# Playwright MCP 실행 로그와 스크린샷
+.playwright-mcp/

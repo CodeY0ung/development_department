@@ -1,0 +1,1187 @@
+[
+ {
+  "idx": 0,
+  "title": "Editor GPU: Optimize viewport scroll bar width calculation",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Per-render scroll width calculation scales poorly; no environment, steps or measurements given."
+   ]
+  }
+ },
+ {
+  "idx": 1,
+  "title": "Should the simple \"open file\" picker auto-select the pre-filled text?",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Pre-filled text not selected in simple file picker; steps and expected behavior given, framed as a suggestion."
+   ]
+  }
+ },
+ {
+  "idx": 8,
+  "title": "Integrated browser: getBoundingClientRect() ignores CSS zoom on elements (Electron 43 / Chrome 150)",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Integrated browser ignores CSS zoom in getBoundingClientRect; Linux, version, repro HTML and expected values given."
+   ]
+  }
+ },
+ {
+  "idx": 10,
+  "title": "Unexpected Focus Shift To Other Chat's AskQuestions Area",
+  "diffs": {
+   "cls": [
+    "접근성",
+    "결함",
+    [
+     "결함"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 13,
+  "title": "Launch skill: fast, robust TypeScript launcher for Code OSS",
+  "diffs": {
+   "cls": [
+    "개선 요청",
+    "성능·안정성",
+    [
+     "성능·안정성",
+     "개선 요청"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 16,
+  "title": "Improve screen reader labels: expose implicit context, include disable-setting hint, and label remove button",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Screen reader label improvement request; no concrete failure or reproduction described."
+   ]
+  }
+ },
+ {
+  "idx": 18,
+  "title": "we should alert when an image gets attached to chat",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Request to announce attached image to screen reader users; no product failure described."
+   ]
+  }
+ },
+ {
+  "idx": 21,
+  "title": "The mbp entry is \"This Computer\"",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Wrong label text for a machine entry shown only by screenshot; no environment or steps."
+   ]
+  }
+ },
+ {
+  "idx": 23,
+  "title": "Integrated browser: page dialogs (alert/confirm) show even when the browser isn't visible",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Alert and confirm dialogs appear while integrated browser is hidden; steps and expected deferral given, no version."
+   ]
+  }
+ },
+ {
+  "idx": 24,
+  "title": "Make it easier to switch between browsers and editors",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Accessibility-sync feedback asking for easier switching between browser and editor; a suggestion."
+   ]
+  }
+ },
+ {
+  "idx": 26,
+  "title": "Restored tool and thinking titles each go through full markdown rendering and DOMPurify",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "응답없음",
+    "Opening a chat blocks for 15s in DOMPurify title rendering; Insiders version and repro setup given, no OS named."
+   ]
+  }
+ },
+ {
+  "idx": 30,
+  "title": "VS Code - Information Disclosure via Images on UNC Paths in Rendered Markdown",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "UNC path information disclosure via vscode-file protocol; Windows and fixed release named, no steps."
+   ]
+  }
+ },
+ {
+  "idx": 31,
+  "title": "Marking a group as Done is slow with many model comparison runs",
+  "diffs": {
+   "cls": [
+    "결함",
+    "성능·안정성",
+    [
+     "성능·안정성"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 32,
+  "title": "Wrong Content-Security-Policy header for serve-web",
+  "diffs": {
+   "cls": [
+    "보안",
+    "결함",
+    [
+     "결함"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 33,
+  "title": "Let extensions reveal a chat session by resource in the Chat view",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Request for an extension API to reveal a chat session; feature request with Windows 11 and version named."
+   ],
+   "os": [
+    "없음",
+    "Windows"
+   ]
+  }
+ },
+ {
+  "idx": 34,
+  "title": "Copilot Code Review does not use `/instruction/**/NAME.instructions.md` files",
+  "diffs": {
+   "cls": [
+    "성능·안정성",
+    "결함",
+    [
+     "결함"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 35,
+  "title": "Unable to edit a newly created file after saving when using NVDA",
+  "diffs": {
+   "symptom": [
+    "응답없음",
+    "기타",
+    "Cannot edit a new file after saving with NVDA; Windows 11, version, steps and expected editability given."
+   ]
+  }
+ },
+ {
+  "idx": 37,
+  "title": "Issue picker/list for adding issues should indicate or filter by open/closed state",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Request to show or filter open and closed state in the issue picker."
+   ]
+  }
+ },
+ {
+  "idx": 40,
+  "title": "Keep GitHub Enterprise sign-ins when moving to multiple instances",
+  "diffs": {
+   "cls": [
+    "개선 요청",
+    "결함",
+    [
+     "결함",
+     "개선 요청"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 41,
+  "title": "Git: Warn before amending a commit that has already been pushed",
+  "diffs": {
+   "cls": [
+    "개선 요청",
+    "결함",
+    [
+     "결함",
+     "개선 요청"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 44,
+  "title": "Show chat editing Keep/Undo overlay and change navigation in custom text editors",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Request for Keep/Undo overlay in custom text editors; missing feature, no failure described."
+   ]
+  }
+ },
+ {
+  "idx": 48,
+  "title": "[Bug] Incomplete Sanitization in conversationFeature.ts: Double-Escaping Bug Allows Shell Argument Injection in Git Comm",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Double-escaping in commit message sanitizer allows shell argument injection; version, commit and PoC steps given."
+   ]
+  }
+ },
+ {
+  "idx": 49,
+  "title": "Editor tabs: font size too small to read comfortably",
+  "diffs": {
+   "symptom": [
+    "화면오류",
+    "없음",
+    "Editor tab font judged too small for comfortable reading; a low-vision request without a failure report."
+   ]
+  }
+ },
+ {
+  "idx": 50,
+  "title": "Chat windows: Chat Only layout is not restored after relaunch",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Layout mode lost on relaunch; no OS or version named; steps and expected versus actual given, no timing or error."
+   ]
+  }
+ },
+ {
+  "idx": 54,
+  "title": "Integrated terminal freezes when pasting plain text copied from LibreOffice on Linux",
+  "diffs": {
+   "cls": [
+    "성능·안정성",
+    "결함",
+    [
+     "결함"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 55,
+  "title": "Add command/keybinding for focusing the files tab in the Changes view",
+  "diffs": {
+   "cls": [
+    "접근성",
+    "개선 요청",
+    [
+     "개선 요청"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 57,
+  "title": "Opening a chat renders its last response twice: once at the top, again after scrolling to the end",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "응답없음",
+    "Insiders build and commit named, setup described; 15.2 s main-thread block on chat open; no OS, timing onset or error text."
+   ]
+  }
+ },
+ {
+  "idx": 58,
+  "title": "Prompt before connecting to non-loopback remote host:port authorities",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Security fix for remote authority prompt; only fix version named, no reporter environment, steps, or error."
+   ]
+  }
+ },
+ {
+  "idx": 61,
+  "title": "VS Code - Security Feature Bypass via Inherited Publisher Names in Allowed Extensions Policy",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Security bypass fix note; only the fix release is named, no reproduction, environment, or error text."
+   ]
+  }
+ },
+ {
+  "idx": 62,
+  "title": "Agents Window: support Compare Agents in local and empty Git repositories",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Compare Agents request for local and unborn repositories; feature request with no problem report."
+   ]
+  }
+ },
+ {
+  "idx": 67,
+  "title": "GitHub Copilot Chat - OpenTelemetry subsystem - Workspace override enables OTel exfil via HTTP",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Security report on workspace OTel override; only fix version named, no reproduction, environment, or error text."
+   ]
+  }
+ },
+ {
+  "idx": 69,
+  "title": "Improve editor tab scrollbar placement",
+  "diffs": {
+   "symptom": [
+    "화면오류",
+    "없음",
+    "Tab scrollbar placement suggestion; macOS and 1.142.0 named, but it is a UX request with no repro or failure."
+   ]
+  }
+ },
+ {
+  "idx": 74,
+  "title": "Add option to disable Editor Language Status icon animation",
+  "diffs": {
+   "symptom": [
+    "화면오류",
+    "없음",
+    "Request to disable icon animation that ignores reduceMotion; motion accessibility primary, no environment or steps."
+   ]
+  }
+ },
+ {
+  "idx": 75,
+  "title": "(Feature Request)Enable native speech‑to‑text dictation support for Dragon / Voice Access in the Visual studio Code edit",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Dragon and Voice Access dictation request; Win32 and version 1.109.4 named, steps given, but it is a feature request."
+   ]
+  }
+ },
+ {
+  "idx": 77,
+  "title": "VS Code - Command Injection via Crafted Publisher Names in the Extension Trust Dialog",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Security command-injection fix in trust dialog; only fix release named, no reproduction, environment, or error text."
+   ]
+  }
+ },
+ {
+  "idx": 78,
+  "title": "Compare Models: keep Open Comparison visible outside collapsed tool steps",
+  "diffs": {
+   "cls": [
+    "개선 요청",
+    "결함",
+    [
+     "결함",
+     "개선 요청"
+    ]
+   ],
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Open Comparison hidden in collapsed steps, contrasted with successful launch; no environment, steps, or timing."
+   ]
+  }
+ },
+ {
+  "idx": 79,
+  "title": "[Bug] Incomplete Sanitization in searchIntent.ts: Unescaped Backtick Breaks Markdown Table Cell in Copilot Search Result",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Markdown table injection hardening; VS Code 1.121.0 and numbered steps given, no expected behavior or error text quoted."
+   ]
+  }
+ },
+ {
+  "idx": 81,
+  "title": "Increase keybinding weight for Question Carousel and Confirmation Widget focus commands",
+  "diffs": {
+   "cls": [
+    "접근성",
+    "개선 요청",
+    [
+     "개선 요청"
+    ]
+   ],
+   "symptom": [
+    "기타",
+    "없음",
+    "Keybinding weight request for carousel focus; feature request with no problem report or environment."
+   ]
+  }
+ },
+ {
+  "idx": 84,
+  "title": "Agents window: first Run Action opens the terminal panel without showing the task",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Numbered steps show first Run Action opens empty shell, contrasted with second run; no version or error text."
+   ]
+  }
+ },
+ {
+  "idx": 85,
+  "title": "Add option to hide first-line preview of collapsed notebook cell input",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Request for a notebook setting to hide collapsed cell preview; feature request with no problem report."
+   ]
+  }
+ },
+ {
+  "idx": 88,
+  "title": "[Security] Review needed for pull_request_target usage in CI",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Security review request for pull_request_target; no reproduction, environment, or product error given."
+   ]
+  }
+ },
+ {
+  "idx": 93,
+  "title": "✨ Make Tab Focus Visually Distinguishable for Easier Identification in VS Code ",
+  "diffs": {
+   "cls": [
+    "개선 요청",
+    "접근성",
+    [
+     "접근성",
+     "개선 요청"
+    ]
+   ],
+   "symptom": [
+    "화면오류",
+    "없음",
+    "Low contrast focus indicator on tabs; contrast accessibility primary, but framed as an enhancement with no environment or steps."
+   ]
+  }
+ },
+ {
+  "idx": 95,
+  "title": "Automation history does indicate the workflow",
+  "diffs": {
+   "cls": [
+    "개선 요청",
+    "결함",
+    [
+     "결함",
+     "개선 요청"
+    ]
+   ],
+   "symptom": [
+    "기타",
+    "없음",
+    "Windows and Insiders 1.148.0 named; history lacks automation names, framed as a missing-info request, no steps or error."
+   ]
+  }
+ },
+ {
+  "idx": 96,
+  "title": "Agents window: `/` suggestions often don't appear because Agent Host completions take seconds",
+  "diffs": {
+   "cls": [
+    "결함",
+    "성능·안정성",
+    [
+     "성능·안정성"
+    ]
+   ],
+   "symptom": [
+    "기타",
+    "응답없음",
+    "macOS and 1.147.0-insider named, numbered steps, frequency stats and expected behavior; host latency blocks slash suggestions."
+   ]
+  }
+ },
+ {
+  "idx": 98,
+  "title": "Provide OS notification when chat asks questions and accessibility signal",
+  "diffs": {
+   "cls": [
+    "접근성",
+    "개선 요청",
+    [
+     "개선 요청",
+     "접근성"
+    ]
+   ],
+   "symptom": [
+    "기타",
+    "없음",
+    "Request for OS notification and accessibility signal on chat questions; feature request with no environment or problem report."
+   ]
+  }
+ },
+ {
+  "idx": 99,
+  "title": "transpile --watch rebuilds all of out on every start",
+  "diffs": {
+   "cls": [
+    "개선 요청",
+    "성능·안정성",
+    [
+     "성능·안정성"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 106,
+  "title": "CSS injection via font settings",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "CSS injection via font settings; security fix, fixed VS Code version named, no steps."
+   ]
+  }
+ },
+ {
+  "idx": 108,
+  "title": "Git timeline shows whole-file additions at page boundaries",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Timeline diff shows whole-file additions; macOS and version named, steps and expected versus actual given."
+   ]
+  }
+ },
+ {
+  "idx": 109,
+  "title": "Three rapid virtual-document refreshes can leave stale text",
+  "diffs": {
+   "cls": [
+    "결함",
+    "성능·안정성",
+    [
+     "성능·안정성",
+     "결함"
+    ]
+   ],
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Out-of-order refreshes leave stale text; race stability issue with macOS, version, steps and expected final text."
+   ]
+  }
+ },
+ {
+  "idx": 111,
+  "title": "Message queueing should be one of the tips, esp if a user hasn't done it yet",
+  "diffs": {
+   "cls": [
+    "접근성",
+    "개선 요청",
+    [
+     "개선 요청"
+    ]
+   ],
+   "symptom": [
+    "기타",
+    "없음",
+    "Suggests adding a tip for message queueing; no defect reported."
+   ]
+  }
+ },
+ {
+  "idx": 112,
+  "title": "GitHubService requests in web windows lack a shared remote execution path",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "연결문제",
+    "Browser-bound GitHub requests cannot reach endpoint without remote fallback; no version or OS recorded."
+   ]
+  }
+ },
+ {
+  "idx": 114,
+  "title": "Working progress is recomputed over the whole response for every tool part while rendering",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "응답없음",
+    "Restored chat blocks main thread 15 s; Insiders version named, open steps given, early-return intent contrasted."
+   ]
+  }
+ },
+ {
+  "idx": 120,
+  "title": "VS Code - Workspace Trust Bypass via Settings Group Key Override",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Workspace Trust disabled by malformed setting; security bypass, fixed version named, expected behavior stated."
+   ]
+  }
+ },
+ {
+  "idx": 121,
+  "title": "Agent host: viewing a non-resident Copilot CLI session resumes the SDK session and replays its whole event journal",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "응답없음",
+    "Session open replays journal for 13 s and delays other sessions; macOS named, open steps and host log quoted."
+   ]
+  }
+ },
+ {
+  "idx": 127,
+  "title": "Default files.watcherExclude patterns cause CPU stall on large repos due to pathological regex",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "응답없음",
+    "Default watcher exclude regex stalls subscribe for 120 s; timing comparison given, no OS or version named."
+   ]
+  }
+ },
+ {
+  "idx": 134,
+  "title": "Tasks should use current workspace trust after asynchronous preparation",
+  "diffs": {
+   "cls": [
+    "결함",
+    "보안",
+    [
+     "보안",
+     "결함"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 141,
+  "title": "Organizing the custom agents in agent picker",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Requests grouping of custom agents in the picker; no problem or environment described."
+   ]
+  }
+ },
+ {
+  "idx": 143,
+  "title": "VS Code - Workspace Trust Bypass via Unregistered Experiment Override Settings",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Workspace Trust bypass via unregistered settings; security issue, fixed version named, Restricted Mode expectation stated."
+   ]
+  }
+ },
+ {
+  "idx": 148,
+  "title": "Missing closing '>' in keybinding placeholder breaks accessible view navigation hint",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Missing bracket leaves raw keybinding placeholder in accessible view hint; steps and expected hint text given."
+   ]
+  }
+ },
+ {
+  "idx": 153,
+  "title": "ctrl/cmd+shift+h does not work for chat question caraousel",
+  "diffs": {
+   "cls": [
+    "접근성",
+    "결함",
+    [
+     "결함"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 154,
+  "title": "VS Code very slow to install on Windows arm64 due to x86 emulation on the installer",
+  "diffs": {
+   "cls": [
+    "개선 요청",
+    "성능·안정성",
+    [
+     "성능·안정성"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 156,
+  "title": "VS Code becomes extremely slow when GitHub Copilot Chat is active (extension host lag + uncaught error)",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "응답없음",
+    "Editor lag with Copilot Chat; Windows 11, numbered steps and expected responsiveness given, no error text quoted."
+   ]
+  }
+ },
+ {
+  "idx": 157,
+  "title": "Workbench loads ~2x slower in dev builds since Electron 43 (vscode-file:// handler moved to protocol.handle + net.fetch)",
+  "diffs": {
+   "os": [
+    "Linux",
+    "기타"
+   ]
+  }
+ },
+ {
+  "idx": 158,
+  "title": "VS Code - Workspace Trust Bypass via Prototype Pollution in Workspace Configuration",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Prototype pollution enabling workspace trust bypass; only a fixed release version named, no reproduction."
+   ]
+  }
+ },
+ {
+  "idx": 159,
+  "title": "Startup Profiler timeout (15s delay) and IPC failure on Fedora 42 (KDE Plasma/Wayland)",
+  "diffs": {
+   "cls": [
+    "성능·안정성",
+    "결함",
+    [
+     "결함",
+     "성능·안정성"
+    ]
+   ],
+   "symptom": [
+    "기타",
+    "연결문제",
+    "Startup profiler fails on Fedora due to IPC failure; quoted profiler errors, command steps, consistent timing and expected 1-2 s given."
+   ]
+  }
+ },
+ {
+  "idx": 161,
+  "title": "Migrate the launch skill to the shared Code OSS launcher",
+  "diffs": {
+   "os": [
+    "없음",
+    "기타"
+   ]
+  }
+ },
+ {
+  "idx": 163,
+  "title": "VS Code - Workspace Trust Bypass via Restricted Settings Written as Flat Dotted Keys",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Flat dotted keys bypass restricted settings in untrusted workspaces; only a fix release named."
+   ]
+  }
+ },
+ {
+  "idx": 164,
+  "title": "Chat panel should virtualize DOM for long conversations (performance degrades over time)",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "응답없음",
+    "Chat panel lag grows with session length; Windows 11, numbered steps and timing given, no expected-vs-actual statement."
+   ],
+   "os": [
+    "없음",
+    "Windows"
+   ]
+  }
+ },
+ {
+  "idx": 165,
+  "title": "Terminal panel fails to maximise when a webview enables both `enableFindWidget` and `retainContextWhenHidden`",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Terminal fails to maximise with two webview options; Windows and Linux both named, steps and expected behavior given."
+   ],
+   "os": [
+    "없음",
+    "기타"
+   ]
+  }
+ },
+ {
+  "idx": 167,
+  "title": "Find option follow-ups",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Follow-up suggestions on screen-reader announcement for Find; no problem reported."
+   ]
+  }
+ },
+ {
+  "idx": 170,
+  "title": "GitHubCredentialProvider - Regex substring host match sends Basic-auth tokens",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Unanchored regex sends Basic-auth tokens to attacker hosts; only a fix version named, no reproduction steps."
+   ]
+  }
+ },
+ {
+  "idx": 172,
+  "title": "Anchor Add Context picker to its chat input button",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "없음",
+    "Improvement request to anchor Add Context picker to its chat button; no fault described."
+   ]
+  }
+ },
+ {
+  "idx": 173,
+  "title": "VS Code - Remote Code Execution via Extension Text Rendered as Markdown",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Gallery text rendered as Markdown enables injection; only fix release named, no steps."
+   ]
+  }
+ },
+ {
+  "idx": 174,
+  "title": "Integrated Browser: Toggle device toolbar button does not work when dev tools docked as separate window",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "화면오류",
+    "Device toolbar never renders with undocked devtools; macOS, version and numbered steps given, no expected statement."
+   ]
+  }
+ },
+ {
+  "idx": 176,
+  "title": "`run_in_terminal` automatically embeds image paths from stdout without an aggregate limit, causing renderer OOM",
+  "diffs": {
+   "symptom": [
+    "기타",
+    "크래시",
+    "Terminal image extraction causes renderer OOM crash; Windows, version, steps and expected text output given."
+   ]
+  }
+ },
+ {
+  "idx": 177,
+  "title": "disable custom terminal tool of sandboxing enabled",
+  "diffs": {
+   "cls": [
+    "개선 요청",
+    "보안",
+    [
+     "보안"
+    ]
+   ],
+   "symptom": [
+    "없음",
+    "기타",
+    "Custom terminal tool lacks sandbox restriction under enterprise settings; no environment or steps."
+   ]
+  }
+ },
+ {
+  "idx": 178,
+  "title": "Terminal links open file:// URLs without confirmation in untrusted workspaces",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "file:// terminal links open without prompt in Restricted Mode; Windows, version, steps and expected prompt given."
+   ]
+  }
+ },
+ {
+  "idx": 179,
+  "title": "Authorization header written in plain text to the Copilot Chat output log",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Bearer token written to Copilot Chat trace log; macOS and version named, quoted log header, no steps."
+   ]
+  }
+ },
+ {
+  "idx": 180,
+  "title": "Warn before installing extensions that declare broad filesystem access",
+  "diffs": {
+   "cls": [
+    "보안",
+    "개선 요청",
+    [
+     "개선 요청"
+    ]
+   ]
+  }
+ },
+ {
+  "idx": 181,
+  "title": "Webview localResourceRoots can be escaped with percent-encoded dot segments",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "localResourceRoots bypass via percent-encoded dot segments; no environment or reproduction given."
+   ]
+  }
+ },
+ {
+  "idx": 182,
+  "title": "Settings Sync uploads values of settings whose names contain 'token'",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Settings Sync uploads token-like settings; Ubuntu and version named, expected vs actual stated, no steps."
+   ]
+  }
+ },
+ {
+  "idx": 183,
+  "title": "Dev Container features run install scripts before the trust prompt is answered",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Dev container feature scripts run before trust prompt answered; no version, environment or steps."
+   ]
+  }
+ },
+ {
+  "idx": 184,
+  "title": "Markdown preview executes command: links from an untrusted README",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Command links in Markdown preview run in Restricted Mode; Windows, version, steps and expected disabling given."
+   ]
+  }
+ },
+ {
+  "idx": 185,
+  "title": "Remote - SSH accepts a changed host key without warning",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Remote-SSH silently accepts changed host key; Fedora and versions named, quoted prompt, contrast with plain ssh."
+   ]
+  }
+ },
+ {
+  "idx": 186,
+  "title": "Terminal shell integration trusts OSC 633 sequences from any program output",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Shell integration trusts OSC 633 from any output; design-level report with no environment or steps."
+   ]
+  }
+ },
+ {
+  "idx": 187,
+  "title": "Extension host exposes secret environment variables to every extension",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Extension host inherits secret environment variables; question-style report with no version or steps."
+   ]
+  }
+ },
+ {
+  "idx": 188,
+  "title": "Notebook HTML output sanitizer allows form elements that submit to external hosts",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Notebook HTML sanitizer keeps forms submitting externally; macOS, version and repro cell given."
+   ]
+  }
+ },
+ {
+  "idx": 189,
+  "title": "Copilot agent runs git push after following instructions found on a web page",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Agent runs git push after hidden web text; Windows, version, numbered steps and expected confirmation given."
+   ]
+  }
+ },
+ {
+  "idx": 190,
+  "title": "serve-web access token remains in the browser address bar and history",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "serve-web token stays in URL and history; Ubuntu and version named, narrative only, no steps."
+   ]
+  }
+ },
+ {
+  "idx": 191,
+  "title": "terminal.integrated.env in workspace settings can override PATH in Restricted Mode",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Workspace terminal env can override PATH in Restricted Mode; no environment or reproduction steps."
+   ]
+  }
+ },
+ {
+  "idx": 192,
+  "title": "MCP servers from .vscode/mcp.json start without a trust prompt",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "MCP servers start without trust prompt; Windows 10, version, numbered steps and expected prompt given."
+   ]
+  }
+ },
+ {
+  "idx": 193,
+  "title": "Update check falls back to plain HTTP when the HTTPS request times out",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Update check falls back to HTTP after timeout; no environment, steps or observed symptom detail."
+   ]
+  }
+ },
+ {
+  "idx": 194,
+  "title": "Task provider reads ${input} defaults from an untrusted workspace",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Task input defaults shown in untrusted workspace; mismatch described, no environment or steps."
+   ]
+  }
+ },
+ {
+  "idx": 195,
+  "title": "Git credential helper stores the password in a plain text file on Linux",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Git credentials stored in plaintext on Debian without keyring; version and expected store prompt stated."
+   ]
+  }
+ },
+ {
+  "idx": 196,
+  "title": "Debug launch configuration runs preLaunchTask on folder open",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "preLaunchTask runs on folder open in Restricted Mode; expected non-execution stated, no version or environment."
+   ]
+  }
+ },
+ {
+  "idx": 198,
+  "title": "Local IPC port is reachable by other users on a shared machine",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Local CLI TCP port reachable by other users; Ubuntu and version named, no steps or expected behavior."
+   ]
+  }
+ },
+ {
+  "idx": 199,
+  "title": "Extension signature verification is skipped when installing a VSIX by drag and drop",
+  "diffs": {
+   "symptom": [
+    "없음",
+    "기타",
+    "Drag-and-drop VSIX install skips signature check; macOS and version named, expected warning stated, no steps."
+   ]
+  }
+ }
+]

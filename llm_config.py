@@ -1,7 +1,8 @@
 """LLM 설정의 단일 출처.
 
 - 호출은 Claude Code 헤드리스 모드(`claude -p`)로 한다. API 키를 쓰지 않고, 로그인된 Claude Code 계정으로 인증한다.
-- 호출 모델은 항상 `claude-haiku-5-5`로 고정한다. 다른 모델을 요청하면 오류를 낸다.
+- 기본 모델은 MODEL이다. 다른 Claude 모델은 `call(..., model=...)`로 지정할 수 있다(Claude가 아닌 모델은 오류).
+  모델 ID는 이 파일에만 둔다.
 - 프로젝트의 모든 LLM 호출은 `get_client()`가 돌려준 클라이언트를 사용해야 한다.
 - 클라이언트는 `client.messages.create(...)`를 Anthropic SDK와 같은 모양으로 제공하므로 호출 코드는 그대로 쓴다.
   지원하는 것: system, messages(user 텍스트), 강제 도구 호출(tool_choice로 지정한 도구 하나).
@@ -16,6 +17,9 @@ from dataclasses import dataclass, replace
 from types import SimpleNamespace
 
 MODEL = "claude-haiku-5-5"
+# MODEL의 정가(USD / 100만 토큰, 프롬프트 10만 토큰 이하 구간). 비용 환산에만 쓴다.
+# 출처: https://platform.claude.com/docs/en/about-claude/pricing (2026-11-26 확인)
+PRICE_USD_PER_MTOK = {"input": 0.10, "output": 0.50}
 TIMEOUT_SEC = 300
 
 
@@ -83,9 +87,9 @@ def _prompt_of(messages) -> str:
 
 class _Messages:
     def create(self, *args, **kwargs):
-        requested = kwargs.get("model")
-        if requested is not None and requested != MODEL:
-            raise ValueError(f"이 프로젝트는 {MODEL}만 호출할 수 있습니다. 요청 모델: {requested}")
+        model = kwargs.get("model") or MODEL
+        if not model.startswith("claude-"):
+            raise ValueError(f"헤드리스 클라이언트는 Claude 모델만 호출합니다. 요청 모델: {model}")
 
         tools = kwargs.get("tools") or []
         choice = kwargs.get("tool_choice") or {}
@@ -97,7 +101,7 @@ class _Messages:
             if tool is None:
                 raise ValueError(f"tool_choice가 가리키는 도구가 없습니다: {choice['name']}")
 
-        cmd = [_claude_bin(), "-p", "--model", MODEL, "--output-format", "stream-json", "--verbose",
+        cmd = [_claude_bin(), "-p", "--model", model, "--output-format", "stream-json", "--verbose",
                "--tools", "", "--setting-sources", "", "--disable-slash-commands", "--no-session-persistence"]
         sys_file = None
         system = _system_of(kwargs.get("system"))
@@ -180,9 +184,9 @@ class HeadlessClient:
         self.messages = _Messages()
 
     def call(self, system: str, user: str, schema: dict | None = None, task: str = "default",
-             params: CallParams | None = None, schema_name: str = "submit") -> LLMResult:
+             params: CallParams | None = None, schema_name: str = "submit", model: str | None = None) -> LLMResult:
         p = params or params_for(task)
-        kwargs = {"model": MODEL, "max_tokens": p.max_tokens, "effort": p.effort, "timeout": p.timeout_sec,
+        kwargs = {"model": model or MODEL, "max_tokens": p.max_tokens, "effort": p.effort, "timeout": p.timeout_sec,
                   "system": system, "messages": [{"role": "user", "content": user}]}
         if schema is not None:
             tool = {"name": schema_name, "description": "결과를 이 스키마대로 제출한다.", "input_schema": schema}
@@ -206,5 +210,5 @@ class HeadlessClient:
 
 
 def get_client() -> HeadlessClient:
-    """항상 MODEL로만 호출하는 헤드리스 클라이언트를 만든다."""
+    """기본 모델이 MODEL인 헤드리스 클라이언트를 만든다."""
     return HeadlessClient()

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v0 평가 결과</title>
+<style>
+:root{--bg:#f5f7f9;--surface:#fff;--fg:#141a20;--muted:#58636e;--line:#dde2e7;--soft:#eef1f4;--accent:#2a78d6;--ok:42,120,214;--bad:214,96,60;--warn-bg:#fff6e0;--warn-fg:#6b4a00;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1317;--surface:#161b20;--fg:#eceff2;--muted:#a3adb7;--line:#2a3139;--soft:#1e252b;--accent:#4f9bf0;--ok:79,155,240;--bad:240,130,90;--warn-bg:#2b2410;--warn-fg:#e8c872;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 system-ui,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;padding:2rem 16px 4rem}
+main{max-width:1100px;margin:0 auto}
+h1{font-size:1.6rem;margin:0}h2{font-size:1.1rem;margin:0 0 .6rem}h3{font-size:.95rem;margin:1rem 0 .4rem}
+.sub{color:var(--muted);margin:.3rem 0 0}
+.tabs{display:flex;gap:.25rem;margin:1.4rem 0 0;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{font:inherit;color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;padding:.5rem 1.4rem;cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{color:var(--fg);font-weight:600;border-bottom-color:var(--accent)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.1rem 1.2rem;margin-top:1.1rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem}
+.tile{background:var(--soft);border-radius:6px;padding:.65rem .8rem}
+.tile .k{color:var(--muted);font-size:.78rem}.tile .v{font-size:1.5rem;font-weight:600;font-variant-numeric:tabular-nums}.tile .s{color:var(--muted);font-size:.76rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{border:1px solid var(--line);padding:.35rem .6rem;text-align:right;white-space:nowrap}
+th{background:var(--soft);font-weight:600;font-size:.8rem}
+td.l,th.l{text-align:left}td.wrap{white-space:normal;min-width:240px}
+.cm{width:auto}.cm td{min-width:62px;text-align:center}
+.note{background:var(--warn-bg);color:var(--warn-fg);border-radius:6px;padding:.6rem .8rem;margin:.7rem 0 0}
+.adv{border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;margin-top:.8rem}
+.adv .t{font-weight:600}.adv .tech{color:var(--accent);font-weight:600}
+.chain{margin:.6rem 0 0;padding-left:1.3rem}.chain li{margin:.4rem 0;line-height:1.6}.chain li b{color:var(--muted);margin-right:.4rem}
+details{margin-top:.5rem}summary{cursor:pointer;color:var(--muted)}
+pre{white-space:pre-wrap;background:var(--soft);border-radius:6px;padding:.8rem;font-size:.82rem}
+</style>
+</head>
+<body>
+<main>
+<h1>v0 평가 결과: 기법을 모두 끈 기본 시스템 프롬프트</h1>
+<p class="sub" id="meta">불러오는 중…</p>
+<section class="card"><h2>과제별 성능 요약: 정확도 · 비용 · 속도</h2><div class="scroll"><table id="summary"></table></div>
+<p class="sub">비용은 정가(입력 $0.10, 출력 $0.50 / 100만 토큰)로 환산한 값이며 실제 청구액이 아니다. 속도는 동시 8건으로 실행한 문항당 응답 시간이고(실행 설정값이며 응답 파일에는 기록되지 않았다) claude -p 실행 시간을 포함하며, 재시도로 버린 시간은 뺀다.</p></section>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div id="panel"></div>
+</main>
+<script>
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct = v => v == null ? "–" : (v * 100).toFixed(1) + "%";
+const num = (v, d = 3) => v == null ? "–" : v.toFixed(d);
+const pp = v => (v > 0 ? "+" : "") + (v * 100).toFixed(1) + "%p";
+const COLS = {
+  classify: [["acc", "정확도", pct], ["macro_f1", "macro-F1", num], ["parse_fail", "파싱 실패", String]],
+  score: [["exact", "완전일치", pct], ["qwk", "QWK", num], ["mae", "MAE (낮을수록 좋음)", num], ["parse_fail", "파싱 실패", String]],
+  extract: [["acc_os_and_symptom", "OS+증상 동시", pct], ["acc_os", "OS 정확도", pct], ["acc_symptom", "증상 정확도", pct], ["macro_f1_symptom", "증상 macro-F1", num], ["parse_fail", "파싱 실패", String]],
+};
+const HEADLINE = {classify: "acc", score: "qwk", extract: "acc_os_and_symptom"};
+const usd = v => "$" + v.toFixed(3);
+const sec = v => v.toFixed(1) + "초";
+const tile = (k, v, s = "") => `<div class="tile"><div class="k">${esc(k)}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
+
+function matrix(m) {
+  const head = `<tr><th class="l">정답 ＼ 예측</th>${m.cols.map(c => `<th>${esc(c)}</th>`).join("")}<th>합계</th></tr>`;
+  const body = m.rows.map((r, i) => {
+    const total = m.cells[i].reduce((a, b) => a + b, 0);
+    return `<tr><th class="l">${esc(r)}</th>${m.cells[i].map((v, j) => {
+      const same = m.cols[j] === r, a = total ? v / total : 0;
+      const bg = v ? `background:rgba(var(--${same ? "ok" : "bad"}),${(0.12 + a * 0.6).toFixed(2)})` : "";
+      return `<td style="${bg}">${v}</td>`;
+    }).join("")}<td>${total}</td></tr>`;
+  }).join("");
+  const per = m.per_class.map(c => `<tr><td class="l">${esc(c.label)}</td><td>${c.gold}</td><td>${c.pred}</td><td>${pct(c.precision)}</td><td>${pct(c.recall)}</td><td>${num(c.f1)}</td></tr>`).join("");
+  return `<section class="card"><h2>혼동 행렬: ${esc(m.name)}</h2>
+    <p class="sub">행은 정답, 열은 모델 예측. 대각선(파랑)이 맞힌 것, 주황이 틀린 것.</p>
+    <div class="scroll"><table class="cm">${head}${body}</table></div>
+    <h3>클래스별 지표</h3><div class="scroll"><table><tr><th class="l">클래스</th><th>정답 수</th><th>예측 수</th><th>정밀도</th><th>재현율</th><th>F1</th></tr>${per}</table></div></section>`;
+}
+
+function render(t, n) {
+  if (!t.ready) return `<section class="card">저장된 v0 응답이 없습니다.</section>`;
+  const tiles = COLS[t.id].map(([k, label, f]) => tile(label, f(t.metrics[k]), `실제 데이터 ${t.n_real}건: ${f(t.metrics_real[k])}`)).join("")
+    + tile("오답", `${t.wrong} / ${n}`, `맞힌 비율 95% 구간 ${pct(t.primary_ci[0])} ~ ${pct(t.primary_ci[1])}`);
+  const c = t.cost;
+  const costTiles = tile("1,000건 비용 (정가 환산)", usd(c.usd_per_1k), "캐시 할인 미적용")
+    + tile("비용지수", Math.round(c.cost_idx).toLocaleString(), "입력 + 5 × 출력 토큰")
+    + tile("입력 토큰 / 문항", Math.round(c.in_tok).toLocaleString(), `이 중 캐시 읽기 ${Math.round(c.cache_read_tok).toLocaleString()}`)
+    + tile("출력 토큰 / 문항", Math.round(c.out_tok).toLocaleString(), `문항당 호출 ${c.calls}번`);
+  const speedTiles = tile("응답 시간 p50", sec(c.latency_p50), "문항의 절반이 이 시간 안")
+    + tile("응답 시간 p95", sec(c.latency_p95), "문항의 95%가 이 시간 안")
+    + tile("응답 시간 평균", sec(c.latency), "claude -p 실행 시간 포함");
+  const scoreNote = t.id === "score" ? `<p class="note">v0는 항목을 나누지 않고 점수를 직접 매긴다. 그래서 항목별(env, steps, expected, timing, error) 판정 지표는 v0에 없다.</p>` : "";
+  const errs = t.errors.map(e => `<tr><td class="l">${esc(e.field)}</td><td class="l">${esc(e.gold)} → ${esc(e.pred)}</td><td>${e.n}</td>
+    <td class="l wrap">${e.examples.map(x => `#${x.idx} ${esc(x.title)}${x.synthetic ? " (합성)" : ""}`).join("<br>")}</td></tr>`).join("");
+  const advice = t.advice.chains.map((c, i) => `<div class="adv"><div class="t">${i + 1}. ${esc(c.title)} <span class="tech">[${esc(c.tag)}]</span></div>
+      <ol class="chain">${c.steps.map(([k, v]) => `<li><b>${esc(k)}</b> ${esc(v)}</li>`).join("")}</ol></div>`).join("");
+  const skip = t.advice.skip.map(([k, v]) => `<tr><td class="l">${esc(k)}</td><td class="l wrap">${esc(v)}</td></tr>`).join("");
+  return `<section class="card"><h2>${esc(t.title)} 평가지표 (200건)</h2><h3>정확도</h3><div class="tiles">${tiles}</div>${scoreNote}<h3>비용</h3><div class="tiles">${costTiles}</div><h3>속도</h3><div class="tiles">${speedTiles}</div>
+      <details><summary>이 과제의 v0 시스템 프롬프트 보기</summary><pre>${esc(t.system)}</pre></details></section>
+    ${t.matrices.map(matrix).join("")}
+    <section class="card"><h2>많이 틀린 유형</h2><div class="scroll"><table><tr><th class="l">항목</th><th class="l">정답 → 예측</th><th>건수</th><th class="l">예시 이슈 (최대 4건)</th></tr>${errs}</table></div></section>
+    <section class="card"><h2>어떤 기법을 추가하면 도움이 될까: 추론 과정</h2>
+      <p class="note">이번 v0 결과, v0 시스템 프롬프트, 오답 이슈 본문만 근거로 추론했다. 이전 평가의 수치는 쓰지 않았다. <b>원인과 효과는 아직 시험하지 않은 가설</b>이며 v1 평가에서 확인한다. ${esc(t.advice.read)}</p>
+      ${advice}
+      <h3>지금은 먼저 권하지 않는 기법</h3><div class="scroll"><table><tr><th class="l">기법</th><th class="l">이유</th></tr>${skip}</table></div></section>`;
+}
+
+fetch("/api/results/v0").then(r => r.json()).then(d => {
+  document.getElementById("meta").textContent = `모델 ${d.model} · 골든셋 ${d.n}건(합성 보안 22건 포함) · 조합 ${d.config_id} · 루브릭, Few-shot, 분해, 체이닝, CoT, 정보 부족 처리, 마크다운 모두 끔 (역할, 라벨·항목 이름, 구조화 출력은 유지) · 1회 실행`;
+  const tabs = document.getElementById("tabs"), panel = document.getElementById("panel");
+  document.getElementById("summary").innerHTML = `<tr><th class="l">과제</th><th class="l">대표 정확도 지표</th><th>값</th><th>1,000건 비용</th><th>비용지수</th><th>p50</th><th>p95</th><th>문항당 호출</th></tr>`
+    + d.tasks.filter(t => t.ready).map(t => {
+      const [key, label, f] = COLS[t.id].find(x => x[0] === HEADLINE[t.id]);
+      return `<tr><td class="l">${esc(t.title)}</td><td class="l">${esc(label)}</td><td>${f(t.metrics[key])}</td><td>${usd(t.cost.usd_per_1k)}</td><td>${Math.round(t.cost.cost_idx).toLocaleString()}</td><td>${sec(t.cost.latency_p50)}</td><td>${sec(t.cost.latency_p95)}</td><td>${t.cost.calls}</td></tr>`;
+    }).join("");
+  const show = id => {
+    const t = d.tasks.find(x => x.id === id) || d.tasks[0];
+    tabs.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.id === t.id));
+    panel.innerHTML = render(t, d.n);
+    history.replaceState(null, "", "#" + t.id);
+  };
+  tabs.innerHTML = d.tasks.map(t => `<button class="tab" role="tab" data-id="${t.id}">${esc(t.title)}</button>`).join("");
+  tabs.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => show(b.dataset.id)));
+  show(location.hash.slice(1));
+}).catch(e => { document.getElementById("meta").textContent = "데이터를 불러오지 못했습니다: " + e; });
+</script>
+</body>
+</html>

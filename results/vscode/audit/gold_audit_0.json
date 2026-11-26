@@ -1,0 +1,816 @@
+[
+ {
+  "idx": 0,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 1,
+  "error": 0,
+  "score": 0,
+  "reason": "Per-render scroll width calculation scales poorly; no environment, steps or measurements given."
+ },
+ {
+  "idx": 1,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성",
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Pre-filled text not selected in simple file picker; steps and expected behavior given, framed as a suggestion."
+ },
+ {
+  "idx": 2,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Feature request for agent-driven one-time scheduling; no problem reported."
+ },
+ {
+  "idx": 3,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Feature request for remote worktree cleanup; no problem reported."
+ },
+ {
+  "idx": 4,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "없음",
+  "symptom": "화면오류",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Clipped label shown only by screenshot; no environment, steps or error text."
+ },
+ {
+  "idx": 5,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Missing keyboard command to focus Changes view; accessibility gap, not a crash or display fault."
+ },
+ {
+  "idx": 6,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Ctrl+Up/Down focus switching missing in shortcuts editor; expected behavior contrasted with actual, no steps."
+ },
+ {
+  "idx": 7,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 1,
+  "error": 0,
+  "score": 0,
+  "reason": "Slow NativeEditContext call adds hundreds of ms on session open; no environment or error text."
+ },
+ {
+  "idx": 8,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "Linux",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Integrated browser ignores CSS zoom in getBoundingClientRect; Linux, version, repro HTML and expected values given."
+ },
+ {
+  "idx": 9,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성",
+   "결함"
+  ],
+  "os": "Windows",
+  "symptom": "응답없음",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 1,
+  "error": 1,
+  "score": 2,
+  "reason": "Extension host unresponsive for seconds to minutes, blocking Search and Git; Windows build, steps, timing and log quoted."
+ },
+ {
+  "idx": 10,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Keystrokes routed to the askQuestions prompt of another chat; steps and unintended submission described, no environment."
+ },
+ {
+  "idx": 11,
+  "cls": "보안",
+  "cls_all": [
+   "보안",
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Trust degradation design aimed at prompt-injection defense; a proposal with no reported problem."
+ },
+ {
+  "idx": 12,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Retrospective tracking issue for a completed Copy Link feature; no problem reported."
+ },
+ {
+  "idx": 13,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성",
+   "개선 요청"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Launcher slow and fragile on Windows (about 10s versus 1-2s target); mostly a refactor request."
+ },
+ {
+  "idx": 14,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "Linux",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 1,
+  "error": 0,
+  "score": 2,
+  "reason": "Silent failure when skill name exists; Ubuntu build, steps and expected prompt behavior given; QA sightings recorded."
+ },
+ {
+  "idx": 15,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Excess agent-host traffic from repeated agent file reads; no environment, steps or timing."
+ },
+ {
+  "idx": 16,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Screen reader label improvement request; no concrete failure or reproduction described."
+ },
+ {
+  "idx": 17,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성",
+   "결함"
+  ],
+  "os": "macOS",
+  "symptom": "크래시",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 1,
+  "error": 1,
+  "score": 2,
+  "reason": "Extension host crash loop with exit code 5 on macOS; version, steps, 25-30s timing and log lines given."
+ },
+ {
+  "idx": 18,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Request to announce attached image to screen reader users; no product failure described."
+ },
+ {
+  "idx": 19,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성",
+   "결함"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 1,
+  "expected": 0,
+  "timing": 1,
+  "error": 0,
+  "score": 1,
+  "reason": "Terminal confirmation audio sometimes missed by screen reader users; possible steps and intermittent frequency given."
+ },
+ {
+  "idx": 20,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "macOS",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Wrong folder icon on agent worktree retarget; macOS, version and steps given, no expected state stated."
+ },
+ {
+  "idx": 21,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "없음",
+  "symptom": "화면오류",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Wrong label text for a machine entry shown only by screenshot; no environment or steps."
+ },
+ {
+  "idx": 22,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Feature request for named and prompted forks in Agent Host chats."
+ },
+ {
+  "idx": 23,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "없음",
+  "symptom": "화면오류",
+  "env": 0,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Alert and confirm dialogs appear while integrated browser is hidden; steps and expected deferral given, no version."
+ },
+ {
+  "idx": 24,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성",
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Accessibility-sync feedback asking for easier switching between browser and editor; a suggestion."
+ },
+ {
+  "idx": 25,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성",
+   "결함"
+  ],
+  "os": "macOS",
+  "symptom": "크래시",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 1,
+  "error": 1,
+  "score": 2,
+  "reason": "Copilot memory leak terminates extension host on macOS; version, steps, 20s timing and OOM log quoted."
+ },
+ {
+  "idx": 26,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "없음",
+  "symptom": "응답없음",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Opening a chat blocks for 15s in DOMPurify title rendering; Insiders version and repro setup given, no OS named."
+ },
+ {
+  "idx": 27,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 1,
+  "error": 0,
+  "score": 1,
+  "reason": "Performance regression after Electron 35.4.0 update; version and update timing named, no steps or measurements."
+ },
+ {
+  "idx": 28,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "UX follow-up for new tab button ordering and default entry; no problem reported."
+ },
+ {
+  "idx": 29,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Feature request to forward PR demo comments to linked issues."
+ },
+ {
+  "idx": 30,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "UNC path information disclosure via vscode-file protocol; Windows and fixed release named, no steps."
+ },
+ {
+  "idx": 31,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 0,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Marking a group Done is slow with many runs; steps and expected quick completion given, no environment."
+ },
+ {
+  "idx": 32,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "Linux",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "CSP header from serve-web blocks resources behind HTTPS proxy; Ubuntu, version and steps given, no expected state."
+ },
+ {
+  "idx": 33,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "Windows",
+  "symptom": "없음",
+  "env": 1,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Request for an extension API to reveal a chat session; feature request with Windows 11 and version named."
+ },
+ {
+  "idx": 34,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Code review ignores instructions files and is slow; Windows, menu steps and prior behavior given."
+ },
+ {
+  "idx": 35,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성",
+   "결함"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Cannot edit a new file after saving with NVDA; Windows 11, version, steps and expected editability given."
+ },
+ {
+  "idx": 36,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "macOS",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Resetting supportedLanguages to undefined keeps execution restricted; macOS, version, steps and expected run given."
+ },
+ {
+  "idx": 37,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Request to show or filter open and closed state in the issue picker."
+ },
+ {
+  "idx": 38,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "macOS",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Commit message tooltip drops blank lines; macOS, version, steps and expected versus actual given."
+ },
+ {
+  "idx": 39,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성"
+  ],
+  "os": "Windows",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "No visible focus indicator on list containers; Windows 11, version, repro steps and expected indicator given."
+ },
+ {
+  "idx": 40,
+  "cls": "결함",
+  "cls_all": [
+   "결함",
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Fix record for GitHub Enterprise sign-in migration; describes a completed change, no problem reported."
+ },
+ {
+  "idx": 41,
+  "cls": "결함",
+  "cls_all": [
+   "결함",
+   "개선 요청"
+  ],
+  "os": "Windows",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 1,
+  "timing": 0,
+  "error": 0,
+  "score": 2,
+  "reason": "Amend on pushed commit leads to sync trouble; Windows, version, steps and expected confirmation given."
+ },
+ {
+  "idx": 42,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Design and graduation decisions for hooks across harnesses; no reproduction or failure report."
+ },
+ {
+  "idx": 43,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성",
+   "결함"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 1,
+  "error": 1,
+  "score": 2,
+  "reason": "Annotations resubscribe about 550 per minute while idle; build commit, steps, rate and log string given."
+ },
+ {
+  "idx": 44,
+  "cls": "개선 요청",
+  "cls_all": [
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Request for Keep/Undo overlay in custom text editors; missing feature, no failure described."
+ },
+ {
+  "idx": 45,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성",
+   "결함"
+  ],
+  "os": "없음",
+  "symptom": "화면오류",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Disabled cloud pill has low contrast; screenshots only, and contrast falls under accessibility."
+ },
+ {
+  "idx": 46,
+  "cls": "성능·안정성",
+  "cls_all": [
+   "성능·안정성"
+  ],
+  "os": "Linux",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 1,
+  "error": 0,
+  "score": 2,
+  "reason": "Idle frame production causes constant CPU and GPU load on X11; version, Ubuntu, steps and measurements given."
+ },
+ {
+  "idx": 47,
+  "cls": "결함",
+  "cls_all": [
+   "결함"
+  ],
+  "os": "macOS",
+  "symptom": "화면오류",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Workspace section unfolds after folding; build, macOS and steps given, no expected state stated."
+ },
+ {
+  "idx": 48,
+  "cls": "보안",
+  "cls_all": [
+   "보안"
+  ],
+  "os": "없음",
+  "symptom": "기타",
+  "env": 1,
+  "steps": 1,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 1,
+  "reason": "Double-escaping in commit message sanitizer allows shell argument injection; version, commit and PoC steps given."
+ },
+ {
+  "idx": 49,
+  "cls": "접근성",
+  "cls_all": [
+   "접근성",
+   "개선 요청"
+  ],
+  "os": "없음",
+  "symptom": "없음",
+  "env": 0,
+  "steps": 0,
+  "expected": 0,
+  "timing": 0,
+  "error": 0,
+  "score": 0,
+  "reason": "Editor tab font judged too small for comfortable reading; a low-vision request without a failure report."
+ }
+]
