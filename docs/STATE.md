@@ -1,19 +1,20 @@
 # STATE (overwrite at the end of every step; max 30 lines)
 
 ## Now
-- All work is on branch `refactor/vscode`. Owner decided (2026-11-26): Bugzilla is frozen in `archive/bugzilla` and no merge is needed. `master` (same commit as `archive/bugzilla`, includes the pre-refactor VS Code data) stays as is. A fresh clone lands on master: run `git checkout refactor/vscode` first.
-- Done: VS Code refactor (service/, eval/, config/, data/vscode/, results/vscode/, tools/, .claude harness); structured-output pipeline with tool-calling loop; results page `/results` (tabs: classify, score, extract, sources; confusion matrices); per-document prompt recipes rebuilt from full-text reads (10 documents + control, 17 cases, 200 items, 0 errors).
-- Findings: classification is saturated (0.860-0.895, no case beats the no-technique control; 14 of 200 are wrong in every case, likely label noise). Score/extract gains come from having a rubric (+0.34..+0.40 / +0.16); examples, CoT, XML, retrieved examples add nothing measurable.
+- Branch `refactor/vscode` is the working branch. Bugzilla is frozen in `archive/bugzilla`; no merge into master (owner decision 2026-11-26).
+- Chrome (Playwright MCP, `--browser chrome`) works after restart. Papers read in full via the browser on 2026-11-26: Koyuncu TOSEM 2026 (full text OK, prompt-type study on open models), ICPC 2025 Heo-Lee (conclusion says prompt optimization is future work, so no prompt evidence), Aracena arXiv 2401.04637 (fine-tuning, no prompt technique). Details in `eval/candidates.py` RECOMMENDED_NOT_USED.
+- Findings so far: classification saturated (0.860-0.895, no case beats the no-technique control); score rubric +0.34..+0.40; extract rubric +0.16. No paper so far gives a per-task prompt combination for Haiku.
 
 ## Next
-1. In a new session with the Playwright MCP, check the results page: mobile width (~400px), dark theme, tab switching, console errors.
-2. Unread sources: TOSEM 2026 Koyuncu and ICPC 2025 Heo-Lee (full text blocked; the user can download the PDFs), DAIR.AI guide, DSPy docs.
-3. Choose final per-task combos (cheapest indistinguishable: classify control, score rubric or checklist, extract rubric-only) into config/selected.json; improvement loop with a new golden set G2.
-4. Human re-label 40-50 items of labels_g1 (label-auditor subagent); build linking/answer eval data and function-calling eval.
-5. Optional: full 2^7 grid (about 34,500 calls), effort variants, `compose`.
+1. Decide whether Koyuncu's prompt-type results (CoT, ITER, etc.) become a case in `eval/candidates.py` (owner decision; full text was read, but results are for open models).
+2. Read DAIR.AI Prompt Engineering Guide and DSPy docs in full via Chrome; record read range per document.
+3. Colavito NLBSE few-shot paper: not on arXiv; try the DOI page via Chrome, or ask the owner for the PDF.
+4. Choose final per-task combos (cheapest indistinguishable) into config/selected.json; improvement loop with golden set G2.
+5. Human re-label 40-50 items of labels_g1 (label-auditor subagent); linking/answer eval data and function-calling eval.
+6. Optional: full 2^7 grid (about 34,500 calls), effort variants, `compose`.
 
 ## Blocked
-- Nothing.
+- ACM/IEEE pages need the browser to wait for the page to load; no login was required for the papers above. Colavito NLBSE paper is not reachable (403 on ACM and Semantic Scholar, not on arXiv).
 
 ## How to run (new PC)
 - `git clone`, `git checkout refactor/vscode`, `pip install -r requirements.txt`, Claude Code logged in (`claude`, `/login`).

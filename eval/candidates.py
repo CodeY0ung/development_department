@@ -299,13 +299,21 @@ RECIPES = {
     },
 }
 
-# 심사 논문이지만 전문을 읽지 못해 케이스로 쓰지 않은 것, 권했지만 쓰지 못한 출처
+# 2026-11-26 Playwright(Chrome)로 전문을 다시 읽은 결과. 읽은 범위와 못 읽은 부분을 그대로 적는다.
 RECOMMENDED_NOT_USED = [
-    "TOSEM 2026 Koyuncu \"Exploring Fine-Grained Bug Report Categorization with LLMs and Prompt Engineering\"(심사 확인됨, DOI 10.1145/3736408): 초록만 읽었고 전문은 접근 거부(403)로 못 읽음",
-    "ICPC 2025 Heo and Lee \"A Study on Applying LLMs to Issue Classification\"(심사 확인됨): 초록만 읽고 전문은 못 읽음",
-    "NLBSE 논문 3편(Colavito 등 few-shot 연구, 어댑터 few-shot, CEUR LLM 이슈 분류): PDF 깨짐 또는 접근 거부로 못 읽음",
-    "ICSE, FSE에서 성능·접근성·보안 라벨을 LLM 프롬프트로 분류한 논문: 찾지 못함",
-    "DAIR.AI Prompt Engineering Guide, DSPy 문서, HELM, lm-evaluation-harness, 실무 블로그: 이번에 읽지 않음",
+    "TOSEM 2026 Koyuncu \"Exploring Fine-Grained Bug Report Categorization with LLMs and Prompt Engineering\"(DOI 10.1145/3736408, ACM DL 전문 접근 가능): "
+    "읽은 범위=초록, 1~2절, 3.3 프롬프트 설계(템플릿과 프롬프트 유형 표 3·4), 4.3 RQ3 결과 전체, 6절 일부, 8 결론. 못 읽음=Figure(그림) 본문, 부록. "
+    "심사 여부: ACM TOSEM으로 표기되어 있어 심사 논문으로 확인함. 결과: 프롬프트 유형(CoT, APE, LTM, PS, ToT, MAD, SELF, ITER, SIMP)을 6개 오픈 모델에서 비교, 효과는 모델마다 다름. "
+    "CoT 등이 일부 모델에서 중앙값을 올렸고(Finding 12), Haiku가 아닌 모델이라 직접 적용 근거는 약함. 케이스 미작성(사용자 판단 대기).",
+    "ICPC 2025 Heo and Lee \"A Study on Applying Large Language Models to Issue Classification\"(DOI 10.1109/ICPC66645.2025.00022, IEEE Xplore): "
+    "읽은 범위=초록, 결론(전문 일부). 결론에 따르면 주제는 미세조정(GPT-3.5 Turbo, GPT-4o, Llama 3.1 8B 미세조정)이고, 프롬프트 최적화와 N-shot은 '향후 연구'로 남아 있음. "
+    "프롬프트 기법 조합에 대한 근거 없음. 케이스 미작성. 심사 여부: IEEE ICPC 2025 Conference로 확인함.",
+    "Aracena 등 \"Applying Large Language Models API to Issue Classification Problem\"(arXiv 2401.04637, ICPC 2025 논문이 재현한 원 연구): "
+    "읽은 범위=전문(HTML, 1~5절, 결과 표 1). 내용은 OpenAI 미세조정(fine-tuning) 기반 분류이고, CoT·루브릭 등 프롬프트 기법 실험은 없음. "
+    "심사 여부: arXiv 프리프린트. 케이스 미작성.",
+    "NLBSE 논문(Colavito 등 few-shot 연구, 어댑터 few-shot, CEUR LLM 이슈 분류): ACM·Semantic Scholar는 403으로 접근 거부, arXiv 검색에는 없음. 읽지 못함. 케이스 미작성.",
+    "ICSE, FSE에서 성능·접근성·보안 라벨을 LLM 프롬프트로 분류한 논문: 찾지 못함.",
+    "DAIR.AI Prompt Engineering Guide, DSPy 문서, HELM, lm-evaluation-harness, 실무 블로그: 아직 읽지 않음.",
 ]
 
 
