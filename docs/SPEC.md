@@ -16,6 +16,7 @@ Tasks: classification (5 labels), information-completeness scoring (0-2), extrac
 8. **Multi-task composition**: classify, score, extract and link can be combined into one pipeline; compare running them as separate calls versus chained or merged calls.
 9. **Harness around the work**: CLAUDE.md + docs/SPEC.md, STATE.md, HISTORY.md for state; hooks, skills and subagents added where they remove repeated manual work.
 10. **Evaluation drives improvement, and comes last**: build all features first, then evaluate with the golden-set rules in `NOTES.md` (3-4), improve by metrics and confusion matrices, and stop when a new version is not distinguishable from the previous one.
+11. **Evidence rule**: a case that claims to follow a document (paper, official docs) must come from a full-text read of that document, with the read range, unread parts and interpretation recorded per document in `eval/candidates.py`. A document that could not be read gets no case. Never present a preprint as peer reviewed.
 
 ## Definition of done
 - All requirements above implemented and used by the service.

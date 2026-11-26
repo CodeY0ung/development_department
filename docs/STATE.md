@@ -1,23 +1,24 @@
 # STATE (overwrite at the end of every step; max 30 lines)
 
 ## Now
-- Branch `refactor/vscode` holds the finished refactor (not yet merged into master): service/, eval/, config/, tools/, .claude/ harness, docs. The literature-candidate evaluation (17 combos) is done: results/vscode/lit/. The 7 added candidates (effort variants, classify P=1) are coded but not run. The full 2^7 grid has not been run.
-- Verified so far (small checks only): service pipeline end to end (separate and merged modes, tool loop, citation check), eval wiring smoke (2 combos x 4 items per task), prefix cache probe (cache_read > 0 from the 2nd call), server starts, hook blocks rule violations.
+- All work is on branch `refactor/vscode` (pushed). origin `master` is still the OLD Bugzilla state (also kept in `archive/bugzilla`). A fresh clone lands on master: run `git checkout refactor/vscode` first.
+- Done: VS Code refactor (service/, eval/, config/, data/vscode/, results/vscode/, tools/, .claude harness); structured-output pipeline with tool-calling loop; results page `/results` (tabs: classify, score, extract, sources; confusion matrices); per-document prompt recipes rebuilt from full-text reads (10 documents + control, 17 cases, 200 items, 0 errors).
+- Findings: classification is saturated (0.860-0.895, no case beats the no-technique control; 14 of 200 are wrong in every case, likely label noise). Score/extract gains come from having a rubric (+0.34..+0.40 / +0.16); examples, CoT, XML, retrieved examples add nothing measurable.
 
 ## Next
-1. User decisions: merge `refactor/vscode` into master; push `archive/bugzilla` and master to origin (not done, needs approval).
-2. Calibrate linking: `service/store.py` search `min_score=8.0` is a guess. Linking and answer quality have no ground truth yet (PLAN.md open question 2: collect duplicate issues with "Duplicate of #N" as gold links).
-3. Per-document comparison is done (results/vscode/lit/csv/sources_comparison.csv). Use 16 workers (32 hit memory pressure). Open: decide whether to apply a selection to config/selected.json, run effort variants, run the full grid (34,500 calls) and `compose`. Classification looks saturated near 0.87-0.89; weakest class was 개선 요청.
-4. Improvement loop on the selected combinations (version up prompts, new golden set G2), then the final evaluation.
-5. Human re-labelling sample of labels_g1 via the label-auditor subagent (PLAN.md open question 6).
-6. Results viewer UI is not rebuilt yet (CSV files only).
+1. Owner decision: merge `refactor/vscode` into master (not done).
+2. In a new session with the Playwright MCP, check the results page: mobile width (~400px), dark theme, tab switching, console errors.
+3. Unread sources: TOSEM 2026 Koyuncu and ICPC 2025 Heo-Lee (full text blocked; the user can download the PDFs), DAIR.AI guide, DSPy docs.
+4. Choose final per-task combos (cheapest indistinguishable: classify control, score rubric or checklist, extract rubric-only) into config/selected.json; improvement loop with a new golden set G2.
+5. Human re-label 40-50 items of labels_g1 (label-auditor subagent); build linking/answer eval data and function-calling eval.
+6. Optional: full 2^7 grid (about 34,500 calls), effort variants, `compose`.
 
 ## Blocked
-- Nothing is stuck. Waiting for the user on push/merge and on when to run the evaluation.
+- Nothing. Waiting on the owner for the master merge.
 
-## How to run
-- Service: `python -m uvicorn service.app:app --host 127.0.0.1 --port 8001`
-- Smoke: `EVAL_WORKERS=8 PYTHONIOENCODING=utf-8 python -m eval.runner smoke` (then delete results/vscode/_smoke)
-- Cache check: `python -m eval.runner cache_probe`
-- Evaluation: `EVAL_WORKERS=32 python -m eval.runner screen` -> `confirm` -> `select [--apply]` -> `compose`
-- Bugzilla records: `git worktree add ../development_department_bugzilla archive/bugzilla` (already present)
+## How to run (new PC)
+- `git clone`, `git checkout refactor/vscode`, `pip install -r requirements.txt`, Claude Code logged in (`claude`, `/login`).
+- Service and results page: `python -m uvicorn service.app:app --host 127.0.0.1 --port 8001`, then http://127.0.0.1:8001/results
+- Eval: `EVAL_WORKERS=16 python -m eval.runner <sources|screen|confirm|select|compose|cache_probe|smoke>` (16 workers; 32 caused memory pressure)
+- Playwright MCP is per PC, not in git: `npx -y @playwright/mcp@0.0.84 --help` once (slow first download), then `claude mcp add playwright -- npx -y @playwright/mcp@0.0.84 --browser msedge`, then restart the session.
+- Bugzilla records: `git worktree add ../development_department_bugzilla archive/bugzilla`

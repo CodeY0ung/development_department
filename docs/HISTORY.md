@@ -1,5 +1,17 @@
 # HISTORY (newest first, append at the top, never import with @)
 
+## 2026-11-26 (wrap-up on this PC)
+- Done: installed the Playwright MCP (`@playwright/mcp@0.0.84`, Edge, local scope; connected, but tools only load after a session restart). Updated STATE/SPEC/README/CLAUDE.md/GUIDE and the run-eval skill; committed and pushed everything to `refactor/vscode`.
+- Decisions: master was not merged (owner decision pending), so the new work lives only on `refactor/vscode`; documents say so. Per-PC things not in git: the Playwright MCP registration (`~/.claude.json`), Claude Code memory notes, `data/service.db` (rebuilt on first run), logs.
+- Lessons recorded in docs/GUIDE.md and CLAUDE.md: read documents in full before building cases from them; stop processes by port or PID, never by a name pattern that can match the shell itself; keep temp scripts outside the repo.
+- Next: see docs/STATE.md.
+
+## 2026-11-26 (per-document recipes rebuilt from full reads)
+- Done: the user objected that the earlier per-document cases came from search snippets. One web-fetch agent per document read the full text (verbatim quotes, headings read, unreadable parts listed). Rebuilt `eval/candidates.py`: 10 documents + a no-technique control, 17 cases (classify 9, score 4, extract 4). Dropped the NLBSE case (its papers were unreadable: PDF bytes / 403), corrected the claim that the rubric survey cites CheckEval, replaced it with ResearchRubrics for scoring, added MSR 2024 (the only paper whose peer review was confirmed, read as the author's accepted preprint) and The Prompt Report. Added prompt variants (shots5/7/10, retr3 similarity-retrieved examples, norule, ev evidence quotes, XML examples) in service/prompts.py, service/retrieval.py. Fixed a hook false positive on URLs. Old snippet-based table kept as sources_comparison_snippet_based_OLD.csv.
+- Results (200 items, 0 errors): classify 0.860-0.895, no case distinguishable from the no-technique control (0.890); score: every case with a rubric beats the control by +0.34 to +0.40 (checklist with evidence quotes 0.815, Anthropic recipe 0.790, rubric-only 0.755, control 0.420); extract: rubric-only 0.770, Anthropic 0.765, CoT 0.760 vs control 0.605, differences among the three not distinguishable.
+- Not done: peer-reviewed TOSEM 2026 and ICPC 2025 papers were abstract-only; DAIR.AI guide, DSPy docs, HELM not read; no ICSE/FSE paper on perf/a11y/security labels found.
+- Next: see docs/STATE.md.
+
 ## 2026-11-26 (per-document recipe comparison)
 - Done: replaced the mixed literature candidates with one case per document (`eval/candidates.py`, mode `python -m eval.runner sources`): 13 cases from 9 documents (classify 7, score 3, extract 3), all evaluated on all 200 golden items; table in `results/vscode/lit/csv/sources_comparison.csv`. Added XML-tag prompt style (M=2) for the Anthropic recipe; effort support remains in code but the effort variants were not run.
 - Results (200 items, 0 errors in every case): classify 0.865-0.895 accuracy, all cases indistinguishable from the shortest prompt (0.890); score checklist (2606.08625) QWK 0.849 and Anthropic recipe 0.807 vs shortest 0.463 (paired diff +0.35 to +0.40, CI excludes 0); extract Anthropic 0.755 and 2510.19334 0.760 vs shortest 0.605 (+0.15, CI excludes 0).
