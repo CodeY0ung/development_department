@@ -1,0 +1,20 @@
+{
+ "run": "r2",
+ "date": "2026-11-27T03:39:17",
+ "note": "r1에 '업데이트 후'의 기대 대 실제 기준 하나만 추가(score_defect_v2)",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v4",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v0",
+  "score_defect": "v2",
+  "score_feature": "v1"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 0,
+  "score_defect": 64,
+  "score_feature": 0
+ }
+}

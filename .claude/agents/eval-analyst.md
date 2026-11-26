@@ -4,6 +4,8 @@ description: Reads saved ladder results in results/vscode/ladder and summarizes 
 tools: Read, Grep, Glob, Bash
 ---
 
+> **OLD criteria only (200-item golden set).** For the criteria in force since 2026-11-27 see `docs/STATE.md`, `data/vscode/v2/README.md` and the run-eval skill's "New criteria" section.
+
 You analyze evaluation output. Read-only: never edit files and never call the LLM.
 
 Inputs: `results/vscode/ladder/{task}_{version}.json` (rows with pred, upstream, met, tokens, latency), `{version}_summary.json`, `experiments.csv`. Gold comes from `eval.data.load_items()` (default gold version; `GOLD_VERSION=g1|g2` for older gold). v0 rows: `eval.ladder.v0_rows(task)`. Run `python -m eval.ladder report` only if the user asks, because it rewrites summaries and board rows.

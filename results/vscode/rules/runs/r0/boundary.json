@@ -1,0 +1,1089 @@
+{
+ "run": "r0",
+ "prompts": {
+  "classify": "v0",
+  "symptom": "v0",
+  "score_defect": "v0",
+  "score_feature": "v0"
+ },
+ "gold_version": "boundary_v1",
+ "model": "claude-haiku-5-5",
+ "new_calls": {
+  "classify": 0,
+  "symptom": 0,
+  "score_defect": 0,
+  "score_feature": 0
+ },
+ "n": 43,
+ "classify": {
+  "type_accuracy": {
+   "k": 38,
+   "n": 43,
+   "value": 0.8837209302325582,
+   "ci": [
+    0.755205511093586,
+    0.9492964700513791
+   ]
+  },
+  "type_macro_f1": 0.8502241805813234,
+  "per_type": {
+   "결함": {
+    "tp": 23,
+    "fp": 3,
+    "fn": 0,
+    "support": 23,
+    "precision": 0.8846153846153846,
+    "recall": 1.0,
+    "f1": 0.9387755102040817
+   },
+   "기능 요청": {
+    "tp": 11,
+    "fp": 2,
+    "fn": 0,
+    "support": 11,
+    "precision": 0.8461538461538461,
+    "recall": 1.0,
+    "f1": 0.9166666666666666
+   },
+   "질문·도움": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "support": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "판단 불가": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 5,
+    "support": 8,
+    "precision": 1.0,
+    "recall": 0.375,
+    "f1": 0.5454545454545454
+   }
+  },
+  "tags": {
+   "접근성": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "support": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "보안": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "support": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "type_and_tags_exact": {
+   "k": 38,
+   "n": 43,
+   "value": 0.8837209302325582,
+   "ci": [
+    0.755205511093586,
+    0.9492964700513791
+   ]
+  },
+  "confusion": [
+   [
+    23,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    11,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    2,
+    0,
+    3
+   ]
+  ]
+ },
+ "symptom": {
+  "exact_set": {
+   "k": 18,
+   "n": 23,
+   "value": 0.782608695652174,
+   "ci": [
+    0.5809611981726508,
+    0.9033616439828094
+   ]
+  },
+  "exact_single": {
+   "k": 15,
+   "n": 19,
+   "value": 0.7894736842105263,
+   "ci": [
+    0.5666528575973392,
+    0.9149246150840843
+   ]
+  },
+  "exact_multi": {
+   "k": 3,
+   "n": 4,
+   "value": 0.75,
+   "ci": [
+    0.3006360524426366,
+    0.9544139373553637
+   ]
+  },
+  "micro": {
+   "tp": 24,
+   "fp": 5,
+   "fn": 3,
+   "support": 27,
+   "precision": 0.8275862068965517,
+   "recall": 0.8888888888888888,
+   "f1": 0.8571428571428571
+  },
+  "macro_f1": 0.8185807656395891,
+  "per_label": {
+   "비정상종료": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "support": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "멈춤": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "support": 3,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "성능저하": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "support": 1,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666
+   },
+   "데이터손실": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 0,
+    "support": 4,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.8888888888888888
+   },
+   "표시·안내이상": {
+    "tp": 8,
+    "fp": 1,
+    "fn": 0,
+    "support": 8,
+    "precision": 0.8888888888888888,
+    "recall": 1.0,
+    "f1": 0.9411764705882353
+   },
+   "작업실패": {
+    "tp": 5,
+    "fp": 2,
+    "fn": 0,
+    "support": 5,
+    "precision": 0.7142857142857143,
+    "recall": 1.0,
+    "f1": 0.8333333333333334
+   },
+   "다르게동작": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 3,
+    "support": 4,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4
+   },
+   "기타": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "support": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null
+   },
+   "판단불가": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "support": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null
+   }
+  },
+  "gold_mean_count": 1.173913043478261,
+  "pred_mean_count": 1.2608695652173914
+ },
+ "score_defect": {
+  "per_item": {
+   "환경": {
+    "accuracy": {
+     "k": 23,
+     "n": 23,
+     "value": 1.0,
+     "ci": [
+      0.8568788745827374,
+      1.0
+     ]
+    },
+    "met": {
+     "tp": 15,
+     "fp": 0,
+     "fn": 0,
+     "support": 15,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "missing": {
+     "tp": 8,
+     "fp": 0,
+     "fn": 0,
+     "support": 8,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "재현 절차": {
+    "accuracy": {
+     "k": 17,
+     "n": 23,
+     "value": 0.7391304347826086,
+     "ci": [
+      0.5352960945624944,
+      0.8745155411075104
+     ]
+    },
+    "met": {
+     "tp": 5,
+     "fp": 6,
+     "fn": 0,
+     "support": 5,
+     "precision": 0.45454545454545453,
+     "recall": 1.0,
+     "f1": 0.625
+    },
+    "missing": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 6,
+     "support": 18,
+     "precision": 1.0,
+     "recall": 0.6666666666666666,
+     "f1": 0.8
+    }
+   },
+   "기대 대 실제": {
+    "accuracy": {
+     "k": 21,
+     "n": 23,
+     "value": 0.9130434782608695,
+     "ci": [
+      0.7320359570190598,
+      0.9758205045927666
+     ]
+    },
+    "met": {
+     "tp": 5,
+     "fp": 1,
+     "fn": 1,
+     "support": 6,
+     "precision": 0.8333333333333334,
+     "recall": 0.8333333333333334,
+     "f1": 0.8333333333333334
+    },
+    "missing": {
+     "tp": 16,
+     "fp": 1,
+     "fn": 1,
+     "support": 17,
+     "precision": 0.9411764705882353,
+     "recall": 0.9411764705882353,
+     "f1": 0.9411764705882353
+    }
+   },
+   "근거 자료": {
+    "accuracy": {
+     "k": 23,
+     "n": 23,
+     "value": 1.0,
+     "ci": [
+      0.8568788745827374,
+      1.0
+     ]
+    },
+    "met": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "support": 4,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "missing": {
+     "tp": 19,
+     "fp": 0,
+     "fn": 0,
+     "support": 19,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   }
+  },
+  "items_exact": {
+   "k": 16,
+   "n": 23,
+   "value": 0.6956521739130435,
+   "ci": [
+    0.49133870939427393,
+    0.8439617197902755
+   ]
+  },
+  "score_accuracy": {
+   "k": 17,
+   "n": 23,
+   "value": 0.7391304347826086,
+   "ci": [
+    0.5352960945624944,
+    0.8745155411075104
+   ]
+  },
+  "score_mae": 0.2608695652173913,
+  "missing_all": {
+   "tp": 55,
+   "fp": 1,
+   "fn": 7,
+   "support": 62,
+   "precision": 0.9821428571428571,
+   "recall": 0.8870967741935484,
+   "f1": 0.9322033898305084
+  },
+  "score_confusion": [
+   [
+    9,
+    6,
+    0
+   ],
+   [
+    0,
+    7,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ]
+ },
+ "score_feature": {
+  "per_item": {
+   "원하는 동작": {
+    "accuracy": {
+     "k": 11,
+     "n": 11,
+     "value": 1.0,
+     "ci": [
+      0.7411599827511859,
+      1.0
+     ]
+    },
+    "met": {
+     "tp": 11,
+     "fp": 0,
+     "fn": 0,
+     "support": 11,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "missing": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "support": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null
+    }
+   },
+   "이유·사용 상황": {
+    "accuracy": {
+     "k": 11,
+     "n": 11,
+     "value": 1.0,
+     "ci": [
+      0.7411599827511859,
+      1.0
+     ]
+    },
+    "met": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0,
+     "support": 6,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "missing": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 0,
+     "support": 5,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "예시·방식": {
+    "accuracy": {
+     "k": 8,
+     "n": 11,
+     "value": 0.7272727272727273,
+     "ci": [
+      0.4343497069897537,
+      0.9025411942607853
+     ]
+    },
+    "met": {
+     "tp": 6,
+     "fp": 3,
+     "fn": 0,
+     "support": 6,
+     "precision": 0.6666666666666666,
+     "recall": 1.0,
+     "f1": 0.8
+    },
+    "missing": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 3,
+     "support": 5,
+     "precision": 1.0,
+     "recall": 0.4,
+     "f1": 0.5714285714285714
+    }
+   }
+  },
+  "items_exact": {
+   "k": 8,
+   "n": 11,
+   "value": 0.7272727272727273,
+   "ci": [
+    0.4343497069897537,
+    0.9025411942607853
+   ]
+  },
+  "score_accuracy": {
+   "k": 8,
+   "n": 11,
+   "value": 0.7272727272727273,
+   "ci": [
+    0.4343497069897537,
+    0.9025411942607853
+   ]
+  },
+  "score_mae": 0.2727272727272727,
+  "missing_all": {
+   "tp": 7,
+   "fp": 0,
+   "fn": 3,
+   "support": 10,
+   "precision": 1.0,
+   "recall": 0.7,
+   "f1": 0.8235294117647058
+  },
+  "score_confusion": [
+   [
+    1,
+    2,
+    0
+   ],
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    0,
+    0,
+    4
+   ]
+  ]
+ },
+ "flow": {
+  "type_accuracy": {
+   "k": 38,
+   "n": 43,
+   "value": 0.8837209302325582,
+   "ci": [
+    0.755205511093586,
+    0.9492964700513791
+   ]
+  },
+  "symptoms_exact_all": {
+   "k": 35,
+   "n": 43,
+   "value": 0.813953488372093,
+   "ci": [
+    0.6738270676469403,
+    0.9025836441989402
+   ]
+  },
+  "symptoms_exact_defects": {
+   "k": 18,
+   "n": 23,
+   "value": 0.782608695652174,
+   "ci": [
+    0.5809611981726508,
+    0.9033616439828094
+   ]
+  },
+  "stability_tag": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "support": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "score_accuracy_scored": {
+   "k": 25,
+   "n": 34,
+   "value": 0.7352941176470589,
+   "ci": [
+    0.5688253783710155,
+    0.8539897245844621
+   ]
+  },
+  "score_exact_all": {
+   "k": 29,
+   "n": 43,
+   "value": 0.6744186046511628,
+   "ci": [
+    0.5251593250655096,
+    0.7950688481822019
+   ]
+  },
+  "whole_issue_exact": {
+   "k": 24,
+   "n": 43,
+   "value": 0.5581395348837209,
+   "ci": [
+    0.4110735806551171,
+    0.6956691437607867
+   ]
+  },
+  "whole_by_difficulty": {
+   "repro": {
+    "k": 3,
+    "n": 8,
+    "value": 0.375,
+    "ci": [
+     0.13684175946152105,
+     0.6942621454161981
+    ]
+   },
+   "feature": {
+    "k": 7,
+    "n": 12,
+    "value": 0.5833333333333334,
+    "ci": [
+     0.3195073356553728,
+     0.8067425380947535
+    ]
+   },
+   "symptom_count": {
+    "k": 6,
+    "n": 11,
+    "value": 0.5454545454545454,
+    "ci": [
+     0.28008775568998817,
+     0.7872904245601196
+    ]
+   },
+   "undecidable": {
+    "k": 8,
+    "n": 12,
+    "value": 0.6666666666666666,
+    "ci": [
+     0.3906175873976139,
+     0.8618821601026385
+    ]
+   }
+  }
+ },
+ "cost_speed": {
+  "per_task": {
+   "classify": {
+    "in_tok": 3351.4651162790697,
+    "out_tok": 402.13953488372096,
+    "cache_read_tok": 2529,
+    "cost_idx": 5362.162790697675,
+    "usd_per_1k": 0.5362162790697674,
+    "calls": 1,
+    "latency": 5.185365687969119,
+    "latency_p50": 5.078775405883789,
+    "latency_p95": 6.602707386016846,
+    "n": 43,
+    "errors": 0,
+    "cache_write_tok": 820.4651162790698,
+    "cache_read_share": 0.7545953522582973
+   },
+   "symptom": {
+    "in_tok": 3929.923076923077,
+    "out_tok": 353,
+    "cache_read_tok": 3101,
+    "cost_idx": 5694.923076923077,
+    "usd_per_1k": 0.5694923076923079,
+    "calls": 1,
+    "latency": 4.948871364960303,
+    "latency_p50": 4.9791096448898315,
+    "latency_p95": 6.6151275634765625,
+    "n": 26,
+    "errors": 0,
+    "cache_write_tok": 826.9230769230769,
+    "cache_read_share": 0.7890739689561354
+   },
+   "score_defect": {
+    "in_tok": 3314.923076923077,
+    "out_tok": 922.1153846153846,
+    "cache_read_tok": 2486,
+    "cost_idx": 7925.5,
+    "usd_per_1k": 0.7925500000000001,
+    "calls": 1,
+    "latency": 7.301669973593492,
+    "latency_p50": 6.713109970092773,
+    "latency_p95": 11.01020884513855,
+    "n": 26,
+    "errors": 0,
+    "cache_write_tok": 826.9230769230769,
+    "cache_read_share": 0.7499419872836126
+   },
+   "score_feature": {
+    "in_tok": 2320.6153846153848,
+    "out_tok": 587.2307692307693,
+    "cache_read_tok": 1491,
+    "cost_idx": 5256.769230769231,
+    "usd_per_1k": 0.5256769230769232,
+    "calls": 1,
+    "latency": 6.249999138025137,
+    "latency_p50": 5.637009382247925,
+    "latency_p95": 9.969402313232422,
+    "n": 13,
+    "errors": 0,
+    "cache_write_tok": 827.6153846153846,
+    "cache_read_share": 0.6425019888623708
+   }
+  },
+  "flow": {
+   "in_tok": 8433.651162790698,
+   "out_tok": 1350.6744186046512,
+   "cache_read_tok": 6357.953488372093,
+   "cost_idx": 15187.023255813954,
+   "usd_per_1k": 1.5187023255813956,
+   "calls": 2.511627906976744,
+   "latency": 11.521710778391638,
+   "latency_p50": 11.483088493347168,
+   "latency_p95": 15.841214656829834,
+   "n": 43,
+   "within_cap": {
+    "k": 8,
+    "n": 43,
+    "value": 0.18604651162790697,
+    "ci": [
+     0.0974163558010598,
+     0.3261729323530596
+    ]
+   },
+   "by_type": {
+    "결함": {
+     "in_tok": 10602.76923076923,
+     "out_tok": 1689.8461538461538,
+     "cache_read_tok": 8116,
+     "cost_idx": 19052.0,
+     "usd_per_1k": 1.9052,
+     "calls": 3,
+     "latency": 12.66212087411147,
+     "latency_p50": 12.042272567749023,
+     "latency_p95": 15.9440176486969
+    },
+    "기능 요청": {
+     "in_tok": 5679.2307692307695,
+     "out_tok": 945.2307692307693,
+     "cache_read_tok": 4020,
+     "cost_idx": 10405.384615384617,
+     "usd_per_1k": 1.0405384615384616,
+     "calls": 2,
+     "latency": 11.189699374712431,
+     "latency_p50": 11.160077095031738,
+     "latency_p95": 14.079800844192505
+    },
+    "질문·도움": {
+     "in_tok": 3273,
+     "out_tok": 247,
+     "cache_read_tok": 2529,
+     "cost_idx": 4508,
+     "usd_per_1k": 0.45080000000000003,
+     "calls": 1,
+     "latency": 4.4127418994903564,
+     "latency_p50": 4.4127418994903564,
+     "latency_p95": 4.4127418994903564
+    },
+    "판단 불가": {
+     "in_tok": 3290.6666666666665,
+     "out_tok": 536,
+     "cache_read_tok": 2529,
+     "cost_idx": 5970.666666666666,
+     "usd_per_1k": 0.5970666666666666,
+     "calls": 1,
+     "latency": 5.446528991063436,
+     "latency_p50": 5.308961868286133,
+     "latency_p95": 6.054699182510376
+    }
+   }
+  }
+ },
+ "errors": [
+  {
+   "id": "B005",
+   "difficulty": "feature",
+   "title": "Per-workspace setting to stop chat attaching open tabs",
+   "wrong": [
+    {
+     "task": "score_feature",
+     "field": "예시·방식",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"evidence\": \"Per-workspace setting to stop chat attaching open tabs\"}"
+    }
+   ]
+  },
+  {
+   "id": "B006",
+   "difficulty": "feature",
+   "title": "Make the editor better for big projects",
+   "wrong": [
+    {
+     "task": "classify",
+     "field": "유형",
+     "gold": "판단 불가",
+     "pred": "기능 요청",
+     "evidence": "Please improve the experience for large codebases."
+    }
+   ]
+  },
+  {
+   "id": "B007",
+   "difficulty": "undecidable",
+   "title": "Terminal problem",
+   "wrong": [
+    {
+     "task": "classify",
+     "field": "유형",
+     "gold": "판단 불가",
+     "pred": "결함",
+     "evidence": "Title: \"Terminal problem\"; body: \"Having a problem with the terminal since this morning.\""
+    }
+   ]
+  },
+  {
+   "id": "B009",
+   "difficulty": "repro",
+   "title": "Debugger ignores my breakpoints after the latest update",
+   "wrong": [
+    {
+     "task": "score_defect",
+     "field": "기대 대 실제",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"evidence\": \"I've been working on this project for months with the same launch.json and sourcemaps enabled.\"}"
+    }
+   ]
+  },
+  {
+   "id": "B013",
+   "difficulty": "feature",
+   "title": "Dev Containers: please improve the rebuild thing",
+   "wrong": [
+    {
+     "task": "classify",
+     "field": "유형",
+     "gold": "판단 불가",
+     "pred": "기능 요청",
+     "evidence": "Dev Containers: please improve the rebuild thing"
+    }
+   ]
+  },
+  {
+   "id": "B014",
+   "difficulty": "undecidable",
+   "title": "I HATE THIS SO MUCH",
+   "wrong": [
+    {
+     "task": "symptom",
+     "field": "증상",
+     "gold": [
+      "다르게동작"
+     ],
+     "pred": [
+      "데이터손실"
+     ],
+     "evidence": "데이터손실: every time I hit save, the Prettier extension rewrites the file with tabs even though everything is set to 2 spaces"
+    },
+    {
+     "task": "score_defect",
+     "field": "재현 절차",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"actions\": [\"Set indentation to 2 spaces (\\\"everything is set to 2 spaces\\\")\", \"Hit save on the file\"]}"
+    }
+   ]
+  },
+  {
+   "id": "B017",
+   "difficulty": "symptom_count",
+   "title": "Sync Changes spins forever",
+   "wrong": [
+    {
+     "task": "symptom",
+     "field": "증상",
+     "gold": [
+      "멈춤"
+     ],
+     "pred": [
+      "멈춤",
+      "작업실패"
+     ],
+     "evidence": "멈춤: the spinner in the status bar never stops / 작업실패: Nothing gets pushed."
+    }
+   ]
+  },
+  {
+   "id": "B019",
+   "difficulty": "repro",
+   "title": "Remote-SSH window title shows the wrong host",
+   "wrong": [
+    {
+     "task": "score_defect",
+     "field": "재현 절차",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"actions\": [\"After a long stretch of working on both\", \"It happens when I reconnect.\"]}"
+    }
+   ]
+  },
+  {
+   "id": "B025",
+   "difficulty": "symptom_count",
+   "title": "Rename Symbol locks up the window and misses references",
+   "wrong": [
+    {
+     "task": "symptom",
+     "field": "증상",
+     "gold": [
+      "다르게동작",
+      "멈춤"
+     ],
+     "pred": [
+      "멈춤",
+      "작업실패"
+     ],
+     "evidence": "멈춤: The whole window is unresponsive for about 20 seconds. / 작업실패: only the references in the current package have the new name; the other packages still use the old one, so the build breaks."
+    }
+   ]
+  },
+  {
+   "id": "B027",
+   "difficulty": "symptom_count",
+   "title": "スクリーンリーダーが候補を読み上げない / テーマも戻る",
+   "wrong": [
+    {
+     "task": "score_defect",
+     "field": "재현 절차",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"actions\": [\"IntelliSense の候補一覧を矢印キーで移動する\", \"ハイコントラストテーマを選ぶ\", \"VS Code を再起動する\"]}"
+    }
+   ]
+  },
+  {
+   "id": "B028",
+   "difficulty": "undecidable",
+   "title": "Copilot Chat is a joke",
+   "wrong": [
+    {
+     "task": "classify",
+     "field": "유형",
+     "gold": "판단 불가",
+     "pred": "결함",
+     "evidence": "The chat is useless garbage lately and I've had it. Fix your stuff."
+    }
+   ]
+  },
+  {
+   "id": "B031",
+   "difficulty": "repro",
+   "title": "Minimap goes completely black on large markdown files",
+   "wrong": [
+    {
+     "task": "score_defect",
+     "field": "재현 절차",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"actions\": [\"Set editor.minimap.renderCharacters to false\", \"Open any markdown file over ~3k lines\"]}"
+    },
+    {
+     "task": "score_defect",
+     "field": "기대 대 실제",
+     "gold": true,
+     "pred": false,
+     "evidence": "{\"evidence\": \"\"}"
+    }
+   ]
+  },
+  {
+   "id": "B032",
+   "difficulty": "symptom_count",
+   "title": "Task output cut off",
+   "wrong": [
+    {
+     "task": "score_defect",
+     "field": "재현 절차",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"actions\": [\"Open Run Task\", \"Run the `test:all` task from Run Task\"]}"
+    }
+   ]
+  },
+  {
+   "id": "B034",
+   "difficulty": "feature",
+   "title": "Add an option to pin terminal tabs",
+   "wrong": [
+    {
+     "task": "score_feature",
+     "field": "예시·방식",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"evidence\": \"Please add a pin option for terminal tabs\"}"
+    }
+   ]
+  },
+  {
+   "id": "B039",
+   "difficulty": "repro",
+   "title": "Extensions view search box loses what I typed",
+   "wrong": [
+    {
+     "task": "symptom",
+     "field": "증상",
+     "gold": [
+      "다르게동작"
+     ],
+     "pred": [
+      "표시·안내이상"
+     ],
+     "evidence": "표시·안내이상: about one time in three the text just vanishes while I'm still typing"
+    }
+   ]
+  },
+  {
+   "id": "B044",
+   "difficulty": "symptom_count",
+   "title": "Window dies when opening a large CSV",
+   "wrong": [
+    {
+     "task": "symptom",
+     "field": "증상",
+     "gold": [
+      "비정상종료"
+     ],
+     "pred": [
+      "성능저하",
+      "비정상종료"
+     ],
+     "evidence": "성능저하: Memory in Task Manager shoots up to several GB, the editor gets choppier for a few seconds as it climbs / 비정상종료: then the window dies with \"The window terminated unexpectedly (reason: 'oom')\""
+    }
+   ]
+  },
+  {
+   "id": "B045",
+   "difficulty": "undecidable",
+   "title": "debugging not good",
+   "wrong": [
+    {
+     "task": "classify",
+     "field": "유형",
+     "gold": "판단 불가",
+     "pred": "결함",
+     "evidence": "The debugging experience is really bad. Very disappointed. I expected more from Microsoft. Please do something about the debugger."
+    }
+   ]
+  },
+  {
+   "id": "B047",
+   "difficulty": "repro",
+   "title": "Find widget covers first line of the file",
+   "wrong": [
+    {
+     "task": "score_defect",
+     "field": "재현 절차",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"actions\": [\"my editor split into two columns the way I always have it\", \"hit Ctrl+F\"]}"
+    }
+   ]
+  },
+  {
+   "id": "B048",
+   "difficulty": "feature",
+   "title": "Support word wrap toggle in the output panel",
+   "wrong": [
+    {
+     "task": "score_feature",
+     "field": "예시·방식",
+     "gold": false,
+     "pred": true,
+     "evidence": "{\"evidence\": \"A word wrap toggle for the Output panel.\"}"
+    }
+   ]
+  }
+ ],
+ "compare": []
+}

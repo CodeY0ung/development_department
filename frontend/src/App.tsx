@@ -9,6 +9,7 @@ import AdminPage from "./pages/AdminPage";
 import ResultsPage from "./pages/results/ResultsPage";
 import V0Page from "./pages/results/V0Page";
 import LadderPage from "./pages/results/LadderPage";
+import RulesPage from "./pages/results/RulesPage";
 import { useAuth, hasRole } from "./auth/AuthContext";
 
 function UserBar() {
@@ -39,7 +40,7 @@ export default function App() {
           <Link to="/board" className="topnav-link">게시판</Link>
           {user ? <Link to="/my" className="topnav-link">내 문의</Link> : null}
           {hasRole(user, "team") ? <Link to="/console" className="topnav-link">개발팀 콘솔</Link> : null}
-          {hasRole(user, "fde") ? <Link to="/results" className="topnav-link">평가 결과</Link> : null}
+          {hasRole(user, "fde") ? <Link to="/results/rules" className="topnav-link">평가 결과</Link> : null}
           {hasRole(user, "admin") ? <Link to="/admin" className="topnav-link">관리</Link> : null}
           <UserBar />
           <span className="badge" title="이 서비스는 Microsoft와 관련이 없습니다">비공식 데모</span>
@@ -61,6 +62,7 @@ export default function App() {
           <Route path="/results" element={<NeedRole min="fde"><ResultsPage /></NeedRole>} />
           <Route path="/results/v0" element={<NeedRole min="fde"><V0Page /></NeedRole>} />
           <Route path="/results/ladder" element={<NeedRole min="fde"><LadderPage /></NeedRole>} />
+          <Route path="/results/rules" element={<NeedRole min="fde"><RulesPage /></NeedRole>} />
           <Route path="*" element={<p className="notice">페이지를 찾을 수 없습니다. <Link to="/">문의 페이지로 돌아가기</Link></p>} />
         </Routes>
       </main>

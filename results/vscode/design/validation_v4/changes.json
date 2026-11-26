@@ -1,0 +1,220 @@
+{
+ "validation_changes": [
+  {
+   "id": "V017",
+   "field": "재현 절차",
+   "old": true,
+   "new": false
+  },
+  {
+   "id": "V026",
+   "field": "이유·사용 상황",
+   "old": true,
+   "new": false
+  },
+  {
+   "id": "V040",
+   "field": "type",
+   "old": "기능 요청",
+   "new": "판단 불가"
+  },
+  {
+   "id": "V057",
+   "field": "예시·방식",
+   "old": true,
+   "new": false
+  },
+  {
+   "id": "V084",
+   "field": "symptoms",
+   "old": [
+    "다르게동작",
+    "데이터손실"
+   ],
+   "new": [
+    "데이터손실"
+   ]
+  },
+  {
+   "id": "V095",
+   "field": "재현 절차",
+   "old": true,
+   "new": false
+  }
+ ],
+ "validation_full_agreement": 100,
+ "boundary_dropped": [
+  {
+   "id": "B010",
+   "group": "symptom_count",
+   "differs": [
+    "items"
+   ],
+   "A": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "데이터손실",
+     "성능저하"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": false,
+     "기대 대 실제": false,
+     "근거 자료": false
+    }
+   },
+   "B": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "데이터손실",
+     "성능저하"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": true,
+     "기대 대 실제": false,
+     "근거 자료": false
+    }
+   },
+   "intent": "Two symptoms: slowness plus an independent loss of user-set tab names mentioned later."
+  },
+  {
+   "id": "B016",
+   "group": "repro",
+   "differs": [
+    "symptoms"
+   ],
+   "A": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "다르게동작"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": true,
+     "기대 대 실제": false,
+     "근거 자료": false
+    }
+   },
+   "B": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "표시·안내이상"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": true,
+     "기대 대 실제": false,
+     "근거 자료": false
+    }
+   },
+   "intent": "Met: a preparatory action written before the final action, in prose."
+  },
+  {
+   "id": "B018",
+   "group": "repro",
+   "differs": [
+    "symptoms"
+   ],
+   "A": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "다르게동작"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": true,
+     "기대 대 실제": false,
+     "근거 자료": false
+    }
+   },
+   "B": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "표시·안내이상"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": true,
+     "기대 대 실제": false,
+     "근거 자료": false
+    }
+   },
+   "intent": "Met: two performed actions written as running prose without a list."
+  },
+  {
+   "id": "B030",
+   "group": "repro",
+   "differs": [
+    "symptoms"
+   ],
+   "A": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "다르게동작"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": true,
+     "기대 대 실제": false,
+     "근거 자료": true
+    }
+   },
+   "B": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "작업실패"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": true,
+     "기대 대 실제": false,
+     "근거 자료": true
+    }
+   },
+   "intent": "Met: one terse sentence containing three ordered actions."
+  },
+  {
+   "id": "B043",
+   "group": "repro",
+   "differs": [
+    "symptoms"
+   ],
+   "A": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "다르게동작"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": true,
+     "기대 대 실제": false,
+     "근거 자료": false
+    }
+   },
+   "B": {
+    "type": "결함",
+    "tags": [],
+    "symptoms": [
+     "표시·안내이상"
+    ],
+    "items": {
+     "환경": true,
+     "재현 절차": true,
+     "기대 대 실제": false,
+     "근거 자료": false
+    }
+   },
+   "intent": "Met: background sentences surround two required actions (remove the folder, then close the tab)."
+  }
+ ]
+}

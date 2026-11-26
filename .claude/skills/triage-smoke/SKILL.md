@@ -5,6 +5,8 @@ description: Quick end-to-end check that the triage service (classify, score, ex
 
 # Triage smoke test
 
+> **OLD criteria only (200-item golden set and the old service pipeline, which the service still uses; `service/triage_rules.py` is not wired in yet).** For the criteria in force since 2026-11-27 see `docs/STATE.md`, `data/vscode/v2/README.md` and the run-eval skill's "New criteria" section.
+
 Cheap check (about 10 LLM calls). Not an evaluation; do not report accuracy from it.
 
 1. Wiring of the evaluation harness (2 combinations x 4 issues per task):

@@ -1,5 +1,37 @@
 # HISTORY (newest first, append at the top, never import with @)
 
+## 2026-11-27 (handoff to another PC)
+- Done: owner's partial review saved into data/vscode/v2/test_review.jsonl (copied without reading test text; 22 of 100 reviewed incl. blind 20); the quiz can now load a saved file (round trip checked in a fresh headless browser, identical); docs/ARTIFACTS.md; README setup for a new PC; local memory notes moved into CLAUDE.md; old-criteria agents and skills marked; commit and push of refactor/vscode.
+- Next: symptom_v1; owner finishes the test review.
+
+## 2026-11-27 (r1, r2, variation run, boundary set)
+- Done: guides classification_v4 and score_v4; classify_v1, score_defect_v1/v2, score_feature_v1; runner compare/repeat/boundary; validation_v4 (6 label changes) and boundary_v1 (43 of 48 new posts) via 1 Sonnet writer + 2 blind Sonnet raters (about 275k subagent tokens). Variation run stopped once by low memory, resumed. Reports r1 https://claude.ai/artifact/Hu7iskMENqvVRXge7NVw8m , r2 https://claude.ai/artifact/TaAT9X9E3L3mJp2NXX2TBG . 41 tests pass.
+- Results on v4 labels (r0 first / r0 repeat -> r1 -> r2): type 95/95 -> 99 -> 99; symptom 59/61 -> 59 -> 59 of 64; defect items 54/57 -> 62 -> 63 of 64; feature 11/12 -> 15 -> 15 of 17; whole 77/82 -> 91 -> 92. On old v3 labels whole is 82/87 -> 89 -> 90 and feature shows no gain. Boundary (43): whole 24 -> 32 -> 31. Per-issue p95 15.3 -> 16.2 -> 16.7 s (not interpretable).
+- Decisions: adopted classify_v1, score_defect_v1, score_feature_v1 (CURRENT); score_defect_v2 not adopted (worse on boundary, noise-sized). Dropped the prompt examples that came from validation V099.
+- Next: symptom_v1 (one phenomenon counted as two); owner decision on vague wishes ('make it better'); test review must apply the v4 rule changes.
+
+## 2026-11-27 (per-task prompt versions)
+- Done: prompts moved to prompts/rules/{task}_v0.py (SYSTEM and SCHEMA unchanged); responses stored per task version, runs record the combination; the earlier run is now r0 (experiments.csv columns changed from version to run + prompt; values unchanged). Metrics identical before and after the move; 39 tests pass; web and artifact updated. Dry count: raising only score_defect needs 67 new calls, the other tasks 0.
+- Decisions (owner): version each task file on its own; one evaluation may raise several tasks.
+- Next: rules change for r1 (not yet approved).
+
+## 2026-11-27 (rules_v0 evaluated on validation_v3)
+- Done: eval/rules_eval.py + rules_report.py + tests; 252 Haiku calls, 0 errors, concurrency 8. Report https://claude.ai/artifact/NAgQdde9ipdzKYxd64g8ia ; web page /results/rules (FDE+, API /api/results/rules, browser-checked); results added to the 3 rules docs. 37 tests pass.
+- Results (validation, synthetic): type 97/100; type+tags 96/100; symptom exact 60/64; defect items and score 56/64; feature 14/18; end-to-end whole issue 82/100; $1.63 per 1,000 issues at list price; per-issue p95 15.3 s (26/100 within 10 s).
+- Error reading (by the session, causes unverified): 20 wrong judgments; repro steps 7 (4 invented, 3 dropped), feature items over-credited 4, 판단 불가→결함 3, symptom count 2, tag 1, debatable gold 3. 4 validation items are non-English by design, but the prompts say the input is English.
+- Next: rules_v1, one change, from validation errors (proposed: the repro-steps definition).
+
+## 2026-11-27 (rules_v0 prompts and runner for the new criteria)
+- Done: `prompts/rules_v0/` (4 prompts with schemas, written from guides v3/v5/v3), `service/triage_rules.py`, `tests/test_triage_rules.py`, 3 TASK_PARAMS keys. 34 tests pass. Live check on a few validation items (13 Haiku calls, predictions not scored): schemas hold; the fixed prefix is read from cache from the 2nd call, also in a new process (classify 2529, symptom 3101, score_defect 2486, score_feature 1554 tokens). Editing a system prompt left only the schema part cached.
+- Decisions: v0 = rule-based prompt (owner). Proposed by the agent, not yet confirmed by the owner: route by type in code instead of passing upstream text; separate defect/feature score prompts; symptom and score_defect run in parallel; input processed like collection (no 3,200-char cut).
+- Next: eval code for the new criteria, then run on validation_v3.
+
+## 2026-11-27 (labeler gaps decided; multi-label relabel; review quiz)
+- Done: guides classification_v3, symptom_v5, score_v3. 4 Sonnet raters relabeled validation (98/100 identical), 1 added a second symptom to 11 items, 1 verified them (11/11 as intended). 2 relabeled the test draft (기대 대 실제 61->32 of 65; defect scores 5/30/30 -> 22/22/21). 3 translated the 100 test items. Built and tested the review quiz. Updated 3 rules docs and the narrative doc. 11 agents, about 0.9M subagent tokens.
+- Decisions (owner): narrow 기대 대 실제; multi-label symptoms; repro/defect-vs-question/AI-security/OS rules; small boundaries approved.
+- Note: the main session saw test item #21 in a UI screenshot.
+- Next: eval code and v0 on validation_v3; owner test review.
+
 ## 2026-11-27 (final rules, rules docs, validation and test data)
 - Done: owner approved the 3 rules; finalized guides; created three per-task rules artifacts. Validation 100: design sheet, 4 Sonnet writers, 2 blind Sonnet verifiers (type 99, tags 99, symptom 100; 기대 대 실제 47/64), adjudicated. Test: 387 real candidates (curl list + search API), 6 Sonnet labelers (all quotes verbatim), selected 100 (short 기타 6, 판단 불가 1). About 1.25M subagent tokens in 12 agents. Updated CLAUDE.md, GUIDE, SPEC, run-eval skill.
 - Decisions: Haiku is not used to write or label data. The main session did not read the test items.

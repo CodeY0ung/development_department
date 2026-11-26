@@ -1,0 +1,172 @@
+{
+ "run": "r0",
+ "gold_version": "validation_v4",
+ "changed_predictions": {
+  "classify": {
+   "n": 100,
+   "changed": []
+  },
+  "symptom": {
+   "n": 67,
+   "changed": [
+    "V047",
+    "V048"
+   ]
+  },
+  "score_defect": {
+   "n": 67,
+   "changed": [
+    "V003",
+    "V012",
+    "V048",
+    "V077",
+    "V099"
+   ]
+  },
+  "score_feature": {
+   "n": 18,
+   "changed": [
+    "V035",
+    "V063",
+    "V092"
+   ]
+  }
+ },
+ "tasks": {
+  "classify": {
+   "n": 100,
+   "before": 95,
+   "after": 95,
+   "fixed": [],
+   "broken": [],
+   "p": 1.0
+  },
+  "symptom": {
+   "n": 64,
+   "before": 59,
+   "after": 61,
+   "fixed": [
+    "V047",
+    "V048"
+   ],
+   "broken": [],
+   "p": 0.5
+  },
+  "score_defect": {
+   "n": 64,
+   "before": 54,
+   "after": 57,
+   "fixed": [
+    "V003",
+    "V012",
+    "V048",
+    "V099"
+   ],
+   "broken": [
+    "V077"
+   ],
+   "p": 0.375
+  },
+  "score_defect:환경": {
+   "n": 64,
+   "before": 64,
+   "after": 64,
+   "fixed": [],
+   "broken": [],
+   "p": 1.0
+  },
+  "score_defect:재현 절차": {
+   "n": 64,
+   "before": 55,
+   "after": 58,
+   "fixed": [
+    "V003",
+    "V012",
+    "V048",
+    "V099"
+   ],
+   "broken": [
+    "V077"
+   ],
+   "p": 0.375
+  },
+  "score_defect:기대 대 실제": {
+   "n": 64,
+   "before": 63,
+   "after": 63,
+   "fixed": [],
+   "broken": [],
+   "p": 1.0
+  },
+  "score_defect:근거 자료": {
+   "n": 64,
+   "before": 64,
+   "after": 64,
+   "fixed": [],
+   "broken": [],
+   "p": 1.0
+  },
+  "score_feature": {
+   "n": 17,
+   "before": 11,
+   "after": 12,
+   "fixed": [
+    "V035",
+    "V063"
+   ],
+   "broken": [
+    "V092"
+   ],
+   "p": 1.0
+  },
+  "score_feature:원하는 동작": {
+   "n": 17,
+   "before": 16,
+   "after": 17,
+   "fixed": [
+    "V063"
+   ],
+   "broken": [],
+   "p": 1.0
+  },
+  "score_feature:이유·사용 상황": {
+   "n": 17,
+   "before": 15,
+   "after": 14,
+   "fixed": [],
+   "broken": [
+    "V092"
+   ],
+   "p": 1.0
+  },
+  "score_feature:예시·방식": {
+   "n": 17,
+   "before": 14,
+   "after": 15,
+   "fixed": [
+    "V035"
+   ],
+   "broken": [],
+   "p": 1.0
+  },
+  "flow": {
+   "n": 100,
+   "before": 77,
+   "after": 82,
+   "fixed": [
+    "V003",
+    "V012",
+    "V035",
+    "V047",
+    "V048",
+    "V063",
+    "V099"
+   ],
+   "broken": [
+    "V077",
+    "V092"
+   ],
+   "p": 0.1796875
+  }
+ }
+}

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>평가셋 검수</title>
+<style>
+:root{--bg:#f5f5f2;--card:#fff;--fg:#1c1c1a;--mute:#63635c;--line:#dcdcd4;--acc:#0b66c3;--soft:#e7f0fb;--on:#fff;--warn:#fdf1d6;--warnline:#c98a12}
+@media (prefers-color-scheme:dark){:root{--bg:#151513;--card:#20201e;--fg:#ededE7;--mute:#a2a299;--line:#37372f;--acc:#6cb0f5;--soft:#1b2a3c;--on:#0d1520;--warn:#33290f;--warnline:#d9a23a;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,"Malgun Gothic",sans-serif;overflow-wrap:anywhere}
+main{max-width:1280px;margin:0 auto;padding:1rem}
+.top{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
+.bar{flex:1 1 12rem;height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1rem;margin-top:.8rem;align-items:start}
+.left{position:sticky;top:.6rem;max-height:calc(100vh - 1.2rem);overflow:auto}
+@media (max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}.left{position:static;max-height:none}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem}
+h1{font-size:1.12rem;margin:0 0 .7rem;line-height:1.45}h2{font-size:.98rem;margin:0 0 .45rem}
+.step{margin-bottom:.6rem}.q{white-space:pre-wrap;margin:0}
+.mode{display:inline-block;border-radius:999px;padding:.05rem .7rem;font-size:13px;border:1px solid var(--line);margin-bottom:.4rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.35rem}
+.opt{text-align:left;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:.35rem .6rem;cursor:pointer;font:inherit}
+.opt b{display:block;font-size:.95rem}.opt span{display:block;color:var(--mute);font-size:12.5px;line-height:1.45}
+[aria-pressed="true"]{background:var(--soft)!important;border-color:var(--acc)!important;box-shadow:inset 0 0 0 1px var(--acc)}
+.unsure{border-color:var(--warnline)!important;background:var(--warn)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.35rem;align-items:center;border-top:1px solid var(--line);padding:.35rem .3rem}
+.item b{font-size:.95rem}.item span{display:block;color:var(--mute);font-size:12.5px;line-height:1.45}
+.yn,button.nav{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:.35rem .8rem;cursor:pointer;font:inherit}
+button.nav:disabled{opacity:.45;cursor:default}button.main{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.5rem}
+input[type=text]{width:100%;padding:.45rem;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--fg);font:inherit;margin-top:.4rem}
+pre{white-space:pre-wrap;max-height:24rem;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:.7rem;font:13px/1.55 ui-monospace,Consolas,monospace}
+blockquote{margin:.25rem 0 .5rem;padding:.25rem .6rem;border-left:3px solid var(--acc);background:var(--bg);font:13px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap}
+details{margin-top:.8rem}summary{cursor:pointer;color:var(--acc)}a{color:var(--acc)}.mute{color:var(--mute);font-size:13px}
+.jump{display:flex;flex-wrap:wrap;gap:4px;margin-top:1rem}
+.jump button{width:2.5rem;height:1.9rem;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;cursor:pointer;font-size:13px}
+.jump button.done{background:var(--soft);border-color:var(--acc)}.jump button.cur{outline:2px solid var(--fg)}.jump button:disabled{opacity:.35}
+#state{font-weight:600}
+</style></head><body>
+<main>
+<div class="top"><strong>평가셋 검수</strong><span id="count"></span><div class="bar"><i id="fill"></i></div><button class="nav" id="loadbtn" type="button">저장한 파일 불러오기</button><input type="file" id="loadfile" accept=".jsonl" hidden><button class="nav main" id="save" type="button">결과 파일 저장</button></div>
+<p class="mute">1~20번은 <b>가린 문제</b>입니다. 처음부터 직접 고르세요. 20문제를 끝내면 21번부터 열리고, 초안이 채워져 있습니다. 맞으면 <b>확인</b>, 틀리면 고친 뒤 <b>확인</b>을 누르세요. 나눠서 해도 됩니다. 중간에도 저장할 수 있습니다.</p>
+<div class="cols">
+<section class="card left">
+<span class="mode" id="mode"></span>
+<h1 id="title"></h1><p class="q" id="body"></p><p class="mute" id="cut"></p>
+<details id="orig"><summary>영어 원문 보기</summary><p><b id="en-title"></b></p><pre id="en-body"></pre><a id="link" target="_blank" rel="noopener noreferrer">GitHub 원문 (라벨과 댓글은 보지 마세요)</a></details>
+</section>
+<section>
+<div class="card step" id="hint"><h2>초안의 근거</h2><p id="why" class="mute"></p><div id="evidence"></div><p class="mute">노란 테두리는 초안을 만든 쪽이 애매하다고 표시한 곳입니다.</p></div>
+<div class="card step" id="typebox"><h2>① 유형 (하나)</h2><div class="grid" id="types"></div></div>
+<div class="card step" id="tagbox"><h2>② 태그 (해당하는 것 모두, 없으면 '해당 없음')</h2><div class="grid" id="tags"></div></div>
+<div class="card step" id="symbox"><h2>③ 증상 (해당하는 것 모두)</h2><div class="grid" id="symptoms"></div><p class="mute">문제로 보고한 서로 다른 증상만. 원인과 결과는 하나로. 지나가는 말·추측·해결된 과거 문제는 빼기.</p></div>
+<div class="card step" id="itembox"><h2 id="itemhead"></h2><div id="items"></div><p class="mute">기대 대 실제는 기대를 <b>글에 적었을 때만</b> 있음. 재현 절차는 <b>따라 해야 하는 행동이 둘 이상</b>일 때만 있음.</p></div>
+<div class="row"><label><input type="checkbox" id="hard"> 고민됨</label></div>
+<input type="text" id="note" placeholder="고민한 이유, 규칙이 이상한 점 (선택)">
+<div class="row"><button class="nav" id="prev" type="button">← 이전</button><button class="nav main" id="ok" type="button"></button><button class="nav" id="next" type="button">다음 →</button><button class="nav" id="todo" type="button">안 끝난 문제로</button><span id="state"></span></div>
+<div id="guides"></div>
+</section>
+</div>
+<div class="jump" id="jump"></div>
+<p id="msg" class="mute"></p>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const KEY = 'test-review-v1', BLIND = D.items.filter((i) => i.blind).length, SOLO = ['기타', '판단불가'];
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { $('msg').textContent = '이 브라우저에 저장하지 못했습니다. 결과 파일을 자주 저장하세요.'; } };
+const copy = (x) => JSON.parse(JSON.stringify(x));
+const ans = (i) => S[i.id] || (i.draft ? { ...copy(i.draft), tagsSet: true } : {});
+function missing(i) {
+  const a = ans(i), m = [];
+  if (!a.type) return ['유형'];
+  if (!a.tagsSet) m.push('태그');
+  if (a.type === '결함' && !(a.symptoms || []).length) m.push('증상');
+  const left = (D.scoreItems[a.type] || []).filter((x) => !(a.items && x.name in a.items)).length;
+  if (left) m.push('항목 ' + left + '개');
+  return m;
+}
+const done = (i) => !!(S[i.id] && S[i.id].reviewed) && missing(i).length === 0;
+const blindLeft = () => D.items.filter((i) => i.blind && !done(i)).length;
+const locked = (k) => !D.items[k].blind && blindLeft() > 0;
+let cur = Math.max(0, D.items.findIndex((i) => !done(i))), loading = false, drawnType = null;
+function set(patch, changesAnswer = true) {
+  const it = D.items[cur];
+  const next = { ...copy(ans(it)), ...patch };
+  if (changesAnswer) next.reviewed = false;
+  S[it.id] = next; keep(); paint();
+}
+const optButton = (o, onclick) => { const b = el('button', { type: 'button', className: 'opt' }, el('b', { textContent: o.name }), el('span', { textContent: o.def })); b.dataset.name = o.name; b.onclick = onclick; return b; };
+D.types.forEach((o) => $('types').append(optButton(o, () => set({ type: o.name }))));
+D.tags.forEach((o) => $('tags').append(optButton(o, () => { const t = new Set(ans(D.items[cur]).tags || []); t.has(o.name) ? t.delete(o.name) : t.add(o.name); set({ tags: [...t], tagsSet: t.size > 0 }); })));
+$('tags').append(optButton({ name: '해당 없음', def: '두 태그 모두 해당하지 않음' }, () => set({ tags: [], tagsSet: true })));
+D.symptoms.forEach((o) => $('symptoms').append(optButton(o, () => {
+  let s = [...(ans(D.items[cur]).symptoms || [])];
+  if (s.includes(o.name)) s = s.filter((x) => x !== o.name);
+  else s = SOLO.includes(o.name) ? [o.name] : [...s.filter((x) => !SOLO.includes(x)), o.name];
+  set({ symptoms: s });
+})));
+function drawItems(type) {
+  $('items').replaceChildren(...(D.scoreItems[type] || []).map((x) => {
+    const row = el('div', { className: 'item' }, el('div', {}, el('b', { textContent: x.name }), el('span', { textContent: x.def })));
+    row.dataset.item = x.name;
+    [['있음', true], ['없음', false]].forEach(([label, v]) => {
+      const b = el('button', { type: 'button', className: 'yn', textContent: label });
+      b.dataset.item = x.name; b.dataset.v = v;
+      b.onclick = () => set({ items: { ...(ans(D.items[cur]).items || {}), [x.name]: v } });
+      row.append(b);
+    });
+    return row;
+  }));
+  drawnType = type;
+}
+function paint() {
+  const it = D.items[cur], a = ans(it), unsure = it.unsure || [];
+  [...$('types').children].forEach((b) => b.setAttribute('aria-pressed', a.type === b.dataset.name));
+  [...$('tags').children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.name === '해당 없음' ? !!a.tagsSet && !(a.tags || []).length : (a.tags || []).includes(b.dataset.name)));
+  [...$('symptoms').children].forEach((b) => b.setAttribute('aria-pressed', (a.symptoms || []).includes(b.dataset.name)));
+  $('symbox').hidden = a.type !== '결함';
+  $('itembox').hidden = !D.scoreItems[a.type];
+  if (drawnType !== a.type) drawItems(a.type);
+  $('itemhead').textContent = (a.type === '결함' ? '④' : '③') + ' 글에 있는 정보 (항목마다 있음/없음)';
+  $('items').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', !!a.items && String(a.items[b.dataset.item]) === b.dataset.v));
+  $('typebox').classList.toggle('unsure', unsure.includes('유형'));
+  $('tagbox').classList.toggle('unsure', unsure.includes('태그'));
+  $('symbox').classList.toggle('unsure', unsure.includes('증상'));
+  [...$('items').children].forEach((r) => r.classList.toggle('unsure', unsure.includes(r.dataset.item)));
+  const m = missing(it);
+  $('ok').textContent = it.blind ? '이 답으로 확정 (Enter)' : '확인 (Enter)';
+  $('ok').disabled = m.length > 0;
+  $('state').textContent = m.length ? '남은 것: ' + m.join(', ') : done(it) ? '검수 끝' : '아직 확인 전';
+  const n = D.items.filter(done).length;
+  $('count').textContent = '문제 ' + (cur + 1) + ' · 검수 ' + n + ' / ' + D.items.length;
+  $('fill').style.width = (100 * n / D.items.length) + '%';
+  [...$('jump').children].forEach((b, k) => { b.className = (done(D.items[k]) ? 'done' : '') + (k === cur ? ' cur' : ''); b.disabled = locked(k); });
+}
+function render() {
+  const it = D.items[cur], a = ans(it);
+  loading = true; $('orig').open = false;
+  $('mode').textContent = it.blind ? '가린 문제 (직접 고르기)' : '초안 검수';
+  $('title').textContent = (cur + 1) + '. ' + it.title_ko; $('body').textContent = it.body_ko;
+  $('cut').textContent = it.cut ? '※ 긴 로그·코드의 일부를 생략했습니다. 원문에서 볼 수 있습니다.' : '';
+  $('en-title').textContent = it.title; $('en-body').textContent = it.body || '(본문 없음)'; $('link').href = it.url;
+  $('hint').hidden = !!it.blind;
+  $('why').textContent = it.why || '';
+  $('evidence').replaceChildren(...(it.evidence || []).flatMap(([label, quote]) => [el('div', { className: 'mute', textContent: label }), el('blockquote', { textContent: quote })]));
+  $('hard').checked = !!a.hard; $('note').value = a.note || '';
+  $('prev').disabled = cur === 0; $('next').disabled = cur === D.items.length - 1 || locked(cur + 1);
+  drawnType = null; paint(); loading = false;
+}
+function go(k) {
+  k = Math.min(D.items.length - 1, Math.max(0, k));
+  if (locked(k)) { $('msg').textContent = '가린 문제 ' + BLIND + '개를 먼저 끝내면 열립니다.'; return; }
+  cur = k; render(); window.scrollTo(0, 0); document.querySelector('.left').scrollTop = 0;
+}
+function confirmCurrent() {
+  const it = D.items[cur];
+  if (missing(it).length) return;
+  set({ reviewed: true }, false);
+  $('msg').textContent = blindLeft() === 0 && it.blind ? '가린 문제를 모두 끝냈습니다. 지금 결과 파일을 한 번 저장해 두세요.' : '';
+  if (cur < D.items.length - 1) go(cur + 1); else render();
+}
+D.items.forEach((it, k) => $('jump').append(el('button', { type: 'button', textContent: k + 1, onclick: () => go(k) })));
+D.guides.forEach((g) => $('guides').append(el('details', { className: 'card' }, el('summary', { textContent: g.name }), el('pre', { textContent: g.text }))));
+$('hard').onchange = () => set({ hard: $('hard').checked }, false);
+$('note').oninput = () => set({ note: $('note').value }, false);
+$('orig').addEventListener('toggle', () => { if (!loading && $('orig').open) set({ viewed_original: true }, false); });
+$('prev').onclick = () => go(cur - 1); $('next').onclick = () => go(cur + 1); $('ok').onclick = confirmCurrent;
+$('todo').onclick = () => { const k = D.items.findIndex((i) => !done(i)); if (k >= 0) go(k); };
+document.addEventListener('keydown', (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.target === $('note') || e.target.tagName === 'BUTTON' || e.target.tagName === 'SUMMARY') return;
+  if (e.key === 'Enter') { e.preventDefault(); confirmCurrent(); }
+  else if (e.key === 'ArrowLeft') go(cur - 1);
+  else if (e.key === 'ArrowRight') go(cur + 1);
+});
+$('save').onclick = () => {
+  const lines = D.items.map((i) => {
+    const a = S[i.id] || {}, ok = done(i);
+    const items = {};
+    (D.scoreItems[a.type] || []).forEach((x) => { if (a.items && x.name in a.items) items[x.name] = a.items[x.name]; });
+    return JSON.stringify({ id: i.id, order: i.order, blind: !!i.blind, reviewed: ok, type: ok ? a.type : '', tags: ok ? a.tags || [] : [], symptoms: ok && a.type === '결함' ? a.symptoms || [] : [], items: ok ? items : {}, hard: !!a.hard, note: a.note || '', viewed_original: !!a.viewed_original });
+  }).join('\n') + '\n';
+  const n = D.items.filter(done).length;
+  const link = el('a', { href: URL.createObjectURL(new Blob([lines], { type: 'application/jsonl' })), download: 'test_review.jsonl' });
+  document.body.append(link); link.click(); link.remove();
+  $('msg').textContent = 'test_review.jsonl을 저장했습니다. 검수한 글 ' + n + ' / ' + D.items.length + '. 확인을 누르지 않은 글은 검수 안 함으로 저장됩니다.';
+};
+$('loadbtn').onclick = () => $('loadfile').click();
+$('loadfile').onchange = async () => {
+  const file = $('loadfile').files[0];
+  if (!file) return;
+  try {
+    const rows = (await file.text()).split('\n').filter((l) => l.trim()).map((l) => JSON.parse(l));
+    const known = new Set(D.items.map((i) => i.id));
+    const saved = rows.filter((r) => r.reviewed && known.has(r.id));
+    saved.forEach((r) => {
+      S[r.id] = { type: r.type, tags: r.tags, tagsSet: true, symptoms: r.symptoms, items: r.items, hard: r.hard, note: r.note, viewed_original: r.viewed_original, reviewed: true };
+    });
+    keep();
+    cur = Math.max(0, D.items.findIndex((i) => !done(i)));
+    render();
+    $('msg').textContent = '검수한 글 ' + saved.length + '건을 불러왔습니다.';
+  } catch (e) {
+    $('msg').textContent = '파일을 읽지 못했습니다. 이 퀴즈에서 저장한 test_review.jsonl을 고르세요.';
+  }
+  $('loadfile').value = '';
+};
+render();
+</script></body></html>

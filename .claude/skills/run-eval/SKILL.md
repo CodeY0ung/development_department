@@ -1,11 +1,21 @@
 ---
 name: run-eval
-description: Run a VS Code prompt version evaluation on the version ladder (eval/ladder.py), build its report and record it. Use when the user asks to run, resume or check an evaluation or to make a new prompt version.
+description: Run a VS Code prompt evaluation (new criteria: eval/rules_eval.py with per-task prompt versions; old criteria: eval/ladder.py), build its report and record it. Use when the user asks to run, resume or check an evaluation or to make a new prompt version.
 ---
 
-# Run a ladder evaluation
+# Run an evaluation
 
-> **2026-11-27: the labelling criteria changed.** `eval/ladder.py`, the schemas, metrics and the `prompts/v0..v6` files are for the OLD criteria (200-item golden set). Before evaluating on `data/vscode/v2/`, new output schemas, per-label precision/recall metrics and a new v0 prompt are needed. Read `data/vscode/v2/README.md`. Improve prompts from validation errors only and never open the test set while editing prompts.
+## New criteria (current)
+Prompts are versioned PER TASK FILE: `prompts/rules/{classify,symptom,score_defect,score_feature}_vN.py`. Add a file only for a task you change (one change per new file), never edit an evaluated one, never create version folders. Several tasks may be raised in the same run. Run (background): `PYTHONIOENCODING=utf-8 python -m eval.rules_eval run rK --use score_defect=v1 --use symptom=v1 --note "what changed"`. A new run starts from the previous run's combination; unchanged task versions reuse `responses/{task}_vN.json` with no calls (their cost and latency are from the earlier measurement). Tell the user the number of new calls first. When a version is adopted, set `CURRENT` in `service/triage_rules.py`. After the run: compare each changed task with the previous run item by item (fixed / newly wrong), read the wrong validation items, write `results/vscode/rules/runs/rK/analysis.json`, run `python -m eval.rules_report rK`, publish the HTML as an artifact (every evaluation), add the numbers to the per-task rules docs, check `/results/rules`. Never open test files.
+
+- Other commands: `python -m eval.rules_eval boundary rK` (boundary_v1 posts, kept apart from validation), `repeat rK` (same prompts again to measure run-to-run variation, stored under `variance/`), `report rK` (recompute without calls). Labels: `GOLD_VERSION` in the runner (now validation_v4). If labels change, also score under the previous labels and report both.
+- Adoption (owner approved): targeted errors down and more fixed than newly broken, and not worse on the boundary set; under 6 net fixes say "adopted, not statistically distinguishable". Same-prompt reruns moved whole-issue accuracy by 5 of 100.
+- Run in the foreground if the machine is short on memory (background tasks were once killed). Keep 8 concurrent calls so speed stays comparable.
+- Report links and which documents to update: `docs/ARTIFACTS.md`.
+
+The sections below are the OLD ladder.
+
+> **2026-11-27: the labelling criteria changed.** `eval/ladder.py` and `prompts/v0..v6` are for the OLD criteria (200-item golden set). The current path is the "New criteria" section above (`eval/rules_eval.py`, `prompts/rules/`, `validation_v4.jsonl`). Read `data/vscode/v2/README.md`. Improve prompts from validation errors only and never open the test set while editing prompts.
 
 The ladder replaced the full technique grid (docs/SPEC.md "Definition of done"). Rules and traps: `docs/GUIDE.md`.
 

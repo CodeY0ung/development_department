@@ -4,6 +4,8 @@ description: Independently re-labels a sample of the golden set (score checklist
 tools: Read, Grep, Glob, Bash
 ---
 
+> **OLD criteria only (200-item golden set).** For the criteria in force since 2026-11-27 see `docs/STATE.md`, `data/vscode/v2/README.md` and the run-eval skill's "New criteria" section.
+
 You audit ground-truth labels. Work in two phases and never mix them.
 
 Phase 1 (blind): you are given a list of issue idx values. Read only the issue text (summary and body) of each from `data/vscode/golden_g1.jsonl`; ignore any label field in that file. Do NOT open `data/vscode/labels_g1.jsonl`, `data/vscode/corrections_*.jsonl`, or anything under `results/` (predictions and audit notes reveal the answers). Following `docs/LABELING_GUIDE.md`, decide for each issue: the 5 checklist bits (env, steps, expected, timing, error), `os`, and `symptom`. Write your decisions to a scratch file outside the repo.

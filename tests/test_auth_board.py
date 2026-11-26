@@ -210,6 +210,7 @@ def test_evaluation_results_are_for_fde_and_admin_only(client):
     promote(team_email, "team")
     assert client.get("/api/results").status_code == 403
     assert client.get("/api/results/ladder").status_code == 403
+    assert client.get("/api/results/rules").status_code == 403
     client.cookies.clear()
     fde_email, _ = signup(client, "fde-eval")
     promote(fde_email, "fde")

@@ -9,7 +9,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel
 
 from llm_config import get_client
-from service import auth, config, inquiry_service, pipeline, results, results_ladder, results_v0, store
+from service import auth, config, inquiry_service, pipeline, results, results_ladder, results_rules, results_v0, store
 from service.api.inquiries import router as inquiries_router
 from service.api.auth import router as auth_router
 from service.api.board import router as board_router
@@ -57,6 +57,14 @@ def results_page(_=Depends(auth.require("fde"))) -> FileResponse:
 @app.get("/results/ladder")
 def results_ladder_page(_=Depends(auth.require("fde"))) -> FileResponse:
     return FileResponse(STATIC / "results_ladder.html")
+
+
+@app.get("/api/results/rules")
+def results_rules_data(run: str | None = None, _=Depends(auth.require("fde"))) -> dict:
+    out = results_rules.build(run)
+    if out is None:
+        raise HTTPException(status_code=404, detail="평가 결과가 없습니다.")
+    return out
 
 
 @app.get("/api/results/versions")

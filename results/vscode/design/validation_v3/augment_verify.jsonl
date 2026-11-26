@@ -1,0 +1,11 @@
+{"id":"V003","type":"결함","tags":[],"symptoms":["멈춤","표시·안내이상"],"items":{"환경":true,"재현 절차":true,"기대 대 실제":true,"근거 자료":true},"unsure":[],"why":"병합 편집기 로딩이 끝나지 않음(멈춤), Source Control 목록 항목이 겹쳐 그려짐(표시)."}
+{"id":"V005","type":"결함","tags":[],"symptoms":["멈춤","데이터손실"],"items":{"환경":true,"재현 절차":false,"기대 대 실제":true,"근거 자료":true},"unsure":[],"why":"창이 얼어붙음, keybindings.json 내용이 지워짐. 행동은 사이드바 넓히기 하나뿐. should 문장과 로그가 있음."}
+{"id":"V033","type":"결함","tags":[],"symptoms":["성능저하","표시·안내이상"],"items":{"환경":false,"재현 절차":true,"기대 대 실제":true,"근거 자료":true},"unsure":[],"why":"패널 다시 그리기가 점점 느려지고 열 머리글이 잘림. macOS만 있고 버전이 없음. 시간 로그가 있음."}
+{"id":"V036","type":"결함","tags":[],"symptoms":["성능저하","다르게동작"],"items":{"환경":true,"재현 절차":false,"기대 대 실제":true,"근거 자료":false},"unsure":["재현 절차"],"why":"Source Control 갱신이 느리고 선택과 다른 파일이 스테이징됨. 플러스 클릭은 행동 하나이며 문제가 나는 절차가 순서대로 적혀 있지 않음. would expect 문장이 있음."}
+{"id":"V042","type":"결함","tags":[],"symptoms":["비정상종료","작업실패"],"items":{"환경":true,"재현 절차":false,"기대 대 실제":true,"근거 자료":true},"unsure":[],"why":"창이 메모리 부족으로 종료되고 커밋이 매번 실패함. should 문장과 오류 문구가 있음."}
+{"id":"V056","type":"결함","tags":[],"symptoms":["작업실패","표시·안내이상"],"items":{"환경":true,"재현 절차":false,"기대 대 실제":false,"근거 자료":false},"unsure":[],"why":"커널 시작 실패, 버튼 아이콘이 빈 사각형으로 표시됨."}
+{"id":"V060","type":"결함","tags":[],"symptoms":["표시·안내이상","데이터손실"],"items":{"환경":false,"재현 절차":true,"기대 대 실제":true,"근거 자료":false},"unsure":[],"why":"이전 줄이 겹쳐 그려지고 .env 저장 시 끝줄이 잘림. 전체 선택 후 Format Document의 두 단계. Mac만 있고 버전이 없음."}
+{"id":"V065","type":"결함","tags":[],"symptoms":["표시·안내이상","성능저하"],"items":{"환경":false,"재현 절차":false,"기대 대 실제":false,"근거 자료":false},"unsure":[],"why":"시작 화면 글자가 겹치고 타이핑 입력이 늦게 나타남."}
+{"id":"V076","type":"결함","tags":[],"symptoms":["멈춤","데이터손실"],"items":{"환경":true,"재현 절차":false,"기대 대 실제":true,"근거 자료":false},"unsure":["재현 절차"],"why":"Source Control 로딩이 끝나지 않고 stash가 사라져 남아 있는지 알 수 없음. 따라 할 행동이 순서대로 적혀 있지 않음. would expect 문장이 있음."}
+{"id":"V081","type":"결함","tags":[],"symptoms":["다르게동작","작업실패"],"items":{"환경":true,"재현 절차":true,"기대 대 실제":true,"근거 자료":false},"unsure":[],"why":"선택한 버전 대신 최신 버전이 설치되고 Uninstall 버튼이 반응 없음."}
+{"id":"V085","type":"결함","tags":["보안"],"symptoms":["다르게동작","성능저하"],"items":{"환경":false,"재현 절차":true,"기대 대 실제":true,"근거 자료":true},"unsure":[],"why":"꺼 둔 자동 작업이 승인 없이 셸 명령을 실행함(보안), 검색이 느림. Linux만 있고 버전이 없음. 설정과 작업 코드 조각이 있음."}
