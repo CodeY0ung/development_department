@@ -1,0 +1,50 @@
+{"id": 350246, "kind": "defect", "symptom": "연결이 끊긴 뒤 재연결되지 않고 계속 실패", "quote": "Every chat request after that failed with `Error: Client is not connected. Call start() first.`", "second_symptom": ""}
+{"id": 331147, "kind": "defect", "symptom": "음성 입력 버튼이 말한 내용을 인식하지 못함", "quote": "The text is not getting captured.", "second_symptom": "전송 버튼을 눌러도 아무 반응이 없음"}
+{"id": 347010, "kind": "defect", "symptom": "Enter 키로 Compare Models 버튼이 동작하지 않음", "quote": "`enter` on \"Compare Models\" button in model picker doesn't take action", "second_symptom": ""}
+{"id": 347450, "kind": "defect", "symptom": "변경 되돌린 뒤 편집기 화면이 위로 이동함", "quote": "but the viewport has repositioned upward.", "second_symptom": ""}
+{"id": 307799, "kind": "defect", "symptom": "간단한 요청에 응답 없이 프로그램이 충돌함", "quote": "It crashes.", "second_symptom": ""}
+{"id": 346932, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 337454, "kind": "question", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 345244, "kind": "defect", "symptom": "메모리 부족 후 복구된 파일 끝부분이 수천 줄 잘림", "quote": "VS Code restored a truncated version of the file, with approximately 13,000 lines missing from the end.", "second_symptom": "메모리 부족으로 창이 비정상 종료됨"}
+{"id": 341130, "kind": "defect", "symptom": "피드별 검색에서 항목이 일관되지 않게 빠짐", "quote": "Not seeing this entry at all", "second_symptom": ""}
+{"id": 346980, "kind": "defect", "symptom": "비교 모델 선택 시 모델 선택기 위치가 튐", "quote": "Model picker jumps when choosing compare models", "second_symptom": ""}
+{"id": 345309, "kind": "defect", "symptom": "캔버스 복구 시 에이전트 사용자 지정 창이 닫힘", "quote": "The automatic presentation is treated like a foreground editor open and dismisses Agent Customizations.", "second_symptom": ""}
+{"id": 340905, "kind": "defect", "symptom": "Continue 버튼을 눌러도 아무 반응이 없음", "quote": "Nothing happens. The Git output channel never logs `git rebase --continue`.", "second_symptom": "바이너리 파일 전체 수락 명령이 경고 없이 무동작"}
+{"id": 347037, "kind": "defect", "symptom": "Inbox를 나간 뒤에도 채팅 측면 패널에 Inbox가 남음", "quote": "Inbox stays open as an editor tab in that chat's side panel, to the right of the chat.", "second_symptom": "Inbox를 열면 채팅의 측면 패널 저장 상태가 덮어써짐"}
+{"id": 347188, "kind": "defect", "symptom": "선택 전환 애니메이션이 방향에 따라 다르게 나타남", "quote": "Thinking Effort selection movement animates in one direction but snaps in the reverse direction.", "second_symptom": ""}
+{"id": 329328, "kind": "defect", "symptom": "요청에 응답이 없어 몇 시간씩 기다려야 함", "quote": "копилот не отвечат на запросы приходится ждать чесами чтобы ответил и то не всегда отвечает", "second_symptom": ""}
+{"id": 344619, "kind": "defect", "symptom": "자식 채팅의 워크트리 변경이 세션 Changes에 안 보임", "quote": "the session's Changes view stays empty", "second_symptom": ""}
+{"id": 302086, "kind": "defect", "symptom": "Copilot Chat 사용 후 며칠 뒤 VS Code가 충돌함", "quote": "VS Code crashes with error 132 after a while when using Copilot Chat", "second_symptom": ""}
+{"id": 331270, "kind": "defect", "symptom": "채팅 준비가 너무 오래 걸리고 오류가 표시됨", "quote": "Chat took too long to get ready.", "second_symptom": ""}
+{"id": 349996, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 344309, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 323492, "kind": "defect", "symptom": "VoiceOver 사용 중 큰 파일에서 심한 지연 발생", "quote": "Extreme lag when VoiceOver is active", "second_symptom": ""}
+{"id": 339137, "kind": "defect", "symptom": "프로그램이 멈추는 현상(프리즈)", "quote": "its freezing ?", "second_symptom": ""}
+{"id": 347016, "kind": "defect", "symptom": "오른쪽 정렬 셀 왼쪽 클릭 시 커서가 앞 셀로 감", "quote": "Actual: the caret is at the end of `PM`, and the row becomes `| Bob | PMX | Short |`.", "second_symptom": ""}
+{"id": 315314, "kind": "defect", "symptom": "시작할 때 렌더러가 멈춰 UI가 1~2초 얼어붙음", "quote": "Each request blocks the renderer for ~500ms, freezing the UI for 1-2 seconds on every startup.", "second_symptom": "Copilot을 꺼도 시작할 때 MCP 레지스트리 요청이 실행됨"}
+{"id": 345965, "kind": "defect", "symptom": "렌더러 프로세스가 메모리 부족으로 반복 종료됨", "quote": "CodeWindow: renderer process gone (reason: oom, code: -536870904)", "second_symptom": ""}
+{"id": 341398, "kind": "defect", "symptom": "WSL에서 웹뷰가 모두 빈 화면으로 나옴", "quote": "All webviews (Markdown preview, Claude Code extension panel, etc.) render blank when connected to WSL.", "second_symptom": ""}
+{"id": 303702, "kind": "defect", "symptom": "백그라운드에서 file-watcher가 CPU 한 코어를 100% 사용", "quote": "file-watcher starts using 100% of a single thread whenever VS is in the background.", "second_symptom": ""}
+{"id": 340442, "kind": "defect", "symptom": "응답을 받는 데 시간이 오래 걸림", "quote": "Se tarda en entregar respuesta", "second_symptom": ""}
+{"id": 350355, "kind": "defect", "symptom": "가상 폴더가 하나라도 있으면 Claude·Codex 하네스가 안 보임", "quote": "Only Copilot is offered. If I remove every virtual folder, Claude and Codex come back.", "second_symptom": ""}
+{"id": 339761, "kind": "defect", "symptom": "에이전트 세션의 토큰 사용량이 표시되지 않음", "quote": "token usage is no longer displayed for sessions.", "second_symptom": ""}
+{"id": 350380, "kind": "defect", "symptom": "원격 신뢰 경로의 '//'로 확장 기능 초기화가 실패함", "quote": "Remote trusted paths starting with // cause MainThreadBrowserTunnelProxy initialization failure and break extensions", "second_symptom": "원격 탐색기 뷰에 데이터 제공자 없음 오류가 표시됨"}
+{"id": 349927, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 300720, "kind": "defect", "symptom": "확장 호스트가 반복 종료되어 Copilot Chat을 쓸 수 없음", "quote": "Extension host terminated unexpectedly 3 times within the last 5 minutes.", "second_symptom": "AI 기능 로그인이 반복 요구되고 실패함"}
+{"id": 330598, "kind": "defect", "symptom": "Replace(바꾸기) 기능이 작동하지 않음", "quote": "The \"Replace\" feature is not working.", "second_symptom": ""}
+{"id": 329694, "kind": "defect", "symptom": "창을 닫고 다시 열면 확장 기능이 작동하지 않음", "quote": "the extension didn't run with mi page", "second_symptom": ""}
+{"id": 347519, "kind": "defect", "symptom": "스트리밍 업데이트마다 완료된 채팅 기록을 다시 훑음", "quote": "Each streaming update walks the completed chat history again to locate canvas-open tool calls.", "second_symptom": ""}
+{"id": 329739, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 344574, "kind": "defect", "symptom": "닫고 다시 열었더니 이전 프로젝트가 모두 사라짐", "quote": "when i came back there is no projects of mine", "second_symptom": ""}
+{"id": 344854, "kind": "defect", "symptom": "통합 브라우저에서 검색하면 빈 페이지가 나옴", "quote": "submitting a search produces a blank page", "second_symptom": ""}
+{"id": 300136, "kind": "defect", "symptom": "채팅 입력 후 응답이 매우 느림", "quote": "There is a ~5s delay when I press enter on a chat message", "second_symptom": "생각(thinking) 과정이 수 분씩 걸림"}
+{"id": 343189, "kind": "defect", "symptom": "느린 open() 한 번에 모든 창의 파일 접근이 멈춤", "quote": "no window can open or save files", "second_symptom": "창을 닫을 때 백업 폐기가 오래 걸림"}
+{"id": 309281, "kind": "defect", "symptom": "특정 이모지가 든 셸 스크립트를 열면 창이 충돌함", "quote": "The window terminated unexpectedly (reason: 'crashed', code: '11')", "second_symptom": ""}
+{"id": 305966, "kind": "defect", "symptom": "텍스트 모델 참조가 해제되지 않고 남음", "quote": "But never the reference.", "second_symptom": ""}
+{"id": 340785, "kind": "defect", "symptom": "오른쪽 패널을 펼칠 때 로고가 잠깐 보임", "quote": "a VS Code logo briefly appears before the panel finishes rendering its normal empty state.", "second_symptom": ""}
+{"id": 345969, "kind": "defect", "symptom": "작업 중 새 메시지에 바로 응답하지 않고 대기열에 넣지 않음", "quote": "without promptly acknowledging the new messages", "second_symptom": ""}
+{"id": 339381, "kind": "defect", "symptom": "이모지 선택기에서 Enter를 눌러도 이모지가 삽입되지 않음", "quote": "pressing Enter does not insert the selected emoji into the editor.", "second_symptom": ""}
+{"id": 341598, "kind": "defect", "symptom": "웹 클라우드 세션을 열면 로컬 터미널 실패 알림이 뜸", "quote": "The terminal process failed to launch", "second_symptom": ""}
+{"id": 344676, "kind": "defect", "symptom": "자유 입력 답변을 보내면 클라우드 세션이 응답 대기에 멈춤", "quote": "The session appears hung on the question tool.", "second_symptom": ""}
+{"id": 329936, "kind": "defect", "symptom": "새 프로젝트를 열 때 이전 창이 멈춰 닫히지 않음", "quote": "there is always a previous project that gets stuck and cannot be closed at all.", "second_symptom": ""}
+{"id": 346062, "kind": "defect", "symptom": "온디바이스 받아쓰기가 오류 없이 텍스트를 넣지 않음", "quote": "but no text is ever inserted.", "second_symptom": ""}

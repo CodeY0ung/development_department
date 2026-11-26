@@ -1,0 +1,50 @@
+{"id": 346992, "kind": "defect", "symptom": "복원된 탭 재사용 시 이전 URL이 열림", "quote": "A restored Integrated Browser tab reused before its first resolution can load the saved URL instead of the newly requested URL.", "second_symptom": ""}
+{"id": 349406, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 343385, "kind": "defect", "symptom": "Agents 창 메모리가 계속 늘어 OOM으로 종료됨", "quote": "The window terminated unexpectedly (reason: 'oom', code: '-536870904')", "second_symptom": ""}
+{"id": 345542, "kind": "defect", "symptom": "호버해도 외부 링크 툴팁이 나타나지 않음", "quote": "I expect to see the link on hover.", "second_symptom": ""}
+{"id": 344754, "kind": "defect", "symptom": "인증 중 스피너가 멈춰 보임", "quote": "The spinner stops animating while the authentication message remains visible", "second_symptom": ""}
+{"id": 344812, "kind": "defect", "symptom": "Fusion 선택 시 + 메뉴의 스크린샷 옵션이 사라짐", "quote": "the _Screenshot_ option is no longer there.", "second_symptom": ""}
+{"id": 347032, "kind": "defect", "symptom": "포트 포워딩 중지 후 동시 연결이 계속 열려 있음", "quote": "Actual: only the newest client closes.", "second_symptom": ""}
+{"id": 315981, "kind": "defect", "symptom": "Explore 서브에이전트 사용 시 macOS 전체가 멈추고 재부팅됨", "quote": "the entire macOS system freezes and automatically reboots.", "second_symptom": ""}
+{"id": 348635, "kind": "defect", "symptom": "원격 HTML의 링크가 같은 탭이 아닌 새 탭으로 열림", "quote": "Click on 'Hilfe' opens in a new tab", "second_symptom": ""}
+{"id": 347171, "kind": "defect", "symptom": "대화 토글 시 메인 Agents 창이 앞으로 나옴", "quote": "The main Agents window comes to the foreground, displaying its new-session screen.", "second_symptom": ""}
+{"id": 315630, "kind": "defect", "symptom": "렌더러 메모리 부족으로 VS Code가 충돌함", "quote": "V8 javascript OOM (CALL_AND_RETRY_LAST).", "second_symptom": ""}
+{"id": 339234, "kind": "defect", "symptom": "모델 선택기가 멈춰 다른 모델을 고를 수 없음", "quote": "The model picker in VS Code Copilot Chat gets visually stuck on", "second_symptom": ""}
+{"id": 314986, "kind": "defect", "symptom": "최신 Insiders 업데이트 후 VS Code가 실행되지 않음", "quote": "VSCODE is not starting anymore.", "second_symptom": ""}
+{"id": 339468, "kind": "defect", "symptom": "3열 레이아웃에서 클릭 시 내장 브라우저가 전체 화면으로 커짐", "quote": "The browser panel automatically takes over the entire viewport", "second_symptom": ""}
+{"id": 339063, "kind": "question", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 347497, "kind": "defect", "symptom": "터널 연결 시 창 새로고침이 겹쳐 반복됨", "quote": "Two reload windows stacked on top of eachoter looping.", "second_symptom": ""}
+{"id": 345418, "kind": "defect", "symptom": "Git 그래프의 파일 정렬이 탐색기와 다름", "quote": "upper-case comes before lower-case in a Git commit where the explorer has it case-insensitive.", "second_symptom": ""}
+{"id": 346499, "kind": "defect", "symptom": "선택한 커스텀 에이전트가 전송 시 빠지고 기본 에이전트로 실행됨", "quote": "the message is often sent **without** the agent.", "second_symptom": ""}
+{"id": 350223, "kind": "defect", "symptom": "세션을 고정하면 원래 그룹에서 빠져나감", "quote": "Pinning a session in the Agents/Editor window sidebar moves it out of the group it belongs to.", "second_symptom": ""}
+{"id": 350059, "kind": "defect", "symptom": "변경 목록에 로컬 base 브랜치의 미푸시 커밋이 포함됨", "quote": "all of them show up as changes made by the session.", "second_symptom": ""}
+{"id": 347148, "kind": "defect", "symptom": "Agent 창 로딩 중 NVDA가 모델 이름을 계속 읽음", "quote": "NVDA continues to mention GPT-6.1 Sol while the Agent window loads", "second_symptom": ""}
+{"id": 350418, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 339633, "kind": "defect", "symptom": "HTML 편집 중 p 태그가 예상과 다르게 후보로 나옴", "quote": "候補としてなぜかpタグが出た", "second_symptom": ""}
+{"id": 340074, "kind": "defect", "symptom": "이전에 만든 커스텀 에이전트가 사라짐", "quote": "I had custom agents setup and now they're gone.", "second_symptom": ""}
+{"id": 345552, "kind": "defect", "symptom": "대기 중인 두 메시지 중 하나만 답변됨", "quote": "I only got one answer for the two prompts.", "second_symptom": ""}
+{"id": 338186, "kind": "defect", "symptom": "VS Code 실행에 5~7초가 걸림", "quote": "taking 5-7 seconds to open", "second_symptom": ""}
+{"id": 340976, "kind": "defect", "symptom": "설정 편집기를 열면 창이 영구적으로 멈춤", "quote": "The window freezes permanently.", "second_symptom": ""}
+{"id": 311239, "kind": "defect", "symptom": "원격 창 렌더러 메모리가 급증해 충돌함", "quote": "`Code Helper (Renderer)` memory grows rapidly from around 100 MB to 5+ GB", "second_symptom": ""}
+{"id": 350399, "kind": "defect", "symptom": "화면 최우측 상단 끝을 눌러도 닫기 버튼이 동작하지 않음", "quote": "does not close. The top-right-most pixel is outside of the close button.", "second_symptom": ""}
+{"id": 345275, "kind": "defect", "symptom": "CRON 입력 시 공백이 무시되어 필드가 합쳐짐", "quote": "Spaces are swallowed and the minute field contains `309**1-5`.", "second_symptom": ""}
+{"id": 347823, "kind": "defect", "symptom": "조직 관리 설정을 불러오지 못해 기능을 쓸 수 없음", "quote": "Unable to load your organization's managed settings. Please try again.", "second_symptom": ""}
+{"id": 350382, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 349724, "kind": "defect", "symptom": "Albatross 모델 요청이 model_not_supported 오류로 실패함", "quote": "Every time I submit a prompt, the request fails with the following error:", "second_symptom": ""}
+{"id": 329627, "kind": "defect", "symptom": "탐색기에 폴더와 파일이 표시되지 않음", "quote": "folder and files are not showing in the explorer", "second_symptom": ""}
+{"id": 350020, "kind": "defect", "symptom": "대기 메시지 추가 시 미답변 질문 창이 닫힘", "quote": "Queueing the new message dismisses the unanswered clarification prompt", "second_symptom": ""}
+{"id": 350431, "kind": "defect", "symptom": "이름 변경 전 커밋의 Timeline 항목을 열 수 없음", "quote": "The editor could not be opened because the file was not found", "second_symptom": ""}
+{"id": 345036, "kind": "defect", "symptom": "serverName으로 허용한 MCP 서버가 차단됨", "quote": "Blocked with \"not in the list of servers allowed by your organization\".", "second_symptom": ""}
+{"id": 344897, "kind": "defect", "symptom": "캔버스 탭에 재열기 안내가 길게 표시되어 탭이 넓어짐", "quote": "The reopen instructions are rendered as the tab's persistent description, making the tab extremely wide.", "second_symptom": ""}
+{"id": 348352, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 349983, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 349763, "kind": "defect", "symptom": "승인 창에 내부 호스트 ID가 표시됨", "quote": "Start this task on `agenthost-devcontainer__<hash>`?", "second_symptom": ""}
+{"id": 348746, "kind": "defect", "symptom": "전송 실패 후에도 댓글이 제출됨으로 남고 제출 버튼이 사라짐", "quote": "Restoring the connection does not bring the button back, although the requested edit never happened.", "second_symptom": ""}
+{"id": 346990, "kind": "defect", "symptom": "겹치는 백그라운드 작업이 서로의 문제 마커를 쓰거나 지움", "quote": "When A finishes without errors, it disposes B's marker.", "second_symptom": ""}
+{"id": 341543, "kind": "defect", "symptom": "간단한 메시지에도 응답이 몇 분씩 걸림", "quote": "Copilot takes several minutes evaluating very simple messages", "second_symptom": ""}
+{"id": 348666, "kind": "defect", "symptom": "Create with Agent에서 /automate 입력 안내가 빠짐", "quote": "but the placeholder after the command is missing.", "second_symptom": ""}
+{"id": 317682, "kind": "defect", "symptom": "VS Code 종료 후 dwm.exe 메모리가 해제되지 않음", "quote": "The memory remains trapped by `dwm.exe` even after the VS Code process tree is completely terminated.", "second_symptom": ""}
+{"id": 349029, "kind": "defect", "symptom": "설정을 바꿔도 MCP 서버가 이전 값으로 실행됨", "quote": "Actual: a stale launch value persisted across restart and reload.", "second_symptom": ""}
+{"id": 347411, "kind": "defect", "symptom": "폴더로 옮긴 채팅이 새로고침 후 작업공간 없음으로 돌아감", "quote": "the session is back under **Chats**, the title bar says **No workspace**", "second_symptom": ""}
+{"id": 303137, "kind": "defect", "symptom": "터미널 선택 동작이 심하게 버벅임", "quote": "I felt the terminal selection was really laggy", "second_symptom": ""}
+{"id": 338560, "kind": "defect", "symptom": "Help: About 실행 시 Insiders가 충돌함", "quote": "When I run Help: About on my Ubuntu 26 VM, Insiders crashes.", "second_symptom": ""}

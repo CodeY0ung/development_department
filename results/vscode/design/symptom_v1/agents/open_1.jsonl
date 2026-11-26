@@ -1,0 +1,50 @@
+{"id": 347143, "kind": "defect", "symptom": "심사 결과가 저장되지 않아 비교가 미완료로 남음", "quote": "Both attempts finish, but repeated `completeAttemptComparison` calls return", "second_symptom": ""}
+{"id": 319526, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 305972, "kind": "defect", "symptom": "모델 참조가 해제되지 않고 누수됨", "quote": "the `createCursorController` method acquires a model reference via `createModelReference` but never disposes it", "second_symptom": ""}
+{"id": 344492, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 349953, "kind": "defect", "symptom": "요청 50회 후 메시지 전송이 영구 차단됨", "quote": "starts failing with `Remote message limit reached (50 requests per window).` after a window has sent 50 messages in total", "second_symptom": ""}
+{"id": 312318, "kind": "defect", "symptom": "앱이 자동으로 닫히고 SSH 연결이 끊김", "quote": "automaticaly closing the app and disconneting to SSH", "second_symptom": ""}
+{"id": 305922, "kind": "defect", "symptom": "세션 간 전환이 느림", "quote": "Sessions: clicking between sessions is slow", "second_symptom": ""}
+{"id": 305949, "kind": "defect", "symptom": "채팅 준비 지연 오류가 뜨고 응답이 멈춤", "quote": "Chat took too long to get ready.", "second_symptom": ""}
+{"id": 339571, "kind": "defect", "symptom": "맥북에서 여러 번 시도해도 VS Code가 열리지 않음", "quote": "VS Code has not opened in mac book upon several attempts", "second_symptom": ""}
+{"id": 347017, "kind": "defect", "symptom": "표 아래로 이동 후 입력한 글이 표 행으로 붙음", "quote": "Typing there fills that blank line instead of starting a separate paragraph, so the text joins the table.", "second_symptom": "머리글에서 위로 이동 후 입력하면 빈 줄이 없음"}
+{"id": 344024, "kind": "defect", "symptom": "세션 50개를 열면 메모리 사용량이 계속 늘어남", "quote": "Память растёт после открытия 50 сессий", "second_symptom": ""}
+{"id": 344851, "kind": "defect", "symptom": "활동 모니터에는 400% CPU인데 프로세스 탐색기에는 안 보임", "quote": "The MacOS activity monitor shows a code insiders helper process using 400% cpu.", "second_symptom": ""}
+{"id": 329921, "kind": "defect", "symptom": "모든 모달 창이 자동으로 닫힘", "quote": "every modal is closing automatically", "second_symptom": ""}
+{"id": 323819, "kind": "defect", "symptom": "렌더러 프로세스가 메모리 한도에서 충돌해 창이 꺼짐", "quote": "renderer process gone (reason: crashed, code: 5)", "second_symptom": ""}
+{"id": 321613, "kind": "defect", "symptom": "스크롤과 입력 때 에디터가 버벅이고 멈춤", "quote": "My VSCode is sluggish and freezes when scrolling, typing and moving mouse.", "second_symptom": ""}
+{"id": 347132, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 330670, "kind": "defect", "symptom": "에어갭 환경에서 Agents 창이 GitHub 로그인을 요구함", "quote": "see pop up requesting GitHub authentication", "second_symptom": "설정 UI에서 agentHost 설정을 찾을 수 없음"}
+{"id": 341702, "kind": "defect", "symptom": "활성 탭 오른쪽이 닫기 버튼 쪽에서 잘려 보임", "quote": "The right side of the tab (around the close button) looks inset, as if part of the tab is clipped.", "second_symptom": ""}
+{"id": 324699, "kind": "defect", "symptom": "두 번째 AI 프롬프트부터 창이 oom으로 종료됨", "quote": "always crashes on the second with the same error message", "second_symptom": ""}
+{"id": 350041, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 299718, "kind": "defect", "symptom": "WSL 시작 시 node 프로세스가 CPU 100%를 오래 점유", "quote": "see a node process taking 100% for a very long time", "second_symptom": ""}
+{"id": 348204, "kind": "defect", "symptom": "Copilot 하네스가 작업 완료라고 해도 변경이 동작하지 않음", "quote": "end after claiming the change is done, the change doesn't work.", "second_symptom": "장황한 응답 때문에 여러 번 주고받아야 함"}
+{"id": 347012, "kind": "defect", "symptom": "퀵 피크에서 space로 체크박스가 토글되지 않음", "quote": "`space` doesn't work to toggle checkboxes", "second_symptom": ""}
+{"id": 337432, "kind": "defect", "symptom": "Cmd+클릭으로 import 경로 파일 열기가 간헐적으로 안 됨", "quote": "sometime it's working sometime it's not", "second_symptom": ""}
+{"id": 350172, "kind": "defect", "symptom": "원격 서버 재시작 후 터미널 탭이 복원되지 않음", "quote": "The processes are revived, but no tabs appear.", "second_symptom": ""}
+{"id": 348975, "kind": "defect", "symptom": "자식 항목 삭제 시 폴더 노드와 데이터가 사라짐", "quote": "Actual: the folder node is pruned and its element silently lost.", "second_symptom": ""}
+{"id": 347153, "kind": "defect", "symptom": "경고 창 닫은 뒤 입력창에 포커스가 돌아오지 않음", "quote": "focus is left on the page body rather than the chat input", "second_symptom": ""}
+{"id": 322454, "kind": "defect", "symptom": "SSH 원격 연결 중 Code.exe가 4GB를 넘어 창이 종료됨", "quote": "one of the local `Code.exe` processes exceeds 4GB ram and crashes", "second_symptom": "종료 후 원격 서버에 프로세스가 남아 CPU를 모두 점유"}
+{"id": 341732, "kind": "defect", "symptom": "한 번 승인 후 추가 확인 없이 명령이 계속 실행됨", "quote": "the agent was able to run all the commands it wanted after that, without asking for any new approval", "second_symptom": "스펙 기반 작업을 따르지 않고 짧게만 답함"}
+{"id": 330473, "kind": "defect", "symptom": "Esc를 눌러도 소리 내어 읽기가 바로 멈추지 않음", "quote": "the action seems to delay after pressing the key or the feature does not function at all", "second_symptom": ""}
+{"id": 305926, "kind": "defect", "symptom": "모든 워크트리를 재귀적으로 감시해 파일 이벤트에 과하게 반응함", "quote": "This means for any activity in the sessions app in any of these worktrees, VS Code is reacting to all file events", "second_symptom": ""}
+{"id": 331268, "kind": "defect", "symptom": "새 세션이 입력창 아래에 잘려 보이고 스크롤이 안 됨", "quote": "appeared under the input half cut off and couldn't really scroll to it", "second_symptom": ""}
+{"id": 345518, "kind": "defect", "symptom": "Inbox 상세의 PR 링크가 웹뷰 대신 브라우저로 열림", "quote": "I expect that PR links in the Inbox details open the GHPR webview, not the browser", "second_symptom": ""}
+{"id": 350435, "kind": "defect", "symptom": "이름 변경 전 항목을 열면 파일을 찾지 못함", "quote": "The editor could not be opened because the file was not found", "second_symptom": ""}
+{"id": 344182, "kind": "defect", "symptom": "에이전트 모드를 빠져나올 수 없음", "quote": "Unable to exit Agent mode; the only option is to uninstall VS Code and reinstall it.", "second_symptom": ""}
+{"id": 337605, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 341828, "kind": "defect", "symptom": "원격 에이전트 호스트 세션이 열리지 않고 대화를 불러오지 못함", "quote": "Remote agent host sessions often fail to open in Insiders 1.143", "second_symptom": "다시 열어도 재시도되지 않음"}
+{"id": 339535, "kind": "defect", "symptom": "Problems 뷰가 오래된 마커 모델을 메모리에 계속 보유함", "quote": "The Problems view strongly retains 15,976 marker view models", "second_symptom": ""}
+{"id": 344971, "kind": "defect", "symptom": "New Session 팁이 잠깐 보였다가 사라짐", "quote": "A tip can briefly flash during initialization, then disappear once foreground-chat counting settles", "second_symptom": "다른 채팅에서 돌아와도 숨겨진 팁이 다시 나오지 않음"}
+{"id": 301938, "kind": "defect", "symptom": "몇 분마다 백그라운드에서 앱이 충돌하고 CPU를 많이 씀", "quote": "Get background crashes every couple of minutes", "second_symptom": "WindowServer와 Crash Reporter의 CPU 사용량이 높음"}
+{"id": 311722, "kind": "defect", "symptom": "터미널 재사용 후 힙과 DOM 노드가 계속 누적됨", "quote": "+12.65 MB heap, +37 DOM nodes", "second_symptom": ""}
+{"id": 341431, "kind": "defect", "symptom": "WSL 창에서 확장 패널 리소스가 401로 차단돼 빈 화면", "quote": "the panel stays blank", "second_symptom": ""}
+{"id": 339536, "kind": "defect", "symptom": "대량 추가 시 Markdown 미리보기 갱신이 200ms 넘게 막힘", "quote": "Every large marked sample blocks the preview handler for more than 200 ms", "second_symptom": ""}
+{"id": 346834, "kind": "defect", "symptom": "세션을 바꿨다 돌아오면 Changes 뷰가 닫힘", "quote": "the side pane is closed in session A", "second_symptom": ""}
+{"id": 350038, "kind": "defect", "symptom": "AGENTS.md 지시를 무시하고 질문 도구가 열림", "quote": "VS Code in Agents mode ignores some instructions from AGENTS.md", "second_symptom": ""}
+{"id": 339891, "kind": "defect", "symptom": "정리 개수보다 많은 워크트리를 세는 알림이 뜸", "quote": "in the notification it seems like its parsing through other worktree", "second_symptom": ""}
+{"id": 348141, "kind": "defect", "symptom": "세션을 열 때마다 모든 턴의 변경 세트를 구독함", "quote": "prompt timeline subscribes to every turn's changeset on each session open", "second_symptom": "세션 복원과 렌더링이 함께 느려짐"}
+{"id": 344893, "kind": "defect", "symptom": "코드를 실행해도 출력이 나오지 않음", "quote": "when i run the code no output is coming", "second_symptom": ""}
+{"id": 347114, "kind": "defect", "symptom": "포맷 결과가 다른 문서에 적용돼 글자가 깨짐", "quote": "instead changes the other document from `const value=2;` into `const v a lue=2;`", "second_symptom": ""}
+{"id": 344672, "kind": "defect", "symptom": "스크롤과 클릭 반응이 지연됨", "quote": "the scrolling in files and clicking in UI has a delay", "second_symptom": ""}

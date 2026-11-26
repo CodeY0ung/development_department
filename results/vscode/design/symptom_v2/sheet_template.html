@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>증상 라벨링 퀴즈</title>
+<style>
+:root{--bg:#f5f5f2;--card:#fff;--fg:#1c1c1a;--mute:#63635c;--line:#dcdcd4;--acc:#0b66c3;--soft:#e7f0fb;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#151513;--card:#20201e;--fg:#ededE7;--mute:#a2a299;--line:#37372f;--acc:#6cb0f5;--soft:#1b2a3c;--on:#0d1520;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,"Malgun Gothic",sans-serif;overflow-wrap:anywhere}
+main{max-width:1180px;margin:0 auto;padding:1rem}
+.top{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
+.bar{flex:1 1 12rem;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1rem;margin-top:1rem;align-items:start}
+@media (max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.1rem 1.25rem}
+h1{font-size:1.15rem;margin:0 0 .7rem;line-height:1.45}
+.q{white-space:pre-wrap;margin:0}
+#opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:.35rem}
+.opt{display:grid;grid-template-columns:1.9rem minmax(0,1fr);gap:.55rem;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:.4rem .55rem;cursor:pointer;align-content:start;font:inherit}
+.opt kbd{align-self:center;justify-self:center;font:600 13px ui-monospace,Consolas,monospace;border:1px solid var(--line);border-radius:5px;padding:.05rem .4rem}
+.opt b{display:block;font-size:.98rem}.opt span span{display:block;color:var(--mute);font-size:12.5px;line-height:1.45}
+.opt:hover{border-color:var(--acc)}
+.opt[aria-pressed="true"]{background:var(--soft);border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+button.nav{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:.45rem .9rem;cursor:pointer;font:inherit}
+button.nav:disabled{opacity:.45;cursor:default}
+button.main{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem;align-items:center}
+input[type=text]{width:100%;padding:.45rem;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--fg);font:inherit;margin-top:.4rem}
+pre{white-space:pre-wrap;max-height:24rem;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:.7rem;font:13px/1.55 ui-monospace,Consolas,monospace}
+details{margin-top:.9rem}summary{cursor:pointer;color:var(--acc)}
+a{color:var(--acc)}.mute{color:var(--mute);font-size:13px}
+.jump{display:flex;flex-wrap:wrap;gap:4px;margin-top:1rem}
+.jump button{width:2.2rem;height:2rem;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;cursor:pointer;font-size:13px}
+.jump button.done{background:var(--soft);border-color:var(--acc)}
+.jump button.cur{outline:2px solid var(--fg)}
+</style></head><body>
+<main>
+<div class="top"><strong>증상 라벨링</strong><span id="count"></span><div class="bar"><i id="fill"></i></div><button class="nav main" id="save" type="button">결과 파일 저장</button></div>
+<p class="mute">사용자 눈에 <b>무엇이 어떻게 잘못 보이는가</b>를 고르세요. 숫자 키로도 고를 수 있습니다. 원문 페이지의 라벨과 댓글은 보지 마세요. 헷갈리면 <b>고민됨</b>을 먼저 누르면 자동으로 넘어가지 않습니다.</p>
+<div class="cols">
+<section class="card">
+<h1 id="title"></h1><p class="q" id="body"></p>
+<p class="mute" id="cut"></p>
+<details id="orig"><summary>영어 원문 보기</summary><p><b id="en-title"></b></p><pre id="en-body"></pre><a id="link" target="_blank" rel="noopener noreferrer">GitHub 원문</a></details>
+</section>
+<section>
+<div id="opts"></div>
+<div class="row"><label><input type="checkbox" id="hard"> 고민됨 (H)</label></div>
+<input type="text" id="note" placeholder="고민한 이유 (선택)">
+<div class="row"><button class="nav" id="prev" type="button">← 이전</button><button class="nav" id="next" type="button">다음 →</button><button class="nav" id="todo" type="button">안 푼 문제로</button></div>
+<details class="card"><summary>겹칠 때의 규칙과 지침 전체</summary><pre id="guide" style="max-height:30rem"></pre></details>
+</section>
+</div>
+<div class="jump" id="jump"></div>
+<p id="msg" class="mute"></p>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const KEY = 'symptom-sheet-v2';
+const $ = (id) => document.getElementById(id);
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const done = (i) => !!(S[i.id] && S[i.id].symptom);
+const KEYS = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '-'];
+let cur = Math.max(0, D.items.findIndex((i) => !done(i)));
+let timer = null, loading = false;
+const set = (patch) => { const it = D.items[cur]; S[it.id] = { ...S[it.id], ...patch }; keep(); };
+function go(k) { clearTimeout(timer); cur = Math.min(D.items.length - 1, Math.max(0, k)); render(); window.scrollTo(0, 0); }
+function paint() {
+  const a = S[D.items[cur].id] || {};
+  [...$('opts').children].forEach((b, n) => b.setAttribute('aria-pressed', a.symptom === D.options[n].name));
+  const n = D.items.filter(done).length;
+  $('count').textContent = '문제 ' + (cur + 1) + ' · 푼 문제 ' + n + ' / ' + D.items.length;
+  $('fill').style.width = (100 * n / D.items.length) + '%';
+  [...$('jump').children].forEach((b, k) => { b.className = (done(D.items[k]) ? 'done' : '') + (k === cur ? ' cur' : ''); });
+  $('msg').textContent = n === D.items.length ? '모두 풀었습니다. 위의 "결과 파일 저장"을 눌러 주세요.' : '';
+}
+function render() {
+  const it = D.items[cur], a = S[it.id] || {};
+  loading = true;
+  $('orig').open = false;
+  $('title').textContent = (cur + 1) + '. ' + it.title_ko;
+  $('body').textContent = it.body_ko;
+  $('cut').textContent = it.cut ? '※ 긴 글이라 일부를 빼거나 요지로 줄였습니다.' : '';
+  $('en-title').textContent = it.title;
+  $('en-body').textContent = it.body || '(본문 없음)';
+  $('link').href = it.url;
+  $('hard').checked = !!a.hard;
+  $('note').value = a.note || '';
+  $('prev').disabled = cur === 0;
+  $('next').disabled = cur === D.items.length - 1;
+  paint();
+  loading = false;
+}
+function choose(n) {
+  set({ symptom: D.options[n].name }); paint(); clearTimeout(timer);
+  if (!$('hard').checked && cur < D.items.length - 1) timer = setTimeout(() => go(cur + 1), 350);
+}
+D.options.forEach((o, n) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'opt';
+  const k = document.createElement('kbd'); k.textContent = KEYS[n];
+  const t = document.createElement('span'), name = document.createElement('b'), def = document.createElement('span');
+  name.textContent = o.name; def.textContent = o.def; t.append(name, def); b.append(k, t);
+  b.onclick = () => choose(n);
+  $('opts').append(b);
+});
+D.items.forEach((it, k) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = k + 1; b.onclick = () => go(k); $('jump').append(b); });
+$('guide').textContent = D.guide;
+$('hard').onchange = () => { clearTimeout(timer); set({ hard: $('hard').checked }); };
+$('note').oninput = () => set({ note: $('note').value });
+$('orig').addEventListener('toggle', () => { if (!loading && $('orig').open) set({ viewed_original: true }); });
+$('prev').onclick = () => go(cur - 1);
+$('next').onclick = () => go(cur + 1);
+$('todo').onclick = () => { const k = D.items.findIndex((i) => !done(i)); if (k >= 0) go(k); };
+document.addEventListener('keydown', (e) => {
+  if (e.target === $('note') || e.ctrlKey || e.metaKey || e.altKey) return;
+  const n = KEYS.indexOf(e.key);
+  if (n >= 0 && n < D.options.length) { e.preventDefault(); choose(n); }
+  else if (e.key === 'ArrowLeft') go(cur - 1);
+  else if (e.key === 'ArrowRight') go(cur + 1);
+  else if (e.code === 'KeyH') { $('hard').checked = !$('hard').checked; $('hard').onchange(); }
+});
+$('save').onclick = () => {
+  const lines = D.items.map((i) => { const a = S[i.id] || {}; return JSON.stringify({ id: i.id, symptom: a.symptom || '', hard: !!a.hard, note: a.note || '', viewed_original: !!a.viewed_original }); }).join('\n') + '\n';
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([lines], { type: 'application/jsonl' })); a.download = 'human_labels.jsonl';
+  document.body.append(a); a.click(); a.remove();
+  const left = D.items.filter((i) => !done(i)).length;
+  $('msg').textContent = left ? '저장했습니다. 아직 안 푼 문제가 ' + left + '개 있습니다.' : '저장했습니다. human_labels.jsonl 파일이 내려받아졌습니다.';
+};
+render();
+</script></body></html>

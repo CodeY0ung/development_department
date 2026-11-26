@@ -1,0 +1,10 @@
+{"id": 343749, "symptom": "다르게동작", "also_considered": "화면이상", "why": "chat.agentSkillsLocations 설정이 무시되어 개인 스킬이 세션에 로드되지 않는다는 설정 미적용(설정과 다른 처리)이다."}
+{"id": 350481, "symptom": "화면이상", "also_considered": "", "why": "셀을 추가한 뒤에도 빈 노트북용 플레이스홀더 버튼이 화면 상단에 남아 있는 표시 오류이다."}
+{"id": 329457, "symptom": "화면이상", "also_considered": "", "why": "다중 루트 워크스페이스에서 Source Control 아이콘의 변경 수 배지가 나타나지 않는 표시 누락이다."}
+{"id": 330817, "symptom": "화면이상", "also_considered": "다르게동작", "why": "git add 뒤에도 탐색기에 U 표시가 남아 파일 상태 표시가 갱신되지 않는다(글에 실제 변경 파일 손실은 없다)."}
+{"id": 345793, "symptom": "성능저하", "also_considered": "", "why": "실행 명령이 약 5초 뒤에는 시작되므로 결국 동작하지만 늦다는 내용이다."}
+{"id": 343589, "symptom": "작업실패", "also_considered": "다르게동작", "why": "레지스트리 확인 순서 문제로 MCP 서버가 비활성(DisabledByAccess)이 되어 시작되지 않으니 하려던 일이 완료되지 않는다."}
+{"id": 347872, "symptom": "다르게동작", "also_considered": "화면이상", "why": "Esc 뒤 포커스가 body로 가서 기대한 진행 컨트롤로 돌아가지 않는 것은 포커스 위치가 틀리게 처리된 것이다(포커스 표시 없음은 부차적)."}
+{"id": 346627, "symptom": "화면이상", "also_considered": "작업실패", "why": "openBrowserPage가 대기하는 원인이 공유 프롬프트가 현재 보이는 서브에이전트 뷰에 나타나지 않는 것이다."}
+{"id": 338978, "symptom": "없음", "also_considered": "화면이상", "why": "Agents 앱에서도 chat.agentSkillsLocations 폴더를 읽도록 하자는 기능 요청(Expected/Acceptance 형식)이다."}
+{"id": 344011, "symptom": "화면이상", "also_considered": "다르게동작", "why": "음성 모드가 듣는 중인데 채팅 전환 뒤 입력창의 파란 글로우 표시가 사라지는 표시 누락이다."}

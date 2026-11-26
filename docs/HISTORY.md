@@ -1,5 +1,79 @@
 # HISTORY (newest first, append at the top, never import with @)
 
+## 2026-11-27 (guides after the combined check)
+- Decisions: uncertain-blame data loss and observed-bug-with-questions are 결함; 화면이상 renamed 표시·안내이상; implied expected-vs-actual counts.
+- Done: classification_v2, symptom_v4, score_v2 guides; narrative doc updated.
+- Next: plan for new validation and test sets.
+
+## 2026-11-27 (combined check result)
+- Done: 2 blind Haiku raters on the combined 10; per-task comparison (about 135k subagent tokens).
+- Decisions: none yet. The hook uses a relative path and failed while the shell cwd was a subfolder (files were written; hook config not changed).
+- Next: owner decisions on guide gaps, then new validation and test sets.
+
+## 2026-11-27 (combined quiz: type, symptom, score items)
+- Done: picked 10 new issues by GitHub label buckets (hidden in the quiz; attachments kept as markers), translated them, built combined_v1/quiz.html.
+- Decisions: owner asked for the quiz; the three open rules are applied as temporary, not approved.
+- Next: 2 blind agents on the same 10, compare per task, fix guides.
+
+## 2026-11-27 (score criteria v1)
+- Decisions: 접근성·보안 definitions accepted; score items by type; defect bands require reproduction steps for 2; env needs version and OS; attachments count as evidence.
+- Done: wrote score_v1/guide_score_v1.md; updated the narrative doc.
+- Next: three open points (보안 tie-break, feature bands, ambiguity), then a combined check quiz; context.clean must keep an attachment marker.
+
+## 2026-11-27 (classification guide v1)
+- Decisions: 성능·안정성 is attached by code from the symptom; question vs defect = whether the text blames VS Code; 판단 불가 only when the type cannot be told.
+- Done: wrote classification_v1/guide_classification_v1.md; updated the criteria narrative doc.
+- Next: approve 접근성·보안 definitions, test classification on new issues, then score criteria.
+
+## 2026-11-27 (classification: type axis decided)
+- Decisions: two axes (type + attributes); types 결함, 기능 요청, 질문·도움, 판단 불가; defect vs feature by what the text claims; symptom rule: automatic actions that do not happen are 작업실패.
+- Next: attribute definitions, question vs defect boundary, 판단 불가 rule.
+
+## 2026-11-27 (guide v3 recheck; start classification criteria)
+- Done: 2 blind Haiku raters on the 10 new issues: A-B 10/10, human-A and human-B 7/10. Looked up team labels for 4 issues.
+- Decisions: owner wanted to move on after this check.
+- Next: classification type axis; the support-request-shaped report (#338978) is its first boundary case.
+
+## 2026-11-27 (10-item recheck quiz for guide v3)
+- Done: picked 10 unused external-author issues (3 with loss words, 3 display words, 2 behavior words, 2 random; 150-4000 chars), translated them and built symptom_v3/quiz10.html. Fetched bug pages 2, 4, 6, 7 for candidates.
+- Decisions: 10 items only (owner wants to move on). This is a check for obvious gaps, not a rate for all issues.
+- Next: compare with 2 blind agents, then OS/area or classification criteria.
+
+## 2026-11-27 (symptom options: merge into 화면이상)
+- Done: merged 화면표시이상 and 항목안보임 into 화면이상 in guide v3 (not yet used for labeling, so edited in place).
+- Decisions: owner approved the merge and the name 화면이상; it includes missing items/indicators and missing screen-reader announcements, and excludes wrong behavior.
+- Next: recheck on new issues, or OS/area and classification criteria.
+
+## 2026-11-27 (human vs agent labels on 35 issues)
+- Done: saved the owner's labels, ran 2 blind Haiku raters on the English originals (about 200k subagent tokens). A-B .914 (kappa .900); human-A .743 (.702); human-B .714 (.670).
+- Decisions: later the owner set 3 rules (guide v3) and proposed merging the two UI options (pending). Splits point to guide gaps: accessibility indicators, changes to user data without words like "lost", 다르게동작 boundaries, helper-process crash.
+- Next: guide v3 from the owner's answers.
+
+## 2026-11-27 (labeling sheet -> Korean quiz)
+- Done: owner found the English list too uncomfortable. Translated the 35 issues (long ones condensed, marked) into human_items_ko.json and rebuilt the page as a one-question quiz with all 11 options. Fixed a bug where "<" in issue bodies was not escaped inside the data script.
+- Decisions: keep all 11 options (no per-item narrowing). Agent labels for these 35 are still not generated.
+- Next: compare owner labels with agent labels given the English originals; note that the two see different language versions.
+
+## 2026-11-27 (criteria narrative doc, human labeling sheet)
+- Done: created the narrative doc https://claude.ai/artifact/4hK7xok7t3JAZ84LSYAeVj (extraction written; classification and score pending). Built a local blind labeling sheet with 35 unused external-author issues, full bodies (the unlabeled-recent group had no unused external issues, so 35 not 40).
+- Decisions: owner approved guide v2 (merge into 성능저하; unknown loss -> 데이터손실). Recall/precision is so far reflected only in that guide rule.
+- Next: compare owner labels with guide-v2 agent labels, fix the guide; then OS options and area, classification, score. Append each decision to the narrative doc.
+
+## 2026-11-26 (symptom option design, round 1)
+- Done: fetched 450 issues via GitHub API with curl (Python SSL verify fails on this PC). 6 Haiku agents described symptoms freely (300 issues, quotes verified by code); wrote guide v1; 6 Haiku agents labeled 150 new issues in pairs: agreement .920, kappa .908. About 1.5M subagent tokens. Saved under results/vscode/design/.
+- Decisions: none approved yet; guide v2 proposal is in docs/LABEL_REDESIGN.md. Issues used for design are excluded from any future test set.
+- Next: owner decision, human blind labeling check.
+
+## 2026-11-26 (reading VS Code issues to redefine labels)
+- Done: with a visible Edge window driven by playwright-core from the scratchpad (the MCP tools were not loaded in the session), read 3 triage wiki pages, issue templates, SECURITY.md, 12 issue lists and 70 issue bodies; counted gold statistics. Wrote docs/LABEL_REDESIGN.md with read ranges.
+- Decisions: owner fixed the new UX (see STATE) and wants labels, score criteria and extraction options redone before improving the LLM.
+- Next: owner review of the draft.
+
+## 2026-11-26 (run the pulled service on the home PC)
+- Done: installed dependencies, created `.env` (no Slack webhook), new pgvector container, migrations, 4 dev accounts, API 8001 and Vite 5173. One test inquiry ("[동작 확인] ...") finished all 4 stages in 27 s (link_answer 14 s). Role check: results API 403 for user/team, 200 for fde/admin.
+- Noted: the service still uses `chain-v1+score-D` (service/inquiry_service.py), not the best evaluated v4.
+- Next: owner tries the UI; see STATE.
+
 ## 2026-11-26 (harness update: dataset roles and this session's rules)
 - Done: owner asked to organize everything so far into the harness. Recorded the dataset roles (GUIDE, SPEC, CLAUDE.md, memory), noise and gold traps, ladder workflow (run-eval skill, eval-analyst), PRACTICE_GUIDE rewrite (.py prompts, v0-v6), label-auditor now keeps corrections and results out of its blind phase, README, NOTES 6, LEARNING_LOG 11-12.
 - Decisions: no training set (no fine-tuning). The 200 golden items are treated as validation. A test set is recommended but not decided by the owner.

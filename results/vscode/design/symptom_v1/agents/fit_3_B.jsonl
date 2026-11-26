@@ -1,0 +1,50 @@
+{"id": 350250, "symptom": "다르게동작", "also_considered": "작업실패", "why_hard": "Allow 범위가 기대와 달라 실행은 되지만 처리 방식이 다르다. 대기열을 허용하지 않는 점은 작업실패로도 볼 수 있다."}
+{"id": 348916, "symptom": "판단불가", "also_considered": "", "why_hard": "템플릿만 있고 증상 설명이 없다."}
+{"id": 337100, "symptom": "화면표시이상", "also_considered": "", "why_hard": ""}
+{"id": 342278, "symptom": "비정상종료", "also_considered": "자원과다", "why_hard": "메모리 과다 사용이 원인이지만 반복적으로 OOM으로 꺼지므로 규칙 2를 적용했다."}
+{"id": 348743, "symptom": "항목안보임", "also_considered": "작업실패", "why_hard": ""}
+{"id": 323746, "symptom": "느림", "also_considered": "", "why_hard": ""}
+{"id": 346378, "symptom": "없음", "also_considered": "판단불가", "why_hard": "제목 외 본문에 설명이 없어 결함인지 기능 요청인지 알 수 없다."}
+{"id": 347075, "symptom": "데이터손실", "also_considered": "다르게동작", "why_hard": "텍스트 덮어쓰기(규칙 1)와 잘못된 선택 위치(다르게동작)가 함께 있다."}
+{"id": 341158, "symptom": "항목안보임", "also_considered": "데이터손실", "why_hard": "데이터는 지워지지 않았고 경로가 바뀌어 목록이 비었다. 규칙 1에 따라 항목안보임으로 골랐다."}
+{"id": 338190, "symptom": "판단불가", "also_considered": "없음", "why_hard": "불만 표현뿐이고 재현 가능한 결함이 없다."}
+{"id": 344744, "symptom": "기타", "also_considered": "", "why_hard": "콘솔에만 남는 예외이고 화면에는 영향이 없어 맞는 보기가 애매하다."}
+{"id": 310986, "symptom": "자원과다", "also_considered": "기타", "why_hard": "메모리가 계속 늘어나는 누수이지만 사용자에게 보이는 증상은 적혀 있지 않다."}
+{"id": 344975, "symptom": "다르게동작", "also_considered": "항목안보임", "why_hard": "탭 API가 URI를 주지 않아 결과가 달라졌다. 탭 목록에서 정보가 빠진 것으로도 볼 수 있다."}
+{"id": 305974, "symptom": "기타", "also_considered": "자원과다", "why_hard": "누수를 지적하지만 사용자에게 보이는 증상이나 메모리 증가 관찰이 없다."}
+{"id": 341423, "symptom": "화면표시이상", "also_considered": "작업실패", "why_hard": ""}
+{"id": 341495, "symptom": "작업실패", "also_considered": "항목안보임", "why_hard": "메뉴 목록이 비는 원인이 명령 번호 변경이라 항목 문제와 실패가 겹친다."}
+{"id": 348402, "symptom": "작업실패", "also_considered": "", "why_hard": ""}
+{"id": 350155, "symptom": "작업실패", "also_considered": "다르게동작", "why_hard": "오래된 소켓을 쓰는 것은 다르게동작이지만 결과는 git 인증 실패다."}
+{"id": 303387, "symptom": "비정상종료", "also_considered": "자원과다", "why_hard": "메모리 폭증이 원인이지만 OOM으로 프로세스가 꺼져 규칙 2를 적용했다."}
+{"id": 331169, "symptom": "멈춤", "also_considered": "", "why_hard": ""}
+{"id": 329855, "symptom": "다르게동작", "also_considered": "기타", "why_hard": "Copilot 완성 결과의 품질 문제라 UI 보기 중 맞는 값이 애매하다."}
+{"id": 344573, "symptom": "항목안보임", "also_considered": "작업실패", "why_hard": "작업은 계속 돌지만 터미널 목록에서 태스크가 사라졌고 연결과 중지도 실패한다."}
+{"id": 347297, "symptom": "작업실패", "also_considered": "", "why_hard": ""}
+{"id": 329523, "symptom": "항목안보임", "also_considered": "화면표시이상", "why_hard": "본문이 그림뿐이고 어떤 값에서 사라지는지 불명확하다."}
+{"id": 300339, "symptom": "비정상종료", "also_considered": "자원과다", "why_hard": "렌더러가 OOM으로 죽는 것이 주된 증상이라 규칙 2를 적용했다."}
+{"id": 348777, "symptom": "작업실패", "also_considered": "판단불가", "why_hard": "어떤 실패인지 구체적 내용이 없다."}
+{"id": 309246, "symptom": "자원과다", "also_considered": "기타", "why_hard": "메모리 과다 사용이 원인이고 꺼지거나 멈췄다는 말은 없다."}
+{"id": 344680, "symptom": "화면표시이상", "also_considered": "다르게동작", "why_hard": "본문에 구체적 증상이 없고 제목의 '엉망'만 있다."}
+{"id": 349780, "symptom": "작업실패", "also_considered": "", "why_hard": ""}
+{"id": 348677, "symptom": "데이터손실", "also_considered": "항목안보임", "why_hard": "세션이 실제로 사라졌는지 화면에만 안 보이는지 본문으로 알 수 없다."}
+{"id": 340792, "symptom": "작업실패", "also_considered": "", "why_hard": "한 글에 MCP 설정 오류, 채팅 준비 전 경합, 복구 방법 질문이 섞여 있다."}
+{"id": 349815, "symptom": "작업실패", "also_considered": "", "why_hard": ""}
+{"id": 346984, "symptom": "작업실패", "also_considered": "다르게동작", "why_hard": "오류 없이 제출된 것처럼 처리된 점은 다르게동작에도 해당한다."}
+{"id": 350201, "symptom": "기타", "also_considered": "자원과다", "why_hard": "사용자에게 보이는 영향 없이 git 프로세스 중복만 지적한다(기타의 예)."}
+{"id": 341396, "symptom": "화면표시이상", "also_considered": "작업실패", "why_hard": "리소스 401 거부로 웹뷰가 빈 화면이 된다. 원인은 작업실패 쪽이다."}
+{"id": 341266, "symptom": "화면표시이상", "also_considered": "", "why_hard": ""}
+{"id": 340271, "symptom": "항목안보임", "also_considered": "판단불가", "why_hard": "제목 'Feature Unreleased'와 본문 'Missing Tab'이 맞지 않는다."}
+{"id": 347594, "symptom": "작업실패", "also_considered": "멈춤", "why_hard": "SSH 연결이 '설정 중'에서 끝나지 않지만 주된 증상은 연결 실패다."}
+{"id": 307897, "symptom": "비정상종료", "also_considered": "자원과다", "why_hard": "CPU 97%가 있으나 exit 134로 종료되어 규칙 2를 적용했다."}
+{"id": 329495, "symptom": "화면표시이상", "also_considered": "작업실패", "why_hard": "팝업이 유지되지 않는 것은 깜박임이지만 열기 기능이 안 되는 것으로도 볼 수 있다."}
+{"id": 350196, "symptom": "다르게동작", "also_considered": "작업실패", "why_hard": "지침이 에이전트에 적용되지 않는 것이 다르게동작인지 기능 실패인지 애매하다."}
+{"id": 329344, "symptom": "화면표시이상", "also_considered": "", "why_hard": ""}
+{"id": 343077, "symptom": "느림", "also_considered": "멈춤", "why_hard": "수십 초에서 분 단위로 걸리지만 끝나므로 느림으로 보았고, 멈춘 것처럼 보이기도 한다."}
+{"id": 344598, "symptom": "다르게동작", "also_considered": "작업실패", "why_hard": "키 입력이 지정 명령 대신 필터 입력으로 간다. 명령이 실행되지 않는 점은 작업실패로도 본다."}
+{"id": 349057, "symptom": "항목안보임", "also_considered": "다르게동작", "why_hard": ""}
+{"id": 298179, "symptom": "작업실패", "also_considered": "비정상종료", "why_hard": "앱이 닫히지만 업데이트가 안 되는 것이 주된 실패다."}
+{"id": 302773, "symptom": "비정상종료", "also_considered": "판단불가", "why_hard": "시작 시 충돌이라는 것 외에 세부 내용이 없다."}
+{"id": 341389, "symptom": "작업실패", "also_considered": "항목안보임", "why_hard": "모델 목록이 비는 것도 항목안보임일 수 있으나 가져오기 실패가 원인이다."}
+{"id": 344869, "symptom": "항목안보임", "also_considered": "", "why_hard": ""}
+{"id": 349353, "symptom": "느림", "also_considered": "자원과다", "why_hard": "CPU 100%와 지연이 함께 있으나 사용자가 말한 것은 끊김과 지연이라 규칙 4로 느림을 골랐다."}

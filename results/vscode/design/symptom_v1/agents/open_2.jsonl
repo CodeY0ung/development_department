@@ -1,0 +1,50 @@
+{"id": 347903, "kind": "defect", "symptom": "삭제한 세션의 숨은 터미널이 닫히지 않고 쌓임", "quote": "Agents window: each new session leaks a hidden terminal (pty + xterm) that deleting the session doesn't close", "second_symptom": ""}
+{"id": 330183, "kind": "defect", "symptom": "Copilot과 다른 확장 기능이 작동하지 않음", "quote": "my copilot and many other extentions dont work", "second_symptom": ""}
+{"id": 349982, "kind": "defect", "symptom": "사용자 입력이 없는데 클릭이 입력 감지로 중단됨", "quote": "Windows Computer Use reports user input while idle and blocks clicks after fresh observation and restart", "second_symptom": ""}
+{"id": 347305, "kind": "defect", "symptom": "열린 마크다운 편집기 때문에 자동 재시작이 막힘", "quote": "does not happen while a file is open in the built-in Markdown editor", "second_symptom": ""}
+{"id": 339653, "kind": "defect", "symptom": "npm install 실행 시 npm 오류가 계속 발생함", "quote": "I keep getting a npm error when doing npm install command", "second_symptom": ""}
+{"id": 329745, "kind": "defect", "symptom": "WSL 원격 연결이 안 되어 폴더가 열리지 않음", "quote": "The WSL remote conection it is not working, it does not open my WSL folder.", "second_symptom": ""}
+{"id": 344657, "kind": "defect", "symptom": "병렬 서브에이전트가 다른 에이전트의 터미널 출력을 받음", "quote": "A subagent can get another subagent's output back as its own result.", "second_symptom": "명령 출력이 비거나 이전 ^C 상태가 남음"}
+{"id": 341527, "kind": "defect", "symptom": "이미지 미리보기 복사 결과가 몇 초 늦게 반영됨", "quote": "Image preview Copy is intermittently delayed by 1–7 seconds", "second_symptom": "이전 버전에서 포커스 오류로 복사가 실패함"}
+{"id": 344604, "kind": "defect", "symptom": "자동화 선택 목록에서 워크스페이스 에이전트가 빠짐", "quote": "The discovered workspace agent is missing from the automation picker.", "second_symptom": "사용자 지정 에이전트 설정 화면이 모달 뒤에 열림"}
+{"id": 330549, "kind": "defect", "symptom": "Ubuntu Noble에서 .deb 설치가 의존성 때문에 실패함", "quote": "VS Code v1.133 .deb Won't Install on Ubuntu Noble / Mint Zena", "second_symptom": ""}
+{"id": 323344, "kind": "defect", "symptom": "메인 프로세스 메모리가 시간이 지나며 계속 늘어남", "quote": "The main process (code) continuously consumes more memory over time.", "second_symptom": ""}
+{"id": 338802, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 345141, "kind": "defect", "symptom": "다른 부모의 자식 항목 선택이 잘못 바뀜", "quote": "changing the children of a parent whose children are included in the selection corrupts the selection of children belonging to other parents.", "second_symptom": "Esc나 다른 곳 클릭으로 선택이 해제되지 않음"}
+{"id": 341412, "kind": "defect", "symptom": "CI에서 설정 편집기 클릭 테스트가 시간 초과로 실패함", "quote": "Smoke test failure: Preferences › turns off editor line numbers (robustClick timeout after #341337)", "second_symptom": ""}
+{"id": 350394, "kind": "defect", "symptom": "Dev Container 새 세션 링크를 열 수 없음", "quote": "The editor could not be opened because the file was not found.", "second_symptom": ""}
+{"id": 329785, "kind": "question", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 344819, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 309466, "kind": "defect", "symptom": "채팅 세션이 많으면 VS Code 화면이 여러 초 멈춤", "quote": "VS Code freezes (entire UI becomes unresponsive for several seconds) repeatedly after recent Copilot Chat updates.", "second_symptom": "시작 시 같은 경고 로그가 짧은 시간에 반복됨"}
+{"id": 350389, "kind": "defect", "symptom": "매번 뜨는 로그인 안내 배너를 끌 수 없음", "quote": "Every time I open VS code, I get this annoying nag banner.", "second_symptom": ""}
+{"id": 350058, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 329826, "kind": "defect", "symptom": "자동완성 제안이 과해 원하는 입력이 어려움", "quote": "The autofill is overbearing.", "second_symptom": ""}
+{"id": 341252, "kind": "defect", "symptom": "BYOK 모델에서 write_agent 도구 호출이 항상 실패함", "quote": "the tool call is always rejected", "second_symptom": ""}
+{"id": 344750, "kind": "defect", "symptom": "정확한 포트 규칙이 HTTPS 설정을 지워 HTTP로 표시됨", "quote": "HTTP is selected; the resolved protocol is `undefined`.", "second_symptom": ""}
+{"id": 323387, "kind": "defect", "symptom": "세션 캐시가 커지면 렌더러 프로세스가 충돌함", "quote": "Renderer process crashes (`reason: crashed, code: 5`)", "second_symptom": "캐시 비활성화 설정을 켜도 외부 세션 스캔이 계속됨"}
+{"id": 331123, "kind": "defect", "symptom": "copilot-chat 확장으로 CPU 사용량이 높음", "quote": "Extension causes high cpu load", "second_symptom": ""}
+{"id": 337513, "kind": "defect", "symptom": "세션 목록에서 텍스트가 겹치고 사라짐", "quote": "Text overlapping/disappearing in sessions list", "second_symptom": ""}
+{"id": 344635, "kind": "defect", "symptom": "큰 마크다운 파일에서 타이핑한 글자가 몇 초 늦게 나타남", "quote": "each keystroke keeps the editor webview busy for ~600–800 ms, so typed text appears seconds later.", "second_symptom": "빠르게 누른 키 입력의 순서가 뒤바뀜"}
+{"id": 339293, "kind": "defect", "symptom": "브라우저나 SSH가 끊기면 노트북의 실행 상태를 잃음", "quote": "the remote is always unable to fetch the running process and its current state", "second_symptom": "새 명령이 기존 커널 프로세스와 연결되지 않음"}
+{"id": 350436, "kind": "defect", "symptom": "추론(reasoning) 내용이 스트리밍되지 않음", "quote": "Reasoning is not streaming anymore", "second_symptom": ""}
+{"id": 321342, "kind": "defect", "symptom": "Copilot Chat 시작 중 확장 호스트가 네이티브 크래시함", "quote": "Ext host native crash (STATUS_HEAP_CORRUPTION) on Windows during Copilot Chat startup", "second_symptom": ""}
+{"id": 350455, "kind": "defect", "symptom": "서브에이전트의 사용자 응답 요청이 화면에 나타나지 않음", "quote": "It appears that when sub-agents require a response from the user, that response is not being displayed to the user.", "second_symptom": ""}
+{"id": 331051, "kind": "defect", "symptom": "로그인이 끊겨 다시 로그인할 수 없음", "quote": "sometimes it disconnect and i cant sign in for no reason", "second_symptom": "일부 확장 기능이 동시에 작동하지 않음"}
+{"id": 305971, "kind": "defect", "symptom": "모델 참조를 해제하지 않아 메모리 누수가 발생함", "quote": "acquires a model reference via `createModelReference` but never disposes it.", "second_symptom": ""}
+{"id": 350379, "kind": "defect", "symptom": "WSL에서 폴더 추가 대화상자의 하위 폴더로 들어갈 수 없음", "quote": "I cannot descend into directories.", "second_symptom": ""}
+{"id": 350383, "kind": "defect", "symptom": "1.148.0 터널 CLI가 시작 시 스택 오버플로로 충돌함", "quote": "code-tunnel.exe 1.148.0 crashes with stack overflow (0xc00000fd)", "second_symptom": ""}
+{"id": 345192, "kind": "defect", "symptom": "자동화 화면 안내 문구의 띄어쓰기가 빠짐", "quote": "Deleted automationRun history is retained.", "second_symptom": ""}
+{"id": 339779, "kind": "defect", "symptom": "작업 중 단계에서 응답이 멈춰 있음", "quote": "stuck at working stage", "second_symptom": ""}
+{"id": 344648, "kind": "defect", "symptom": "승인 카드에 명령과 이유 대신 원시 JSON이 보임", "quote": "Copilot harness: hook confirmation shows raw JSON instead of command and reason", "second_symptom": ""}
+{"id": 349121, "kind": "defect", "symptom": "비ASCII 텍스트에서 단어 중간이 잘려 보임", "quote": "break words incorrectly for non-ASCII text", "second_symptom": ""}
+{"id": 336971, "kind": "defect", "symptom": "Codespace 접속이 Timed Out으로 계속 실패함", "quote": "Upgraded and still get Timed Out.", "second_symptom": ""}
+{"id": 350040, "kind": "defect", "symptom": "편집기 채팅과 채팅 영역의 입력창 모양이 다름", "quote": "The chat boxes have a different layout and even different theming:", "second_symptom": ""}
+{"id": 347024, "kind": "defect", "symptom": "선택 항목이 없을 때 전체 스테이징이 무관한 파일을 올림", "quote": "can stage files outside the requested category when the eligible selection is empty.", "second_symptom": ""}
+{"id": 318542, "kind": "defect", "symptom": "Fedora 데스크톱 테스트 중 스크린샷 대상이 충돌함", "quote": "Failed to capture screenshot: page.screenshot: Target crashed", "second_symptom": ""}
+{"id": 345435, "kind": "defect", "symptom": "선택한 GPT-6 Luna 대신 Claude Opus로 응답·과금됨", "quote": "my responses are being executed and billed as Claude Opus 5.5.", "second_symptom": ""}
+{"id": 349077, "kind": "defect", "symptom": "사용자 지정 에이전트 대신 기본 에이전트로 바뀜", "quote": "the chat input sometimes falls back to the default agent.", "second_symptom": ""}
+{"id": 303444, "kind": "defect", "symptom": "다중 파일 diff를 열면 작업 공간이 수 초 멈춤", "quote": "the whole workbench froze for second", "second_symptom": "콘솔에 메모리 누수 경고가 대량으로 찍힘"}
+{"id": 336981, "kind": "defect", "symptom": "작업 공간 복원이 변경 파일을 되돌리지 않고 대화만 지움", "quote": "doesn't revert changed files it only removes last turn from conversation history", "second_symptom": "다시 실행이 되돌린 변경을 복원하지 않음"}
+{"id": 330237, "kind": "defect", "symptom": "HTML 실행 시 브라우저가 무작위로 열리지 않음", "quote": "my visual studio code not run because of code not open browser randomly", "second_symptom": ""}
+{"id": 324612, "kind": "defect", "symptom": "두 번째 창을 열면 메인 프로세스가 충돌함", "quote": "one or both windows crash with an uncaught main-process exception.", "second_symptom": ""}
+{"id": 330906, "kind": "defect", "symptom": "Java 확장 팩의 서명 검증이 실패함", "quote": "Extension Signature Verification Failed: Extension Pack for Java", "second_symptom": ""}

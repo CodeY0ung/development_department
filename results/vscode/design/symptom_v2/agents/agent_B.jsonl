@@ -1,0 +1,35 @@
+{"id": 307222, "symptom": "성능저하", "also_considered": "", "why": "CPU 사용량과 load average가 늘어 전반적으로 느려졌다고 보고한다(꺼지거나 얼었다는 말은 없음)."}
+{"id": 346976, "symptom": "다르게동작", "also_considered": "화면표시이상", "why": "연속 갱신 시 순서가 어긋나 최종 텍스트가 third가 아닌 second로 남는다(틀린 결과를 보여줌)."}
+{"id": 306257, "symptom": "비정상종료", "also_considered": "작업실패", "why": "확장 호스트가 메모리 부족(OOM)으로 종료되고 반복 알림이 뜬다(꺼짐 규칙 2)."}
+{"id": 340439, "symptom": "화면표시이상", "also_considered": "", "why": "모델 선택 목록의 아이콘이 화면 밖으로 넘쳐 보인다(위치·겹침 오류)."}
+{"id": 348785, "symptom": "화면표시이상", "also_considered": "", "why": "Changes 빈 상태 패널이 두 개 중복으로 보이며 하나만 보여야 한다고 기록됨."}
+{"id": 320220, "symptom": "멈춤", "also_considered": "", "why": "터미널에 붙여넣으면 입력이 얼어붙는다고 보고한다."}
+{"id": 349154, "symptom": "성능저하", "also_considered": "항목안보임", "why": "호스트 응답이 수 초 걸려 `/` 제안 목록이 늦게 떠서 대부분 안 보인다(응답 지연이 원인)."}
+{"id": 329587, "symptom": "없음", "also_considered": "", "why": "이슈 필드 추가를 요청하는 기능 요청이며 결함 보고가 아니다."}
+{"id": 323715, "symptom": "비정상종료", "also_considered": "", "why": "AI 기능을 켜면 로컬 확장 호스트가 반복해서 충돌 코드로 종료된다."}
+{"id": 344718, "symptom": "성능저하", "also_considered": "", "why": "Agents 창이 열려 있으면 유휴 상태에서도 CPU와 GPU 부하가 계속 높다."}
+{"id": 349147, "symptom": "다르게동작", "also_considered": "화면표시이상", "why": "GitHub Copilot 링크를 누르면 연결기 제조사 사이트(amplitude.com)로 이동한다."}
+{"id": 341255, "symptom": "화면표시이상", "also_considered": "", "why": "Restart Extensions 버튼에 키보드 포커스가 올 때 표시가 보이지 않는다."}
+{"id": 347073, "symptom": "데이터손실", "also_considered": "다르게동작", "why": "프로필 전환 후 Save and Retry가 원래 파일이 아닌 다른 프로필에 쓰고 그 프로필의 초안까지 저장한다."}
+{"id": 305240, "symptom": "성능저하", "also_considered": "멈춤", "why": "창 닫기가 확장 호스트 종료를 기다려 평소보다 오래 걸리고 경고가 뜬다(결국 닫힘)."}
+{"id": 329406, "symptom": "작업실패", "also_considered": "항목안보임", "why": "모델 목록 가져오기가 실패해 언어 모델이 0개로 로드되고 채팅이 동작하지 않는다."}
+{"id": 340116, "symptom": "작업실패", "also_considered": "", "why": "통합 브라우저에서 Connect를 눌러도 대상 탭이 열리지 않고 시간 초과된다."}
+{"id": 347067, "symptom": "작업실패", "also_considered": "다르게동작", "why": "supportedLanguages를 undefined로 초기화하면 셀이 실행되지 않고 출력도 없다."}
+{"id": 347026, "symptom": "다르게동작", "also_considered": "화면표시이상", "why": "다시 연 문서의 심볼 요청에 이전 선언(original)이 반환된다(틀린 결과)."}
+{"id": 346971, "symptom": "다르게동작", "also_considered": "화면표시이상", "why": "Timeline 페이지 경계의 커밋 diff가 빈 문서와 비교되어 변경 없는 줄이 추가로 보인다."}
+{"id": 329956, "symptom": "작업실패", "also_considered": "다르게동작", "why": "파일이 없는데도 저장 확인 창이 떠서 창을 닫을 수 없다고 보고한다."}
+{"id": 321901, "symptom": "멈춤", "also_considered": "성능저하", "why": "확장 호스트가 응답 없음 상태로 10~20초에서 수 분 동안 풀리지 않고, 그동안 검색과 Git이 쓸 수 없다."}
+{"id": 346751, "symptom": "작업실패", "also_considered": "판단불가", "why": "코드를 실행하면 'bash: command not found' 오류가 나서 실행이 완료되지 않는다."}
+{"id": 341260, "symptom": "화면표시이상", "also_considered": "", "why": "Tab 이동 시 정적 목록 컨테이너와 오른쪽 영역에 포커스 표시가 보이지 않는다."}
+{"id": 329761, "symptom": "작업실패", "also_considered": "화면표시이상", "why": "이미지가 로드되지 않고 'error occured'가 계속 나온다고 보고한다."}
+{"id": 339136, "symptom": "멈춤", "also_considered": "판단불가", "why": "제목과 본문이 'freeze'이며 응답이 멈춘다는 보고다(세부 내용은 적음)."}
+{"id": 337881, "symptom": "다르게동작", "also_considered": "작업실패", "why": "Figma 행의 Sign In이 Figma가 아닌 slack-github 서버의 시작 요청을 보낸다."}
+{"id": 347529, "symptom": "데이터손실", "also_considered": "항목안보임", "why": "업데이트 재시작 후 유지되던 하위 작업자가 사라져 이어서 쓸 수 없고 맥락을 다시 만들어야 한다."}
+{"id": 347324, "symptom": "다르게동작", "also_considered": "화면표시이상", "why": "사용자가 접은 Workspace 섹션이 잠시 후 다시 펼쳐진다(UI 상태가 사용자 조작과 다르게 동작)."}
+{"id": 339657, "symptom": "성능저하", "also_considered": "", "why": "Agents 렌더러가 AHP 로그 기록 때문에 CPU를 약 274% 쓴다고 보고한다."}
+{"id": 347299, "symptom": "데이터손실", "also_considered": "항목안보임", "why": "중첩 대화 여러 개가 사이드바에서 사라졌고 사용자 대화 기록이 남아 있는지 확인되지 않았다(규칙 1)."}
+{"id": 341262, "symptom": "화면표시이상", "also_considered": "", "why": "접을 수 있는 섹션의 확장 개수가 화면에는 보이지만 스크린 리더에는 안 읽힌다(표시와 문구 불일치)."}
+{"id": 347079, "symptom": "데이터손실", "also_considered": "다르게동작", "why": "변경할 것이 없어야 할 migrateChanges가 관계없는 stash를 적용하고 스택에서 제거한다."}
+{"id": 300060, "symptom": "작업실패", "also_considered": "기타", "why": "code --prof-startup의 프로파일링 시작이 실패해 15초 시간 초과가 난다(시작 자체는 정상)."}
+{"id": 347255, "symptom": "화면표시이상", "also_considered": "다르게동작", "why": "LM Studio 추론 스트림이 1초 단위나 아주 작은 토큰 덩어리로 쪼개져 표시된다."}
+{"id": 346896, "symptom": "비정상종료", "also_considered": "작업실패", "why": "vsce-sign 프로세스가 치명적 오류로 종료되어 확장 서명 검증이 실패한다(꺼짐 규칙 2)."}

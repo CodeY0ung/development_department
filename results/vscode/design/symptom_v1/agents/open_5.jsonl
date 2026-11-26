@@ -1,0 +1,50 @@
+{"id": 350027, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 305740, "kind": "defect", "symptom": "하위 프로세스 대기 중 호스트 UI가 응답하지 않음", "quote": "When an external subprocess stalls, the host can become unresponsive if the subprocess is waited on synchronously", "second_symptom": ""}
+{"id": 348747, "kind": "defect", "symptom": "연결이 끊긴 뒤 재연결이 시도되지 않고 요청이 대기 상태로 남음", "quote": "If the IPC connection closes while `connect()` is still waiting, the transport emits `onClose` but leaves the connection promise pending.", "second_symptom": ""}
+{"id": 346872, "kind": "defect", "symptom": "일치 수가 많으면 바꾸기 결과에 숫자가 들어감", "quote": "the first line is empty, followed by `2`, `4`, `6`, etc.", "second_symptom": "리터럴 $$가 $로 줄어듦"}
+{"id": 338038, "kind": "defect", "symptom": "세션 목록이 혼자 아래로 계속 스크롤됨", "quote": "Session list keeps scrolling down automatically", "second_symptom": ""}
+{"id": 344748, "kind": "defect", "symptom": "도구 호출이 여러 번 쌓이면 요청이 400 오류로 실패함", "quote": "a multi-turn tool-call conversation eventually fails with a 400 claiming the reasoning text must be passed back", "second_symptom": ""}
+{"id": 345423, "kind": "defect", "symptom": "확장 탭이 계속 로딩 상태이고 설치된 확장이 안 보임", "quote": "Extensions keep showing loading state", "second_symptom": ""}
+{"id": 338320, "kind": "defect", "symptom": "세션이 진행 중이 아닌데 메인 채팅이 진행 중으로 표시됨", "quote": "Main chat shows as in progress even though none of the sessions is", "second_symptom": ""}
+{"id": 350362, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 340044, "kind": "defect", "symptom": "채팅 창을 열면 메모리가 치솟아 응답 없음과 종료가 생김", "quote": "observe vscode freeze and eventually crash by oom", "second_symptom": ""}
+{"id": 349097, "kind": "defect", "symptom": "단일 탭 모드의 Add Tab 버튼이 눌러도 반응 없음", "quote": "Click the button, nothing happens, and the button stays highlighted permanently", "second_symptom": "버튼이 계속 강조 표시된 채로 남음"}
+{"id": 350363, "kind": "defect", "symptom": "허용된 주소로의 샌드박스 SSH 연결이 차단됨", "quote": "SSH to port 21098 fails with “Operation not permitted.”", "second_symptom": ""}
+{"id": 337142, "kind": "defect", "symptom": "설정이 다른 기기와 동기화되지 않음", "quote": "not getting synced in vs code", "second_symptom": ""}
+{"id": 349931, "kind": "defect", "symptom": "종료된 WSL 환경이 '사용 가능'으로 표시됨", "quote": "the status of that environment is `Available`, yet when you hover over connect it clearly shows it's not running.", "second_symptom": ""}
+{"id": 340921, "kind": "defect", "symptom": "Ask 모드인데 파일이 자동으로 편집됨", "quote": "however it is automatically editing files which is not what ask should be doing.", "second_symptom": ""}
+{"id": 342003, "kind": "defect", "symptom": "병합된 PR이 여전히 열린 아이콘으로 표시됨", "quote": "PRs that are already merged or closed on GitHub still show the green \"open\" PR icon.", "second_symptom": ""}
+{"id": 349378, "kind": "defect", "symptom": "프로젝트 창을 닫을 때 몇 초간 멈춤", "quote": "VSCode slow to close project window", "second_symptom": ""}
+{"id": 341010, "kind": "defect", "symptom": "활성화한 플러그인의 스킬은 안 보이고 비활성 플러그인 스킬만 보임", "quote": "I can list skills from the disabled ones but not from the enabled ones.", "second_symptom": ""}
+{"id": 341730, "kind": "defect", "symptom": "레지스트리 이름의 MCP 서버가 허용 목록에서 차단됨", "quote": "a `serverName` allowlist entry can never match a registry-sourced server whose name contains `/` or `.`", "second_symptom": ""}
+{"id": 304546, "kind": "defect", "symptom": "Copilot 확장이 CPU를 점유해 다른 확장이 멈춤", "quote": "it will hang when trying to do node-fetches due to copilot hogging all resources", "second_symptom": ""}
+{"id": 348467, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 330587, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 301386, "kind": "defect", "symptom": "오래 편집하면 자동완성 제안이 수 초 늦게 나옴", "quote": "the suggestions start taking several seconds to appear", "second_symptom": ""}
+{"id": 346968, "kind": "defect", "symptom": "폴더 선택 창에서 하위 폴더로 들어갈 수 없음", "quote": "I cannot navigate into them to choose a subdirectory.", "second_symptom": ""}
+{"id": 336972, "kind": "defect", "symptom": "업그레이드 후 사설 레지스트리 MCP 서버가 보이지 않음", "quote": "Matlab MCP Server from Private Registry is not visible.", "second_symptom": ""}
+{"id": 339483, "kind": "defect", "symptom": "작업 내용이 모두 사라졌다고 보고함", "quote": "all my work is gone", "second_symptom": ""}
+{"id": 345493, "kind": "defect", "symptom": "GB18030 문자가 CLI 입력창에서 겹치거나 깨져 보임", "quote": "These characters \"∨∑∏∪b\" are overlapping.", "second_symptom": "특정 문자 ═║가 공백으로 보임"}
+{"id": 329815, "kind": "defect", "symptom": "Chats 에이전트 세션 모델 선택기에 커스텀 모델이 없음", "quote": "but is absent from the model picker in a Chats Agent session.", "second_symptom": ""}
+{"id": 329560, "kind": "defect", "symptom": "1.132에서 이미지가 모델 요청에 포함되지 않음", "quote": "multi modal response: can not found image attachment", "second_symptom": ""}
+{"id": 330987, "kind": "defect", "symptom": "패치 도구가 샌드박스 쓰기 허용 경로 밖에 파일을 만듦", "quote": "The patch tool created the file outside the permitted paths", "second_symptom": ""}
+{"id": 345534, "kind": "defect", "symptom": "열리지 않는 세션이 인박스에 표시되고 열면 오류", "quote": "Open Session also just shows an error", "second_symptom": ""}
+{"id": 350206, "kind": "feature", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 350449, "kind": "defect", "symptom": "# 선택기에 폴더가 나오지 않고 입력해도 첨부되지 않음", "quote": "Only files are listed, and \"#<folder path>\" does not attach the folder.", "second_symptom": ""}
+{"id": 341038, "kind": "defect", "symptom": "미리보기 버튼 위치가 클릭하면 바뀜", "quote": "But, when you click on it, it move to the 2nd place from right.", "second_symptom": ""}
+{"id": 347006, "kind": "unclear", "symptom": "", "quote": "", "second_symptom": ""}
+{"id": 350033, "kind": "defect", "symptom": "제목을 클릭해 편집하면 글자 위치가 밀림", "quote": "Currently it shifts, so it's annoying that I have to go back and find the text I clicked on to edit.", "second_symptom": ""}
+{"id": 350178, "kind": "defect", "symptom": "검토 파일이 없어도 매번 불필요한 git 실행이 일어남", "quote": "the agent host runs git to find out which files you marked as reviewed.", "second_symptom": ""}
+{"id": 318204, "kind": "defect", "symptom": "주석 편집을 반복하면 메모리 사용량이 계속 늘어남", "quote": "Each edit operation adds new listeners on top of the old ones, creating exponential growth in memory consumption.", "second_symptom": ""}
+{"id": 347376, "kind": "defect", "symptom": "사용자 파일이 사라져 보이지 않음", "quote": "i just dont find my files anymore", "second_symptom": ""}
+{"id": 331249, "kind": "defect", "symptom": "CI 오류 표시 때문에 입력창 이동 막대가 가려짐", "quote": "Move bar not visible due to being pushed up by the CI errors", "second_symptom": ""}
+{"id": 346838, "kind": "defect", "symptom": "프롬프트를 쓸 때마다 모델 사용 불가 오류가 뜸", "quote": "every time i write prompt i got language model unavalilable error", "second_symptom": ""}
+{"id": 302272, "kind": "defect", "symptom": "질의 중 JS 힙 메모리 한도 초과로 작업이 종료됨", "quote": "Worker terminated due to reaching memory limit: JS heap out of memory", "second_symptom": ""}
+{"id": 341937, "kind": "defect", "symptom": "Copilot 드롭다운에서 Local 모드가 사라짐", "quote": "The **Local** option is no longer shown in the Copilot mode dropdown.", "second_symptom": ""}
+{"id": 341474, "kind": "defect", "symptom": "WSL 원격 창에서 모든 웹뷰가 빈 화면으로 나옴", "quote": "every webview is blank in a WSL remote window", "second_symptom": ""}
+{"id": 347137, "kind": "defect", "symptom": "새 채팅이 약 10초씩 지연되어 나타남", "quote": "The new chat takes a long time to appear.", "second_symptom": "탭 닫기와 채팅 삭제가 반응하지 않음"}
+{"id": 341482, "kind": "defect", "symptom": "WSL 원격 창에서 모든 웹뷰가 빈 화면으로 나옴", "quote": "After updating to 1.141.1, every webview rendered in a WSL remote window is blank.", "second_symptom": ""}
+{"id": 341146, "kind": "defect", "symptom": "기본 권한 모드가 적용되지 않고 Allow all로 시작됨", "quote": "the initial mode is still Allow all instead of Assisted permissions.", "second_symptom": ""}
+{"id": 350371, "kind": "defect", "symptom": "일부 루트 span에서 커스텀 에이전트 이름이 불투명 ID로 보임", "quote": "terminate at an ancestor agent span carrying only an opaque `vscode-agent-*` generated name and builtin type", "second_symptom": ""}
+{"id": 339079, "kind": "defect", "symptom": "1.140에서 iframe 웹뷰가 회색 박스로만 뜸", "quote": "failing to load almost every time, instead just rendering a grey block", "second_symptom": ""}
+{"id": 349977, "kind": "defect", "symptom": "compact 탭 높이에서 탭 높이가 서로 맞지 않음", "quote": "the editor tabs don't visually connect with the activity bar and panel tabs", "second_symptom": ""}
