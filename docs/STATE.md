@@ -1,7 +1,7 @@
 # STATE (overwrite at the end of every step; max 30 lines)
 
 ## Now
-- Branch `refactor/vscode`, nothing from this session is committed. Dev servers stay running (owner): API 8001 (DEV_LOGIN=1), Vite 5173. Roles user < team < fde < admin; evaluation pages FDE+. Tests: 25 pass (before the docs-only harness update).
+- Branch `refactor/vscode` pushed to origin: commit 9156722 "VS Code 기반 서비스·평가 체계로 전환" (all prior work incl. harness docs). `.playwright-mcp/` is gitignored. Dev servers stay running (owner): API 8001 (DEV_LOGIN=1), Vite 5173. Roles user < team < fde < admin; evaluation pages FDE+. Tests: 25 pass (before the docs-only harness update).
 - Harness docs updated 2026-11-26 (CLAUDE.md, SPEC, GUIDE, PRACTICE_GUIDE, README, NOTES 6, LEARNING_LOG 11-12, run-eval skill, both agents).
 - The 200-item golden set is now a VALIDATION set (error analysis since v3; gold edited after seeing model answers). No test set exists. No training set is needed. Rules: docs/GUIDE.md.
 - Gold G3 default = g1 + corrections_g2 (40, owner reviewed) + corrections_g3 (11, owner policy). Other labels have no human check.
