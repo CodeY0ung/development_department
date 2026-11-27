@@ -16,11 +16,12 @@
 - 원본 정답 파일(`golden_g1.jsonl`, `labels_g1.jsonl`)은 고치지 않는다. 정답 수정은 새 수정 파일 층으로 쌓고, 정답 버전이 다른 결과는 비교하지 않는다.
 - 지금의 골든셋 200건은 검증셋이다. 이 수치를 처음 보는 데이터의 성능이라고 말하지 않는다(`docs/GUIDE.md` "데이터셋의 구분"). 골든셋 문장은 프롬프트에 복사하지 않는다.
 
-- **새 판정 기준(v2)의 정본**은 `results/vscode/design/`의 `classification_v4/`, `symptom_v5/`(증상 멀티 라벨), `score_v4/` 지침이다(평가셋 초안은 v3로 달았다). 라벨링에 쓴 지침 버전은 고치지 않고 새 버전을 만든다. 점수는 항목에서 코드로 계산한다. 위의 골든셋 200건 규칙은 예전 기준의 기록에 적용한다.
-- 새 기준의 데이터는 `data/vscode/v2/`(`README.md` 먼저 읽기). **프롬프트 개선은 검증셋(`validation_v4.jsonl`)과 경계 글(`boundary_v1.jsonl`, 따로 보고)의 오답만 보고** 한다. 평가셋(`test_*`) 문장은 프롬프트에 쓰지 않고, 프롬프트를 고치는 동안 열어 보지 않는다. 평가셋 초안은 소유자 검수 전에는 정답이 아니다.
+- **새 판정 기준(v2)의 정본**은 `results/vscode/design/`의 `classification_v5/`, `symptom_v5/`(증상 멀티 라벨), `score_v5/` 지침이다(평가셋 초안은 v3로 달았다). 라벨링에 쓴 지침 버전은 고치지 않고 새 버전을 만든다. 점수는 항목에서 코드로 계산한다. 위의 골든셋 200건 규칙은 예전 기준의 기록에 적용한다.
+- 새 기준의 데이터는 `data/vscode/v2/`(`README.md` 먼저 읽기). **프롬프트 개선은 검증셋(`validation_v6.jsonl`)과 경계 글(`boundary_v3.jsonl`, 따로 보고)의 오답만 보고** 한다. 평가셋(`test_*`) 문장은 프롬프트에 쓰지 않고, 프롬프트를 고치는 동안 열어 보지 않는다. 평가셋 초안은 소유자 검수 전에는 정답이 아니다.
 - 글 작성과 정답 라벨에는 평가 대상 모델(Haiku)을 쓰지 않는다. 사람이 직접 라벨링하거나 검수하는 작업은 한글로 번역한 퀴즈(한 화면 한 문제, 보기는 모두 표시)로 만들고, 에이전트의 답은 사람이 답하기 전에 만들거나 보여 주지 않는다.
 
 ## 소유자와 일하는 방식 (PC가 바뀌어도 유지한다)
+- **few-shot 예시는 모델이 예시의 답을 그대로 출력하지 않도록 작성한다(owner, 2026-11-27).** 평가 글과 다른 상황으로 새로 짓고(Haiku로 만들지 않는다), 있음/없음 조합을 섞고, 예시를 태그로 구분해 "예시의 문장과 판정을 옮기지 말고 <issue>만 근거"라고 적는다. 평가할 때 근거에 예시 문장이 나타나는지와 판정 조합이 예시 쪽으로 쏠리는지 코드로 확인한다.
 - 평가할 때마다: 보고서 생성(새 기준은 `eval.rules_report`) → 비공개 아티팩트 게시 → 과제별 기준 문서에 반영 → 웹 `/results/rules` 확인. 아티팩트 주소와 갱신 규칙은 `docs/ARTIFACTS.md`에 있다.
 - 판정 기준을 정할 때마다 "기준이 만들어진 과정" 문서에 근거와 결정을 더한다. 소유자는 LLM 과제 설계를 배우는 중이라 결과뿐 아니라 이유가 필요하다.
 - 문서나 논문을 근거로 하라고 하면 전문을 읽는다. 검색 요약이나 에이전트의 짧은 요약으로 만들지 않는다.
@@ -38,9 +39,9 @@
 - `service/retrieval.py`: 유사 예시 검색(TF-IDF, 골든셋 제외 풀); `service/results.py`, `service/static/results.html`: 평가 결과 화면(`/results`)과 API
 - `service/pipeline.py`: 과제 조합(separate / merged / gated)과 `TriageState`; `service/store.py`: 알려진 이슈와 문의 이력; `service/app.py`: FastAPI
 - `service/chain.py`: 버전별 명세와 과제 간 체이닝(분류 → 추출 → 점수, **예전 기준**); `prompts/{버전}/`: 시스템 프롬프트 정본
-- `service/triage_rules.py`(**새 기준** 실행기): 분류 → 코드가 유형을 보고 증상·결함 항목 또는 기능 요청 항목을 부른다. 입력 가공(`prepare_body`, 수집 때와 같은 처리), 점수와 성능·안정성 태그 계산. 프롬프트는 `prompts/rules/{classify,symptom,score_defect,score_feature}_v{번호}.py`이고, 파일 하나의 `SYSTEM`과 `SCHEMA`(캐시되는 앞부분 전체)가 한 버전이다. 새 기준에는 `context.clean`을 쓰지 않는다(이미지를 지우고 3,200자에서 자른다).
+- `service/triage_rules.py`(**새 기준** 실행기): 분류 → 코드가 유형을 보고 증상·결함 항목 또는 기능 요청 항목을 부른다. 프롬프트 파일이 `UPSTREAM`을 선언하면 그 앞 단계의 모델 출력(JSON)을 유저 프롬프트의 글 뒤에 넣고(과제 간 체이닝), 응답 파일 이름에 앞 단계 버전이 붙는다. 입력 가공(`prepare_body`, 수집 때와 같은 처리), 점수와 성능·안정성 태그 계산. 프롬프트는 `prompts/rules/{classify,symptom,score_defect,score_feature}_v{번호}.py`이고, 파일 하나의 `SYSTEM`과 `SCHEMA`(캐시되는 앞부분 전체)가 한 버전이다. 새 기준에는 `context.clean`을 쓰지 않는다(이미지를 지우고 3,200자에서 자른다).
 - `service/api/`(인증·문의·게시판 API), `service/auth.py`(역할 user < team < fde < admin), `service/db/`+`migrations/`(PostgreSQL), `service/inquiry_service.py`(문의 처리), `service/notify.py`(Slack), `service/board_sync.py`(골든 문항 게시), `service/users_cli.py`(계정)
-- `eval/rules_eval.py`(**새 기준** 평가: 정답 유형으로 갈라 잰 과제별 성능 + 전체 흐름, 검증셋 `validation_v4`; `run`/`boundary`/`repeat`/`report`, 직전 실행과 글별 비교), `eval/rules_report.py`(보고서), `service/results_rules.py`와 `/results/rules` 화면. 결과는 `results/vscode/rules/`(`responses/{과제}_{버전}.json`, `runs/r{번호}/`의 `run.json`(프롬프트 조합)·`summary.json`·`analysis.json`, `experiments.csv`, `reports/`)
+- `eval/rules_eval.py`(**새 기준** 평가: 정답 유형으로 갈라 잰 과제별 성능 + 전체 흐름, 검증셋 `validation_v6`; `run`/`boundary`/`repeat`/`report`, 직전 실행과 글별 비교), `eval/rules_report.py`(보고서), `eval/feature_repeat.py`(기능 점수의 반복 측정과 3번 다수결), `eval/feature_new.py`(새 기능 요청 경계 글 `boundary_feature_v2`), `service/results_rules.py`와 `/results/rules` 화면. 결과는 `results/vscode/rules/`(`responses/{과제}_{버전}.json`, `runs/r{번호}/`의 `run.json`(프롬프트 조합)·`summary.json`·`analysis.json`, `experiments.csv`, `reports/`)
 - `service/results_ladder.py`: 버전 비교·변경 내역 API. `frontend/`: React 화면(평가 결과는 FDE 이상)
 - `eval/ladder.py`(버전별 평가, 주 평가 경로), `eval/report.py`(평가 보고서 HTML), `eval/data.py`(골든셋과 정답 버전), `eval/metrics.py`(지표); `eval/runner.py`·`eval/candidates.py`·`config/selected.json`은 이전의 조합 평가
 - `results/vscode/ladder/`(응답, 요약, `experiments.csv`, `reports/`), `results/vscode/audit/`(정답 검증 근거)

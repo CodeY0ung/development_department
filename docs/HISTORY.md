@@ -1,5 +1,76 @@
 # HISTORY (newest first, append at the top, never import with @)
 
+## 2026-11-27 (r8: score_feature_v4 with the v5 rules; commit)
+- Done: v4 replaces the reason and example boundaries with the score_v5 rule text (no examples). 210 new calls, 0 errors. Report. Owner asked to commit.
+- Results (3-sample means, v3 -> v4): score val 15.7 -> 17.7, boundary 12.0 -> 12.3, unseen 22.3 -> 23.7, owner 5.3 -> 8.0; item-exact val 15.7 -> 17.7, boundary 11.0 -> 10.7, unseen 22.3 -> 23.3, owner 2.7 -> 8.0. Reason over-calls val 6 -> 0, owner 16 -> 3. Boundary B042 desired missed in 2 of 3.
+- Decisions: F002/F008 keep the owner's labels. Adoption of v4 left to the owner (boundary item-exact slightly lower).
+- Next: adoption decision, then few-shot.
+
+## 2026-11-27 (score guide v5: owner chose A; blind relabel)
+- Done: guide score_v5 (feature item boundaries, invented examples only). Two Sonnet raters relabelled 70 anonymized posts (58 existing + 12 owner for calibration; about 147k subagent tokens). New files validation_v6, boundary_v3, boundary_feature_v2, boundary_feature_owner_v2; stored v2/v3 responses re-scored with no calls. Report, process doc, score doc.
+- Results: raters agreed with each other on all 210 items (same model; quote overlap 51% vs 67% in the previous independent round); owner reproduced 34/36. Label changes: B006 reason, F004 and F015 example. v3 means unchanged on validation, boundary, unseen score; owner set 6.3 -> 5.3 of 12 (F026 change).
+- Decisions: option A (owner). Reason rule applied because all 12 owner labels fit it; owner did not answer it separately.
+- Next: v4 prompt with the v5 rules as text, then few-shot.
+
+## 2026-11-27 (owner labels for the 12 debatable feature posts)
+- Done: owner labelled all 12 in the quiz; saved to the design folder and data/vscode/v2/boundary_feature_owner_v1.jsonl. score_feature v3 measured three times (48 calls, 0 errors). Report and score criteria doc.
+- Results: score agreement 7/7/5 of 12; item-exact 4/4/3. desired 36/36, reason 20/36 (all: model present, owner absent), example 19/36 (11 owner present/model absent, 6 reverse). Much lower than agreement with model-made labels (these are only the debatable posts, one labeler).
+- Decisions: none yet. Rule read from the labels is a proposal awaiting the owner.
+- Next: owner confirms the rule.
+
+## 2026-11-27 (new unseen feature set measured; owner few-shot condition)
+- Done: 42 posts (Sonnet writer), 30 rated blind by two Sonnet raters, 27 fully agreed -> data/vscode/v2/boundary_feature_v1.jsonl; 12 debatable posts in an owner quiz (script checked with a stubbed page). score_feature v2/v3 three samples (189 calls, 0 errors). Subagent tokens about 185k.
+- Results: score samples v2 22/19/21, v3 23/23/21 of 27; item-exact diff +6.2pp, CI -3.7..+18.5. Desired-behaviour over-calls 6 -> 0 on unseen posts; no misses by either version. 7 of 9 wrong item judgements were marked unsure by a rater but labelled absent.
+- Owner: few-shot examples must be written so the model does not echo the example answers (saved to CLAUDE.md, NOTES 6-5, memory).
+- Next: owner quiz, boundary rule, then few-shot version.
+
+## 2026-11-27 (r7: score_feature_v3 adopted; new feature boundary set started)
+- Done: v3 adds one desired_behavior sentence for vague wishes; three samples (93 calls, 0 errors). Report, score criteria doc. Started a Sonnet writer for 42 new feature-request posts (written after v3 was fixed).
+- Results: val score samples v2 14/16/15 -> v3 17/15/15 (mean 15.0 -> 15.7); boundary unchanged 12/13; targeted V063/V002 wrong samples 3 -> 0; no new misses.
+- Decisions: adopted by the written rule; not statistically distinguishable. CURRENT score_feature = v3. Owner approved the recommended next steps. Boundary posts are measurement data, not few-shot, and must not be copied into prompts.
+- Next: blind raters, owner quiz for the two debatable categories, then measure v2/v3 on the new posts.
+
+## 2026-11-27 (feature score repeat measurement)
+- Done: eval/feature_repeat.py; score_feature v1 and v2 called twice more on the 31 feature posts with saved classify input (124 calls, 0 errors). Report and score criteria doc.
+- Results: same prompt moves 13-16 of 18 on validation; v1 mean 14.0, v2 mean 15.0, so the earlier 16 vs 14 did not hold. Boundary 12/13 in all samples. 3x majority adds 0-1 post at about 3x call cost: not recommended.
+- Decisions: future feature-score changes are judged on three samples per version (written into the run-eval skill).
+- Next: owner approval for the vague-wish desired_behavior sentence.
+
+## 2026-11-27 (classification v5: vague improvement wishes; r6 re-score)
+- Done: owner chose option A. Guide classification_v5, validation_v5 and boundary_v2 (V040, B006, B013 cannot-judge -> feature request, score 0) by tools/data_build/v2/relabel_vague_wish.py; originals untouched. r6 re-scores the chain base with 0 calls. Reports, classification and process docs updated.
+- Results, same responses old -> new labels: validation type 99 -> 100/100, whole 89 -> 90; boundary type 41 -> 43/43, whole 31 -> 33. This is the label change, not a model gain. No prompt change was needed.
+- Caveats: item labels of the three posts were set by Claude after seeing the model answers; keeping B045 as cannot-judge is Claude's wording, owner to confirm. Test review must apply the same rule.
+- Next: owner checks; symptom or feature-score candidate.
+
+## 2026-11-27 (r5: score_defect_v4 not adopted)
+- Done: owner picked defect score first. v4 makes the model type each action and code counts the repeated ones (87 calls, 0 errors). Analysis, report, score criteria doc.
+- Results: validation repro 62 -> 63/64; boundary repro 21 -> 18/23 (real steps typed as one-time events, symptoms typed as repeated actions); defect score cost $0.868 -> $1.341 per 1k.
+- Decisions: not adopted; CURRENT keeps score_defect v3.
+- Found: validation labels disagree on vague wishes (V002 feature vs V040 cannot-judge); the written guide has no sentence for it.
+
+## 2026-11-27 (chain kept as base; r4 error analysis)
+- Done: owner chose to keep the chain; CURRENT switched to the chained combination. Read every r4 error on validation and boundary and grouped it per task in analysis.json; report republished.
+- Findings: classification errors are all vague wishes (3/3); symptom 7/9 add one extra label; score wrong judgments are 13/14 missing -> present (repro steps from state or background, symptom text as expectation, restatement as reason or example).
+- Correction: the earlier guess that upstream evidence caused the new score errors is not supported by the data.
+- Next: owner picks the first change and decides the vague-wish rule.
+
+## 2026-11-27 (r4: chaining evaluated)
+- Done: r4 (146 calls) and boundary r4 (59 calls), 0 errors; analysis, report, artifact, symptom and score criteria docs, ARTIFACTS.md. Opened the test quiz in the default browser for the owner without reading it.
+- Results vs unchained adopted combo (v4 labels): symptom 59 -> 59/64, defect items 62 -> 61/64, feature 15 -> 13/17, whole 91 -> 89/100; boundary whole 32 -> 31/43. Not distinguishable. Score changes mostly missing -> present. With the same r4 latencies, serial vs parallel p95 18.6 vs 14.2 s.
+- Decisions: none yet on adopting the chain; CURRENT unchanged.
+- Next: owner decision on the chain as base structure; owner continues the test review.
+
+## 2026-11-27 (cross-task chaining built for the new criteria)
+- Done: runner and service function support UPSTREAM (upstream JSON after the issue in the user prompt, serial calls where needed, response files keyed by upstream versions, critical-path latency). New files symptom_v2, score_defect_v3, score_feature_v2 (adopted base + one chaining paragraph). Unchained versions keep the same input and hashes. No model calls.
+- Decisions: owner wants only the chain structure from the practice, not its techniques. CURRENT unchanged.
+- Next: r4 and boundary r4 after the owner approves (205 calls).
+
+## 2026-11-27 (r3: symptom_v1)
+- Done: git pull (fast-forward to 8e66c76); symptom_v1 (cause and effect count as the effect only, 3 new examples); r3 (64 calls) and boundary r3 (23 calls), 0 errors; analysis.json, report published, symptom criteria doc and ARTIFACTS.md updated.
+- Results: validation symptom 59 -> 61/64 but the unchanged v0 repeat run was also 61 with the same wrong ids, so no effect can be claimed there. Targeted V011 and V084 still wrong. Boundary 18 -> 21/23, no new wrong, no repeat run to compare. r3 also reverted score_defect to v1, so score differences from r2 are not from this change.
+- Decisions: adoption held, CURRENT unchanged (the written rule is met against r2, but the validation gain also appears in the repeat run). Prompt examples are invented, not copied from items.
+- Next: owner decision; optionally a v0 repeat on the boundary set.
+
 ## 2026-11-27 (handoff to another PC)
 - Done: owner's partial review saved into data/vscode/v2/test_review.jsonl (copied without reading test text; 22 of 100 reviewed incl. blind 20); the quiz can now load a saved file (round trip checked in a fresh headless browser, identical); docs/ARTIFACTS.md; README setup for a new PC; local memory notes moved into CLAUDE.md; old-criteria agents and skills marked; commit and push of refactor/vscode.
 - Next: symptom_v1; owner finishes the test review.

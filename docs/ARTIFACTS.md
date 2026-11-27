@@ -18,5 +18,15 @@ claude.ai의 비공개 아티팩트다. 같은 계정으로 로그인하면 어�
 | r0 | https://claude.ai/artifact/NAgQdde9ipdzKYxd64g8ia |
 | r1 | https://claude.ai/artifact/Hu7iskMENqvVRXge7NVw8m |
 | r2 | https://claude.ai/artifact/TaAT9X9E3L3mJp2NXX2TBG |
+| r3 | https://claude.ai/artifact/STJeaVMBBdnYUBonHY3X21 |
+| r4 | https://claude.ai/artifact/6vJCTMY2kA4xku43xLvCsH |
+| r5 | https://claude.ai/artifact/BEzwgfph8DDH3f6MYRu3TK |
+| r6 | https://claude.ai/artifact/Rzma2u2tMm3TNbTqy3d5nm |
+| r7 | https://claude.ai/artifact/HxGTPnMYELxLietyqWPjrv |
+| r8 | https://claude.ai/artifact/UM6XJxu4zhpaxKEBjJW4tA |
+| 새 기능 요청 경계 글 | https://claude.ai/artifact/HhZ7Wip5q9temQFEFUvumf |
+| 소유자 판정 12건과 v3 비교 | https://claude.ai/artifact/5ZxCWdGLoPRx552SMXhZMK |
+| 점수 지침 v5 재판정 | https://claude.ai/artifact/7Z3VY7NP1oA9djrgKLrBwp |
+| 기능 점수 반복 측정 | https://claude.ai/artifact/G5VKW2Mmro9jeVVC2xQxmi |
 
-새 실행(r3, …)은 새 보고서를 게시하고 이 표에 더한다. r0 아티팩트는 게시한 때의 내용(정답 v3)이다.
+새 실행(r9, …)은 새 보고서를 게시하고 이 표에 더한다. r0 아티팩트는 게시한 때의 내용(정답 v3)이다.
