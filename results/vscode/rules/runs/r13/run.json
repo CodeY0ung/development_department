@@ -1,0 +1,20 @@
+{
+ "run": "r13",
+ "date": "2026-11-27T12:42:48",
+ "note": "결함 점수의 체이닝을 품(score_defect v3 -> v1): 증상 출력을 받을 근거가 없어 증상과 병렬 호출(소유자). 저장된 응답 사용",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v6",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v2",
+  "score_defect": "v1",
+  "score_feature": "v4"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 0,
+  "score_defect": 0,
+  "score_feature": 0
+ }
+}

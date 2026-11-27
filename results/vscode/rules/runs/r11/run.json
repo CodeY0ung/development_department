@@ -1,0 +1,20 @@
+{
+ "run": "r11",
+ "date": "2026-11-27T12:05:25",
+ "note": "score_feature_v4 채택(소유자, 2026-11-27). 영어 실험 뒤 채택 조합을 다시 기록. 저장된 응답 사용",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v6",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v2",
+  "score_defect": "v3",
+  "score_feature": "v4"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 0,
+  "score_defect": 0,
+  "score_feature": 0
+ }
+}

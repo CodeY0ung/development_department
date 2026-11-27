@@ -1,0 +1,1612 @@
+{
+ "prompts": {
+  "ko": "v4",
+  "en": "v5"
+ },
+ "model": "claude-haiku-5-5",
+ "workers": 1,
+ "warmup": [
+  {
+   "id": "B041",
+   "arm": "ko",
+   "in_tok": 3145,
+   "out_tok": 595,
+   "cache_read_tok": 2732,
+   "cache_write_tok": 411,
+   "latency": 4.093620300292969,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I'd like VS Code to play a sound when a task ends. Ideally two different ones for success and failure, set under the existing accessibility signals settings, with a minimum-duration threshold so 2-second tasks stay quiet.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I'm blind and work with NVDA. Our build task takes anywhere from 2 to 15 minutes. While it runs I'm usually over in the browser reading docs, and the only way to learn it's done is to keep tabbing back and reading the terminal buffer.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "set under the existing accessibility signals settings, with a minimum-duration threshold so 2-second tasks stay quiet",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B041",
+   "arm": "en",
+   "in_tok": 2708,
+   "out_tok": 1146,
+   "cache_read_tok": 695,
+   "cache_write_tok": 2011,
+   "latency": 6.975773572921753,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I'd like VS Code to play a sound when a task ends. Ideally two different ones for success and failure, set under the existing accessibility signals settings, with a minimum-duration threshold so 2-second tasks stay quiet.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I'm blind and work with NVDA. Our build task takes anywhere from 2 to 15 minutes. While it runs I'm usually over in the browser reading docs, and the only way to learn it's done is to keep tabbing back and reading the terminal buffer.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  }
+ ],
+ "rows": [
+  {
+   "id": "B041",
+   "arm": "ko",
+   "in_tok": 3145,
+   "out_tok": 676,
+   "cache_read_tok": 3143,
+   "cache_write_tok": 0,
+   "latency": 4.232731103897095,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I'd like VS Code to play a sound when a task ends. Ideally two different ones for success and failure, set under the existing accessibility signals settings, with a minimum-duration threshold so 2-second tasks stay quiet.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I'm blind and work with NVDA. Our build task takes anywhere from 2 to 15 minutes. While it runs I'm usually over in the browser reading docs, and the only way to learn it's done is to keep tabbing back and reading the terminal buffer.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "set under the existing accessibility signals settings, with a minimum-duration threshold so 2-second tasks stay quiet",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B041",
+   "arm": "en",
+   "in_tok": 2708,
+   "out_tok": 1409,
+   "cache_read_tok": 2706,
+   "cache_write_tok": 0,
+   "latency": 7.777780294418335,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I'd like VS Code to play a sound when a task ends. Ideally two different ones for success and failure, set under the existing accessibility signals settings, with a minimum-duration threshold so 2-second tasks stay quiet.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I'm blind and work with NVDA. Our build task takes anywhere from 2 to 15 minutes. While it runs I'm usually over in the browser reading docs, and the only way to learn it's done is to keep tabbing back and reading the terminal buffer.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V057",
+   "arm": "en",
+   "in_tok": 3049,
+   "out_tok": 678,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1341,
+   "latency": 4.6268088817596436,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I would like VS Code to let me tie a color theme and a file icon theme to a kind of project. When I open any project of that kind, it should come up with the look I chose for that kind. This should happen without me setting it up again in every single folder.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "All of my windows currently look the same. When I switch quickly between them, I have more than once typed into the wrong client's code. Last month I nearly committed a change meant for one client into another client's branch.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V057",
+   "arm": "ko",
+   "in_tok": 3486,
+   "out_tok": 739,
+   "cache_read_tok": 3073,
+   "cache_write_tok": 411,
+   "latency": 4.895867347717285,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I would like VS Code to let me tie a color theme and a file icon theme to a kind of project. When I open any project of that kind, it should come up with the look I chose for that kind.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "All of my windows currently look the same. When I switch quickly between them, I have more than once typed into the wrong client's code.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B005",
+   "arm": "ko",
+   "in_tok": 3122,
+   "out_tok": 688,
+   "cache_read_tok": 2709,
+   "cache_write_tok": 411,
+   "latency": 5.164130926132202,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Could chat stop automatically attaching my open editors as context in workspaces where I choose that?",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I'm not allowed to send that to any model under our contract, and right now I have to remember to remove the attachment chip every single time.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B005",
+   "arm": "en",
+   "in_tok": 2685,
+   "out_tok": 1342,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 977,
+   "latency": 7.399863243103027,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Could chat stop automatically attaching my open editors as context in workspaces where I choose that?",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I sometimes have a customer's data dump open in a tab next to the code. I'm not allowed to send that to any model under our contract, and right now I have to remember to remove the attachment chip every single time.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "right now I have to remember to remove the attachment chip every single time",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B048",
+   "arm": "en",
+   "in_tok": 2617,
+   "out_tok": 546,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 909,
+   "latency": 4.010316610336304,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "The Output panel should let me toggle word wrap. / I would like to be able to turn wrapping on and off.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B048",
+   "arm": "ko",
+   "in_tok": 3054,
+   "out_tok": 512,
+   "cache_read_tok": 2641,
+   "cache_write_tok": 411,
+   "latency": 3.87951397895813,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "The Output panel should let me toggle word wrap. / I would like to be able to turn wrapping on and off.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B042",
+   "arm": "ko",
+   "in_tok": 2981,
+   "out_tok": 1045,
+   "cache_read_tok": 2568,
+   "cache_write_tok": 411,
+   "latency": 6.346409559249878,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "",
+     "met": false
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B042",
+   "arm": "en",
+   "in_tok": 2544,
+   "out_tok": 578,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 836,
+   "latency": 4.056210041046143,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "A dark theme option for the Release Notes page, please",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V026",
+   "arm": "en",
+   "in_tok": 2679,
+   "out_tok": 774,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 971,
+   "latency": 4.835494518280029,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "\"I'd like a setting that pins one folder as the \"primary\" one, so new terminals and the search box start from it.\"",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "\"workspace.primaryFolder\": \"api\" inside the .code-workspace file; \"Set as Primary Folder\" right-click entry on the folder in the Explorer, with a small marker next to the name.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V026",
+   "arm": "ko",
+   "in_tok": 3116,
+   "out_tok": 557,
+   "cache_read_tok": 2703,
+   "cache_write_tok": 411,
+   "latency": 4.133620023727417,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "so new terminals and the search box start from it",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "\"workspace.primaryFolder\": \"api\" inside the .code-workspace file would do it. A right-click entry on the folder in the Explorer, \"Set as Primary Folder\"",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V037",
+   "arm": "ko",
+   "in_tok": 3096,
+   "out_tok": 805,
+   "cache_read_tok": 2683,
+   "cache_write_tok": 411,
+   "latency": 5.2586071491241455,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Could VS Code remember the side bar width and bottom panel height separately for each display the window is on?",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I move the same window between my laptop screen and a big external monitor several times a day. Sizes that look right on the large screen leave almost no room for code on the laptop, so I end up dragging the borders again every single time.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V037",
+   "arm": "en",
+   "in_tok": 2659,
+   "out_tok": 502,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 951,
+   "latency": 3.7100436687469482,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Could VS Code remember the side bar width and bottom panel height separately for each display the window is on?",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I move the same window between my laptop screen and a big external monitor several times a day. Sizes that look right on the large screen leave almost no room for code on the laptop, so I end up dragging the borders again every single time.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B013",
+   "arm": "en",
+   "in_tok": 2604,
+   "out_tok": 342,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 896,
+   "latency": 3.071040630340576,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Can you make it nicer? Other tools handle this much better.",
+     "met": false
+    },
+    "reason_or_use_case": {
+     "evidence": "I rebuild a few times a day when we bump dependencies and it always annoys me.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B013",
+   "arm": "ko",
+   "in_tok": 3041,
+   "out_tok": 657,
+   "cache_read_tok": 2628,
+   "cache_write_tok": 411,
+   "latency": 4.7632880210876465,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "",
+     "met": false
+    },
+    "reason_or_use_case": {
+     "evidence": "I rebuild a few times a day when we bump dependencies and it always annoys me.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V002",
+   "arm": "ko",
+   "in_tok": 3074,
+   "out_tok": 466,
+   "cache_read_tok": 2661,
+   "cache_write_tok": 411,
+   "latency": 3.5665361881256104,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "",
+     "met": false
+    },
+    "reason_or_use_case": {
+     "evidence": "I spend most of my afternoons chasing a flaky deployment, and I have to keep going through the logs from three or four extensions to work out which one complained first. It is tiring, and I often lose my train of thought while doing it.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V002",
+   "arm": "en",
+   "in_tok": 2637,
+   "out_tok": 459,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 929,
+   "latency": 3.6552047729492188,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "\"I wish the Output panel could be improved somehow.\" / \"Anything that makes this less painful would be welcome.\"",
+     "met": false
+    },
+    "reason_or_use_case": {
+     "evidence": "\"I spend most of my afternoons chasing a flaky deployment, and I have to keep going through the logs from three or four extensions to work out which one complained first.\" / \"It is tiring, and I often lose my train of thought while doing it.\"",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V092",
+   "arm": "en",
+   "in_tok": 3022,
+   "out_tok": 863,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1314,
+   "latency": 5.172080039978027,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "The preview should not contact a remote server or run a command link from a document until the user has explicitly allowed it. / The gate would cover: images loaded from remote addresses, stylesheets or media loaded from remote addresses, links that invoke VS Code commands. / Local images and relative links would behave as they do today.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "The preview should not contact a remote server or run a command link from a document until the user has explicitly allowed it. / A file in the repository must not be able to grant itself permission.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "A new setting, for example: `markdown.preview.externalAccess` / Possible values: `ask` (default): show the bar described above; `block`: never load or run gated content; `allow`: current permissive behaviour / It offers these buttons: \"Allow once\" \"Allow for this workspace\" \"Keep blocked\" / show a thin bar at the top of the preview",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V092",
+   "arm": "ko",
+   "in_tok": 3459,
+   "out_tok": 1719,
+   "cache_read_tok": 3046,
+   "cache_write_tok": 411,
+   "latency": 9.459984302520752,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Blocked images could be drawn as a small box showing the host name. / A new setting, for example: `markdown.preview.externalAccess` / Possible values: `ask` (default), `block`, `allow`",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "The preview should not contact a remote server or run a command link from a document until the user has explicitly allowed it.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "\"Allow once\" / \"Allow for this workspace\" / \"Keep blocked\" buttons; \"Details\" expands a list; \"Markdown: Reset Preview Permissions\" command palette entry; bar at the top of the preview",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V040",
+   "arm": "ko",
+   "in_tok": 3004,
+   "out_tok": 531,
+   "cache_read_tok": 2591,
+   "cache_write_tok": 411,
+   "latency": 4.0958192348480225,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "please make it better",
+     "met": false
+    },
+    "reason_or_use_case": {
+     "evidence": "With my low vision the Problems panel is a real struggle for me during daily work on my Mac",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V040",
+   "arm": "en",
+   "in_tok": 2567,
+   "out_tok": 397,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 859,
+   "latency": 3.5818631649017334,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "please make it better",
+     "met": false
+    },
+    "reason_or_use_case": {
+     "evidence": "With my low vision the Problems panel is a real struggle for me during daily work on my Mac",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V093",
+   "arm": "en",
+   "in_tok": 2837,
+   "out_tok": 664,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1129,
+   "latency": 4.235368967056274,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I'd like VS Code to ask me for approval the first time a keybinding contributed by an extension tries to send text to the integrated terminal and execute it. ... a dialog could show the extension name, the shortcut and the exact text to be sent, with \"Allow\", \"Allow once\" and \"Block\" buttons.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "one habitual keypress could run a shell command I never agreed to. This matters to me because on my Linux workstation I keep terminals open with SSH sessions to production servers, and I try out new extensions fairly often.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "a dialog could show the extension name, the shortcut and the exact text to be sent, with \"Allow\", \"Allow once\" and \"Block\" buttons. The Keyboard Shortcuts editor could also get a column or filter that marks bindings which write to the terminal.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V093",
+   "arm": "ko",
+   "in_tok": 3274,
+   "out_tok": 556,
+   "cache_read_tok": 2861,
+   "cache_write_tok": 411,
+   "latency": 3.664425849914551,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I'd like VS Code to ask me for approval the first time a keybinding contributed by an extension tries to send text to the integrated terminal and execute it.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "on my Linux workstation I keep terminals open with SSH sessions to production servers, and I try out new extensions fairly often. / one habitual keypress could run a shell command I never agreed to.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "a dialog could show the extension name, the shortcut and the exact text to be sent, with \"Allow\", \"Allow once\" and \"Block\" buttons. / The Keyboard Shortcuts editor could also get a column or filter that marks bindings which write to the terminal.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B020",
+   "arm": "ko",
+   "in_tok": 3101,
+   "out_tok": 636,
+   "cache_read_tok": 2688,
+   "cache_write_tok": 411,
+   "latency": 4.021454334259033,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "would love to save frequently used debug console expressions and re-insert them. / something like typing `!mem` in the console to expand a saved expression, defined in launch.json under a `consoleSnippets` key.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "while chasing a memory bug I end up typing the same long process.memoryUsage() formatting one-liner dozens of times a session, and history cycling loses it once I've typed other stuff.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "typing `!mem` in the console to expand a saved expression, defined in launch.json under a `consoleSnippets` key.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B020",
+   "arm": "en",
+   "in_tok": 2664,
+   "out_tok": 633,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 956,
+   "latency": 4.230103015899658,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "something like typing `!mem` in the console to expand a saved expression, defined in launch.json under a `consoleSnippets` key.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "while chasing a memory bug I end up typing the same long process.memoryUsage() formatting one-liner dozens of times a session, and history cycling loses it once I've typed other stuff.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "typing `!mem` in the console to expand a saved expression, defined in launch.json under a `consoleSnippets` key. / the long process.memoryUsage() formatting one-liner",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B021",
+   "arm": "en",
+   "in_tok": 2667,
+   "out_tok": 564,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 959,
+   "latency": 3.8658618927001953,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "It would be nice if line height in the integrated terminal could be set per terminal profile.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "In my log-tailing profile I want as many rows on screen as possible, but for normal work that is too cramped for me to read comfortably.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "\"terminal.integrated.profiles.linux\": { \"logs\": { \"path\": \"bash\", \"lineHeight\": 1.0 } }",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B021",
+   "arm": "ko",
+   "in_tok": 3104,
+   "out_tok": 463,
+   "cache_read_tok": 2691,
+   "cache_write_tok": 411,
+   "latency": 3.5029871463775635,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "It would be nice if line height in the integrated terminal could be set per terminal profile.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "In my log-tailing profile I want as many rows on screen as possible, but for normal work that is too cramped for me to read comfortably.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "\"terminal.integrated.profiles.linux\": { \"logs\": { \"path\": \"bash\", \"lineHeight\": 1.0 } }",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B011",
+   "arm": "ko",
+   "in_tok": 3078,
+   "out_tok": 582,
+   "cache_read_tok": 2665,
+   "cache_write_tok": 411,
+   "latency": 4.215807676315308,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please sort the branch quick pick by the time I last checked each branch out, instead of by latest commit.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "a `git.branchSortOrder: \"lastCheckout\"` value, reading from the reflog, with the previous branch at the very top, kind of like `cd -`.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B011",
+   "arm": "en",
+   "in_tok": 2641,
+   "out_tok": 915,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 933,
+   "latency": 5.47089409828186,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please sort the branch quick pick by the time I last checked each branch out, instead of by latest commit. Proposed: a `git.branchSortOrder: \"lastCheckout\"` value, reading from the reflog, with the previous branch at the very top",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "Please sort the branch quick pick by the time I last checked each branch out, instead of by latest commit.",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "a `git.branchSortOrder: \"lastCheckout\"` value, reading from the reflog, with the previous branch at the very top, kind of like `cd -`.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V087",
+   "arm": "en",
+   "in_tok": 2920,
+   "out_tok": 653,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1212,
+   "latency": 4.172120809555054,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Allow users to assign a specific file icon theme to each of the light and dark color themes used by automatic appearance switching. ... When the color theme switches automatically, the paired file icon theme should switch together with it.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "The user works on macOS with appearance set to change automatically at sunset. The icon set that suits their dark theme looks mismatched next to their light theme, so they currently change the icon theme by hand twice a day.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "Add two settings, for example `workbench.preferredLightIconTheme` and `workbench.preferredDarkIconTheme`. Apply them only when `window.autoDetectColorScheme` is enabled. If either setting is empty, keep using `workbench.iconTheme`.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V087",
+   "arm": "ko",
+   "in_tok": 3357,
+   "out_tok": 575,
+   "cache_read_tok": 2944,
+   "cache_write_tok": 411,
+   "latency": 3.880049705505371,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "When the color theme switches automatically, the paired file icon theme should switch together with it.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "The icon set that suits their dark theme looks mismatched next to their light theme, so they currently change the icon theme by hand twice a day.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "Add two settings, for example `workbench.preferredLightIconTheme` and `workbench.preferredDarkIconTheme`.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B022",
+   "arm": "ko",
+   "in_tok": 3053,
+   "out_tok": 479,
+   "cache_read_tok": 2640,
+   "cache_write_tok": 411,
+   "latency": 3.6483654975891113,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please show a live elapsed-time counter on a notebook cell while it is executing",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "next to the spinner in the cell status bar: `⟳ 3m 12s`",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B022",
+   "arm": "en",
+   "in_tok": 2616,
+   "out_tok": 910,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 908,
+   "latency": 5.597956657409668,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please show a live elapsed-time counter on a notebook cell while it is executing, not only the total after it finishes.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "For example, next to the spinner in the cell status bar: `⟳ 3m 12s`.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B034",
+   "arm": "en",
+   "in_tok": 2611,
+   "out_tok": 703,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 903,
+   "latency": 4.586902379989624,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please add a pin option for terminal tabs so that users are able to pin them.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B034",
+   "arm": "ko",
+   "in_tok": 3048,
+   "out_tok": 635,
+   "cache_read_tok": 2635,
+   "cache_write_tok": 411,
+   "latency": 4.87272572517395,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please add a pin option for terminal tabs so that users are able to pin them.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V035",
+   "arm": "ko",
+   "in_tok": 3042,
+   "out_tok": 623,
+   "cache_read_tok": 2629,
+   "cache_write_tok": 411,
+   "latency": 4.445690870285034,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "have screen readers announce the number of items inside a folder when it is expanded in the file Explorer",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V035",
+   "arm": "en",
+   "in_tok": 2605,
+   "out_tok": 458,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 897,
+   "latency": 3.7987940311431885,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please have screen readers announce the number of items inside a folder when it is expanded in the file Explorer. (Linux)",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V094",
+   "arm": "en",
+   "in_tok": 2912,
+   "out_tok": 668,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1204,
+   "latency": 4.367741346359253,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "\"Selecting a profile should be able to apply a layout that was saved with that profile.\" and \"Add a command such as \"Profiles: Save Current Layout to Profile\".\" and \"Add an opt-in checkbox \"Window layout\" in the profile editor.\" and \"Include the saved layout when the profile is exported.\"",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "\"After changing profiles, the user often spends a few minutes rearranging the window to fit the task, and finds this disruptive.\"",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "\"Add a command such as \"Profiles: Save Current Layout to Profile\".\" and \"Add an opt-in checkbox \"Window layout\" in the profile editor.\"",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V094",
+   "arm": "ko",
+   "in_tok": 3349,
+   "out_tok": 673,
+   "cache_read_tok": 2936,
+   "cache_write_tok": 411,
+   "latency": 4.3742780685424805,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Selecting a profile should be able to apply a layout that was saved with that profile.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "After changing profiles, the user often spends a few minutes rearranging the window to fit the task, and finds this disruptive.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "Add a command such as \"Profiles: Save Current Layout to Profile\". Add an opt-in checkbox \"Window layout\" in the profile editor.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B029",
+   "arm": "ko",
+   "in_tok": 3125,
+   "out_tok": 631,
+   "cache_read_tok": 2712,
+   "cache_write_tok": 411,
+   "latency": 4.183988332748413,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I want Ctrl+P to skip certain folders while full-text search still looks inside them.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "in Quick Open they bury the real source files, so I regularly open the generated copy and edit the wrong one.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "Maybe a `search.quickOpen.exclude` glob map that works like `search.exclude`.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B029",
+   "arm": "en",
+   "in_tok": 2688,
+   "out_tok": 541,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 980,
+   "latency": 3.7289071083068848,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I want Ctrl+P to skip certain folders while full-text search still looks inside them.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "Our repo vendors about 40k generated client stubs. I do need to grep through them when an API breaks, but in Quick Open they bury the real source files, so I regularly open the generated copy and edit the wrong one.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "Maybe a `search.quickOpen.exclude` glob map that works like `search.exclude`.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "B002",
+   "arm": "en",
+   "in_tok": 2608,
+   "out_tok": 454,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 900,
+   "latency": 3.4241485595703125,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Feature request: remember the Search view query and results separately for each profile.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I flip between a \"review\" profile and my normal one several times during a PR review, and each time I come back I have to retype a fairly nasty regex and run it again.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B002",
+   "arm": "ko",
+   "in_tok": 3045,
+   "out_tok": 458,
+   "cache_read_tok": 2632,
+   "cache_write_tok": 411,
+   "latency": 3.5063319206237793,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "remember the Search view query and results separately for each profile.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I flip between a \"review\" profile and my normal one several times during a PR review, and each time I come back I have to retype a fairly nasty regex and run it again.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V068",
+   "arm": "ko",
+   "in_tok": 3411,
+   "out_tok": 1088,
+   "cache_read_tok": 2998,
+   "cache_write_tok": 411,
+   "latency": 6.407898664474487,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I would like the results from the service I am currently working in to be ranked above matches from every other service.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "Right now I have to read through the folder paths of many identically named results to find mine. I regularly open the wrong one. Twice this month I edited the config of a neighbouring service without noticing",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V068",
+   "arm": "en",
+   "in_tok": 2974,
+   "out_tok": 623,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1266,
+   "latency": 4.505982875823975,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "I would like the results from the service I am currently working in to be ranked above matches from every other service. \"Currently working in\" means the service that the file in my active editor belongs to. Matches from other services should still be listed, just lower down.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "Right now I have to read through the folder paths of many identically named results to find mine. I regularly open the wrong one. Twice this month I edited the config of a neighbouring service without noticing, and only caught it during code review.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V018",
+   "arm": "en",
+   "in_tok": 2890,
+   "out_tok": 599,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1182,
+   "latency": 4.086587190628052,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Announce each stage through an ARIA live region, for example \"Starting distribution\", \"Installing VS Code Server\", \"Connected\". Add a setting such as `remote.WSL.announceProgress` with the values `all`, `milestones` and `off`.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I am blind and use the NVDA screen reader on Windows. Connecting to WSL, especially the first time after an update when server components have to be installed, can take a while. During that time I cannot tell whether the connection is still progressing, waiting on something, or finished, so I end up repeatedly exploring the window to find out.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "Add a setting such as `remote.WSL.announceProgress` with the values `all`, `milestones` and `off`.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V018",
+   "arm": "ko",
+   "in_tok": 3327,
+   "out_tok": 492,
+   "cache_read_tok": 2914,
+   "cache_write_tok": 411,
+   "latency": 3.5136702060699463,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Announce each stage through an ARIA live region, for example \"Starting distribution\", \"Installing VS Code Server\", \"Connected\".",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I am blind and use the NVDA screen reader on Windows. Connecting to WSL, especially the first time after an update when server components have to be installed, can take a while. During that time I cannot tell whether the connection is still progressing, waiting on something, or finished",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "Add a setting such as `remote.WSL.announceProgress` with the values `all`, `milestones` and `off`.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V100",
+   "arm": "ko",
+   "in_tok": 3185,
+   "out_tok": 812,
+   "cache_read_tok": 2772,
+   "cache_write_tok": 411,
+   "latency": 4.784145355224609,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Could Settings Sync let me exclude whole groups of settings with a wildcard? ... allowing \"terminal.integrated.*\" in settingsSync.ignoredSettings would solve it. It would be nice if the Settings editor then showed a small \"not synced\" label on every setting matched by the pattern.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "font sizes, terminal options and zoom need to differ between them. Today I add the keys to the ignore list one at a time, and whenever I start using a new terminal option I have to remember to add that one too.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "\"terminal.integrated.*\" in settingsSync.ignoredSettings",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V100",
+   "arm": "en",
+   "in_tok": 2748,
+   "out_tok": 667,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1040,
+   "latency": 4.115843296051025,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "\"Could Settings Sync let me exclude whole groups of settings with a wildcard?\" and \"Something like allowing \\\"terminal.integrated.*\\\" in settingsSync.ignoredSettings would solve it.\" It would be nice if the Settings editor then showed a small \"not synced\" label on every setting matched by the pattern.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "\"I sync between a Linux desktop at home and a small Linux laptop I take to class, and font sizes, terminal options and zoom need to differ between them. Today I add the keys to the ignore list one at a time, and whenever I start using a new terminal option I have to remember to add that one too.\"",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "\"terminal.integrated.*\" in settingsSync.ignoredSettings",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V010",
+   "arm": "en",
+   "in_tok": 2676,
+   "out_tok": 611,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 968,
+   "latency": 4.090593576431274,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "\"Could the Testing view let us pin individual tests?\" / \"a \\\"Pin Test\\\" entry in the right-click menu of a test item, and a collapsible \\\"Pinned\\\" group at the very top of the tree. Pinned entries would have the usual run and debug icons next to them.\"",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "\"a \\\"Pin Test\\\" entry in the right-click menu of a test item, and a collapsible \\\"Pinned\\\" group at the very top of the tree\" / \"A command like `testing.pinTest` would be nice so it can be bound to a key.\"",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V010",
+   "arm": "ko",
+   "in_tok": 3113,
+   "out_tok": 481,
+   "cache_read_tok": 2143,
+   "cache_write_tok": 968,
+   "latency": 3.5323894023895264,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "a \"Pin Test\" entry in the right-click menu of a test item, and a collapsible \"Pinned\" group at the very top of the tree.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "a \"Pin Test\" entry in the right-click menu of a test item",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V007",
+   "arm": "ko",
+   "in_tok": 3046,
+   "out_tok": 521,
+   "cache_read_tok": 2143,
+   "cache_write_tok": 901,
+   "latency": 3.747568130493164,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "사용자 스니펫 파일을 하위 폴더로 나눠 저장해도 VS Code가 전부 읽어 주면 좋겠습니다",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V007",
+   "arm": "en",
+   "in_tok": 2609,
+   "out_tok": 414,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 901,
+   "latency": 3.5682079792022705,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "사용자 스니펫 파일을 하위 폴더로 나눠 저장해도 VS Code가 전부 읽어 주면 좋겠습니다.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B006",
+   "arm": "en",
+   "in_tok": 2604,
+   "out_tok": 381,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 896,
+   "latency": 3.2914445400238037,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please improve the experience for large codebases.",
+     "met": false
+    },
+    "reason_or_use_case": {
+     "evidence": "I've got a monorepo at work and every day it's a struggle, honestly. Other people on my team feel the same. ... This would help productivity a lot.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "B006",
+   "arm": "ko",
+   "in_tok": 3041,
+   "out_tok": 377,
+   "cache_read_tok": 2143,
+   "cache_write_tok": 896,
+   "latency": 3.3130576610565186,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please improve the experience for large codebases.",
+     "met": false
+    },
+    "reason_or_use_case": {
+     "evidence": "I've got a monorepo at work and every day it's a struggle, honestly.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V073",
+   "arm": "ko",
+   "in_tok": 3031,
+   "out_tok": 601,
+   "cache_read_tok": 2143,
+   "cache_write_tok": 886,
+   "latency": 4.346883535385132,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please let me open the folder of my current WSL window in Windows File Explorer from inside VS Code.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V073",
+   "arm": "en",
+   "in_tok": 2594,
+   "out_tok": 628,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 886,
+   "latency": 4.296321630477905,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Please let me open the folder of my current WSL window in Windows File Explorer from inside VS Code.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "",
+     "met": false
+    },
+    "example_or_proposal": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V019",
+   "arm": "en",
+   "in_tok": 2732,
+   "out_tok": 594,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1024,
+   "latency": 4.033963203430176,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Would it be possible to save a search, with its include/exclude globs and toggles, as a named preset?",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I work in a big repo and about ten times a day I retype the same \"only src, skip generated and fixtures\" filters, and I regularly get one glob slightly wrong.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "Something like a bookmark icon next to the \"...\" button that opens a quick pick of saved presets would do. Storing them in `.vscode/settings.json` under something like `search.presets` would let my team share them.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V019",
+   "arm": "ko",
+   "in_tok": 3169,
+   "out_tok": 529,
+   "cache_read_tok": 2143,
+   "cache_write_tok": 1024,
+   "latency": 3.7196943759918213,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "Would it be possible to save a search, with its include/exclude globs and toggles, as a named preset?",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I work in a big repo and about ten times a day I retype the same \"only src, skip generated and fixtures\" filters, and I regularly get one glob slightly wrong.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "Something like a bookmark icon next to the \"...\" button that opens a quick pick of saved presets would do. Storing them in `.vscode/settings.json` under something like `search.presets`",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V063",
+   "arm": "ko",
+   "in_tok": 3475,
+   "out_tok": 1542,
+   "cache_read_tok": 2143,
+   "cache_write_tok": 1330,
+   "latency": 8.180753707885742,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "A terminal based SSH manager ... showed a single list of hosts, and each action had a one-letter key shown next to it. ... type two letters of the host name, press Enter, done. ... an overlay, opened with \"?\", that lists the keys valid in the current screen.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "I can't use a mouse or trackpad because of a repetitive strain injury. ... By the afternoon the extra key presses add up, and my hands hurt.",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "A terminal based SSH manager I used before showed a single list of hosts, and each action had a one-letter key shown next to it. In that tool the flow was: type two letters of the host name, press Enter, done.",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V063",
+   "arm": "en",
+   "in_tok": 3038,
+   "out_tok": 1212,
+   "cache_read_tok": 1706,
+   "cache_write_tok": 1330,
+   "latency": 6.522875070571899,
+   "calls": 1,
+   "pred": "ok",
+   "data": {
+    "desired_behavior": {
+     "evidence": "\"Please make the Remote-SSH experience better for people like me.\" / \"Something in the spirit of these could be one way to go.\" The examples describe a single host list with one-letter keys shown next to each action, typing two letters of a host name then Enter, and a \"?\" overlay that lists the keys valid on the current screen.",
+     "met": true
+    },
+    "reason_or_use_case": {
+     "evidence": "\"I can't use a mouse or trackpad because of a repetitive strain injury.\" / \"By the afternoon the extra key presses add up, and my hands hurt.\" / \"Comfort with the keyboard decides how many hours I can work in a week.\"",
+     "met": true
+    },
+    "example_or_proposal": {
+     "evidence": "\"A terminal based SSH manager I used before showed a single list of hosts, and each action had a one-letter key shown next to it.\" / \"In that tool the flow was: type two letters of the host name, press Enter, done.\" / \"A mail client I use has an overlay, opened with \"?\", that lists the keys valid in the current screen.\"",
+     "met": true
+    }
+   }
+  }
+ ]
+}

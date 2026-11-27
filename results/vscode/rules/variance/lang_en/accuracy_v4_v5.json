@@ -1,0 +1,265 @@
+{
+ "validation": {
+  "gold": "validation_v6",
+  "n": 18,
+  "v4": {
+   "score": [
+    18,
+    18,
+    17
+   ],
+   "items_exact": [
+    18,
+    18,
+    17
+   ],
+   "item_errors": {
+    "원하는 동작:over": 1
+   },
+   "wrong_samples_by_post": {
+    "V063": 1
+   },
+   "in_tok": 3222.6666666666665,
+   "out_tok": 671.2592592592592,
+   "cache_read_tok": 2697.5185185185187,
+   "cache_write_tok": 523.1481481481482
+  },
+  "v5": {
+   "score": [
+    17,
+    16,
+    16
+   ],
+   "items_exact": [
+    17,
+    16,
+    16
+   ],
+   "item_errors": {
+    "원하는 동작:over": 2,
+    "예시·방식:miss": 3
+   },
+   "wrong_samples_by_post": {
+    "V063": 2,
+    "V068": 3
+   },
+   "in_tok": 2785.6666666666665,
+   "out_tok": 637.074074074074,
+   "cache_read_tok": 2510.0,
+   "cache_write_tok": 273.6666666666667
+  },
+  "items_exact_diff": -0.07407407407407407,
+  "items_exact_diff_ci": [
+   -0.2037037037037037,
+   0.0
+  ]
+ },
+ "boundary": {
+  "gold": "boundary_v3",
+  "n": 13,
+  "v4": {
+   "score": [
+    13,
+    12,
+    12
+   ],
+   "items_exact": [
+    12,
+    10,
+    10
+   ],
+   "item_errors": {
+    "예시·방식:over": 2,
+    "이유·사용 상황:over": 3,
+    "원하는 동작:miss": 2
+   },
+   "wrong_samples_by_post": {
+    "B005": 2,
+    "B006": 3,
+    "B042": 2
+   },
+   "in_tok": 3071.8205128205127,
+   "out_tok": 644.1282051282051,
+   "cache_read_tok": 2623.769230769231,
+   "cache_write_tok": 446.05128205128204
+  },
+  "v5": {
+   "score": [
+    11,
+    11,
+    11
+   ],
+   "items_exact": [
+    10,
+    9,
+    10
+   ],
+   "item_errors": {
+    "예시·방식:over": 3,
+    "이유·사용 상황:over": 4,
+    "예시·방식:miss": 2,
+    "원하는 동작:miss": 1
+   },
+   "wrong_samples_by_post": {
+    "B005": 3,
+    "B006": 3,
+    "B011": 1,
+    "B041": 2,
+    "B042": 1
+   },
+   "in_tok": 2634.8205128205127,
+   "out_tok": 637.4358974358975,
+   "cache_read_tok": 2359.153846153846,
+   "cache_write_tok": 273.6666666666667
+  },
+  "items_exact_diff": -0.07692307692307693,
+  "items_exact_diff_ci": [
+   -0.20512820512820515,
+   0.02564102564102564
+  ]
+ },
+ "new": {
+  "gold": "boundary_feature_v2",
+  "n": 27,
+  "v4": {
+   "score": [
+    24,
+    23,
+    24
+   ],
+   "items_exact": [
+    23,
+    23,
+    24
+   ],
+   "item_errors": {
+    "예시·방식:miss": 3,
+    "이유·사용 상황:over": 5,
+    "예시·방식:over": 2,
+    "원하는 동작:over": 1
+   },
+   "wrong_samples_by_post": {
+    "F004": 3,
+    "F010": 1,
+    "F017": 2,
+    "F021": 3,
+    "F029": 1,
+    "F038": 1
+   },
+   "in_tok": 3054.925925925926,
+   "out_tok": 626.8271604938271,
+   "cache_read_tok": 2749.617283950617,
+   "cache_write_tok": 303.30864197530866
+  },
+  "v5": {
+   "score": [
+    22,
+    22,
+    23
+   ],
+   "items_exact": [
+    21,
+    22,
+    23
+   ],
+   "item_errors": {
+    "예시·방식:miss": 5,
+    "이유·사용 상황:over": 7,
+    "예시·방식:over": 2,
+    "원하는 동작:over": 1
+   },
+   "wrong_samples_by_post": {
+    "F004": 3,
+    "F010": 3,
+    "F017": 2,
+    "F021": 3,
+    "F024": 2,
+    "F029": 1,
+    "F038": 1
+   },
+   "in_tok": 2615.925925925926,
+   "out_tok": 591.925925925926,
+   "cache_read_tok": 2311.283950617284,
+   "cache_write_tok": 302.641975308642
+  },
+  "items_exact_diff": -0.04938271604938272,
+  "items_exact_diff_ci": [
+   -0.1234567901234568,
+   0.0
+  ]
+ },
+ "owner": {
+  "gold": "boundary_feature_owner_v2",
+  "n": 12,
+  "v4": {
+   "score": [
+    9,
+    9,
+    6
+   ],
+   "items_exact": [
+    9,
+    9,
+    6
+   ],
+   "item_errors": {
+    "예시·방식:over": 2,
+    "예시·방식:miss": 7,
+    "이유·사용 상황:over": 3
+   },
+   "wrong_samples_by_post": {
+    "F002": 2,
+    "F008": 3,
+    "F019": 2,
+    "F028": 1,
+    "F036": 1,
+    "F042": 3
+   },
+   "in_tok": 3039.8333333333335,
+   "out_tok": 835.5833333333334,
+   "cache_read_tok": 2739.5555555555557,
+   "cache_write_tok": 298.27777777777777
+  },
+  "v5": {
+   "score": [
+    7,
+    6,
+    7
+   ],
+   "items_exact": [
+    6,
+    6,
+    6
+   ],
+   "item_errors": {
+    "예시·방식:miss": 18,
+    "이유·사용 상황:over": 2
+   },
+   "wrong_samples_by_post": {
+    "F008": 3,
+    "F018": 3,
+    "F019": 3,
+    "F028": 3,
+    "F036": 3,
+    "F042": 3
+   },
+   "in_tok": 2805.4444444444443,
+   "out_tok": 664.9722222222222,
+   "cache_read_tok": 2376.75,
+   "cache_write_tok": 426.6388888888889
+  },
+  "items_exact_diff": -0.16666666666666666,
+  "items_exact_diff_ci": [
+   -0.3888888888888889,
+   0.05555555555555558
+  ]
+ },
+ "pooled": {
+  "posts": 70,
+  "items_exact_diff": -0.08095238095238096,
+  "ci": [
+   -0.14761904761904762,
+   -0.023809523809523808
+  ]
+ }
+}

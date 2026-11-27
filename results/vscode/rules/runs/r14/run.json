@@ -1,0 +1,20 @@
+{
+ "run": "r14",
+ "date": "2026-11-27T14:39:27",
+ "note": "symptom_v3: 출력 구조 변경. 한 현상에 속하는 구절(원인, 일어난 일, 결과)을 quotes에 묶은 뒤 증상을 고름. 판정 기준·체이닝은 같음",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v6",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v3",
+  "score_defect": "v1",
+  "score_feature": "v4"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 64,
+  "score_defect": 0,
+  "score_feature": 0
+ }
+}

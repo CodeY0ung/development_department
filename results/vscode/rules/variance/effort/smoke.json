@@ -1,0 +1,324 @@
+{
+ "prompt": "score_defect_v1",
+ "model": "claude-haiku-5-5",
+ "rows": [
+  {
+   "id": "V046",
+   "arm": "default",
+   "effort": null,
+   "in_tok": 3414,
+   "out_tok": 631,
+   "latency": 4.365555047988892,
+   "cache_read_tok": 3001,
+   "json_chars": 343,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "VS Code 1.143.0",
+     "os": "Windows 11",
+     "met": true
+    },
+    "repro_steps": {
+     "actions": [
+      "Abro un archivo .js",
+      "escribo el comienzo de una función",
+      "pulso Alt+\\ para pedir la sugerencia en línea"
+     ],
+     "met": true
+    },
+    "expected_vs_actual": {
+     "evidence": "",
+     "met": false
+    },
+    "supporting_material": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V046",
+   "arm": "low",
+   "effort": "low",
+   "in_tok": 3414,
+   "out_tok": 623,
+   "latency": 4.269266843795776,
+   "cache_read_tok": 3001,
+   "json_chars": 343,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "VS Code 1.143.0",
+     "os": "Windows 11",
+     "met": true
+    },
+    "repro_steps": {
+     "actions": [
+      "Abro un archivo .js",
+      "escribo el comienzo de una función",
+      "pulso Alt+\\ para pedir la sugerencia en línea"
+     ],
+     "met": true
+    },
+    "expected_vs_actual": {
+     "evidence": "",
+     "met": false
+    },
+    "supporting_material": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V011",
+   "arm": "low",
+   "effort": "low",
+   "in_tok": 3476,
+   "out_tok": 1017,
+   "latency": 6.331475257873535,
+   "cache_read_tok": 3063,
+   "json_chars": 324,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "",
+     "os": "linux server",
+     "met": false
+    },
+    "repro_steps": {
+     "actions": [
+      "Remote - SSH로 linux 서버에 연결해 둔 상태였다"
+     ],
+     "met": false
+    },
+    "expected_vs_actual": {
+     "evidence": "",
+     "met": false
+    },
+    "supporting_material": {
+     "evidence": "[info] writing temp payload -> /home/dev/app/deploy.sh (mode 0644)",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V011",
+   "arm": "default",
+   "effort": null,
+   "in_tok": 3476,
+   "out_tok": 1240,
+   "latency": 7.440108060836792,
+   "cache_read_tok": 3063,
+   "json_chars": 291,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "",
+     "os": "my linux server",
+     "met": false
+    },
+    "repro_steps": {
+     "actions": [],
+     "met": false
+    },
+    "expected_vs_actual": {
+     "evidence": "",
+     "met": false
+    },
+    "supporting_material": {
+     "evidence": "[info] writing temp payload -> /home/dev/app/deploy.sh (mode 0644)",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V061",
+   "arm": "default",
+   "effort": null,
+   "in_tok": 3644,
+   "out_tok": 982,
+   "latency": 5.667742967605591,
+   "cache_read_tok": 3231,
+   "json_chars": 543,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "Code 1.141.0 (9be21d4, 2026-10-28)",
+     "os": "Darwin arm64 24.6.0",
+     "met": true
+    },
+    "repro_steps": {
+     "actions": [
+      "Start VS Code with the log level set to Trace",
+      "Open any single file",
+      "Register an inline completion provider from a test extension and fire its change event once"
+     ],
+     "met": true
+    },
+    "expected_vs_actual": {
+     "evidence": "Expected: one handler run per editor for one event.",
+     "met": true
+    },
+    "supporting_material": {
+     "evidence": "[trace] inlineCompletions: onDidChangeProviders editor=1 handler=a",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V061",
+   "arm": "low",
+   "effort": "low",
+   "in_tok": 3644,
+   "out_tok": 664,
+   "latency": 4.8326096534729,
+   "cache_read_tok": 3231,
+   "json_chars": 543,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "Code 1.141.0 (9be21d4, 2026-10-28)",
+     "os": "Darwin arm64 24.6.0",
+     "met": true
+    },
+    "repro_steps": {
+     "actions": [
+      "Start VS Code with the log level set to Trace",
+      "Open any single file",
+      "Register an inline completion provider from a test extension and fire its change event once"
+     ],
+     "met": true
+    },
+    "expected_vs_actual": {
+     "evidence": "Expected: one handler run per editor for one event.",
+     "met": true
+    },
+    "supporting_material": {
+     "evidence": "[trace] inlineCompletions: onDidChangeProviders editor=1 handler=a",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V049",
+   "arm": "low",
+   "effort": "low",
+   "in_tok": 3494,
+   "out_tok": 426,
+   "latency": 3.4921674728393555,
+   "cache_read_tok": 3081,
+   "json_chars": 288,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "",
+     "os": "Linux",
+     "met": false
+    },
+    "repro_steps": {
+     "actions": [],
+     "met": false
+    },
+    "expected_vs_actual": {
+     "evidence": "Keyboard users should be able to submit the form just as mouse users can.",
+     "met": true
+    },
+    "supporting_material": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V049",
+   "arm": "default",
+   "effort": null,
+   "in_tok": 3494,
+   "out_tok": 510,
+   "latency": 4.000260829925537,
+   "cache_read_tok": 3081,
+   "json_chars": 288,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "",
+     "os": "Linux",
+     "met": false
+    },
+    "repro_steps": {
+     "actions": [],
+     "met": false
+    },
+    "expected_vs_actual": {
+     "evidence": "Keyboard users should be able to submit the form just as mouse users can.",
+     "met": true
+    },
+    "supporting_material": {
+     "evidence": "",
+     "met": false
+    }
+   }
+  },
+  {
+   "id": "V025",
+   "arm": "default",
+   "effort": null,
+   "in_tok": 3458,
+   "out_tok": 781,
+   "latency": 5.023449420928955,
+   "cache_read_tok": 3045,
+   "json_chars": 350,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "",
+     "os": "on my Mac",
+     "met": false
+    },
+    "repro_steps": {
+     "actions": [],
+     "met": false
+    },
+    "expected_vs_actual": {
+     "evidence": "",
+     "met": false
+    },
+    "supporting_material": {
+     "evidence": "Command 'workbench.action.terminal.runRecentCommand' resulted in an error: Cannot read properties of undefined (reading 'sendText')",
+     "met": true
+    }
+   }
+  },
+  {
+   "id": "V025",
+   "arm": "low",
+   "effort": "low",
+   "in_tok": 3458,
+   "out_tok": 601,
+   "latency": 4.264676570892334,
+   "cache_read_tok": 3045,
+   "json_chars": 350,
+   "items_match": true,
+   "data": {
+    "environment": {
+     "version": "",
+     "os": "on my Mac",
+     "met": false
+    },
+    "repro_steps": {
+     "actions": [],
+     "met": false
+    },
+    "expected_vs_actual": {
+     "evidence": "",
+     "met": false
+    },
+    "supporting_material": {
+     "evidence": "Command 'workbench.action.terminal.runRecentCommand' resulted in an error: Cannot read properties of undefined (reading 'sendText')",
+     "met": true
+    }
+   }
+  }
+ ]
+}

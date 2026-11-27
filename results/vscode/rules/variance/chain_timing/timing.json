@@ -1,0 +1,1668 @@
+{
+ "arms": {
+  "before": {
+   "classify": "v1",
+   "symptom": "v2",
+   "score_defect": "v3",
+   "score_feature": "v4"
+  },
+  "after": {
+   "classify": "v1",
+   "symptom": "v2",
+   "score_defect": "v1",
+   "score_feature": "v4"
+  }
+ },
+ "model": "claude-haiku-5-5",
+ "seed": 31,
+ "warmup": [
+  {
+   "id": "V030",
+   "arm": "before",
+   "wall": 12.468078399993828,
+   "calls": {
+    "classify": {
+     "latency": 3.7052206993103027,
+     "in_tok": 3507,
+     "out_tok": 406,
+     "cache_read_tok": 0,
+     "cache_write_tok": 3505
+    },
+    "symptom": {
+     "latency": 2.7596311569213867,
+     "in_tok": 4251,
+     "out_tok": 249,
+     "cache_read_tok": 0,
+     "cache_write_tok": 4249
+    },
+    "score_defect": {
+     "latency": 5.999249219894409,
+     "in_tok": 3815,
+     "out_tok": 960,
+     "cache_read_tok": 0,
+     "cache_write_tok": 3813
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "데이터손실"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V030",
+   "arm": "after",
+   "wall": 8.651550100010354,
+   "calls": {
+    "classify": {
+     "latency": 3.2244911193847656,
+     "in_tok": 3507,
+     "out_tok": 375,
+     "cache_read_tok": 3505,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 3.076369285583496,
+     "in_tok": 4251,
+     "out_tok": 258,
+     "cache_read_tok": 4249,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 5.425128698348999,
+     "in_tok": 3503,
+     "out_tok": 782,
+     "cache_read_tok": 784,
+     "cache_write_tok": 2717
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "데이터손실"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 1
+  }
+ ],
+ "rows": [
+  {
+   "id": "V046",
+   "arm": "before",
+   "wall": 11.974286700002267,
+   "calls": {
+    "classify": {
+     "latency": 3.1473264694213867,
+     "in_tok": 3416,
+     "out_tok": 364,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 820
+    },
+    "symptom": {
+     "latency": 4.143887519836426,
+     "in_tok": 4156,
+     "out_tok": 588,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 904
+    },
+    "score_defect": {
+     "latency": 4.682947874069214,
+     "in_tok": 3693,
+     "out_tok": 709,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 952
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": false,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V046",
+   "arm": "after",
+   "wall": 7.33876089999103,
+   "calls": {
+    "classify": {
+     "latency": 3.189164400100708,
+     "in_tok": 3416,
+     "out_tok": 376,
+     "cache_read_tok": 3414,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 4.149109601974487,
+     "in_tok": 4156,
+     "out_tok": 536,
+     "cache_read_tok": 4154,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 4.039665699005127,
+     "in_tok": 3412,
+     "out_tok": 555,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 820
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": false,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V011",
+   "arm": "after",
+   "wall": 10.67453370000294,
+   "calls": {
+    "classify": {
+     "latency": 4.168023109436035,
+     "in_tok": 3478,
+     "out_tok": 518,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 882
+    },
+    "symptom": {
+     "latency": 4.406826972961426,
+     "in_tok": 4250,
+     "out_tok": 505,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 998
+    },
+    "score_defect": {
+     "latency": 6.504677772521973,
+     "in_tok": 3474,
+     "out_tok": 1178,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 882
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "데이터손실"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": true
+   },
+   "score": 0
+  },
+  {
+   "id": "V011",
+   "arm": "before",
+   "wall": 14.301107200008119,
+   "calls": {
+    "classify": {
+     "latency": 3.448856830596924,
+     "in_tok": 3478,
+     "out_tok": 455,
+     "cache_read_tok": 3476,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 5.660456657409668,
+     "in_tok": 4250,
+     "out_tok": 878,
+     "cache_read_tok": 4248,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 5.189908504486084,
+     "in_tok": 3886,
+     "out_tok": 757,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1145
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "데이터손실",
+    "다르게동작"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": true
+   },
+   "score": 0
+  },
+  {
+   "id": "V061",
+   "arm": "before",
+   "wall": 11.9769360999926,
+   "calls": {
+    "classify": {
+     "latency": 3.6983213424682617,
+     "in_tok": 3646,
+     "out_tok": 407,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 1050
+    },
+    "symptom": {
+     "latency": 2.5851049423217773,
+     "in_tok": 4394,
+     "out_tok": 177,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1142
+    },
+    "score_defect": {
+     "latency": 5.694923162460327,
+     "in_tok": 3914,
+     "out_tok": 983,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1173
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "기타"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V061",
+   "arm": "after",
+   "wall": 9.13282430000254,
+   "calls": {
+    "classify": {
+     "latency": 3.7712345123291016,
+     "in_tok": 3646,
+     "out_tok": 481,
+     "cache_read_tok": 3644,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 3.650542974472046,
+     "in_tok": 4388,
+     "out_tok": 476,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1136
+    },
+    "score_defect": {
+     "latency": 5.359752893447876,
+     "in_tok": 3642,
+     "out_tok": 874,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 1050
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "기타"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V049",
+   "arm": "after",
+   "wall": 7.894754799999646,
+   "calls": {
+    "classify": {
+     "latency": 3.4882888793945312,
+     "in_tok": 3496,
+     "out_tok": 461,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 900
+    },
+    "symptom": {
+     "latency": 2.7809669971466064,
+     "in_tok": 4267,
+     "out_tok": 222,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1015
+    },
+    "score_defect": {
+     "latency": 4.405956983566284,
+     "in_tok": 3492,
+     "out_tok": 559,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 900
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": false,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 0
+  },
+  {
+   "id": "V049",
+   "arm": "before",
+   "wall": 9.875021499989089,
+   "calls": {
+    "classify": {
+     "latency": 3.2940471172332764,
+     "in_tok": 3496,
+     "out_tok": 402,
+     "cache_read_tok": 3494,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.7610745429992676,
+     "in_tok": 4347,
+     "out_tok": 231,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1095
+    },
+    "score_defect": {
+     "latency": 3.815558671951294,
+     "in_tok": 3880,
+     "out_tok": 506,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1139
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": false,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 0
+  },
+  {
+   "id": "V025",
+   "arm": "before",
+   "wall": 10.946478800004115,
+   "calls": {
+    "classify": {
+     "latency": 3.752145290374756,
+     "in_tok": 3460,
+     "out_tok": 515,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 864
+    },
+    "symptom": {
+     "latency": 3.2964699268341064,
+     "in_tok": 4224,
+     "out_tok": 377,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 972
+    },
+    "score_defect": {
+     "latency": 3.8905460834503174,
+     "in_tok": 3795,
+     "out_tok": 494,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1054
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": true
+   },
+   "score": 0
+  },
+  {
+   "id": "V025",
+   "arm": "after",
+   "wall": 9.31519420001132,
+   "calls": {
+    "classify": {
+     "latency": 3.7337377071380615,
+     "in_tok": 3460,
+     "out_tok": 484,
+     "cache_read_tok": 3458,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 3.392761707305908,
+     "in_tok": 4224,
+     "out_tok": 354,
+     "cache_read_tok": 4222,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 5.586912393569946,
+     "in_tok": 3456,
+     "out_tok": 863,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 864
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": true
+   },
+   "score": 0
+  },
+  {
+   "id": "V076",
+   "arm": "after",
+   "wall": 11.783278100003372,
+   "calls": {
+    "classify": {
+     "latency": 4.104723691940308,
+     "in_tok": 4018,
+     "out_tok": 542,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 1422
+    },
+    "symptom": {
+     "latency": 6.061442136764526,
+     "in_tok": 4751,
+     "out_tok": 985,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1499
+    },
+    "score_defect": {
+     "latency": 7.666834354400635,
+     "in_tok": 4014,
+     "out_tok": 1222,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 1422
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "멈춤",
+    "표시·안내이상",
+    "데이터손실"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V076",
+   "arm": "before",
+   "wall": 15.534777599998051,
+   "calls": {
+    "classify": {
+     "latency": 3.816574811935425,
+     "in_tok": 4018,
+     "out_tok": 474,
+     "cache_read_tok": 4016,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 7.00536322593689,
+     "in_tok": 4772,
+     "out_tok": 1125,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1520
+    },
+    "score_defect": {
+     "latency": 4.70465087890625,
+     "in_tok": 4386,
+     "out_tok": 728,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1645
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "멈춤",
+    "데이터손실"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V027",
+   "arm": "before",
+   "wall": 14.91149040000164,
+   "calls": {
+    "classify": {
+     "latency": 3.7896087169647217,
+     "in_tok": 4206,
+     "out_tok": 511,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 1610
+    },
+    "symptom": {
+     "latency": 3.822549343109131,
+     "in_tok": 4996,
+     "out_tok": 487,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1744
+    },
+    "score_defect": {
+     "latency": 7.304903268814087,
+     "in_tok": 4553,
+     "out_tok": 1464,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1812
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "다르게동작"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V027",
+   "arm": "after",
+   "wall": 9.885734600000433,
+   "calls": {
+    "classify": {
+     "latency": 3.6744604110717773,
+     "in_tok": 4206,
+     "out_tok": 477,
+     "cache_read_tok": 4204,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 4.264865875244141,
+     "in_tok": 4985,
+     "out_tok": 515,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1733
+    },
+    "score_defect": {
+     "latency": 6.190831661224365,
+     "in_tok": 4202,
+     "out_tok": 1058,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 1610
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "다르게동작"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V060",
+   "arm": "after",
+   "wall": 9.556463300003088,
+   "calls": {
+    "classify": {
+     "latency": 4.102076768875122,
+     "in_tok": 3536,
+     "out_tok": 562,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 940
+    },
+    "symptom": {
+     "latency": 3.395805597305298,
+     "in_tok": 4285,
+     "out_tok": 352,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1033
+    },
+    "score_defect": {
+     "latency": 5.462924480438232,
+     "in_tok": 3532,
+     "out_tok": 924,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 940
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "표시·안내이상",
+    "데이터손실"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V060",
+   "arm": "before",
+   "wall": 12.706602299993392,
+   "calls": {
+    "classify": {
+     "latency": 3.738272190093994,
+     "in_tok": 3536,
+     "out_tok": 485,
+     "cache_read_tok": 3534,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 3.6252212524414062,
+     "in_tok": 4281,
+     "out_tok": 456,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1029
+    },
+    "score_defect": {
+     "latency": 5.340774059295654,
+     "in_tok": 3889,
+     "out_tok": 762,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1148
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "표시·안내이상",
+    "데이터손실"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V088",
+   "arm": "before",
+   "wall": 10.503105800002231,
+   "calls": {
+    "classify": {
+     "latency": 3.18723201751709,
+     "in_tok": 3585,
+     "out_tok": 363,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 989
+    },
+    "symptom": {
+     "latency": 3.350865364074707,
+     "in_tok": 4346,
+     "out_tok": 380,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1094
+    },
+    "score_defect": {
+     "latency": 3.9550631046295166,
+     "in_tok": 3923,
+     "out_tok": 570,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1182
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "멈춤"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V088",
+   "arm": "after",
+   "wall": 9.707007699995302,
+   "calls": {
+    "classify": {
+     "latency": 3.514536142349243,
+     "in_tok": 3585,
+     "out_tok": 409,
+     "cache_read_tok": 3583,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 3.1858725547790527,
+     "in_tok": 4346,
+     "out_tok": 311,
+     "cache_read_tok": 4344,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 6.2000412940979,
+     "in_tok": 3581,
+     "out_tok": 1096,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 989
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "멈춤"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V056",
+   "arm": "after",
+   "wall": 8.916345500008902,
+   "calls": {
+    "classify": {
+     "latency": 3.60935115814209,
+     "in_tok": 3472,
+     "out_tok": 432,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 876
+    },
+    "symptom": {
+     "latency": 2.929262161254883,
+     "in_tok": 4211,
+     "out_tok": 301,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 959
+    },
+    "score_defect": {
+     "latency": 5.301101446151733,
+     "in_tok": 3468,
+     "out_tok": 812,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 876
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패",
+    "표시·안내이상"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": false
+   },
+   "score": 0
+  },
+  {
+   "id": "V056",
+   "arm": "before",
+   "wall": 10.649811800001771,
+   "calls": {
+    "classify": {
+     "latency": 3.77490496635437,
+     "in_tok": 3472,
+     "out_tok": 493,
+     "cache_read_tok": 3470,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.758359432220459,
+     "in_tok": 4234,
+     "out_tok": 215,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 982
+    },
+    "score_defect": {
+     "latency": 4.120197057723999,
+     "in_tok": 3829,
+     "out_tok": 611,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1088
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패",
+    "표시·안내이상"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": false
+   },
+   "score": 0
+  },
+  {
+   "id": "V001",
+   "arm": "before",
+   "wall": 13.94156269999803,
+   "calls": {
+    "classify": {
+     "latency": 3.5290935039520264,
+     "in_tok": 3837,
+     "out_tok": 421,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 1241
+    },
+    "symptom": {
+     "latency": 3.8927509784698486,
+     "in_tok": 4579,
+     "out_tok": 470,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1327
+    },
+    "score_defect": {
+     "latency": 6.518230438232422,
+     "in_tok": 4099,
+     "out_tok": 1233,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1358
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "기타"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V001",
+   "arm": "after",
+   "wall": 9.53524309999193,
+   "calls": {
+    "classify": {
+     "latency": 3.5309786796569824,
+     "in_tok": 3837,
+     "out_tok": 421,
+     "cache_read_tok": 3835,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 3.338310480117798,
+     "in_tok": 4609,
+     "out_tok": 316,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1357
+    },
+    "score_defect": {
+     "latency": 6.002931118011475,
+     "in_tok": 3833,
+     "out_tok": 1055,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 1241
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "기타"
+   ],
+   "items": {
+    "환경": false,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V034",
+   "arm": "after",
+   "wall": 9.57607920000737,
+   "calls": {
+    "classify": {
+     "latency": 3.3941171169281006,
+     "in_tok": 3415,
+     "out_tok": 422,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 819
+    },
+    "symptom": {
+     "latency": 2.57883882522583,
+     "in_tok": 4161,
+     "out_tok": 197,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 909
+    },
+    "score_defect": {
+     "latency": 6.179913282394409,
+     "in_tok": 3411,
+     "out_tok": 973,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 819
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "비정상종료"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 1
+  },
+  {
+   "id": "V034",
+   "arm": "before",
+   "wall": 10.204516900004819,
+   "calls": {
+    "classify": {
+     "latency": 3.411764621734619,
+     "in_tok": 3415,
+     "out_tok": 404,
+     "cache_read_tok": 3413,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.507735013961792,
+     "in_tok": 4161,
+     "out_tok": 186,
+     "cache_read_tok": 4159,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 4.282580614089966,
+     "in_tok": 3705,
+     "out_tok": 596,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 964
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "비정상종료"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": false
+   },
+   "score": 0
+  },
+  {
+   "id": "V077",
+   "arm": "before",
+   "wall": 10.47443599998951,
+   "calls": {
+    "classify": {
+     "latency": 3.008859157562256,
+     "in_tok": 3459,
+     "out_tok": 353,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 863
+    },
+    "symptom": {
+     "latency": 2.617011547088623,
+     "in_tok": 4217,
+     "out_tok": 213,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 965
+    },
+    "score_defect": {
+     "latency": 4.851588010787964,
+     "in_tok": 3772,
+     "out_tok": 685,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1031
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "표시·안내이상"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": false
+   },
+   "score": 0
+  },
+  {
+   "id": "V077",
+   "arm": "after",
+   "wall": 9.472920600004727,
+   "calls": {
+    "classify": {
+     "latency": 3.4295952320098877,
+     "in_tok": 3459,
+     "out_tok": 420,
+     "cache_read_tok": 3457,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.5134775638580322,
+     "in_tok": 4233,
+     "out_tok": 215,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 981
+    },
+    "score_defect": {
+     "latency": 6.040571928024292,
+     "in_tok": 3455,
+     "out_tok": 912,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 863
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "표시·안내이상"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": false
+   },
+   "score": 0
+  },
+  {
+   "id": "V066",
+   "arm": "after",
+   "wall": 10.811643399996683,
+   "calls": {
+    "classify": {
+     "latency": 3.3659117221832275,
+     "in_tok": 3563,
+     "out_tok": 377,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 967
+    },
+    "symptom": {
+     "latency": 2.6381027698516846,
+     "in_tok": 4310,
+     "out_tok": 220,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1058
+    },
+    "score_defect": {
+     "latency": 7.447991609573364,
+     "in_tok": 3559,
+     "out_tok": 1348,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 967
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "비정상종료"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 1
+  },
+  {
+   "id": "V066",
+   "arm": "before",
+   "wall": 14.226316600004793,
+   "calls": {
+    "classify": {
+     "latency": 3.6767332553863525,
+     "in_tok": 3563,
+     "out_tok": 503,
+     "cache_read_tok": 3561,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.908235549926758,
+     "in_tok": 4310,
+     "out_tok": 267,
+     "cache_read_tok": 4308,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 7.638534069061279,
+     "in_tok": 3855,
+     "out_tok": 1402,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1114
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "비정상종료"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 1
+  },
+  {
+   "id": "V069",
+   "arm": "before",
+   "wall": 13.110167299993918,
+   "calls": {
+    "classify": {
+     "latency": 3.689502000808716,
+     "in_tok": 3615,
+     "out_tok": 468,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 1019
+    },
+    "symptom": {
+     "latency": 3.253373622894287,
+     "in_tok": 4379,
+     "out_tok": 363,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1127
+    },
+    "score_defect": {
+     "latency": 6.165730714797974,
+     "in_tok": 3910,
+     "out_tok": 1151,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1169
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "기타"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 2
+  },
+  {
+   "id": "V069",
+   "arm": "after",
+   "wall": 8.816627299995162,
+   "calls": {
+    "classify": {
+     "latency": 3.223801851272583,
+     "in_tok": 3615,
+     "out_tok": 386,
+     "cache_read_tok": 3613,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 3.7370283603668213,
+     "in_tok": 4379,
+     "out_tok": 465,
+     "cache_read_tok": 4377,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 5.596037149429321,
+     "in_tok": 3611,
+     "out_tok": 903,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 1019
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "기타"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 2
+  },
+  {
+   "id": "V043",
+   "arm": "after",
+   "wall": 9.176423299999442,
+   "calls": {
+    "classify": {
+     "latency": 3.6670541763305664,
+     "in_tok": 3685,
+     "out_tok": 475,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 1089
+    },
+    "symptom": {
+     "latency": 3.6006507873535156,
+     "in_tok": 4442,
+     "out_tok": 331,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1190
+    },
+    "score_defect": {
+     "latency": 5.507681131362915,
+     "in_tok": 3681,
+     "out_tok": 898,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 1089
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "데이터손실"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V043",
+   "arm": "before",
+   "wall": 13.34098749999248,
+   "calls": {
+    "classify": {
+     "latency": 4.190348386764526,
+     "in_tok": 3685,
+     "out_tok": 572,
+     "cache_read_tok": 3683,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.866933584213257,
+     "in_tok": 4442,
+     "out_tok": 274,
+     "cache_read_tok": 4440,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 6.2822277545928955,
+     "in_tok": 4012,
+     "out_tok": 1190,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1271
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "데이터손실"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V054",
+   "arm": "before",
+   "wall": 11.78031820000615,
+   "calls": {
+    "classify": {
+     "latency": 3.385805368423462,
+     "in_tok": 3588,
+     "out_tok": 421,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 992
+    },
+    "symptom": {
+     "latency": 2.70601487159729,
+     "in_tok": 4346,
+     "out_tok": 250,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1094
+    },
+    "score_defect": {
+     "latency": 5.682704925537109,
+     "in_tok": 3901,
+     "out_tok": 1045,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1160
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 2
+  },
+  {
+   "id": "V054",
+   "arm": "after",
+   "wall": 9.143150599993533,
+   "calls": {
+    "classify": {
+     "latency": 3.2812490463256836,
+     "in_tok": 3588,
+     "out_tok": 411,
+     "cache_read_tok": 3586,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.586953639984131,
+     "in_tok": 4346,
+     "out_tok": 223,
+     "cache_read_tok": 4344,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 5.867796897888184,
+     "in_tok": 3584,
+     "out_tok": 947,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 992
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 2
+  },
+  {
+   "id": "V032",
+   "arm": "after",
+   "wall": 8.38518959999783,
+   "calls": {
+    "classify": {
+     "latency": 3.490535259246826,
+     "in_tok": 3825,
+     "out_tok": 485,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 1229
+    },
+    "symptom": {
+     "latency": 2.9931888580322266,
+     "in_tok": 4635,
+     "out_tok": 284,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1383
+    },
+    "score_defect": {
+     "latency": 4.894036293029785,
+     "in_tok": 3821,
+     "out_tok": 862,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 1229
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V032",
+   "arm": "before",
+   "wall": 12.779069199998048,
+   "calls": {
+    "classify": {
+     "latency": 3.228943109512329,
+     "in_tok": 3825,
+     "out_tok": 399,
+     "cache_read_tok": 3823,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.9451522827148438,
+     "in_tok": 4594,
+     "out_tok": 285,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1342
+    },
+    "score_defect": {
+     "latency": 6.600440263748169,
+     "in_tok": 4137,
+     "out_tok": 1249,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1396
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "작업실패"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": true
+   },
+   "score": 2
+  },
+  {
+   "id": "V062",
+   "arm": "before",
+   "wall": 12.854035099997418,
+   "calls": {
+    "classify": {
+     "latency": 3.9293010234832764,
+     "in_tok": 3619,
+     "out_tok": 509,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 1023
+    },
+    "symptom": {
+     "latency": 2.7024335861206055,
+     "in_tok": 4414,
+     "out_tok": 251,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1162
+    },
+    "score_defect": {
+     "latency": 6.217882394790649,
+     "in_tok": 3962,
+     "out_tok": 1189,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1221
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "표시·안내이상"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 2
+  },
+  {
+   "id": "V062",
+   "arm": "after",
+   "wall": 11.396392799986643,
+   "calls": {
+    "classify": {
+     "latency": 4.168952465057373,
+     "in_tok": 3619,
+     "out_tok": 549,
+     "cache_read_tok": 3617,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.706216812133789,
+     "in_tok": 4475,
+     "out_tok": 235,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1223
+    },
+    "score_defect": {
+     "latency": 7.226080656051636,
+     "in_tok": 3615,
+     "out_tok": 1330,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 1023
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "표시·안내이상"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": true,
+    "기대 대 실제": true,
+    "근거 자료": false
+   },
+   "score": 2
+  },
+  {
+   "id": "V028",
+   "arm": "after",
+   "wall": 10.784686400002101,
+   "calls": {
+    "classify": {
+     "latency": 3.1721231937408447,
+     "in_tok": 3962,
+     "out_tok": 352,
+     "cache_read_tok": 2594,
+     "cache_write_tok": 1366
+    },
+    "symptom": {
+     "latency": 2.721587657928467,
+     "in_tok": 4720,
+     "out_tok": 238,
+     "cache_read_tok": 3250,
+     "cache_write_tok": 1468
+    },
+    "score_defect": {
+     "latency": 7.619299650192261,
+     "in_tok": 3958,
+     "out_tok": 1342,
+     "cache_read_tok": 2590,
+     "cache_write_tok": 1366
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "비정상종료"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": true
+   },
+   "score": 1
+  },
+  {
+   "id": "V028",
+   "arm": "before",
+   "wall": 13.259422800008906,
+   "calls": {
+    "classify": {
+     "latency": 3.3770885467529297,
+     "in_tok": 3962,
+     "out_tok": 403,
+     "cache_read_tok": 3960,
+     "cache_write_tok": 0
+    },
+    "symptom": {
+     "latency": 2.800734758377075,
+     "in_tok": 4720,
+     "out_tok": 244,
+     "cache_read_tok": 4718,
+     "cache_write_tok": 0
+    },
+    "score_defect": {
+     "latency": 7.06977653503418,
+     "in_tok": 4289,
+     "out_tok": 1299,
+     "cache_read_tok": 2739,
+     "cache_write_tok": 1548
+    }
+   },
+   "type": "결함",
+   "symptoms": [
+    "비정상종료"
+   ],
+   "items": {
+    "환경": true,
+    "재현 절차": false,
+    "기대 대 실제": false,
+    "근거 자료": true
+   },
+   "score": 1
+  }
+ ]
+}
