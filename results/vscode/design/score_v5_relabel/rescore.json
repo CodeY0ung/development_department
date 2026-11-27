@@ -1,0 +1,387 @@
+{
+ "validation": {
+  "old_gold": "validation_v5",
+  "new_gold": "validation_v6",
+  "versions": {
+   "v2": {
+    "old": {
+     "n": 18,
+     "score": [
+      14,
+      16,
+      15
+     ],
+     "items_exact": [
+      14,
+      16,
+      15
+     ],
+     "item_errors": {
+      "원하는 동작:over": 3,
+      "이유·사용 상황:over": 4,
+      "예시·방식:over": 1,
+      "예시·방식:miss": 1
+     },
+     "wrong_samples_by_post": {
+      "V002": 1,
+      "V026": 3,
+      "V057": 1,
+      "V063": 2,
+      "V068": 1,
+      "V092": 1
+     }
+    },
+    "new": {
+     "n": 18,
+     "score": [
+      14,
+      16,
+      15
+     ],
+     "items_exact": [
+      14,
+      16,
+      15
+     ],
+     "item_errors": {
+      "원하는 동작:over": 3,
+      "이유·사용 상황:over": 4,
+      "예시·방식:over": 1,
+      "예시·방식:miss": 1
+     },
+     "wrong_samples_by_post": {
+      "V002": 1,
+      "V026": 3,
+      "V057": 1,
+      "V063": 2,
+      "V068": 1,
+      "V092": 1
+     }
+    }
+   },
+   "v3": {
+    "old": {
+     "n": 18,
+     "score": [
+      17,
+      15,
+      15
+     ],
+     "items_exact": [
+      17,
+      15,
+      15
+     ],
+     "item_errors": {
+      "이유·사용 상황:over": 6,
+      "예시·방식:over": 1
+     },
+     "wrong_samples_by_post": {
+      "V010": 1,
+      "V026": 3,
+      "V057": 1,
+      "V092": 2
+     }
+    },
+    "new": {
+     "n": 18,
+     "score": [
+      17,
+      15,
+      15
+     ],
+     "items_exact": [
+      17,
+      15,
+      15
+     ],
+     "item_errors": {
+      "이유·사용 상황:over": 6,
+      "예시·방식:over": 1
+     },
+     "wrong_samples_by_post": {
+      "V010": 1,
+      "V026": 3,
+      "V057": 1,
+      "V092": 2
+     }
+    }
+   }
+  }
+ },
+ "boundary": {
+  "old_gold": "boundary_v2",
+  "new_gold": "boundary_v3",
+  "versions": {
+   "v2": {
+    "old": {
+     "n": 13,
+     "score": [
+      12,
+      12,
+      12
+     ],
+     "items_exact": [
+      12,
+      12,
+      12
+     ],
+     "item_errors": {
+      "예시·방식:over": 3
+     },
+     "wrong_samples_by_post": {
+      "B005": 3
+     }
+    },
+    "new": {
+     "n": 13,
+     "score": [
+      12,
+      12,
+      12
+     ],
+     "items_exact": [
+      11,
+      11,
+      11
+     ],
+     "item_errors": {
+      "예시·방식:over": 3,
+      "이유·사용 상황:over": 3
+     },
+     "wrong_samples_by_post": {
+      "B005": 3,
+      "B006": 3
+     }
+    }
+   },
+   "v3": {
+    "old": {
+     "n": 13,
+     "score": [
+      12,
+      12,
+      12
+     ],
+     "items_exact": [
+      12,
+      12,
+      12
+     ],
+     "item_errors": {
+      "예시·방식:over": 3
+     },
+     "wrong_samples_by_post": {
+      "B005": 3
+     }
+    },
+    "new": {
+     "n": 13,
+     "score": [
+      12,
+      12,
+      12
+     ],
+     "items_exact": [
+      11,
+      11,
+      11
+     ],
+     "item_errors": {
+      "예시·방식:over": 3,
+      "이유·사용 상황:over": 3
+     },
+     "wrong_samples_by_post": {
+      "B005": 3,
+      "B006": 3
+     }
+    }
+   }
+  }
+ },
+ "new": {
+  "old_gold": "boundary_feature_v1",
+  "new_gold": "boundary_feature_v2",
+  "versions": {
+   "v2": {
+    "old": {
+     "n": 27,
+     "score": [
+      22,
+      19,
+      21
+     ],
+     "items_exact": [
+      22,
+      19,
+      21
+     ],
+     "item_errors": {
+      "이유·사용 상황:over": 6,
+      "예시·방식:over": 7,
+      "원하는 동작:over": 6
+     },
+     "wrong_samples_by_post": {
+      "F010": 3,
+      "F015": 3,
+      "F017": 3,
+      "F020": 3,
+      "F021": 2,
+      "F025": 1,
+      "F029": 3,
+      "F032": 1
+     }
+    },
+    "new": {
+     "n": 27,
+     "score": [
+      22,
+      19,
+      21
+     ],
+     "items_exact": [
+      22,
+      19,
+      21
+     ],
+     "item_errors": {
+      "예시·방식:miss": 3,
+      "이유·사용 상황:over": 6,
+      "예시·방식:over": 4,
+      "원하는 동작:over": 6
+     },
+     "wrong_samples_by_post": {
+      "F004": 3,
+      "F010": 3,
+      "F017": 3,
+      "F020": 3,
+      "F021": 2,
+      "F025": 1,
+      "F029": 3,
+      "F032": 1
+     }
+    }
+   },
+   "v3": {
+    "old": {
+     "n": 27,
+     "score": [
+      23,
+      23,
+      21
+     ],
+     "items_exact": [
+      23,
+      23,
+      21
+     ],
+     "item_errors": {
+      "이유·사용 상황:over": 7,
+      "예시·방식:over": 7
+     },
+     "wrong_samples_by_post": {
+      "F007": 1,
+      "F010": 3,
+      "F015": 3,
+      "F017": 3,
+      "F021": 3,
+      "F032": 1
+     }
+    },
+    "new": {
+     "n": 27,
+     "score": [
+      23,
+      23,
+      21
+     ],
+     "items_exact": [
+      23,
+      23,
+      21
+     ],
+     "item_errors": {
+      "예시·방식:miss": 3,
+      "이유·사용 상황:over": 7,
+      "예시·방식:over": 4
+     },
+     "wrong_samples_by_post": {
+      "F004": 3,
+      "F007": 1,
+      "F010": 3,
+      "F017": 3,
+      "F021": 3,
+      "F032": 1
+     }
+    }
+   }
+  }
+ },
+ "owner": {
+  "old_gold": "boundary_feature_owner_v1",
+  "new_gold": "boundary_feature_owner_v2",
+  "versions": {
+   "v3": {
+    "old": {
+     "n": 12,
+     "score": [
+      7,
+      7,
+      5
+     ],
+     "items_exact": [
+      4,
+      4,
+      3
+     ],
+     "item_errors": {
+      "예시·방식:over": 6,
+      "이유·사용 상황:over": 16,
+      "예시·방식:miss": 11
+     },
+     "wrong_samples_by_post": {
+      "F002": 3,
+      "F008": 3,
+      "F012": 3,
+      "F014": 3,
+      "F019": 1,
+      "F023": 3,
+      "F036": 3,
+      "F037": 3,
+      "F042": 3
+     }
+    },
+    "new": {
+     "n": 12,
+     "score": [
+      6,
+      6,
+      4
+     ],
+     "items_exact": [
+      3,
+      3,
+      2
+     ],
+     "item_errors": {
+      "예시·방식:over": 9,
+      "이유·사용 상황:over": 16,
+      "예시·방식:miss": 11
+     },
+     "wrong_samples_by_post": {
+      "F002": 3,
+      "F008": 3,
+      "F012": 3,
+      "F014": 3,
+      "F019": 1,
+      "F023": 3,
+      "F026": 3,
+      "F036": 3,
+      "F037": 3,
+      "F042": 3
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "raters_agree": {
+  "원하는 동작": 70,
+  "이유·사용 상황": 70,
+  "예시·방식": 70
+ },
+ "posts": 70,
+ "owner_posts": 12,
+ "calibration": {
+  "a": {
+   "원하는 동작": 12,
+   "이유·사용 상황": 12,
+   "예시·방식": 10,
+   "글 전체": 10
+  },
+  "b": {
+   "원하는 동작": 12,
+   "이유·사용 상황": 12,
+   "예시·방식": 10,
+   "글 전체": 10
+  },
+  "둘이 일치한 항목 중 소유자와 같은 것": {
+   "원하는 동작": "12/12",
+   "이유·사용 상황": "12/12",
+   "예시·방식": "10/12"
+  }
+ },
+ "owner_mismatch": [
+  {
+   "id": "F002",
+   "item": "예시·방식",
+   "owner": false,
+   "a": true,
+   "b": true
+  },
+  {
+   "id": "F008",
+   "item": "예시·방식",
+   "owner": true,
+   "a": false,
+   "b": false
+  }
+ ],
+ "changes": [
+  {
+   "set": "boundary_feature_v1",
+   "id": "F004",
+   "item": "예시·방식",
+   "old": false,
+   "new": true
+  },
+  {
+   "set": "boundary_v2",
+   "id": "B006",
+   "item": "이유·사용 상황",
+   "old": true,
+   "new": false
+  },
+  {
+   "set": "boundary_feature_v1",
+   "id": "F015",
+   "item": "예시·방식",
+   "old": false,
+   "new": true
+  }
+ ],
+ "split_kept_old": []
+}

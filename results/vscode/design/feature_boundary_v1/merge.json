@@ -1,0 +1,90 @@
+{
+ "rated": 30,
+ "agreed_posts": 27,
+ "item_agreement": {
+  "원하는 동작": 30,
+  "이유·사용 상황": 29,
+  "예시·방식": 28
+ },
+ "disagreed": {
+  "F006": {
+   "category": "vague_wish",
+   "a": {
+    "원하는 동작": false,
+    "이유·사용 상황": true,
+    "예시·방식": false
+   },
+   "b": {
+    "원하는 동작": false,
+    "이유·사용 상황": false,
+    "예시·방식": false
+   }
+  },
+  "F013": {
+   "category": "concrete_but_soft",
+   "a": {
+    "원하는 동작": true,
+    "이유·사용 상황": false,
+    "예시·방식": true
+   },
+   "b": {
+    "원하는 동작": true,
+    "이유·사용 상황": false,
+    "예시·방식": false
+   }
+  },
+  "F041": {
+   "category": "concrete_but_soft",
+   "a": {
+    "원하는 동작": true,
+    "이유·사용 상황": true,
+    "예시·방식": true
+   },
+   "b": {
+    "원하는 동작": true,
+    "이유·사용 상황": true,
+    "예시·방식": false
+   }
+  }
+ },
+ "agreed_but_differs_from_writer": [
+  "F020"
+ ],
+ "agreed_by_category": {
+  "concrete_but_soft": 4,
+  "hard_example_present": 6,
+  "hard_reason_present": 6,
+  "restatement_only": 6,
+  "vague_wish": 5
+ },
+ "met_in_agreed": {
+  "원하는 동작": 22,
+  "이유·사용 상황": 16,
+  "예시·방식": 14
+ },
+ "scores_in_agreed": {
+  "0": 10,
+  "1": 10,
+  "2": 7
+ },
+ "agreed_posts_with_unsure": [
+  "F004",
+  "F005",
+  "F007",
+  "F010",
+  "F011",
+  "F015",
+  "F017",
+  "F020",
+  "F021",
+  "F024",
+  "F025",
+  "F029",
+  "F030",
+  "F031",
+  "F032",
+  "F035",
+  "F038",
+  "F039"
+ ]
+}
