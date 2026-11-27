@@ -40,4 +40,4 @@ results/vscode/    평가 응답, CSV, 보고서, 정답 검증 근거
 3. 화면: `cd frontend && npm install && npx vite --host 127.0.0.1 --port 5173` → http://127.0.0.1:5173
 4. 평가(새 기준): `python -m eval.rules_eval run r3 --use symptom=v1 --note "변경 내용"`, 경계 글 `python -m eval.rules_eval boundary r3`. 예전 기준은 `python -m eval.ladder run <버전>`
 
-Docker: `.env`에 `CLAUDE_CODE_OAUTH_TOKEN=토큰`(호스트에서 `claude setup-token`)을 넣고 `docker compose up --build`.
+Docker: `.env`에 `CLAUDE_CODE_OAUTH_TOKEN=토큰`(호스트에서 `claude setup-token`)을 넣고 `docker compose up --build`. 화면은 http://127.0.0.1:5173 (`web` 서비스), API는 8001 포트다.

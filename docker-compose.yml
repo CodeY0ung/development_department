@@ -38,5 +38,14 @@ services:
     command: uvicorn service.app:app --host 0.0.0.0 --port 8001 --reload
     restart: unless-stopped
 
+  web:
+    # 화면. 빌드한 정적 파일을 nginx가 내보내고 /api는 app으로 넘긴다.
+    build: ./frontend
+    ports:
+      - "127.0.0.1:5173:80"
+    depends_on:
+      - app
+    restart: unless-stopped
+
 volumes:
   pgdata:
