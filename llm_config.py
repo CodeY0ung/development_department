@@ -46,6 +46,7 @@ TASK_PARAMS = {
     "extract": CallParams(max_tokens=2500),
     "symptom": CallParams(max_tokens=3000),         # 새 기준: 증상 목록(멀티 라벨)
     "score_defect": CallParams(max_tokens=3000),    # 새 기준: 결함 정보 항목
+    "score_defect_low": CallParams(max_tokens=3000, effort="low"),  # 실험: 추론 강도를 낮춘 결함 정보 항목(채택 전)
     "score_feature": CallParams(max_tokens=3000),   # 새 기준: 기능 요청 정보 항목
     "triage": CallParams(max_tokens=4000),          # 분류+점수+추출 합친 호출
     "analyze": CallParams(max_tokens=3000),         # 연쇄(Chaining) 1단계 분석

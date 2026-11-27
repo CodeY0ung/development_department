@@ -1,7 +1,7 @@
 """새 판정 기준(분류 v3, 증상 v5, 점수 v3)의 실행기. 서비스와 평가가 같은 함수를 쓴다.
 
 흐름: 분류 -> 코드가 유형을 보고 갈라 부른다.
-  결함      : 증상 -> 결함 항목
+  결함      : 증상 + 결함 항목 (지금 쓰는 조합에서는 결함 항목이 증상 출력을 받지 않아 함께 부른다)
   기능 요청 : 기능 요청 항목
   그 밖     : 추가 호출 없음
 체이닝: 프롬프트 파일이 UPSTREAM을 선언한 과제는 그 앞 단계의 모델 출력(JSON)을 유저 프롬프트의 글 뒤에 받는다.
@@ -25,7 +25,7 @@ from llm_config import LLMResult, get_client
 PROMPT_DIR = Path(__file__).resolve().parent.parent / "prompts" / "rules"
 TASKS = ("classify", "symptom", "score_defect", "score_feature")
 # 과제마다 버전을 따로 올린다(prompts/rules/{과제}_{버전}.py). 여기 적힌 조합이 서비스가 쓰는 조합이다.
-CURRENT = {"classify": "v1", "symptom": "v2", "score_defect": "v3", "score_feature": "v3"}  # 과제 간 체이닝(r4)이 기본 구조 (owner, 2026-11-27)
+CURRENT = {"classify": "v1", "symptom": "v3", "score_defect": "v1", "score_feature": "v4"}  # 결함 점수는 증상 출력을 받지 않아 증상과 병렬 (owner, 2026-11-27)
 REMINDER = "위 글을 시스템 프롬프트의 기준대로 판정해 submit 도구로 제출하라."
 # 앞 단계 출력을 넣는 틀. 이 틀을 바꾸면 체이닝하는 프롬프트의 저장된 응답은 같은 조건이 아니다.
 UPSTREAM_BLOCK = "<previous_results>\n{lines}\n</previous_results>"

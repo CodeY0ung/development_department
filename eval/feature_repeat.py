@@ -15,7 +15,7 @@ from service import triage_rules as T
 
 TASK = "score_feature"
 BASE = {"classify": "v1", "symptom": "v2", "score_defect": "v3"}
-VERSIONS = {v: {**BASE, TASK: v} for v in ("v1", "v2", "v3", "v4")}  # 표본 1은 평가 실행의 응답이 있어야 한다
+VERSIONS = {v: {**BASE, TASK: v} for v in ("v1", "v2", "v3", "v4", "v5", "v6", "v7")}  # 표본 1은 평가 실행의 응답이 있어야 한다
 SETS = {"validation": (E.GOLD_VERSION, "responses"), "boundary": (E.BOUNDARY, "responses_boundary")}
 REPEATS = ("rep2", "rep3")
 OUT = E.OUT / "variance" / "feature_repeat"

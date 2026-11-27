@@ -17,12 +17,12 @@ from service import triage_rules as T
 
 TASK = F.TASK
 GOLD = "boundary_feature_v2"
-VERSIONS = {v: F.VERSIONS[v] for v in ("v2", "v3", "v4")}
+VERSIONS = {v: F.VERSIONS[v] for v in ("v2", "v3", "v4", "v5", "v6", "v7")}
 REPS = ("rep1", "rep2", "rep3")
 OUT = E.OUT / "variance" / "feature_new"
 # 소유자 판정 12건: 처음 보는 글이 아니다(규칙을 이 글에서 만들었다). 같은 방식으로 잰다.
 OWNER_GOLD = "boundary_feature_owner_v2"
-OWNER_VERSIONS = ("v3", "v4")
+OWNER_VERSIONS = ("v3", "v4", "v5", "v6", "v7")
 
 
 def run_owner():

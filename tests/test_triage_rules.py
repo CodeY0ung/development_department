@@ -1,5 +1,6 @@
 """새 판정 기준 실행기의 검사. LLM을 부르지 않는다."""
 import json
+import re
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -55,13 +56,68 @@ def test_system_prompts_are_static_and_loaded_unchanged():
         assert first.system == again.system and json.dumps(first.schema) == json.dumps(again.schema)
 
 
-def test_validation_sentences_are_not_in_prompts():
-    prompts = " ".join(T.load(task).system for task in T.TASKS).lower()
-    for r in rows():
-        for line in (r["title"] + "\n" + r["body"]).splitlines():
-            line = line.strip().lower()
-            if len(line) >= 25:
-                assert line not in prompts, (r["id"], line)
+# ---------------------------------------------------------------- 평가 글이 프롬프트에 섞이지 않았는지
+# 평가셋(test_*)은 넣지 않는다. 프롬프트를 고치는 동안 열지 않는 글이고, 실패 메시지로 드러날 수 있다.
+EVAL_SETS = ("validation_v3", "validation_v6", "boundary_v3", "boundary_feature_v2", "boundary_feature_owner_v2")
+WRITTEN = Path("results") / "vscode" / "design" / "feature_boundary_v1" / "written.jsonl"  # 평가에서 뺀 글도 포함
+# 글의 문장이 아니라 전처리 코드가 본문에 넣는 표시. 프롬프트가 이 표시를 설명한다.
+PREPROCESSOR_MARKERS = ("신고 도구가 자동으로 붙인 접힌 영역",)
+SHINGLE = 6  # 이어지는 낱말 수
+MIN_LINE = 25  # 이 글자 수 이상의 줄이 통째로 들어 있으면 섞인 것으로 본다(낱말이 적은 글을 위한 검사)
+
+
+def _normalized(text):
+    text = text.lower()
+    for marker in PREPROCESSOR_MARKERS:
+        text = text.replace(marker.lower(), " | ")
+    return " ".join(text.split())
+
+
+def _shingles(text):
+    words = re.findall(r"[^\W_]+", text)
+    return {tuple(words[i:i + SHINGLE]) for i in range(len(words) - SHINGLE + 1)}
+
+
+def leaked_ids(prompt_text, posts):
+    """프롬프트에 제목·본문의 구절이 들어 있는 글의 id. 글자가 같은지만 본다(바꿔 쓴 문장은 잡지 못한다)."""
+    prompt = _normalized(prompt_text)
+    prompt_shingles = _shingles(prompt)
+    out = []
+    for post in posts:
+        text = post["title"] + "\n" + post["body"]
+        lines = (_normalized(line) for line in text.splitlines())
+        if _shingles(_normalized(text)) & prompt_shingles or any(len(x) >= MIN_LINE and x in prompt for x in lines):
+            out.append(post["id"])
+    return out
+
+
+def _eval_posts():
+    root = VALIDATION.parents[3]
+    paths = [VALIDATION.parent / f"{name}.jsonl" for name in EVAL_SETS] + [root / WRITTEN]
+    return {p.stem: [json.loads(line) for line in open(p, encoding="utf-8") if line.strip()] for p in paths}
+
+
+def test_evaluation_posts_are_not_in_any_prompt():
+    """모든 프롬프트 버전(앞으로 더할 few-shot 포함)의 시스템 프롬프트와 스키마를 검사한다."""
+    sets = _eval_posts()
+    files = sorted(T.PROMPT_DIR.glob("*_v*.py"))
+    assert len(files) >= len(T.TASKS)
+    found = []
+    for path in files:
+        task, _, version = path.stem.rpartition("_")
+        prompt = T.load(task, version)
+        text = prompt.system + "\n" + json.dumps(prompt.schema, ensure_ascii=False)
+        found += [(path.stem, name, ids) for name, posts in sets.items() if (ids := leaked_ids(text, posts))]
+    assert not found, f"평가 글의 구절이 프롬프트에 있다 (프롬프트, 데이터, 글 id): {found}"
+
+
+def test_leak_check_catches_copied_phrases():
+    posts = [{"id": "X1", "title": "Toolbar button vanishes", "body": "The save button disappears whenever I split the editor twice."},
+             {"id": "X2", "title": "짧은 글", "body": "[신고 도구가 자동으로 붙인 접힌 영역: System Info]"}]
+    assert leaked_ids("예: the save button disappears whenever I   split the editor → 결함", posts) == ["X1"]  # 줄의 일부, 공백·대소문자 차이
+    assert leaked_ids("제목 예: Toolbar button vanishes", posts) == []  # 짧은 제목 한 줄은 잡지 않는다
+    assert leaked_ids("\"[신고 도구가 자동으로 붙인 접힌 영역: …]\" 표시도 근거 자료가 아니다", posts) == []
+    assert leaked_ids("완전히 다른 지시문이다. 글의 문장은 없다.", posts) == []
 
 
 def test_normalize_symptoms():

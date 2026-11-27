@@ -193,6 +193,10 @@ def pred_symptoms(store, i):
     return T.normalize_symptoms([s["label"] for s in store[i]["data"]["symptoms"]]) if ok(store, i) else []
 
 
+def symptom_quote(item):
+    return item["evidence"] if "evidence" in item else " | ".join(item["quotes"])
+
+
 def pred_items(store, i, task):
     return T.parse_items(task, store[i]["data"]) if ok(store, i) else None
 
@@ -362,7 +366,7 @@ def errors_of(gold, stores):
             got = pred_symptoms(stores["symptom"], i)
             if set(got) != set(lab["symptoms"]):
                 wrong.append({"task": "symptom", "field": "증상", "gold": lab["symptoms"], "pred": got,
-                              "evidence": " / ".join(f"{s['label']}: {s['evidence']}" for s in stores["symptom"][i]["data"]["symptoms"])})
+                              "evidence": " / ".join(f"{s['label']}: {symptom_quote(s)}" for s in stores["symptom"][i]["data"]["symptoms"])})
         task = T.SCORE_TASK.get(lab["type"])
         if task and ok(stores[task], i):
             got = pred_items(stores[task], i, task)

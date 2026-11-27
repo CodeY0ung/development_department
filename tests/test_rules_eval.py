@@ -108,3 +108,10 @@ def test_flow_time_follows_the_chain():
     chain = {**parallel, "symptom": {"latency": 3.0, "upstream": {"classify": {}}},
              "score_defect": {"latency": 5.0, "upstream": {"classify": {}, "symptom": {}}}}
     assert E.critical_path(chain) == 10.0
+
+
+def test_every_variance_summary_has_the_repeat_shape():
+    """보고서와 평가 화면은 variance/*/summary.json을 모두 반복 측정으로 읽는다. 다른 측정은 다른 파일 이름을 써야 한다."""
+    for path in (E.OUT / "variance").glob("*/summary.json"):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        assert {"run", "changed_predictions", "tasks"} <= set(data), path
