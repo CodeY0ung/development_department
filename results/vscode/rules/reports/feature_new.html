@@ -1,0 +1,20 @@
+<title>새 기능 요청 경계 글 평가</title><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap'><style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1b2130;--sub:#5b6477;--line:#dde1ea;--accent:#2f5bd0;--hit:#e3ebff;--miss:#fdecec;--missfg:#a1261f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151c;--card:#1a1f29;--fg:#e8ebf2;--sub:#9aa4b8;--line:#2c3342;--accent:#8aa8ff;--hit:#243257;--miss:#46222a;--missfg:#ffb4ae;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151c;--card:#1a1f29;--fg:#e8ebf2;--sub:#9aa4b8;--line:#2c3342;--accent:#8aa8ff;--hit:#243257;--miss:#46222a;--missfg:#ffb4ae;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:14px/1.6 "Noto Sans KR",system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:24px;margin:0 0 4px;text-wrap:balance}h2{font-size:18px;margin:36px 0 8px}h3{font-size:14px;margin:18px 0 6px}
+p,li{max-width:70ch}.sub{color:var(--sub);margin:0 0 6px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.tile b{display:block;font-size:26px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.tile span{display:block;color:var(--sub);font-size:12.5px}
+.scroll{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}
+th{font-weight:600;color:var(--sub);font-size:12.5px}td.hit{background:var(--hit);font-weight:600}td.miss{background:var(--miss);color:var(--missfg)}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:6px 0}
+summary{cursor:pointer}details ul{padding-left:18px}.ev{color:var(--sub);font-size:12.5px;overflow-wrap:anywhere}
+</style><main><h1>새 기능 요청 경계 글 평가</h1><p><b>v3가 고치려던 '원하는 동작' 과다 판정은 처음 보는 글에서도 6개에서 0개가 됐다. 전체 점수의 차이는 구분되지 않는다.</b></p><p class='sub'>score_feature v2와 v3를 27건에서 세 번씩 쟀다(새 호출 189건: 분류 27, 기능 점수 162, 오류 0). v3를 확정한 뒤에 만든 합성 글이다. Sonnet 작성 1명, 정답을 모르는 Sonnet 판정 2명이며, 판정한 30건 중 세 항목이 모두 일치한 27건만 썼다. 사람의 확인은 없고 같은 모델의 일치는 정확도가 아니다. 접근성·보안은 판정하지 않아 기능 점수만 잰다.</p><h2>점수가 맞은 글 수</h2><div class="scroll"><table><thead><tr><th>프롬프트</th><th>표본 1</th><th>표본 2</th><th>표본 3</th><th>평균</th><th>항목 3개 일치 비율</th></tr></thead><tbody><tr><td>v2</td><td>22</td><td>19</td><td>21</td><td>20.7</td><td>76.5%</td></tr><tr><td>v3</td><td>23</td><td>23</td><td>21</td><td>22.3</td><td>82.7%</td></tr></tbody></table></div><p class='sub'>v3 − v2의 항목 일치 비율 차이 +6.2%p, 95% 구간 -3.7 ~ +18.5%p(글을 다시 뽑는 흔들림만 반영).</p><h2>틀린 판정의 방향 (표본 3개 합)</h2><div class="scroll"><table><thead><tr><th>프롬프트</th><th>항목</th><th>없는데 있다</th><th>있는데 없다</th></tr></thead><tbody><tr><td>v2</td><td>원하는 동작</td><td>6</td><td>0</td></tr><tr><td>v2</td><td>이유·사용 상황</td><td>6</td><td>0</td></tr><tr><td>v2</td><td>예시·방식</td><td>7</td><td>0</td></tr><tr><td>v3</td><td>원하는 동작</td><td>0</td><td>0</td></tr><tr><td>v3</td><td>이유·사용 상황</td><td>7</td><td>0</td></tr><tr><td>v3</td><td>예시·방식</td><td>7</td><td>0</td></tr></tbody></table></div><h2>남은 오답을 읽을 때</h2><ul><li>두 버전 모두 '있는 항목을 놓친' 판정은 한 번도 없었다.</li><li>v3가 세 번 모두 틀린 글은 F010, F015, F017, F021이고, 이유·사용 상황이나 예시·방식을 있다고 한 것이다.</li><li><b>정답이 흔들릴 수 있다.</b> 틀린 항목 9개 중 7개는 판정자 한 명 이상이 헷갈린다고 표시했는데 정답은 '없음'이다. 지침에는 '헷갈리면 충족'이 있다. 소유자가 이 경계를 정해야 이 점수의 의미가 확정된다.</li><li>이 27건은 few-shot의 효과를 잴 시험지로 남긴다. 분석한 세션은 글 본문을 읽지 않고 글 번호, 항목, 틀린 횟수만 보았다.</li></ul></main>

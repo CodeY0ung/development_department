@@ -1,0 +1,20 @@
+{
+ "run": "r3",
+ "date": "2026-11-27T09:10:42",
+ "note": "symptom_v1: 원인 동작과 결과를 합쳐 결과 증상 하나만 뽑음(검증셋 오답 근거)",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v4",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v1",
+  "score_defect": "v1",
+  "score_feature": "v1"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 64,
+  "score_defect": 0,
+  "score_feature": 0
+ }
+}

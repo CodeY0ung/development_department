@@ -1,0 +1,20 @@
+<title>기능 점수 반복 측정</title><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap'><style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1b2130;--sub:#5b6477;--line:#dde1ea;--accent:#2f5bd0;--hit:#e3ebff;--miss:#fdecec;--missfg:#a1261f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151c;--card:#1a1f29;--fg:#e8ebf2;--sub:#9aa4b8;--line:#2c3342;--accent:#8aa8ff;--hit:#243257;--miss:#46222a;--missfg:#ffb4ae;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151c;--card:#1a1f29;--fg:#e8ebf2;--sub:#9aa4b8;--line:#2c3342;--accent:#8aa8ff;--hit:#243257;--miss:#46222a;--missfg:#ffb4ae;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:14px/1.6 "Noto Sans KR",system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:24px;margin:0 0 4px;text-wrap:balance}h2{font-size:18px;margin:36px 0 8px}h3{font-size:14px;margin:18px 0 6px}
+p,li{max-width:70ch}.sub{color:var(--sub);margin:0 0 6px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.tile b{display:block;font-size:26px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.tile span{display:block;color:var(--sub);font-size:12.5px}
+.scroll{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}
+th{font-weight:600;color:var(--sub);font-size:12.5px}td.hit{background:var(--hit);font-weight:600}td.miss{background:var(--miss);color:var(--missfg)}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:6px 0}
+summary{cursor:pointer}details ul{padding-left:18px}.ev{color:var(--sub);font-size:12.5px;overflow-wrap:anywhere}
+</style><main><h1>기능 점수 반복 측정</h1><p><b>같은 프롬프트를 다시 부르면 검증셋 18건 중 최대 3건이 달라진다.</b> 앞서 본 v1 16건, v2 14건의 차이는 반복하니 유지되지 않았다.</p><p class='sub'>score_feature v1과 v2를 같은 글에서 표본 세 개씩 쟀다(표본 1은 처음 평가의 응답, 2와 3은 새 호출, 새 호출 124건, 오류 0건). 분류 응답은 저장된 것을 그대로 입력했다. 정답은 validation_v5와 boundary_v2이다. 합성 글이며 사람이 확인한 정답이 아니다. 처음 보는 글의 성능이 아니다.</p><h2>점수가 맞은 글 수</h2><div class="scroll"><table><thead><tr><th>글</th><th>프롬프트</th><th>표본 1</th><th>표본 2</th><th>표본 3</th><th>평균</th><th>3번 다수결</th></tr></thead><tbody><tr><td>검증셋 18건</td><td>v1 (체이닝 없음)</td><td>16</td><td>13</td><td>13</td><td>14.0</td><td>14</td></tr><tr><td>검증셋 18건</td><td>v2 (체이닝, 지금 사용)</td><td>14</td><td>16</td><td>15</td><td>15.0</td><td>16</td></tr><tr><td>경계 글 13건</td><td>v1 (체이닝 없음)</td><td>12</td><td>12</td><td>12</td><td>12.0</td><td>12</td></tr><tr><td>경계 글 13건</td><td>v2 (체이닝, 지금 사용)</td><td>12</td><td>12</td><td>12</td><td>12.0</td><td>12</td></tr></tbody></table></div><p class='sub'>다수결은 같은 세 표본의 항목별 다수결이다. 한 번만 계산한 값이며, v1은 평균과 같고 v2는 평균보다 1건 많다. 호출 비용은 약 3배가 된다.</p><h2>한 번이라도 틀린 글 (틀린 표본 수)</h2><div class="scroll"><table><thead><tr><th>글</th><th>항목</th><th>방향</th><th>v1</th><th>v2</th></tr></thead><tbody><tr><td>B005</td><td>예시·방식</td><td>없는데 있다</td><td>3/3</td><td>3/3</td></tr><tr><td>V026</td><td>이유·사용 상황</td><td>없는데 있다</td><td>2/3</td><td>3/3</td></tr><tr><td>V063</td><td>원하는 동작</td><td>없는데 있다</td><td>3/3</td><td>2/3</td></tr><tr><td>V068</td><td>예시·방식</td><td>있는데 없다</td><td>3/3</td><td>1/3</td></tr><tr><td>V092</td><td>이유·사용 상황</td><td>없는데 있다</td><td>2/3</td><td>1/3</td></tr><tr><td>V002</td><td>원하는 동작</td><td>없는데 있다</td><td>1/3</td><td>1/3</td></tr><tr><td>V057</td><td>예시·방식</td><td>없는데 있다</td><td>1/3</td><td>1/3</td></tr></tbody></table></div><p class='sub'>틀린 표본 27개 중 23개는 '없는데 있다', 4개는 '있는데 없다'(모두 V068)다. B005, V026, V063, V068은 6번 중 4번 이상 틀렸다.</p></main>

@@ -1,0 +1,20 @@
+{
+ "run": "r8",
+ "date": "2026-11-27T10:41:01",
+ "note": "score_feature_v4: 이유·사용 상황과 예시·방식의 경계를 점수 지침 v5의 규칙 문장으로 바꿈(예문 없음). 검증셋 정답 validation_v6",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v6",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v2",
+  "score_defect": "v3",
+  "score_feature": "v4"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 0,
+  "score_defect": 0,
+  "score_feature": 18
+ }
+}

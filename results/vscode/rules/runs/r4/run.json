@@ -1,0 +1,20 @@
+{
+ "run": "r4",
+ "date": "2026-11-27T09:26:52",
+ "note": "과제 간 체이닝만 추가: 증상은 분류 출력, 결함 점수는 분류+증상 출력, 기능 점수는 분류 출력을 받음. 바탕은 채택본(symptom v0, score_defect v1, score_feature v1)",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v4",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v2",
+  "score_defect": "v3",
+  "score_feature": "v2"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 64,
+  "score_defect": 64,
+  "score_feature": 18
+ }
+}

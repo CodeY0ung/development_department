@@ -1,0 +1,20 @@
+{
+ "run": "r7",
+ "date": "2026-11-27T10:10:26",
+ "note": "score_feature_v3: 원하는 동작의 '없다'에 막연한 개선 요청 문장 하나 추가",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v5",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v2",
+  "score_defect": "v3",
+  "score_feature": "v3"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 0,
+  "score_defect": 0,
+  "score_feature": 18
+ }
+}

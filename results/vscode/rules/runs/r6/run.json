@@ -1,0 +1,20 @@
+{
+ "run": "r6",
+ "date": "2026-11-27T09:54:28",
+ "note": "분류 지침 v5(막연한 개선 요청은 기능 요청)에 맞춘 정답 validation_v5로 다시 채점. 프롬프트는 r4의 채택 조합과 같고 새 호출 없음",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v5",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v2",
+  "score_defect": "v3",
+  "score_feature": "v2"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 0,
+  "score_defect": 0,
+  "score_feature": 0
+ }
+}

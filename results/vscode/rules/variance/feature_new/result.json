@@ -1,0 +1,175 @@
+{
+ "gold": "boundary_feature_v2",
+ "n": 27,
+ "versions": {
+  "v2": {
+   "items_exact_by_sample": [
+    22,
+    19,
+    21
+   ],
+   "score_by_sample": [
+    22,
+    19,
+    21
+   ],
+   "item_errors": {
+    "원하는 동작": {
+     "over": 6,
+     "miss": 0
+    },
+    "이유·사용 상황": {
+     "over": 6,
+     "miss": 0
+    },
+    "예시·방식": {
+     "over": 4,
+     "miss": 3
+    }
+   },
+   "wrong_samples_by_post": {
+    "F004": 3,
+    "F010": 3,
+    "F017": 3,
+    "F020": 3,
+    "F021": 2,
+    "F025": 1,
+    "F029": 3,
+    "F032": 1
+   },
+   "wrong_samples_by_category": {
+    "concrete_but_soft": 5,
+    "hard_example_present": 1,
+    "hard_reason_present": 6,
+    "restatement_only": 1,
+    "vague_wish": 6
+   },
+   "cost_speed": {
+    "in_tok": 2668.925925925926,
+    "out_tok": 634.6543209876543,
+    "cache_read_tok": 2363.617283950617,
+    "cost_idx": 5842.197530864198,
+    "usd_per_1k": 0.5842197530864198,
+    "calls": 1,
+    "latency": 4.54658904782048,
+    "latency_p50": 4.2785420417785645,
+    "latency_p95": 6.504689455032349
+   }
+  },
+  "v3": {
+   "items_exact_by_sample": [
+    23,
+    23,
+    21
+   ],
+   "score_by_sample": [
+    23,
+    23,
+    21
+   ],
+   "item_errors": {
+    "원하는 동작": {
+     "over": 0,
+     "miss": 0
+    },
+    "이유·사용 상황": {
+     "over": 7,
+     "miss": 0
+    },
+    "예시·방식": {
+     "over": 4,
+     "miss": 3
+    }
+   },
+   "wrong_samples_by_post": {
+    "F004": 3,
+    "F007": 1,
+    "F010": 3,
+    "F017": 3,
+    "F021": 3,
+    "F032": 1
+   },
+   "wrong_samples_by_category": {
+    "concrete_but_soft": 6,
+    "hard_example_present": 1,
+    "hard_reason_present": 6,
+    "restatement_only": 1,
+    "vague_wish": 0
+   },
+   "cost_speed": {
+    "in_tok": 2808.925925925926,
+    "out_tok": 630.7654320987655,
+    "cache_read_tok": 2503.617283950617,
+    "cost_idx": 5962.753086419753,
+    "usd_per_1k": 0.5962753086419753,
+    "calls": 1,
+    "latency": 4.509874747123248,
+    "latency_p50": 4.168553829193115,
+    "latency_p95": 6.493987321853638
+   }
+  },
+  "v4": {
+   "items_exact_by_sample": [
+    23,
+    23,
+    24
+   ],
+   "score_by_sample": [
+    24,
+    23,
+    24
+   ],
+   "item_errors": {
+    "원하는 동작": {
+     "over": 1,
+     "miss": 0
+    },
+    "이유·사용 상황": {
+     "over": 5,
+     "miss": 0
+    },
+    "예시·방식": {
+     "over": 2,
+     "miss": 3
+    }
+   },
+   "wrong_samples_by_post": {
+    "F004": 3,
+    "F010": 1,
+    "F017": 2,
+    "F021": 3,
+    "F029": 1,
+    "F038": 1
+   },
+   "wrong_samples_by_category": {
+    "concrete_but_soft": 4,
+    "hard_example_present": 0,
+    "hard_reason_present": 5,
+    "restatement_only": 0,
+    "vague_wish": 2
+   },
+   "cost_speed": {
+    "in_tok": 3054.925925925926,
+    "out_tok": 626.8271604938271,
+    "cache_read_tok": 2749.617283950617,
+    "cost_idx": 6189.061728395061,
+    "usd_per_1k": 0.6189061728395062,
+    "calls": 1,
+    "latency": 4.520848336043181,
+    "latency_p50": 4.267618656158447,
+    "latency_p95": 6.287858486175537
+   }
+  }
+ },
+ "classified_as_feature": 27,
+ "items_exact_rate": {
+  "v2": 0.7654320987654322,
+  "v3": 0.8271604938271605,
+  "v4": 0.8641975308641975
+ },
+ "diff_v3_minus_v2": 0.061728395061728336,
+ "diff_ci": [
+  -0.037037037037037035,
+  0.18518518518518517
+ ]
+}

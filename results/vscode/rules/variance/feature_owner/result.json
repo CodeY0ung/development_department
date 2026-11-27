@@ -1,0 +1,123 @@
+{
+ "gold": "boundary_feature_owner_v1",
+ "n": 12,
+ "prompt": "score_feature v3",
+ "classified_as_feature": 12,
+ "score_by_sample": [
+  7,
+  7,
+  5
+ ],
+ "items_exact_by_sample": [
+  4,
+  4,
+  3
+ ],
+ "item_errors": [
+  {
+   "id": "F002",
+   "category": "constraint",
+   "item": "예시·방식",
+   "gold": false,
+   "wrong_samples": 3
+  },
+  {
+   "id": "F008",
+   "category": "short_context",
+   "item": "이유·사용 상황",
+   "gold": false,
+   "wrong_samples": 3
+  },
+  {
+   "id": "F008",
+   "category": "short_context",
+   "item": "예시·방식",
+   "gold": true,
+   "wrong_samples": 3
+  },
+  {
+   "id": "F012",
+   "category": "short_context",
+   "item": "이유·사용 상황",
+   "gold": false,
+   "wrong_samples": 3
+  },
+  {
+   "id": "F012",
+   "category": "short_context",
+   "item": "예시·방식",
+   "gold": true,
+   "wrong_samples": 3
+  },
+  {
+   "id": "F014",
+   "category": "short_context",
+   "item": "이유·사용 상황",
+   "gold": false,
+   "wrong_samples": 3
+  },
+  {
+   "id": "F014",
+   "category": "short_context",
+   "item": "예시·방식",
+   "gold": true,
+   "wrong_samples": 1
+  },
+  {
+   "id": "F019",
+   "category": "constraint",
+   "item": "예시·방식",
+   "gold": true,
+   "wrong_samples": 1
+  },
+  {
+   "id": "F023",
+   "category": "short_context",
+   "item": "이유·사용 상황",
+   "gold": false,
+   "wrong_samples": 3
+  },
+  {
+   "id": "F036",
+   "category": "short_context",
+   "item": "이유·사용 상황",
+   "gold": false,
+   "wrong_samples": 1
+  },
+  {
+   "id": "F036",
+   "category": "short_context",
+   "item": "예시·방식",
+   "gold": true,
+   "wrong_samples": 3
+  },
+  {
+   "id": "F037",
+   "category": "short_context",
+   "item": "예시·방식",
+   "gold": false,
+   "wrong_samples": 3
+  },
+  {
+   "id": "F042",
+   "category": "constraint",
+   "item": "이유·사용 상황",
+   "gold": false,
+   "wrong_samples": 3
+  }
+ ],
+ "by_item": {
+  "원하는 동작": {
+   "agree": 36,
+   "total": 36
+  },
+  "이유·사용 상황": {
+   "agree": 20,
+   "total": 36
+  },
+  "예시·방식": {
+   "agree": 19,
+   "total": 36
+  }
+ }
+}

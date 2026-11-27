@@ -1,0 +1,208 @@
+{
+ "gold_versions": {
+  "validation": "validation_v6",
+  "boundary": "boundary_v3"
+ },
+ "sets": {
+  "validation": {
+   "n": 18,
+   "versions": {
+    "v1": {
+     "items_exact_by_sample": [
+      16,
+      13,
+      13
+     ],
+     "score_by_sample": [
+      16,
+      13,
+      13
+     ],
+     "items_exact_majority": 14,
+     "score_majority": 14,
+     "wrong_samples_by_post": {
+      "V002": 1,
+      "V026": 2,
+      "V057": 1,
+      "V063": 3,
+      "V068": 3,
+      "V092": 2
+     },
+     "posts_with_varying_answer": [
+      "V002",
+      "V026",
+      "V057",
+      "V092"
+     ],
+     "new_call_errors": 0
+    },
+    "v2": {
+     "items_exact_by_sample": [
+      14,
+      16,
+      15
+     ],
+     "score_by_sample": [
+      14,
+      16,
+      15
+     ],
+     "items_exact_majority": 16,
+     "score_majority": 16,
+     "wrong_samples_by_post": {
+      "V002": 1,
+      "V026": 3,
+      "V057": 1,
+      "V063": 2,
+      "V068": 1,
+      "V092": 1
+     },
+     "posts_with_varying_answer": [
+      "V002",
+      "V057",
+      "V063",
+      "V068",
+      "V092"
+     ],
+     "new_call_errors": 0
+    },
+    "v3": {
+     "items_exact_by_sample": [
+      17,
+      15,
+      15
+     ],
+     "score_by_sample": [
+      17,
+      15,
+      15
+     ],
+     "items_exact_majority": 16,
+     "score_majority": 16,
+     "wrong_samples_by_post": {
+      "V010": 1,
+      "V026": 3,
+      "V057": 1,
+      "V092": 2
+     },
+     "posts_with_varying_answer": [
+      "V010",
+      "V057",
+      "V092"
+     ],
+     "new_call_errors": 0
+    },
+    "v4": {
+     "items_exact_by_sample": [
+      18,
+      18,
+      17
+     ],
+     "score_by_sample": [
+      18,
+      18,
+      17
+     ],
+     "items_exact_majority": 18,
+     "score_majority": 18,
+     "wrong_samples_by_post": {
+      "V063": 1
+     },
+     "posts_with_varying_answer": [
+      "V063"
+     ],
+     "new_call_errors": 0
+    }
+   }
+  },
+  "boundary": {
+   "n": 13,
+   "versions": {
+    "v1": {
+     "items_exact_by_sample": [
+      11,
+      11,
+      11
+     ],
+     "score_by_sample": [
+      12,
+      12,
+      12
+     ],
+     "items_exact_majority": 11,
+     "score_majority": 12,
+     "wrong_samples_by_post": {
+      "B005": 3,
+      "B006": 3
+     },
+     "posts_with_varying_answer": [],
+     "new_call_errors": 0
+    },
+    "v2": {
+     "items_exact_by_sample": [
+      11,
+      11,
+      11
+     ],
+     "score_by_sample": [
+      12,
+      12,
+      12
+     ],
+     "items_exact_majority": 11,
+     "score_majority": 12,
+     "wrong_samples_by_post": {
+      "B005": 3,
+      "B006": 3
+     },
+     "posts_with_varying_answer": [],
+     "new_call_errors": 0
+    },
+    "v3": {
+     "items_exact_by_sample": [
+      11,
+      11,
+      11
+     ],
+     "score_by_sample": [
+      12,
+      12,
+      12
+     ],
+     "items_exact_majority": 11,
+     "score_majority": 12,
+     "wrong_samples_by_post": {
+      "B005": 3,
+      "B006": 3
+     },
+     "posts_with_varying_answer": [],
+     "new_call_errors": 0
+    },
+    "v4": {
+     "items_exact_by_sample": [
+      12,
+      10,
+      10
+     ],
+     "score_by_sample": [
+      13,
+      12,
+      12
+     ],
+     "items_exact_majority": 10,
+     "score_majority": 12,
+     "wrong_samples_by_post": {
+      "B005": 2,
+      "B006": 3,
+      "B042": 2
+     },
+     "posts_with_varying_answer": [
+      "B005",
+      "B042"
+     ],
+     "new_call_errors": 0
+    }
+   }
+  }
+ }
+}

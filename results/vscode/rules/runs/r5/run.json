@@ -1,0 +1,20 @@
+{
+ "run": "r5",
+ "date": "2026-11-27T09:41:04",
+ "note": "score_defect_v4: 재현 절차를 행동별 종류로 내고 있다/없다는 코드가 셈. 판정 기준은 같음",
+ "model": "claude-haiku-5-5",
+ "gold_version": "validation_v4",
+ "workers": 8,
+ "prompts": {
+  "classify": "v1",
+  "symptom": "v2",
+  "score_defect": "v4",
+  "score_feature": "v2"
+ },
+ "new_calls": {
+  "classify": 0,
+  "symptom": 0,
+  "score_defect": 64,
+  "score_feature": 0
+ }
+}
