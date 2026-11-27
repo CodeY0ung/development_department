@@ -24,9 +24,16 @@ claude.ai의 비공개 아티팩트다. 같은 계정으로 로그인하면 어�
 | r6 | https://claude.ai/artifact/Rzma2u2tMm3TNbTqy3d5nm |
 | r7 | https://claude.ai/artifact/HxGTPnMYELxLietyqWPjrv |
 | r8 | https://claude.ai/artifact/UM6XJxu4zhpaxKEBjJW4tA |
+| r9 (영어 프롬프트 비교) | https://claude.ai/artifact/RoLTV2SKJqNGKpnkaoR5D1 |
+| r10 (다듬은 영어 번역) | https://claude.ai/artifact/1bVTtHAq1HJvQHQpTYtxaz |
+| r11 (score_feature v4 채택 기록) | https://claude.ai/artifact/5jVkG2TYwwQYwZFEaSSVdN |
+| r12 (few-shot) | https://claude.ai/artifact/UsFwUmAob2LU2DQnJfSfQm |
+| r13 (결함 점수 병렬) | https://claude.ai/artifact/PAk9jrYWJUutXFdaNd1YD3 |
+| r14 (symptom_v3) | https://claude.ai/artifact/MgKQJNbYbCHjVYwRTLvPTY |
+| 결함 점수 체이닝 해제: 전후 비교와 이유 | https://claude.ai/artifact/K2ELDMsZkPHh6PDBLmQyWf |
 | 새 기능 요청 경계 글 | https://claude.ai/artifact/HhZ7Wip5q9temQFEFUvumf |
 | 소유자 판정 12건과 v3 비교 | https://claude.ai/artifact/5ZxCWdGLoPRx552SMXhZMK |
 | 점수 지침 v5 재판정 | https://claude.ai/artifact/7Z3VY7NP1oA9djrgKLrBwp |
 | 기능 점수 반복 측정 | https://claude.ai/artifact/G5VKW2Mmro9jeVVC2xQxmi |
 
-새 실행(r9, …)은 새 보고서를 게시하고 이 표에 더한다. r0 아티팩트는 게시한 때의 내용(정답 v3)이다.
+새 실행(r15, …)은 새 보고서를 게시하고 이 표에 더한다. r0 아티팩트는 게시한 때의 내용(정답 v3)이다.

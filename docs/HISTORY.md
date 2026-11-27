@@ -1,5 +1,73 @@
 # HISTORY (newest first, append at the top, never import with @)
 
+## 2026-11-27 (symptom_v3 adopted; commit)
+- Done: owner asked to commit and raise symptom and defect-score accuracy further. symptom_v3 adopted (read from the request; owner may reverse). Commit.
+- Next: new defect boundary posts and owner judgements before prompt changes.
+
+## 2026-11-27 (r14: symptom_v3 grouped output)
+- Done: owner asked to raise accuracy. v3 changes only the output structure. Sample 1 (87 calls), then two more samples for v2 and v3 with eval/symptom_repeat.py (348 calls), 0 errors. Report.
+- Results (v2 -> v3, 3-sample means): val 60.0 -> 61.0/64, boundary 20.0 -> 20.7/23; extra-label samples 18 -> 13, missed 6 -> 7; multi-symptom posts not worse; pooled +1.9pp CI -0.4..+4.6. Output tokens +18%, list cost about +9%.
+- Fixed my bug: chain_timing saved variance/chain_timing/summary.json, which the report and the results page read as a repeat measurement; renamed and added a test.
+- Next: owner decides adoption; stable errors need gold review or another approach.
+
+## 2026-11-27 (call route: stay on headless)
+- Done: owner asked about calling the API with a key. Checked the claude-api reference (Haiku 5.5: adaptive thinking on by default, effort default medium on the API, non-default temperature rejected) and the official help pages: API use is billed apart from plan limits; Max includes monthly API credits that must be linked once (after 7 days), no rollover, calls stop when used up unless credits are bought or auto-reload is on.
+- Decisions: keep headless for this project. No code or rule change.
+- Next: effort test continues on headless (waiting for owner go-ahead).
+
+## 2026-11-27 (effort=low smoke on defect score)
+- Done: owner chose step 1. Added TASK_PARAMS score_defect_low (effort low), eval/effort_check.py; 5 posts paired (10 calls, 0 errors).
+- Results: output tokens 829 -> 666 mean (lower on 5/5), call time 5.3 -> 4.6 s, input same, items correct 5/5 both. Check only, not a conclusion. CURRENT and service settings unchanged.
+- Next: owner choice.
+
+## 2026-11-27 (chwijung chat-log hooks turned on)
+- Done: owner agreed to the consent notice (prompts, tool names, stop time, folder name go to chwijung; coaches and operators can view). Rebuilt the chwijung MCP outside this repo and ran `chwijung-mcp hooks install -y` in this folder; existing check_rules.py hook kept. Branch chore/chwijung-hooks created (owner's choice); uncommitted work came along; nothing committed.
+- Decisions: the .claude/settings.json change and settings.json.bak stay uncommitted (this PC's absolute paths).
+- Next: check with `chwijung-mcp hooks status` that queued records are sent (server receipt not yet verified).
+
+## 2026-11-27 (measured: serial vs parallel flow)
+- Done: owner asked to run it. eval/chain_timing.py runs triage() on 20 random validation defect posts both ways, alternating order, one post at a time (126 calls incl. 6 warm-up, 0 failures). Added to the unchain report.
+- Results (serial -> parallel): mean 12.5 -> 9.6 s (diff -2.9, CI -3.5..-2.3), p50 12.7 -> 9.5, p95 14.9 -> 11.4 (n=20), within 10 s 1 -> 15 of 20, faster on all 20. Cost per 1k 2.084 -> 2.070 USD list. Defect items 20 -> 19/20 (one V034 over-call), symptoms 19/19 (single run each).
+- Note: the earlier computed numbers (19.0 -> 14.4 s p95) came from latencies recorded at different times; the measured gap is about 3 s.
+
+## 2026-11-27 (report: why the defect score was unchained)
+- Done: owner asked for an artifact of the chained vs unchained comparison and a detailed reason. tools/data_build/v2/build_unchain_report.py builds it from stored responses (no calls); layout checked in a browser on a temporary local server (stopped by port). https://claude.ai/artifact/K2ELDMsZkPHh6PDBLmQyWf
+- Note: the r4 comparison and the r13 comparison use the same two stored response sets, so they are one measurement, not two.
+
+## 2026-11-27 (defect score unchained, r13)
+- Done: analysed remaining symptom and defect errors and cost/latency. Owner allowed unchaining where there is no reason to pass the upstream output; defect score back to v1 (v3 without upstream), recorded as r13 with stored responses (0 calls). SPEC and CURRENT updated; service calls symptom and defect score together (checked).
+- Results: r11 -> r13 val defect items 61 -> 62/64, boundary 18 -> 20/23 (single runs, not a claim). Same response times: flow p95 18.6 -> 14.4 s (all posts), defect posts 19.0 -> 14.4 s. Cost nearly same.
+- Found: output tokens are far more than the visible JSON (defect score 945 tokens for 415 characters), likely hidden reasoning (not verified); effort is unset.
+- Next: owner decision on the effort test.
+
+## 2026-11-27 (r12: few-shot, not adopted)
+- Done: v7 = v4 + six invented examples. Before running: blind rater matched all 6 labels; overlap agent found 2 VS Code-topic examples matched an evaluation post as the same request (literal test had passed) and the other 4 were close, so topics were moved to other apps (labels and overlap not re-checked by agents). eval/fewshot_echo.py. 210 calls, 0 errors. Subagent tokens about 139k.
+- Results (item-exact means v4 -> v7): val 17.7 -> 17.0, boundary 10.7 -> 10.7, unseen 23.3 -> 22.7, owner 8.0 -> 9.0. Echoed example text 0; ungrounded evidence 2.9% -> 3.0%. Input tokens +46%, list cost about +22%.
+- Decisions: not adopted. CURRENT unchanged (score_feature v4). Not committed.
+- Next: owner chooses between label re-check, test review, or another task.
+
+## 2026-11-27 (score_feature_v4 adopted)
+- Done: owner adopted v4. CURRENT updated; r11 records the adopted combination with stored responses (0 calls) so the newest run equals CURRENT. Report.
+- Decisions: adoption although boundary item-exact is a third of a post lower than v3 (score exact not lower). Only the owner-set interval excludes 0, and those posts are not unseen.
+- Next: few-shot version based on v4 after owner approval. Not committed.
+
+## 2026-11-27 (r10: refined English translation)
+- Done: owner asked for a more careful translation. A Sonnet reviewer, blind to results, listed 11 scope differences between the Korean and first English text (about 58k subagent tokens); all applied as score_feature_v6. Stop rule set before running. 210 calls, 0 errors. Report.
+- Results (item-exact means v4 / v5 / v6): val 17.7/16.3/16.3, boundary 10.7/9.7/11.0, unseen 23.3/22.0/22.7, owner 8.0/6.0/7.0. v6 vs v5 pooled +4.3pp (CI +1.0..+8.1); v6 vs v4 -3.8pp (CI -10.0..+1.9). Input tokens -13%.
+- Decisions: not adopted; recommend ending the English experiment per the stop rule. CURRENT unchanged. Not committed.
+- Next: v4 adoption decision, then few-shot.
+
+## 2026-11-27 (r9: English system prompt experiment)
+- Done: owner asked to test the claim that an English system prompt cuts cost and latency. score_feature_v5 = v4 translated; checked by a blind back-translation (about 51k subagent tokens). 210 accuracy calls + 64 paired timing calls, 0 errors. eval/lang_timing.py. Report.
+- Results: input tokens -437 (-14%), output same, list-price cost $0.657 -> $0.607 per 1k feature calls; latency 4.57 -> 4.45 s mean, CI -0.61..+0.38. Item-exact means v4 -> v5: val 17.7 -> 16.3, boundary 10.7 -> 9.7, unseen 23.3 -> 22.0, owner 8.0 -> 6.0.
+- Decisions: not adopted. CURRENT unchanged. Not committed.
+- Next: v4 adoption decision, then few-shot.
+
+## 2026-11-27 (leak check widened to boundary sets)
+- Done: owner asked to add it. The test now compares every prompt version (system + schema) with validation, boundary and feature sets and written.jsonl (6-word shingles or a 25+ character line; preprocessor marker allowed); a detector test added. Replaces the validation_v3-only check. 23 rules tests pass. No model calls.
+- Limits: literal matches only; short lines and the test set are not covered. Not committed.
+- Next: v4 adoption decision, then few-shot.
+
 ## 2026-11-27 (r8: score_feature_v4 with the v5 rules; commit)
 - Done: v4 replaces the reason and example boundaries with the score_v5 rule text (no examples). 210 new calls, 0 errors. Report. Owner asked to commit.
 - Results (3-sample means, v3 -> v4): score val 15.7 -> 17.7, boundary 12.0 -> 12.3, unseen 22.3 -> 23.7, owner 5.3 -> 8.0; item-exact val 15.7 -> 17.7, boundary 11.0 -> 10.7, unseen 22.3 -> 23.3, owner 2.7 -> 8.0. Reason over-calls val 6 -> 0, owner 16 -> 3. Boundary B042 desired missed in 2 of 3.
