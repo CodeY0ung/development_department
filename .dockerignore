@@ -1,7 +1,54 @@
-.git
-.env
-.env.*
-__pycache__/
-*.pyc
-*.log
+# VCS and local tool settings
+**/.git
 .claude/
+.playwright-mcp/
+.vscode/
+.idea/
+
+# Secrets: environment files, keys, certificates, credentials
+**/.env
+**/.env.*
+**/*.env
+!**/.env.example
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/*.crt
+**/secrets/
+**/credentials*.json
+**/service-account*.json
+**/.aws/
+**/.ssh/
+**/id_rsa*
+**/id_ed25519*
+**/*.local.txt
+
+# Databases and dumps
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite3
+**/*.dump
+**/*.sql.gz
+**/*.bak
+**/uploads/
+
+# data/: only the seed file goes into the image (service.db is created at runtime)
+data/*
+!data/known_issues.json
+**/data_raw/raw/
+
+# Dependencies, caches, build outputs, logs
+**/node_modules/
+**/dist/
+**/build/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/*.log
+**/*.tmp
