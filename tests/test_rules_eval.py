@@ -68,8 +68,9 @@ def test_each_task_version_changes_on_its_own():
 
 def test_recorded_responses_match_their_prompt_files():
     for run in E.runs():
-        for task, ver in E.read_run(run)["prompts"].items():
-            saved = json.loads(E.response_path(task, ver).read_text(encoding="utf-8"))
+        prompts = E.read_run(run)["prompts"]
+        for task, ver in prompts.items():
+            saved = json.loads(E.response_path(task, prompts).read_text(encoding="utf-8"))
             assert saved["prompt_sha"] == E.sha(T.load(task, ver)), (run, task, ver)
 
 
@@ -88,6 +89,22 @@ def test_compare_counts_fixed_and_broken_posts():
 
 def test_recorded_params_match_current_settings():
     for run in E.runs():
-        for task, ver in E.read_run(run)["prompts"].items():
-            saved = json.loads(E.response_path(task, ver).read_text(encoding="utf-8"))
+        prompts = E.read_run(run)["prompts"]
+        for task in prompts:
+            saved = json.loads(E.response_path(task, prompts).read_text(encoding="utf-8"))
             assert saved["params"] == E.call_params(task)
+
+
+def test_chained_responses_are_kept_apart_by_upstream_version():
+    base = {"classify": "v1", "symptom": "v0", "score_defect": "v1", "score_feature": "v1"}
+    chained = {**base, "symptom": "v2", "score_defect": "v3"}
+    assert E.response_path("symptom", base).name == "symptom_v0.json"
+    assert E.response_path("score_defect", chained).name == "score_defect_v3__classify-v1__symptom-v2.json"
+
+
+def test_flow_time_follows_the_chain():
+    parallel = {"classify": {"latency": 2.0}, "symptom": {"latency": 3.0}, "score_defect": {"latency": 5.0}}
+    assert E.critical_path(parallel) == 7.0
+    chain = {**parallel, "symptom": {"latency": 3.0, "upstream": {"classify": {}}},
+             "score_defect": {"latency": 5.0, "upstream": {"classify": {}, "symptom": {}}}}
+    assert E.critical_path(chain) == 10.0

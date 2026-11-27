@@ -32,8 +32,8 @@ from eval.metrics import SPEED_CAP_P95_SEC, cost_of  # noqa: E402
 from service import triage_rules as T  # noqa: E402
 
 DATA = ROOT / "data" / "vscode" / "v2"
-GOLD_VERSION = "validation_v4"   # 새 평가 실행이 쓰는 검증셋 정답 (지침 분류 v4, 증상 v5, 점수 v4)
-BOUNDARY = "boundary_v1"         # 약점의 경계만 모은 글. 검증셋과 섞지 않고 따로 보고한다
+GOLD_VERSION = "validation_v6"   # 새 평가 실행이 쓰는 검증셋 정답 (지침 분류 v5, 증상 v5, 점수 v5)
+BOUNDARY = "boundary_v3"         # 약점의 경계만 모은 글. 검증셋과 섞지 않고 따로 보고한다
 OUT = ROOT / "results" / "vscode" / "rules"
 WORKERS = 8
 CHUNK = 24
@@ -50,6 +50,8 @@ def load_gold(version: str | None = None):
 
 def sha(prompt: T.Prompt) -> str:
     text = prompt.system + json.dumps(prompt.schema, ensure_ascii=False) + T.REMINDER
+    if prompt.upstream:  # 체이닝하지 않는 버전의 해시는 그대로 둔다
+        text += ",".join(prompt.upstream) + T.UPSTREAM_BLOCK
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
 
 
@@ -59,12 +61,15 @@ def call_params(task):
     return {"max_tokens": p.max_tokens, "effort": p.effort}
 
 
-def response_path(task, ver, folder="responses"):
-    return OUT / folder / f"{task}_{ver}.json"
+def response_path(task, prompts, folder="responses"):
+    """체이닝하는 버전은 앞 단계 버전이 다르면 입력이 다르므로 파일을 따로 둔다."""
+    ver = prompts[task]
+    suffix = "".join(f"__{u}-{prompts[u]}" for u in T.load(task, ver).upstream)
+    return OUT / folder / f"{task}_{ver}{suffix}.json"
 
 
-def load_store(task, ver, folder="responses"):
-    path = response_path(task, ver, folder)
+def load_store(task, prompts, folder="responses"):
+    path = response_path(task, prompts, folder)
     return {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["rows"]} if path.exists() else {}
 
 
@@ -103,12 +108,24 @@ def check_stored(path, task, digest):
         sys.exit(f"{path}: 모델이나 호출 설정이 저장된 응답과 다릅니다. 설정을 바꾸면 결과를 따로 저장해야 합니다.")
 
 
-def run_task(task, ver, items, client, folder="responses"):
+def upstream_of(prompt, prompts, items, folder):
+    """글 id -> 앞 단계 출력(과제 -> 응답). 앞 단계 응답이 없거나 실패한 글은 None."""
+    stores = {u: load_store(u, prompts, folder) for u in prompt.upstream}
+    return {r["id"]: {u: s[r["id"]]["data"] for u, s in stores.items()} if all(ok(s, r["id"]) for s in stores.values()) else None
+            for r in items}
+
+
+def run_task(task, prompts, items, client, folder="responses"):
     """대상 글 중 이 과제 버전의 응답이 없는 것만 부른다. 부른 건수를 돌려준다."""
+    ver = prompts[task]
     prompt = T.load(task, ver)
-    path, digest = response_path(task, ver, folder), sha(prompt)
+    path, digest = response_path(task, prompts, folder), sha(prompt)
     check_stored(path, task, digest)
-    store = load_store(task, ver, folder)
+    store = load_store(task, prompts, folder)
+    previous = upstream_of(prompt, prompts, items, folder)
+    changed = [r["id"] for r in items if prompt.upstream and ok(store, r["id"]) and store[r["id"]]["upstream"] != previous[r["id"]]]
+    if changed:
+        sys.exit(f"{path}: 저장된 응답의 앞 단계 출력이 지금과 다릅니다({' '.join(changed[:5])}). 앞 단계를 다시 불렀으면 결과를 따로 저장해야 합니다.")
     todo = [r for r in items if r["id"] not in store or store[r["id"]]["pred"] == "ERR"]
     print(f"[{task} {ver}] 대상 {len(items)}건, 새 호출 {len(todo)}건", flush=True)
     if not todo:
@@ -117,16 +134,22 @@ def run_task(task, ver, items, client, folder="responses"):
 
     def one(row, warmup=False):
         base = {"id": row["id"], "workers": 1 if warmup else WORKERS}
+        if prompt.upstream:
+            base["upstream"] = previous[row["id"]]
+        fail = {**base, "pred": "ERR", "data": None, "in_tok": 0, "out_tok": 0, "cache_read_tok": 0, "cache_write_tok": 0,
+                "latency": 0.0, "calls": 0}
+        if prompt.upstream and previous[row["id"]] is None:
+            return {**fail, "error": "앞 단계 실패"}
         try:
-            r = T.call(task, row["title"], row["body"], client, ver)
+            r = T.call(task, row["title"], row["body"], client, ver, upstream=previous[row["id"]])
         except Exception as e:  # noqa: BLE001
-            return {**base, "pred": "ERR", "data": None, "in_tok": 0, "out_tok": 0, "cache_read_tok": 0, "cache_write_tok": 0,
-                    "latency": 0.0, "calls": 0, "error": f"{type(e).__name__}: {e}"}
+            return {**fail, "error": f"{type(e).__name__}: {e}"}
         return {**base, "pred": "ok", "data": r.data, "in_tok": r.in_tok, "out_tok": r.out_tok, "cache_read_tok": r.cache_read_tok,
                 "cache_write_tok": r.cache_write_tok, "latency": r.latency, "calls": 1, "stop_reason": r.stop_reason}
 
     def save():
-        path.write_text(json.dumps({"task": task, "version": ver, "model": llm_config.MODEL, "params": call_params(task),
+        chain = {"upstream_versions": {u: prompts[u] for u in prompt.upstream}} if prompt.upstream else {}
+        path.write_text(json.dumps({"task": task, "version": ver, **chain, "model": llm_config.MODEL, "params": call_params(task),
                                     "prompt_sha": digest, "system": prompt.system, "schema": prompt.schema, "workers": WORKERS,
                                     "rows": [store[i] for i in sorted(store)]}, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -290,8 +313,17 @@ def flow_metrics(gold, stores):
                                     for d in dict.fromkeys(r["difficulty"] for r in gold)}}
 
 
+def critical_path(parts):
+    """분류가 끝나야 둘째 단계가 시작되고, 앞 단계 출력을 받는 호출은 그 호출이 끝나야 시작된다. parts: 과제 -> 응답."""
+    done = {}
+    for task in (t for t in T.TASKS if t in parts):
+        waits = [done[u] for u in ["classify", *(parts[task].get("upstream") or {})] if u in done]
+        done[task] = parts[task]["latency"] + max(waits, default=0.0)
+    return max(done.values())
+
+
 def cost_speed(gold, stores):
-    """과제별 호출의 비용·속도와, 글 하나의 전체 흐름(분류 -> 둘째 단계는 동시 호출이라 더 긴 쪽)의 비용·속도."""
+    """과제별 호출의 비용·속도와, 글 하나의 전체 흐름의 비용·속도. 흐름 시간은 기다려야 하는 호출을 이은 가장 긴 경로다."""
     per_task = {}
     for task in T.TASKS:
         rows = list(stores[task].values())
@@ -305,9 +337,8 @@ def cost_speed(gold, stores):
         if final is None:
             continue
         parts = {t: stores[t][r["id"]] for t in final["calls"]}
-        second = [parts[t]["latency"] for t in parts if t != "classify"]
         flows.append({"pred": "ok", **{k: sum(p[k] for p in parts.values()) for k in ("in_tok", "out_tok", "cache_read_tok", "calls")},
-                      "latency": parts["classify"]["latency"] + (max(second) if second else 0.0), "type": final["type"]})
+                      "latency": critical_path(parts), "type": final["type"]})
     out = {"per_task": per_task, "flow": {**cost_of(flows), "n": len(flows),
                                           "within_cap": rate(f["latency"] <= SPEED_CAP_P95_SEC for f in flows),
                                           "by_type": {t: cost_of([f for f in flows if f["type"] == t]) for t in TYPES if any(f["type"] == t for f in flows)}}}
@@ -357,7 +388,7 @@ def metrics_of(gold, stores):
 
 
 def stores_of(prompts, folder="responses"):
-    return {t: load_store(t, prompts[t], folder) for t in T.TASKS}
+    return {t: load_store(t, prompts, folder) for t in T.TASKS}
 
 
 # ---------------------------------------------------------------- 직전 실행과 글별 비교
@@ -434,8 +465,8 @@ def run_boundary(run, client):
     gold, prompts = load_gold(BOUNDARY), meta["prompts"]
     calls = {}
     for task in T.TASKS:
-        items = gold if task == "classify" else targets(task, gold, load_store("classify", prompts["classify"], "responses_boundary"))
-        calls[task] = run_task(task, prompts[task], items, client, "responses_boundary")
+        items = gold if task == "classify" else targets(task, gold, load_store("classify", prompts, "responses_boundary"))
+        calls[task] = run_task(task, prompts, items, client, "responses_boundary")
     stores = stores_of(prompts, "responses_boundary")
     out = {"run": run, "prompts": prompts, "gold_version": BOUNDARY, "model": meta["model"], "new_calls": calls, **metrics_of(gold, stores)}
     earlier = [r for r in runs()[:runs().index(run)] if (OUT / "runs" / r / "boundary.json").exists()]
@@ -450,8 +481,8 @@ def run_repeat(run, client):
     meta = read_run(run)
     gold, prompts, folder = load_gold(meta["gold_version"]), meta["prompts"], f"variance/{run}"
     for task in T.TASKS:
-        original = load_store(task, prompts[task])
-        run_task(task, prompts[task], [r for r in gold if r["id"] in original], client, folder)
+        original = load_store(task, prompts)
+        run_task(task, prompts, [r for r in gold if r["id"] in original], client, folder)
     return variance_summary(run)
 
 
@@ -561,9 +592,8 @@ def main(argv):
         save_meta()
         gold, client = load_gold(meta["gold_version"]), llm_config.get_client()
         for task in T.TASKS:
-            ver = meta["prompts"][task]
-            items = gold if task == "classify" else targets(task, gold, load_store("classify", meta["prompts"]["classify"]))
-            meta["new_calls"][task] = meta["new_calls"].get(task, 0) + run_task(task, ver, items, client)
+            items = gold if task == "classify" else targets(task, gold, load_store("classify", meta["prompts"]))
+            meta["new_calls"][task] = meta["new_calls"].get(task, 0) + run_task(task, meta["prompts"], items, client)
             save_meta()
     s = summarize(args.run)
     if args.mode == "run" and not logged:
