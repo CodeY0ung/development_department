@@ -1,5 +1,21 @@
 # HISTORY (newest first, append at the top, never import with @)
 
+## 2026-11-27 (test set measured once: t1)
+- Done: owner asked to try the reviewed test set although criteria differ in part. eval/test_once.py: gold file from draft texts + review labels, CURRENT prompts (commit 720252b), 252 calls, 0 errors, totals only; report, artifact, experiments.csv.
+- Results: same-guide judgements: symptom exact 51/64 = 79.7% (68.3-87.7), env 63/64, evidence 59/64. Reference (labels v3, prompts v5): type 93/100, repro 55/64, expected 59/64, defect items 50/64, defect score 56/64, feature items 16/18, whole 68/100. Flow p95 15.3 s, about $1.89/1k.
+- Disclosed: the script also printed per-label totals and confusion tables to the session (no post ids or text). They must not drive prompt changes. The test set is no longer first-look.
+- Next: keep improving on validation and boundary sets only; causes of the symptom gap cannot be examined on the test set.
+
+## 2026-11-27 (test review complete)
+- Done: found the completed review in Downloads, checked counts only (100 reviewed, 20 blind; the 22 earlier ones unchanged; types 64/18/10/8; no hard flags, memos or original views), copied it into the repo. No post text or labels shown, no model calls.
+- Guide gap to current: classification rules 6-7; score repro counting, update-after wording, feature item boundaries. Symptom guide, environment and evidence items unchanged.
+- Next: owner decides on a one-time aggregate-only measurement.
+
+## 2026-11-27 (new defect boundary posts and owner quiz)
+- Done: sonnet agent wrote 54 posts (24 debatable, 30 clear); no overlap with prompts; shared phrases with old sets are version/OS/log boilerplate. Two blind raters (opus, sonnet) labelled only the 30 clear posts: raters agree on 28-30/30 per judgement; writer intent + both agree fully on 27 (8 of those carry an unsure flag), 3 split -> quiz. Raters used score_v4; its defect section equals score_v5.
+- Quiz: 27 posts, symptoms multi-select + 4 items, Korean, no model answers (tools/data_build/v2/build_defect_quiz.py). D013, D019, D037 translated by this session after the split.
+- Next: owner answers.
+
 ## 2026-11-27 (symptom_v3 adopted; commit)
 - Done: owner asked to commit and raise symptom and defect-score accuracy further. symptom_v3 adopted (read from the request; owner may reverse). Commit.
 - Next: new defect boundary posts and owner judgements before prompt changes.

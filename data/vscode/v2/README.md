@@ -36,7 +36,8 @@
 | `test_draft_v3.jsonl` | **평가셋 100건 초안**(실제 글). `order`, `blind20`, `evidence`, `unsure`, `previous_draft` | **초안. 소유자 검수 전에는 골든셋이 아니다** |
 | `test_ko.jsonl` | 평가셋의 한글 번역(검수용). 평가 입력은 영어 원문 | - |
 | `review/quiz.html` | 검수 퀴즈. 저장하면 `test_review.jsonl`. 저장한 파일을 다시 불러와 이어 할 수 있다 | - |
-| `test_review.jsonl` | 소유자 검수 결과(라벨만, 글 없음). 2026-11-27 저장본은 100건 중 22건 검수(블라인드 20건 포함) | **진행 중. 초안과의 비교는 아직 하지 않음** |
+| `test_review.jsonl` | 소유자 검수 결과(라벨만, 글 없음). 2026-11-27에 100건 모두 검수(블라인드 20건). 어려움·메모·원문 열람 0건 | **검수 완료.** 지침은 분류 v3, 증상 v5, 점수 v3 |
+| `test_v3review.jsonl` | 초안의 글 + 검수 라벨(`python -m eval.test_once build`). 점수는 코드로 계산 | 위 지침 기준의 평가셋 정답. 중간 측정 t1에 사용. v5 변경을 반영한 `test.jsonl`은 아직 없음 |
 | `test_candidates.jsonl` | 평가셋 후보 387건 | 없음 |
 
 예전 지침(v2/v4/v2)의 기록: `validation_spec.jsonl`, `validation_draft.jsonl`, `validation.jsonl`, `test_prelabels.jsonl`, `test_draft.jsonl`. 새 파일과 비교하지 않는다.

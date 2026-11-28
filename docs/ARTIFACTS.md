@@ -30,6 +30,7 @@ claude.ai의 비공개 아티팩트다. 같은 계정으로 로그인하면 어�
 | r12 (few-shot) | https://claude.ai/artifact/UsFwUmAob2LU2DQnJfSfQm |
 | r13 (결함 점수 병렬) | https://claude.ai/artifact/PAk9jrYWJUutXFdaNd1YD3 |
 | r14 (symptom_v3) | https://claude.ai/artifact/MgKQJNbYbCHjVYwRTLvPTY |
+| 평가셋 중간 측정 t1 (합계만) | https://claude.ai/artifact/EqcQhQzYhaLA2gDQCwLLn1 |
 | 결함 점수 체이닝 해제: 전후 비교와 이유 | https://claude.ai/artifact/K2ELDMsZkPHh6PDBLmQyWf |
 | 새 기능 요청 경계 글 | https://claude.ai/artifact/HhZ7Wip5q9temQFEFUvumf |
 | 소유자 판정 12건과 v3 비교 | https://claude.ai/artifact/5ZxCWdGLoPRx552SMXhZMK |

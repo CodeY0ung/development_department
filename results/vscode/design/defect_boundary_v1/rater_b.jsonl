@@ -1,0 +1,30 @@
+{"id": "D001", "symptoms": ["표시·안내이상", "비정상종료"], "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D002", "symptoms": ["작업실패"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": false, "근거 자료": true}, "unsure": [], "note": ""}
+{"id": "D005", "symptoms": ["데이터손실"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": false, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D006", "symptoms": ["표시·안내이상", "다르게동작"], "items": {"환경": true, "재현 절차": false, "기대 대 실제": false, "근거 자료": false}, "unsure": ["기대 대 실제"], "note": "cwd 값을 무시하고 루트에서 실행한다는 서술은 대비는 담기지만 기대를 직접 적은 표현은 없음"}
+{"id": "D007", "symptoms": ["작업실패"], "items": {"환경": true, "재현 절차": false, "기대 대 실제": false, "근거 자료": true}, "unsure": [], "note": ""}
+{"id": "D008", "symptoms": ["다르게동작"], "items": {"환경": true, "재현 절차": false, "기대 대 실제": false, "근거 자료": false}, "unsure": ["symptoms"], "note": "커서 이동으로 파일 내용이 의도치 않게 바뀌어 데이터손실로도 볼 수 있음"}
+{"id": "D012", "symptoms": ["표시·안내이상"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": false, "근거 자료": true}, "unsure": [], "note": ""}
+{"id": "D013", "symptoms": ["데이터손실"], "items": {"환경": true, "재현 절차": false, "기대 대 실제": false, "근거 자료": false}, "unsure": ["symptoms"], "note": "저장 시 빈 줄 삭제는 파일 변경(데이터손실)이지만 서식 처리가 틀린 다르게동작으로도 볼 수 있음"}
+{"id": "D016", "symptoms": ["다르게동작"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["재현 절차"], "note": "탭을 닫는 행동이 'a closed tab'으로만 암시됨. 글에 적힌 행동은 단축키 하나로 판단"}
+{"id": "D018", "symptoms": ["비정상종료"], "items": {"환경": true, "재현 절차": true, "기대 대 실제": false, "근거 자료": true}, "unsure": [], "note": ""}
+{"id": "D019", "symptoms": ["다르게동작"], "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": ["근거 자료"], "note": "본문 속 설정 한 줄이 코드 조각인지 애매하여 충족으로 처리"}
+{"id": "D020", "symptoms": ["표시·안내이상", "멈춤"], "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D021", "symptoms": ["데이터손실", "성능저하"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": false, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D022", "symptoms": ["작업실패"], "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D024", "symptoms": ["표시·안내이상"], "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D028", "symptoms": ["다르게동작"], "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": ["근거 자료"], "note": "잘못 나온 결과 `// <div>`를 코드 조각으로 볼지 애매하여 충족으로 처리"}
+{"id": "D029", "symptoms": ["비정상종료"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": false, "근거 자료": true}, "unsure": [], "note": ""}
+{"id": "D030", "symptoms": ["다르게동작"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": false}, "unsure": ["기대 대 실제"], "note": "셸의 git blame은 맞게 나온다는 비교를 다른 환경 정상 비교로 인정"}
+{"id": "D031", "symptoms": ["멈춤"], "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D032", "symptoms": ["데이터손실"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": false, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D035", "symptoms": ["멈춤"], "items": {"환경": true, "재현 절차": true, "기대 대 실제": false, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D036", "symptoms": ["작업실패", "성능저하"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": false, "근거 자료": true}, "unsure": [], "note": ""}
+{"id": "D037", "symptoms": ["다르게동작"], "items": {"환경": true, "재현 절차": true, "기대 대 실제": true, "근거 자료": false}, "unsure": ["symptoms"], "note": "활동 표시줄이 안 보이는 표시·안내이상인지, 상태 복원이 틀린 다르게동작인지 애매"}
+{"id": "D039", "symptoms": ["표시·안내이상"], "items": {"환경": true, "재현 절차": true, "기대 대 실제": false, "근거 자료": true}, "unsure": [], "note": ""}
+{"id": "D040", "symptoms": ["성능저하"], "items": {"환경": true, "재현 절차": false, "기대 대 실제": false, "근거 자료": false}, "unsure": [], "note": ""}
+{"id": "D041", "symptoms": ["성능저하"], "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "note": ""}
+{"id": "D042", "symptoms": ["다르게동작"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["symptoms"], "note": "출력이 함께 사라져 데이터손실로 볼 여지가 있으나 설정을 따르지 않는 하나의 현상으로 판단"}
+{"id": "D046", "symptoms": ["작업실패"], "items": {"환경": false, "재현 절차": false, "기대 대 실제": false, "근거 자료": true}, "unsure": [], "note": ""}
+{"id": "D050", "symptoms": ["다르게동작", "작업실패"], "items": {"환경": true, "재현 절차": false, "기대 대 실제": true, "근거 자료": true}, "unsure": ["symptoms"], "note": "콘솔 이중 출력은 다르게동작과 표시·안내이상 사이에서 애매"}
+{"id": "D053", "symptoms": ["다르게동작"], "items": {"환경": false, "재현 절차": true, "기대 대 실제": true, "근거 자료": true}, "unsure": [], "note": ""}

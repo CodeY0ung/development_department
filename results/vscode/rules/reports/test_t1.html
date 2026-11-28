@@ -1,0 +1,27 @@
+<meta charset='utf-8'>
+<title>평가셋 중간 측정 t1</title>
+<style>
+:root{--bg:#f7f8fa;--fg:#1b2130;--sub:#566074;--line:#d9dee8;--card:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171d;--fg:#e6e9f0;--sub:#a3adc0;--line:#323847;--card:#1b1f28;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14171d;--fg:#e6e9f0;--sub:#a3adc0;--line:#323847;--card:#1b1f28;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.65 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+main{max-width:900px;margin:0 auto;padding-block:24px 48px;padding-inline:16px}
+small{color:var(--sub)}.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card)}th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+</style><main>
+<h1>평가셋 중간 측정 t1</h1>
+<p>2026-11-27 · 모델 claude-haiku-5-5 · 동시 8개 · 호출 252건, 오류 0건 · 코드 720252b · 각 1회 실행</p>
+<p>프롬프트: classify v1, symptom v3, score_defect v1, score_feature v4</p>
+<h2>정확도</h2>
+<div class='wrap'><table><tr><th>지표</th><th>정답과 프롬프트의 지침</th><th>평가셋 (실제 글)</th><th>검증셋 (r14)</th><th>경계 글 (r14)</th></tr><tr><td>증상 목록 완전 일치</td><td>같음</td><td>51/64 (79.7%)<br><small>95% 68.3 ~ 87.7</small></td><td>61/64 (95.3%)</td><td>21/23 (91.3%)</td></tr><tr><td>결함 항목: 환경</td><td>같음</td><td>63/64 (98.4%)<br><small>95% 91.7 ~ 99.7</small></td><td>64/64 (100.0%)</td><td>23/23 (100.0%)</td></tr><tr><td>결함 항목: 근거 자료</td><td>같음</td><td>59/64 (92.2%)<br><small>95% 83.0 ~ 96.6</small></td><td>64/64 (100.0%)</td><td>23/23 (100.0%)</td></tr><tr><td>유형 분류</td><td>다름 (참고값)</td><td>93/100 (93.0%)<br><small>95% 86.3 ~ 96.6</small></td><td>100/100 (100.0%)</td><td>43/43 (100.0%)</td></tr><tr><td>유형+태그 완전 일치</td><td>다름 (참고값)</td><td>90/100 (90.0%)<br><small>95% 82.6 ~ 94.5</small></td><td>100/100 (100.0%)</td><td>43/43 (100.0%)</td></tr><tr><td>결함 항목: 재현 절차</td><td>다름 (참고값)</td><td>55/64 (85.9%)<br><small>95% 75.4 ~ 92.4</small></td><td>63/64 (98.4%)</td><td>21/23 (91.3%)</td></tr><tr><td>결함 항목: 기대 대 실제</td><td>다름 (참고값)</td><td>59/64 (92.2%)<br><small>95% 83.0 ~ 96.6</small></td><td>63/64 (98.4%)</td><td>21/23 (91.3%)</td></tr><tr><td>결함 항목 4개 완전 일치</td><td>다름 (참고값)</td><td>50/64 (78.1%)<br><small>95% 66.6 ~ 86.5</small></td><td>62/64 (96.9%)</td><td>20/23 (87.0%)</td></tr><tr><td>결함 점수</td><td>다름 (참고값)</td><td>56/64 (87.5%)<br><small>95% 77.2 ~ 93.5</small></td><td>62/64 (96.9%)</td><td>20/23 (87.0%)</td></tr><tr><td>기능 항목 3개 완전 일치</td><td>다름 (참고값)</td><td>16/18 (88.9%)<br><small>95% 67.2 ~ 96.9</small></td><td>18/18 (100.0%)</td><td>12/13 (92.3%)</td></tr><tr><td>기능 점수</td><td>다름 (참고값)</td><td>17/18 (94.4%)<br><small>95% 74.2 ~ 99.0</small></td><td>18/18 (100.0%)</td><td>13/13 (100.0%)</td></tr><tr><td>전체 흐름 글 단위 완전 일치</td><td>다름 (참고값)</td><td>68/100 (68.0%)<br><small>95% 58.3 ~ 76.3</small></td><td>96/100 (96.0%)</td><td>37/43 (86.0%)</td></tr></table></div>
+<p><small>세 묶음은 서로 다른 글이다. 열끼리의 차이는 짝지은 비교가 아니다. 평가셋 분포는 보기별 최소 건수를 보장하게 설계해 실제 문의의 비율이 아니다.</small></p>
+<h2>비용과 속도 (글 하나의 전체 흐름)</h2>
+<div class='wrap'><table><tr><th>묶음</th><th>1,000건당 정가 환산</th><th>입력 / 출력 토큰</th><th>p50</th><th>p95</th></tr><tr><td>평가셋</td><td>$1.893</td><td>10088 / 1769</td><td>9.5초</td><td>15.3초</td></tr><tr><td>검증셋 (r14)</td><td>$1.681</td><td>9538 / 1454</td><td>12.6초</td><td>15.8초</td></tr></table></div>
+<p><small>속도는 서로 다른 시각에 잰 것이라 묶음 사이의 차이를 글 때문이라고 말할 수 없다.</small></p>
+<h2>정답과 사용 조건</h2>
+<ul>
+<li>정답은 소유자 1명이 검수한 100건이다. 20건은 초안을 가리고, 80건은 초안을 보고 검수했다. 어려움 표시, 메모, 원문 열람 기록은 모두 0건이라 번역문을 기준으로 한 판정으로 본다.</li>
+<li>검수 때의 지침은 분류 v3, 증상 v5, 점수 v3이고 프롬프트는 분류 v5, 점수 v5를 따른다. "참고값"의 불일치에는 모델의 실수와 기준의 차이가 섞여 있다.</li>
+<li><b>평가셋을 개선 도중에 한 번 사용했다.</b> 글 번호, 글 내용, 모델의 답, 오답 목록은 출력하거나 열지 않았다. 실행한 Claude 세션의 화면에는 보기별 precision·recall과 혼동표 같은 합계도 출력됐다. 이 합계를 프롬프트나 기준을 바꾸는 근거로 쓰지 않는다. 최종 보고에서 이 평가셋을 처음 본 결과라고 말하지 않는다.</li>
+</ul>
+</main>
